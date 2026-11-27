@@ -1,0 +1,82 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Represent the target venue, performers, props and review cameras; make programme movement, entrances/exits and changeovers inspectable over time.",
+        "Keep normal and delay-recovery arrangements editable and consistent with the schedule, resource limits and declared clearance assumptions."
+      ],
+      "format": "other",
+      "path": "ceremony-previsualization.zip",
+      "purpose": "Primary editable Blender project with local resources, timeline/configuration and review instructions."
+    },
+    {
+      "acceptance_criteria": [
+        "Show connected programme transitions and the specified delay response from the delivered project, with readable cue identifiers and consequential movement/resource conflicts resolved."
+      ],
+      "format": "mp4",
+      "path": "ceremony-rehearsal.mp4",
+      "purpose": "Rendered rehearsal review for the event team."
+    },
+    {
+      "acceptance_criteria": [
+        "Recompute dependent timings from editable programme durations; expose affected cues, resource occupancy and recovery decisions after the commissioned delay.",
+        "Coordinate cue/asset IDs, assignments and budget assumptions with the project; distinguish filmed timing evidence, planning estimates and open technical approvals."
+      ],
+      "format": "xlsx",
+      "path": "show-execution.xlsx",
+      "purpose": "Recalculable programme, cue, crew and changeover workbook."
+    }
+  ],
+  "difficulty_rationale": "Reconcile edited and differently timed views, translate observed transitions to another resource envelope, and maintain spatial, temporal and budget consistency across the schedule and moving previsualization. Programme descriptions cannot establish actual movement or changeover constraints.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use one coherent target-event scenario and supplied delay; preserve the identity and timing limits of the source production and reference cases.",
+    "Deliver a planning previsualization and coordinated execution package for event-team review, with observed facts, nominal resources and proposed staging distinguishable."
+  ],
+  "flexible_preferences": [
+    "Prefer continuous rehearsals and complete transitions with useful backstage context. Leave the theme treatment and production architecture to the solver."
+  ],
+  "id": "opening-ceremony-rehearsal",
+  "input_limits": {
+    "max_files": 13,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 1,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Five recordings: three complementary records of one real production, covering substantial rehearsal, entrances/exits and complete changeovers, plus two substantive performance or rehearsal references. Distinguish simultaneous views, different takes and edited coverage.",
+    "A target-event brief, CAD/vector venue geometry, cast/equipment availability, running-time and budget conditions, music/cue resources and one delay scenario. Identify simulated target conditions and nominal geometry explicitly.",
+    "Complete applicable production references and reusable local actor/prop assets, with one Blender-and-scheduling production SKILL.md. Resources support a new arrangement rather than supplying a completed target show.",
+    "Two genuine production-archive records, such as another venue's technical rider and another event's equipment specification. Aim for six to eight necessary non-video files, including these records and the skill."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For a simulated event team, plan a themed opening ceremony for a supplied venue and resource envelope. Turn filmed rehearsal evidence into an executable programme, coordinated changeovers and an editable three-dimensional previsualization that demonstrates the response to a specified delay.",
+  "occupation": "Event production planner and show coordinator",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-05",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 5,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines feasible entrances, transitions, crew assignments and timing assumptions for the new venue.",
+      "description": "Connected rehearsal passages reveal movement paths, shared-space occupation, handoffs and changeover duration, including setup and clearance.",
+      "id": "movement-and-changeover"
+    },
+    {
+      "decision_impact": "Determines the coordinated timeline, delay recovery and what the previsualization must demonstrate.",
+      "description": "Action, music and staging transitions expose cue dependencies and resource conflicts across programme boundaries.",
+      "id": "cue-and-resource-dependencies"
+    }
+  ],
+  "workflow": "Programme scheduling, changeover coordination and three-dimensional rehearsal previsualization"
+}

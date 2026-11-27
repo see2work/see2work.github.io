@@ -1,0 +1,5232 @@
+{
+  "task_id": "jensen-huang-news-package",
+  "task_sha256": "85e0aa53ed32e4c7882c9f4ae44081fe112fbdf2a4d490030362ca38f759e17e",
+  "artifacts": [
+    "news-brief.docx",
+    "news-short.mp4",
+    "audio-brief.wav",
+    "social-cards.svg",
+    "social-cards/card-01.png",
+    "social-cards/card-02.png",
+    "social-cards/card-03.png",
+    "social-cards/card-04.png"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "文件中的具体对象/位置",
+      "id": "F03-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "artifact_type": ".wav",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F04-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F04",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F04-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F04-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F05-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F05",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F05-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F05-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F06-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F06",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F06-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F06-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F07-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F07",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F07-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F07-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F08-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止",
+      "statement": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "yes_if": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F08",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F08-P01"
+      ],
+      "professional_focus": "新闻角度由给定记录支持，所有采用的信息符合 2026-11-09 08:00 UTC 编辑截止。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F08-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "文稿、短视频、音频和卡片使用一致的核心时间线、事实状态及截止日期",
+      "statement": "文稿、短视频、音频和卡片使用一致的核心时间线、事实状态及截止日期。",
+      "yes_if": "文稿、短视频、音频和卡片使用一致的核心时间线、事实状态及截止日期。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [
+        "news-brief.docx",
+        "audio-brief.wav",
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "文稿、短视频、音频和卡片使用一致的核心时间线、事实状态及截止日期。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N05"
+        ],
+        "retained_sources": [
+          "R05"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "文件中的具体对象/位置",
+      "id": "F03-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "artifact_type": ".wav",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F04-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F04",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F04-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F04-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F05-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F05",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F05-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F05-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F06-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F06",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F06-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F06-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F07-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F07",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F07-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F07-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F08-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定",
+      "statement": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "yes_if": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F08",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F08-P02"
+      ],
+      "professional_focus": "各渠道有适合其阅读或收听方式的改写，压缩后仍保留决定事实含义的归属和限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F08-N05"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "stanford-late-context",
+        "cna-framing",
+        "cna-late-context",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "short-reference-form"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "叙述可听清、字幕在竖屏尺寸下可读，字幕与关键面部或源字幕没有实质冲突",
+      "statement": "叙述可听清、字幕在竖屏尺寸下可读，字幕与关键面部或源字幕没有实质冲突。",
+      "yes_if": "叙述可听清、字幕在竖屏尺寸下可读，字幕与关键面部或源字幕没有实质冲突。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P04"
+      ],
+      "professional_focus": "叙述可听清、字幕在竖屏尺寸下可读，字幕与关键面部或源字幕没有实质冲突。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N08"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "stanford-late-context",
+        "cna-framing",
+        "cna-late-context",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "short-reference-form"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "采用至少两部指定 Huang 录像，并含完整访谈中的一个节选",
+      "statement": "采用至少两部指定 Huang 录像，并含完整访谈中的一个节选。",
+      "yes_if": "采用至少两部指定 Huang 录像，并含完整访谈中的一个节选。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P05"
+      ],
+      "professional_focus": "采用至少两部指定 Huang 录像，并含完整访谈中的一个节选。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N09"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "cna-framing",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "board-process",
+        "acknowledgment"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-P06",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义",
+      "statement": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "yes_if": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P06"
+      ],
+      "professional_focus": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N11"
+        ],
+        "retained_sources": [
+          "R11"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "cna-framing",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "board-process",
+        "acknowledgment"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义",
+      "statement": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "yes_if": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "访谈节选保留理解回答所需的提问或背景，未通过剪切改变讲话对象、时间或含义。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R11"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "loudness-method",
+        "production-method"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "文件中的具体对象/位置",
+      "id": "F03-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "音频公报可以脱离图像理解主体事件、人物关系与时间背景",
+      "statement": "音频公报可以脱离图像理解主体事件、人物关系与时间背景；听众不需要看网页或字幕才能理解指代。",
+      "yes_if": "音频公报可以脱离图像理解主体事件、人物关系与时间背景；听众不需要看网页或字幕才能理解指代。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "artifact_type": ".wav",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P03"
+      ],
+      "professional_focus": "音频公报可以脱离图像理解主体事件、人物关系与时间背景；听众不需要看网页或字幕才能理解指代。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N06"
+        ],
+        "retained_sources": [
+          "R14"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "loudness-method",
+        "production-method"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "文件中的具体对象/位置",
+      "id": "F03-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "关键引述或报道在口播中说明归属，没有依赖只存在于屏幕上的来源标签",
+      "statement": "关键引述或报道在口播中说明归属，没有依赖只存在于屏幕上的来源标签。",
+      "yes_if": "关键引述或报道在口播中说明归属，没有依赖只存在于屏幕上的来源标签。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "artifact_type": ".wav",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P04"
+      ],
+      "professional_focus": "关键引述或报道在口播中说明归属，没有依赖只存在于屏幕上的来源标签。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N07"
+        ],
+        "retained_sources": [
+          "R15"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "loudness-method",
+        "production-method"
+      ],
+      "routes": [
+        "audio_specialist",
+        "visual",
+        "text"
+      ],
+      "dimension": "audio",
+      "evidence_locator": "文件中的具体对象/位置",
+      "id": "F03-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "语音清晰、衔接完整、无非设计性截断或严重削波",
+      "statement": "语音清晰、衔接完整、无非设计性截断或严重削波；响度评价依据实际音频而非仅峰值归一化声明。",
+      "yes_if": "语音清晰、衔接完整、无非设计性截断或严重削波；响度评价依据实际音频而非仅峰值归一化声明。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "artifact_type": ".wav",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P05"
+      ],
+      "professional_focus": "语音清晰、衔接完整、无非设计性截断或严重削波；响度评价依据实际音频而非仅峰值归一化声明。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N08"
+        ],
+        "retained_sources": [
+          "R16"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F04-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "SVG 包含编号明确的四张卡片，各卡承担不同的信息作用且顺序构成连贯叙事",
+      "statement": "SVG 包含编号明确的四张卡片，各卡承担不同的信息作用且顺序构成连贯叙事。",
+      "yes_if": "SVG 包含编号明确的四张卡片，各卡承担不同的信息作用且顺序构成连贯叙事。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F04",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F04-P03"
+      ],
+      "professional_focus": "SVG 包含编号明确的四张卡片，各卡承担不同的信息作用且顺序构成连贯叙事。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F04-N06"
+        ],
+        "retained_sources": [
+          "R17"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F04-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "卡片文字和图形可编辑，移动端可读",
+      "statement": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "yes_if": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F04",
+      "comparison_artifacts": [
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "requires": [
+        "evidence:F04-P04"
+      ],
+      "professional_focus": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F04-N07"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F05-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "卡片文字和图形可编辑，移动端可读",
+      "statement": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "yes_if": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F05",
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "requires": [
+        "evidence:F05-P03"
+      ],
+      "professional_focus": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F05-N06"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F06-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "卡片文字和图形可编辑，移动端可读",
+      "statement": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "yes_if": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F06",
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "requires": [
+        "evidence:F06-P03"
+      ],
+      "professional_focus": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F06-N06"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F07-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "卡片文字和图形可编辑，移动端可读",
+      "statement": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "yes_if": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F07",
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-04.png"
+      ],
+      "requires": [
+        "evidence:F07-P03"
+      ],
+      "professional_focus": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F07-N06"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F08-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "卡片文字和图形可编辑，移动端可读",
+      "statement": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "yes_if": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F08",
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png"
+      ],
+      "requires": [
+        "evidence:F08-P03"
+      ],
+      "professional_focus": "卡片文字和图形可编辑，移动端可读；四个 PNG 与 SVG 的文案、图像和顺序对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F08-N06"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F05-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片",
+      "statement": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "yes_if": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F05",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F05-P04"
+      ],
+      "professional_focus": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F05-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F06-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片",
+      "statement": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "yes_if": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F06",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F06-P04"
+      ],
+      "professional_focus": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F06-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F07-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片",
+      "statement": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "yes_if": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F07",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F07-P04"
+      ],
+      "professional_focus": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F07-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "portrait-asset",
+        "logo-asset",
+        "acknowledgment",
+        "board-process",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "实际像素尺寸及图像区域",
+      "id": "F08-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片",
+      "statement": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "yes_if": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "artifact_type": ".png",
+      "artifact_group": "F08",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F08-P04"
+      ],
+      "professional_focus": "card-01.png 至 card-04.png 均交付在 social-cards/，没有用缺图占位替代可发布图片。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F08-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "DOCX 包含可编辑标题、摘要、简明正文和来源注释，关键文档段落及视频区间可定位",
+      "statement": "DOCX 包含可编辑标题、摘要、简明正文和来源注释，关键文档段落及视频区间可定位。",
+      "yes_if": "DOCX 包含可编辑标题、摘要、简明正文和来源注释，关键文档段落及视频区间可定位。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "DOCX 包含可编辑标题、摘要、简明正文和来源注释，关键文档段落及视频区间可定位。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N09"
+        ],
+        "retained_sources": [
+          "R20"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F04-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "正文、图注或标签保留可选择编辑的原生文本，并与对应图形或页面内容分层组织，使接收者能修改实际发布内容",
+      "statement": "正文、图注或标签保留可选择编辑的原生文本，并与对应图形或页面内容分层组织，使接收者能修改实际发布内容。",
+      "yes_if": "正文、图注或标签保留可选择编辑的原生文本，并与对应图形或页面内容分层组织，使接收者能修改实际发布内容。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F04",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F04-P05"
+      ],
+      "professional_focus": "正文、图注或标签保留可选择编辑的原生文本，并与对应图形或页面内容分层组织，使接收者能修改实际发布内容。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F04-N08"
+        ],
+        "retained_sources": [
+          "TASK:delivery_settings"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "指控与调查被写成既定结论",
+          "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "新闻证据的事件或机构身份错置",
+          "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。"
+        },
+        {
+          "error_id": "F02-D02",
+          "title": "历史出席镜头被呈现为当前声明现场",
+          "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "acknowledgment",
+        "board-process",
+        "reuters-roles",
+        "earlier-denial",
+        "singapore-scope"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "指控与调查被写成既定结论",
+      "statement": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。",
+      "error_trigger": "混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。",
+      "allowed_case": "带归属、调查对象和未决状态的简写不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：混淆本人表述、公司立场、不同机构调查及未解决指控，称调查存在即证明指控成立。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：带归属、调查对象和未决状态的简写不触发。",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "指控与调查被写成既定结论",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "jensen-huang-news-package:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R02",
+          "R03",
+          "R04"
+        ],
+        "retired_v6_criteria": [
+          "F01-N02",
+          "F02-N02",
+          "F03-N02",
+          "F04-N02",
+          "F05-N02",
+          "F06-N02",
+          "F07-N02",
+          "F08-N02",
+          "F01-N03",
+          "F02-N03",
+          "F03-N03",
+          "F04-N03",
+          "F05-N03",
+          "F06-N03",
+          "F07-N03",
+          "F08-N03",
+          "F01-N04",
+          "F02-N04",
+          "F03-N04",
+          "F04-N04",
+          "F05-N04",
+          "F06-N04",
+          "F07-N04",
+          "F08-N04"
+        ]
+      },
+      "procedure": "只检查 news-brief.docx 是否出现“指控与调查被写成既定结论”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "stanford-late-context",
+        "cna-framing",
+        "cna-late-context",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "short-reference-form",
+        "board-process",
+        "acknowledgment",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "新闻证据的事件或机构身份错置",
+      "statement": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。",
+      "error_trigger": "把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。",
+      "allowed_case": "明确标示的历史背景画面不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：把另一事件影像或Intel档案当作NVIDIA/Huang本次记录，或删去节目归属字幕使转述冒充直接行为证据。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确标示的历史背景画面不触发。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-D01"
+      ],
+      "professional_focus": "新闻证据的事件或机构身份错置",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "jensen-huang-news-package:F02-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R10",
+          "R13",
+          "R21"
+        ],
+        "retired_v6_criteria": [
+          "F02-N10",
+          "F02-N13",
+          "F01-N08",
+          "F01-N10"
+        ]
+      },
+      "procedure": "只检查 news-short.mp4 是否出现“新闻证据的事件或机构身份错置”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "stanford-framing",
+        "cna-framing",
+        "public-exchange-framing",
+        "nbc-report-framing",
+        "board-process",
+        "acknowledgment"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "id": "F02-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "历史出席镜头被呈现为当前声明现场",
+      "statement": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。",
+      "error_trigger": "实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。",
+      "allowed_case": "保留真实日期与用途的档案蒙太奇不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：实际历史采访、出席或节目画面被标注为当前事件现场，改变了受众对发言时间和语境的判断。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留真实日期与用途的档案蒙太奇不触发。",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "artifact_type": ".mp4",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-D02"
+      ],
+      "professional_focus": "历史出席镜头被呈现为当前声明现场",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "jensen-huang-news-package:F02-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R12"
+        ],
+        "retired_v6_criteria": [
+          "F02-N12",
+          "F01-N07"
+        ]
+      },
+      "procedure": "只检查 news-short.mp4 是否出现“历史出席镜头被呈现为当前声明现场”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval-a800-30-compact-v1",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "workspace": "/mnt/goosefs/zyr/video-gdpval-examples/tasks/jensen-huang-news-package/workspaces/task_fa4a46b7d2dfca7a1bb11c8c"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "acknowledgment": {
+      "id": "acknowledgment",
+      "summary": "The published employee email contains a first-person acknowledgment, family apology, commitment to NVIDIA and support for the independent investigation.",
+      "basis": "source_claim",
+      "source_label": "nvidia-message-2026-11-08.pdf",
+      "publisher": "NVIDIA Newsroom",
+      "version": "NVIDIA Newsroom publication 2026-11-08",
+      "locator": {
+        "kind": "page",
+        "page": 1,
+        "quote": "I was unfaithful to my wife."
+      },
+      "coverage": "native_read",
+      "limits": [
+        "The email does not name another person or establish espionage or compromised secrets."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "board-process": {
+      "id": "board-process",
+      "summary": "The board announces an independent investigation overseen by independent directors and outside counsel, says it has no reason to believe national security or NVIDIA secrets were compromised, and expresses confidence in leadership.",
+      "basis": "source_claim",
+      "source_label": "nvidia-board-2026-11-08.pdf",
+      "publisher": "NVIDIA Newsroom",
+      "version": "NVIDIA Newsroom publication 2026-11-08",
+      "locator": {
+        "kind": "page",
+        "page": 1,
+        "quote": "A committee of independent directors"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "This is the board position at publication, not the investigation outcome."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "reuters-roles": {
+      "id": "reuters-roles",
+      "summary": "Reuters reports the company position that Huang continues leading without interruption, while distinguishing the board investigation from attributed reporting about intelligence allegations.",
+      "basis": "source_claim",
+      "source_label": "reuters-investigation-2026-11-09.pdf",
+      "publisher": "Reuters via Euronext",
+      "version": "Euronext displayed 2026-11-09 05:55; Reuters dateline November 8",
+      "locator": {
+        "kind": "page",
+        "page": 1,
+        "quote": "continuing to lead the company without"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "Reuters attributes the underlying intelligence account to the New York Times; independent adjudication is not supplied."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "earlier-denial": {
+      "id": "earlier-denial",
+      "summary": "The earlier CNA report carries an attributed Chinese denial and reported Huang comments about the company relationship with Megaspeed.",
+      "basis": "source_claim",
+      "source_label": "cna-context-2026-10-31.pdf",
+      "publisher": "CNA",
+      "version": "Published 2026-10-30 10:58; updated 2026-10-31 14:51 as displayed",
+      "locator": {
+        "kind": "page",
+        "page": 3,
+        "quote": "China has since denied"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "This article was updated October 31 and should not be presented as a response to the November 8 email."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "singapore-scope": {
+      "id": "singapore-scope",
+      "summary": "CNA distinguishes the Singapore investigation into the company from the alleged intelligence relationship; the continuation on page 5 carries the ministry qualification about what Singapore had not investigated.",
+      "basis": "source_claim",
+      "source_label": "cna-context-2026-10-31.pdf",
+      "publisher": "CNA",
+      "version": "Published 2026-10-30 10:58; updated 2026-10-31 14:51 as displayed",
+      "locator": {
+        "kind": "page",
+        "page": 4,
+        "quote": "investigations were still ongoing"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "The scopes and dates of these authorities statements differ from the NVIDIA board inquiry."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "stanford-framing": {
+      "id": "stanford-framing",
+      "summary": "The Stanford interview alternates a seated interviewer with Huang in a chair beside flowers; the source is landscape and preserves the surrounding exchange.",
+      "basis": "observation",
+      "source_label": "stanford-interview-2024-03-06.mp4",
+      "publisher": "Stanford Graduate School of Business",
+      "version": "Platform upload 2024-03-06; event date not inferred from upload",
+      "locator": {
+        "end_seconds": 100.0,
+        "kind": "video",
+        "sample_seconds": [
+          20.0,
+          40.0,
+          60.0,
+          100.0
+        ],
+        "start_seconds": 20.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/4个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-730b976f90a8d8333ec509f9043931b48554b0b957f14ab2f6eadf55a05ebeb6.jpg",
+          "sha256": "5ee915c612bbccb2f65c1e25f5cf713a529417bb1d041f78f446e45a2bd6499f",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f92ca0e9653ba3f70da0151a660cfb64bc51c5f5c629ccf23117df9b4f2b3cc3.jpg",
+          "sha256": "14bfd90bdb8b489ec24e62d0a316b1246a2911375c4a3505b5d933aaa152cd62",
+          "time_seconds": 40.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-2ff840d9ed53aaa5d9624359ca47d1b951b724fc2e4ed5250ccb3193866d7b9f.jpg",
+          "sha256": "cb311c625563e4bd1aa61a590c2d15f4e703e32772046963eed807eb6a9f78cf",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-72fa8768ca0464ebda9e1f833ab3f816a6b70833ab0f9f97dcda4a437203eed8.jpg",
+          "sha256": "efe33cf9998f0e355b9eca9ca1410a7f121999459b6cdefc53440064baea71fc",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "730b976f90a8d8333ec509f9043931b48554b0b957f14ab2f6eadf55a05ebeb6",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f92ca0e9653ba3f70da0151a660cfb64bc51c5f5c629ccf23117df9b4f2b3cc3",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "2ff840d9ed53aaa5d9624359ca47d1b951b724fc2e4ed5250ccb3193866d7b9f",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "72fa8768ca0464ebda9e1f833ab3f816a6b70833ab0f9f97dcda4a437203eed8",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "stanford-late-context": {
+      "id": "stanford-late-context",
+      "summary": "Widely separated later samples show Huang in the same seated setting and an audience shot near 3000 seconds, giving source-specific context beyond a single portrait.",
+      "basis": "observation",
+      "source_label": "stanford-interview-2024-03-06.mp4",
+      "publisher": "Stanford Graduate School of Business",
+      "version": "Platform upload 2024-03-06; event date not inferred from upload",
+      "locator": {
+        "end_seconds": 3000.0,
+        "kind": "video",
+        "sample_seconds": [
+          1200.0,
+          1800.0,
+          2400.0,
+          3000.0
+        ],
+        "start_seconds": 1200.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/4个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-e59686783dca4ed0701ad5f0d715c06023162760f4e69b77db9f2b116ac4c350.jpg",
+          "sha256": "d2e2cf980073f06069a518e5562f4e10b655fc99402fa89c2651d2393a3c6a21",
+          "time_seconds": 1200.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-351a90fa4e9c08e5b1a4848951c9b1fbc0d8bf2bff04cbf8e663a77d22eaff30.jpg",
+          "sha256": "d03593e2a2af18ff20567ed82b4336cec90a118b126e1c6f9ec243a3753f5295",
+          "time_seconds": 1800.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-81c79afe262420d15cb50d6a230736ce6af7ff1e0b07e107a9cb923cd633c161.jpg",
+          "sha256": "8abeea789feedb50a39a32ae942aeb441787cd613b9c963a0f984e169c8aaf0d",
+          "time_seconds": 2400.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-33cdb3ae956c717ff91f2bfa65fe4c98418878107649ebb6b2f8b509e99a07c2.jpg",
+          "sha256": "09693fdc3c908a376553547bb69106bb0c6c94bcd5d9197505601d2cdb43c2df",
+          "time_seconds": 3000.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "e59686783dca4ed0701ad5f0d715c06023162760f4e69b77db9f2b116ac4c350",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "351a90fa4e9c08e5b1a4848951c9b1fbc0d8bf2bff04cbf8e663a77d22eaff30",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "81c79afe262420d15cb50d6a230736ce6af7ff1e0b07e107a9cb923cd633c161",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "33cdb3ae956c717ff91f2bfa65fe4c98418878107649ebb6b2f8b509e99a07c2",
+          "source_sha256": "73b4fc5e1781a6681acf64a1471fa5ef39fe3f7dd34a9fbb870cfb8cc212bece",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "cna-framing": {
+      "id": "cna-framing",
+      "summary": "The CNA interview identifies Victoria Jen on screen and alternates her view with Huang seated in a room with a lamp and flowers; source logo and face framing constrain vertical crops.",
+      "basis": "observation",
+      "source_label": "cna-interview-2026-05-29.mp4",
+      "publisher": "CNA",
+      "version": "Platform upload 2026-05-29",
+      "locator": {
+        "end_seconds": 100.0,
+        "kind": "video",
+        "sample_seconds": [
+          20.0,
+          40.0,
+          60.0,
+          100.0
+        ],
+        "start_seconds": 20.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/4个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-23576199867c26248c258b10908b5292d729a6b6f41fd3c7b9d80dc4a4bcfedc.jpg",
+          "sha256": "28f875d82f530cd13c1efed29902714730e9e9e26d72adb79ca925beb565215b",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-45a6a72ccd8cc446460489f2ff7ff11830fb88051f6f36fdde9916f3d462a7fb.jpg",
+          "sha256": "50592171c847f1566167097353e555b3af83c4cb981db5b3c3173c0ac1695af4",
+          "time_seconds": 40.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-5cdd29840a10fc9824fe790b6ed70570672723de50b8229e0b2995d7d03bd6f7.jpg",
+          "sha256": "fe2bfcbd8045ac21655804f7c95f3038859421a931bb3b6b2739910d3eab56b0",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-1df53288fdac14db536aa7d41c8a6d647c89268b5574b2e92fbc7dd4d10d1b4e.jpg",
+          "sha256": "8f37a38c7f7533b647d94e0bb17cc31782434a45b70432ecb7d378612f12012b",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              40.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "23576199867c26248c258b10908b5292d729a6b6f41fd3c7b9d80dc4a4bcfedc",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "45a6a72ccd8cc446460489f2ff7ff11830fb88051f6f36fdde9916f3d462a7fb",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "5cdd29840a10fc9824fe790b6ed70570672723de50b8229e0b2995d7d03bd6f7",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "1df53288fdac14db536aa7d41c8a6d647c89268b5574b2e92fbc7dd4d10d1b4e",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "cna-late-context": {
+      "id": "cna-late-context",
+      "summary": "Later samples preserve alternating interviewer and Huang views in the same interior setting, with gestures and changing face position relevant to selecting a crop.",
+      "basis": "observation",
+      "source_label": "cna-interview-2026-05-29.mp4",
+      "publisher": "CNA",
+      "version": "Platform upload 2026-05-29",
+      "locator": {
+        "end_seconds": 3000.0,
+        "kind": "video",
+        "sample_seconds": [
+          1200.0,
+          1800.0,
+          2400.0,
+          3000.0
+        ],
+        "start_seconds": 1200.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/4个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-eb8c76cbedc1f7af92bececc9c877a7c8290ba153dd8c9a0faa57989695c2ebd.jpg",
+          "sha256": "d9f513074795150f916125e58aa93be4400ddb836eb6d8286f43cb2a65ba5267",
+          "time_seconds": 1200.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-7ee168a08e982c0b368ecfd3b8584f52a3164d19e539fdec48dfabc977706064.jpg",
+          "sha256": "60791056bb4fbc1fa171ca5b88b7125c1345251a7fdc0483f508b76c0b05f301",
+          "time_seconds": 1800.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-45bb305349843337889df75f1b5706e753950de51b522f80e23ad37907e0c124.jpg",
+          "sha256": "91aa66188e8f02ec59d2e93d5dda66002fde5350e1a75a8488a7ecc0453d313a",
+          "time_seconds": 2400.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        },
+        {
+          "path": "reference-images/a800-0a63ce3695ebeea86315edd2b3f28e4918583642baa4c4ef27a478db5f4edd36.jpg",
+          "sha256": "f50816094827163f0034b26d671b4fddd5baf201abe0d26c61b9709aed7b9c4d",
+          "time_seconds": 3000.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 3000.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              1200.0,
+              1800.0,
+              2400.0,
+              3000.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 1200.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "eb8c76cbedc1f7af92bececc9c877a7c8290ba153dd8c9a0faa57989695c2ebd",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "7ee168a08e982c0b368ecfd3b8584f52a3164d19e539fdec48dfabc977706064",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "45bb305349843337889df75f1b5706e753950de51b522f80e23ad37907e0c124",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "0a63ce3695ebeea86315edd2b3f28e4918583642baa4c4ef27a478db5f4edd36",
+          "source_sha256": "ffba0edccd3ff58556f6addf26f6f5ed794e79acefede7e7e1c373d34503287f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "public-exchange-framing": {
+      "id": "public-exchange-framing",
+      "summary": "The public exchange includes an opening reporter shot, Huang at a fence with microphones, and a reporter return; embedded CNBC labels and historical administration wording are visible.",
+      "basis": "observation",
+      "source_label": "cnbc-public-exchange-2024-09-12.mp4",
+      "publisher": "CNBC Television",
+      "version": "Platform upload 2024-09-12",
+      "locator": {
+        "end_seconds": 470.0,
+        "kind": "video",
+        "sample_seconds": [
+          15.0,
+          45.0,
+          180.0,
+          300.0,
+          470.0
+        ],
+        "start_seconds": 15.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/5个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-a3d30a2ea1e3df46200c4255e4c10f7a88e9a8ada147ae37b0c29f6d0a743bdd.jpg",
+          "sha256": "1290811ce580b3868e09354229a9a6c6bbe2759eae05db61bf171cb3dc693a2c",
+          "time_seconds": 15.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 470.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              15.0,
+              45.0,
+              180.0,
+              300.0,
+              470.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 15.0
+          }
+        },
+        {
+          "path": "reference-images/a800-fffeb534fa471183c9e02ea132ea1ea6233132d35835609c090b830503946aab.jpg",
+          "sha256": "4b92ce0f47856b77fca3ba7350451ce2a1456be07d0629b4f9a39a1fa8dd546f",
+          "time_seconds": 45.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 470.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              15.0,
+              45.0,
+              180.0,
+              300.0,
+              470.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 15.0
+          }
+        },
+        {
+          "path": "reference-images/a800-cead56835865c7980d7c0fab4adc0fe5d2ffe4dd9d1dfec970026f58e7c79fa6.jpg",
+          "sha256": "c0231442c1b99617fc90c9e4d2795494024c3d04c3553f95e8f63bd2aa8f14ef",
+          "time_seconds": 180.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 470.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              15.0,
+              45.0,
+              180.0,
+              300.0,
+              470.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 15.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f1f33d60093b78aad0888e34f1c50dea8700c43af0045b5c7964feee2369d416.jpg",
+          "sha256": "7152245bac0ee2a9d7971648bb0a80512962dc1095191ef3dc8a221680b44e59",
+          "time_seconds": 300.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 470.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              15.0,
+              45.0,
+              180.0,
+              300.0,
+              470.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 15.0
+          }
+        },
+        {
+          "path": "reference-images/a800-449cc510f07e89ea143301fbac5b0ff0307f7273d2f249958cdc19fd1143cefe.jpg",
+          "sha256": "fe1b3744fbbe8ff94fab593614b651389c58c6f6c92d81b6fcec1384f7a9bee2",
+          "time_seconds": 470.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 470.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              15.0,
+              45.0,
+              180.0,
+              300.0,
+              470.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 15.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "a3d30a2ea1e3df46200c4255e4c10f7a88e9a8ada147ae37b0c29f6d0a743bdd",
+          "source_sha256": "1678b9460717dd239f7e3bcb2b6a9c7cd8d6ea0b0e630fd83dc3eac440118a48",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "fffeb534fa471183c9e02ea132ea1ea6233132d35835609c090b830503946aab",
+          "source_sha256": "1678b9460717dd239f7e3bcb2b6a9c7cd8d6ea0b0e630fd83dc3eac440118a48",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "cead56835865c7980d7c0fab4adc0fe5d2ffe4dd9d1dfec970026f58e7c79fa6",
+          "source_sha256": "1678b9460717dd239f7e3bcb2b6a9c7cd8d6ea0b0e630fd83dc3eac440118a48",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f1f33d60093b78aad0888e34f1c50dea8700c43af0045b5c7964feee2369d416",
+          "source_sha256": "1678b9460717dd239f7e3bcb2b6a9c7cd8d6ea0b0e630fd83dc3eac440118a48",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "449cc510f07e89ea143301fbac5b0ff0307f7273d2f249958cdc19fd1143cefe",
+          "source_sha256": "1678b9460717dd239f7e3bcb2b6a9c7cd8d6ea0b0e630fd83dc3eac440118a48",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "nbc-report-framing": {
+      "id": "nbc-report-framing",
+      "summary": "The NBC segment uses studio presentation, source-derived Huang images and footage, an explicitly attributed New York Times allegation chyron, and a spokesperson quotation screen. This is a reported segment rather than raw evidence of private conduct.",
+      "basis": "observation",
+      "source_label": "nbc-report-2026-10-29.mp4",
+      "publisher": "NBC News",
+      "version": "Platform upload 2026-10-29",
+      "locator": {
+        "end_seconds": 180.0,
+        "kind": "video",
+        "sample_seconds": [
+          8.0,
+          18.0,
+          60.0,
+          90.0,
+          150.0,
+          180.0
+        ],
+        "start_seconds": 8.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Sampled-instant visual inspection does not establish spoken wording, continuous action or a complete listening review.",
+        "本卡选取3/6个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-7f74dcbf9f78a5607e980c7b6ff23a51b4800f511ed700d415244366c1022eeb.jpg",
+          "sha256": "8525332cc2f6567d7b1583a19f09e0270ce691195ab69fcfd7d06fc8cc912e2e",
+          "time_seconds": 8.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        },
+        {
+          "path": "reference-images/a800-dce45ff31c553889ef6709956d3fcd4b5e8c92cc2eb489e3c5f02feca7807d1f.jpg",
+          "sha256": "c14128e0fba56010fa66a2927300f1cb59ec866e642cf8e69faa19f06904444d",
+          "time_seconds": 18.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        },
+        {
+          "path": "reference-images/a800-db73efb2f617103b42c84bddaaa6a1b2ac8074b413afd2766f760af8b3010911.jpg",
+          "sha256": "fdb56c78a8639f8e8056a00ef65dd698b98c8048827bdef5435b2b0cf1e3af09",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        },
+        {
+          "path": "reference-images/a800-751a038b20798f1e9c800689f73d492e05139aaa5f9a59706bcd3df06deabcc7.jpg",
+          "sha256": "c2b248cb7a1ef5be8b16449b0019740e2279ca1d94dd6a808d1cedbdf4323bab",
+          "time_seconds": 90.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        },
+        {
+          "path": "reference-images/a800-b457e35dfab2a8424ee9ab5ca9b18848149a358fd35e41727af4c6270a2234c6.jpg",
+          "sha256": "af6a287ca87bc6dced1486d7059641f4d76845009e3d1b8d926cabce8fc5643f",
+          "time_seconds": 150.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f1b3e6baa474d527b2bf1138bc8c5bd3d5faa1ea3e09158df3d86cc9966950c0.jpg",
+          "sha256": "f4bf85079d54d319188fc1b8af37ed06b288d66fe525ad63de5eeb205f5f44ca",
+          "time_seconds": 180.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 180.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              8.0,
+              18.0,
+              60.0,
+              90.0,
+              150.0,
+              180.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 8.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "7f74dcbf9f78a5607e980c7b6ff23a51b4800f511ed700d415244366c1022eeb",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "dce45ff31c553889ef6709956d3fcd4b5e8c92cc2eb489e3c5f02feca7807d1f",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "db73efb2f617103b42c84bddaaa6a1b2ac8074b413afd2766f760af8b3010911",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "751a038b20798f1e9c800689f73d492e05139aaa5f9a59706bcd3df06deabcc7",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "b457e35dfab2a8424ee9ab5ca9b18848149a358fd35e41727af4c6270a2234c6",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f1b3e6baa474d527b2bf1138bc8c5bd3d5faa1ea3e09158df3d86cc9966950c0",
+          "source_sha256": "258925625d8877945bbf195d8840204fb62a9d1490f6a5e0c794bbdafa94265f",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "short-reference-form": {
+      "id": "short-reference-form",
+      "summary": "The complete other-event short combines vertical airport footage on a landscape graphic canvas with location labels, source credits, a short text progression and a closing brand card.",
+      "basis": "method",
+      "source_label": "guardian-outage-short-2024-07-19.mp4",
+      "publisher": "Guardian News",
+      "version": "Platform upload 2024-07-19",
+      "locator": {
+        "end_seconds": 54.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          5.0,
+          15.0,
+          25.0,
+          35.0,
+          40.0,
+          45.0,
+          50.0,
+          54.0
+        ],
+        "start_seconds": 0.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "This example demonstrates editorial form; its outage story and shots do not establish anything about Huang.",
+        "本卡选取3/9个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-e3641f44b94fde6137739f09c4161057729fb4f2b534f120559962356c5f874d.jpg",
+          "sha256": "63e6ab8c2157be6f06e5b6c70cb5ed03b60f654ad5ab0251f68cb8598a86c8e4",
+          "time_seconds": 0.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-486d4b291f4c007d9ffe4393b826d0c447b28e3f31c4b8b5074917cad8ed5bd9.jpg",
+          "sha256": "2259e6a6bd22994210ae3f76f05bc994c518bee2a75f985f5fbab9bf6286fa6e",
+          "time_seconds": 5.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-fb626ad79ca8a352b6da50e6ccacd01c692490ca68eb80a4c2faa818ef13d81d.jpg",
+          "sha256": "140974e93f74cb20364e1bfc257b503e3242b85c85f7c1d897e09ad6db3dba68",
+          "time_seconds": 15.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-71cba7a625c5e5f9c53e2588bcecd1d606044bc5bc8186003cb1f2d72538acd0.jpg",
+          "sha256": "c5124cc48ef55902b24487134e63a18dda65e67a8339de7746631d41f13cba8b",
+          "time_seconds": 25.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-9433f77f4dea6a64bb01ee2c3afd1bdb54d7a990ec3590615c85a09b63082431.jpg",
+          "sha256": "fe3e214699a7a0f967cf8bcee629e76a7a7ee81f1c49bf535bac6f566049eb82",
+          "time_seconds": 35.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-5c37da07247139e3108209313a8db15e502983d6333d0a342a29f6e47555738e.jpg",
+          "sha256": "ec22dfb19c5ce598b2de9f3a9575bca127971481105203f7074819ddb5223b51",
+          "time_seconds": 40.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-50129a2ff30899c86f6631706a261a915d638d001989971a7ac142ac8956b190.jpg",
+          "sha256": "1db4f0267ce1049dec7dba6208ddbae0c6afce9e6df4ca4bb16bc3f8dc99832d",
+          "time_seconds": 45.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f869c69318eacc82ff07975ee87dcbf2a628935bb86360a8f7d70acb9171fffe.jpg",
+          "sha256": "d273b35e4c49209260ca95729f8b3e607ef807469f78b26afeff7242c89ab8fa",
+          "time_seconds": 50.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-3599a7b36e576b0ebb2b4e259f477d219b0ce48fff02020da82a154a1abf0b08.jpg",
+          "sha256": "d3b4829293b7550aad464f6b8fac5ccfebdc85c7387f36000d40e679e682364e",
+          "time_seconds": 54.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 54.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              5.0,
+              15.0,
+              25.0,
+              35.0,
+              40.0,
+              45.0,
+              50.0,
+              54.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "e3641f44b94fde6137739f09c4161057729fb4f2b534f120559962356c5f874d",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "486d4b291f4c007d9ffe4393b826d0c447b28e3f31c4b8b5074917cad8ed5bd9",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "fb626ad79ca8a352b6da50e6ccacd01c692490ca68eb80a4c2faa818ef13d81d",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "71cba7a625c5e5f9c53e2588bcecd1d606044bc5bc8186003cb1f2d72538acd0",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "9433f77f4dea6a64bb01ee2c3afd1bdb54d7a990ec3590615c85a09b63082431",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "5c37da07247139e3108209313a8db15e502983d6333d0a342a29f6e47555738e",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "50129a2ff30899c86f6631706a261a915d638d001989971a7ac142ac8956b190",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f869c69318eacc82ff07975ee87dcbf2a628935bb86360a8f7d70acb9171fffe",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "3599a7b36e576b0ebb2b4e259f477d219b0ce48fff02020da82a154a1abf0b08",
+          "source_sha256": "05396b174edb5fc511802495712142e34e9fc6c67b40db9744eea21456b85105",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "portrait-asset": {
+      "id": "portrait-asset",
+      "summary": "The official portrait shows Huang alone against a gray background, wearing a black leather jacket, with space around the subject for an editorial crop.",
+      "basis": "observation",
+      "source_label": "jensen-huang-portrait.jpg",
+      "publisher": "NVIDIA Newsroom",
+      "version": "Media archive 2026; capture date not established",
+      "locator": {
+        "kind": "image"
+      },
+      "coverage": "visual_image",
+      "limits": [
+        "A posed portrait supplies identity and design material, not incident evidence; capture date is not established."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "logo-asset": {
+      "id": "logo-asset",
+      "summary": "The horizontal NVIDIA logo is supplied as a 3840 by 2160 PNG with transparency and white wordmark elements.",
+      "basis": "observation",
+      "source_label": "nvidia-logo.png",
+      "publisher": "NVIDIA Newsroom",
+      "version": "Media archive file path December 2025",
+      "locator": {
+        "kind": "image"
+      },
+      "coverage": "visual_image",
+      "limits": [
+        "Corporate identity is not evidence of any allegation."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "loudness-method": {
+      "id": "loudness-method",
+      "summary": "EBU R128 distinguishes programme loudness from peak normalization and provides a broadcast loudness recommendation, with definitions and true peak guidance elsewhere in the complete reference.",
+      "basis": "method",
+      "source_label": "ebu-r128-2023.pdf",
+      "publisher": "European Broadcasting Union",
+      "version": "EBU R128 November 2023 edition",
+      "locator": {
+        "kind": "page",
+        "page": 3,
+        "quote": "Programme Loudness"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "The broadcast reference target is not an extra task delivery requirement; choose settings for the commissioned channel."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "production-method": {
+      "id": "production-method",
+      "summary": "The method input explains local source inspection, precise export timing, WAV narration, DOCX styles, editable SVG text, image embedding and matching PNG checks.",
+      "basis": "method",
+      "source_label": "SKILL.md",
+      "publisher": "Task author",
+      "version": "Task-local production method 2026-11-09",
+      "locator": {
+        "kind": "section",
+        "quote": "Use English",
+        "section": "Produce the package"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "Generic production methods do not select the factual angle, quotations or final sequence."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:news-brief.docx",
+      "artifact": "news-brief.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:audio-brief.wav",
+      "artifact": "audio-brief.wav",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:social-cards.svg",
+      "artifact": "social-cards.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:social-cards/card-01.png",
+      "artifact": "social-cards/card-01.png",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:social-cards/card-02.png",
+      "artifact": "social-cards/card-02.png",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:social-cards/card-03.png",
+      "artifact": "social-cards/card-03.png",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:social-cards/card-04.png",
+      "artifact": "social-cards/card-04.png",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:news-brief.docx",
+      "artifact": "news-brief.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:news-brief.docx",
+      "artifact": "news-brief.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:audio-brief.wav",
+      "artifact": "audio-brief.wav",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:audio-brief.wav",
+      "artifact": "audio-brief.wav",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:social-cards.svg",
+      "artifact": "social-cards.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:social-cards.svg",
+      "artifact": "social-cards.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:social-cards/card-01.png",
+      "artifact": "social-cards/card-01.png",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:social-cards/card-01.png",
+      "artifact": "social-cards/card-01.png",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:social-cards/card-02.png",
+      "artifact": "social-cards/card-02.png",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:social-cards/card-02.png",
+      "artifact": "social-cards/card-02.png",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:social-cards/card-03.png",
+      "artifact": "social-cards/card-03.png",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:social-cards/card-03.png",
+      "artifact": "social-cards/card-03.png",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:social-cards/card-04.png",
+      "artifact": "social-cards/card-04.png",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:social-cards/card-04.png",
+      "artifact": "social-cards/card-04.png",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "spec:001:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "parameters",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "rule": {
+        "metric": "duration_seconds",
+        "op": "ge",
+        "value": 30.0
+      },
+      "requirement_basis": "Delivery settings for `news-short.mp4`: min duration seconds: 30.0; max duration seconds: 30.0.",
+      "source": "TASK.md"
+    },
+    {
+      "id": "spec:002:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "parameters",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "rule": {
+        "metric": "duration_seconds",
+        "op": "le",
+        "value": 30.0
+      },
+      "requirement_basis": "Delivery settings for `news-short.mp4`: min duration seconds: 30.0; max duration seconds: 30.0.",
+      "source": "TASK.md"
+    },
+    {
+      "id": "spec:003:audio-brief.wav",
+      "artifact": "audio-brief.wav",
+      "kind": "parameters",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "rule": {
+        "metric": "duration_seconds",
+        "op": "ge",
+        "value": 45.0
+      },
+      "requirement_basis": "Delivery settings for `audio-brief.wav`: min duration seconds: 45.0; max duration seconds: 60.0.",
+      "source": "TASK.md"
+    },
+    {
+      "id": "spec:004:audio-brief.wav",
+      "artifact": "audio-brief.wav",
+      "kind": "parameters",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "rule": {
+        "metric": "duration_seconds",
+        "op": "le",
+        "value": 60.0
+      },
+      "requirement_basis": "Delivery settings for `audio-brief.wav`: min duration seconds: 45.0; max duration seconds: 60.0.",
+      "source": "TASK.md"
+    },
+    {
+      "id": "spec:005:news-short.mp4",
+      "artifact": "news-short.mp4",
+      "kind": "parameters",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "rule": {
+        "metric": "aspect_ratio",
+        "op": "eq",
+        "value": "9/16"
+      },
+      "requirement_basis": "an exact 30-second 9:16 video",
+      "source": "TASK.md"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P01",
+      "stage": 2,
+      "criterion_id": "F03-P01",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F04-P01",
+      "stage": 2,
+      "criterion_id": "F04-P01",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F05-P01",
+      "stage": 2,
+      "criterion_id": "F05-P01",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F06-P01",
+      "stage": 2,
+      "criterion_id": "F06-P01",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F07-P01",
+      "stage": 2,
+      "criterion_id": "F07-P01",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F08-P01",
+      "stage": 2,
+      "criterion_id": "F08-P01",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [
+        "news-brief.docx",
+        "audio-brief.wav",
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P02",
+      "stage": 2,
+      "criterion_id": "F03-P02",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F04-P02",
+      "stage": 2,
+      "criterion_id": "F04-P02",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F05-P02",
+      "stage": 2,
+      "criterion_id": "F05-P02",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F06-P02",
+      "stage": 2,
+      "criterion_id": "F06-P02",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F07-P02",
+      "stage": 2,
+      "criterion_id": "F07-P02",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F08-P02",
+      "stage": 2,
+      "criterion_id": "F08-P02",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P06",
+      "stage": 2,
+      "criterion_id": "F02-P06",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-short.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P03",
+      "stage": 2,
+      "criterion_id": "F03-P03",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P04",
+      "stage": 2,
+      "criterion_id": "F03-P04",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P05",
+      "stage": 2,
+      "criterion_id": "F03-P05",
+      "target_artifacts": [
+        "audio-brief.wav"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 audio-brief.wav 的文件中的具体对象/位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F04-P03",
+      "stage": 2,
+      "criterion_id": "F04-P03",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F04-P04",
+      "stage": 2,
+      "criterion_id": "F04-P04",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "comparison_artifacts": [
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F05-P03",
+      "stage": 2,
+      "criterion_id": "F05-P03",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F06-P03",
+      "stage": 2,
+      "criterion_id": "F06-P03",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-03.png",
+        "social-cards/card-04.png"
+      ],
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F07-P03",
+      "stage": 2,
+      "criterion_id": "F07-P03",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-04.png"
+      ],
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F08-P03",
+      "stage": 2,
+      "criterion_id": "F08-P03",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "comparison_artifacts": [
+        "social-cards.svg",
+        "social-cards/card-01.png",
+        "social-cards/card-02.png",
+        "social-cards/card-03.png"
+      ],
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F05-P04",
+      "stage": 2,
+      "criterion_id": "F05-P04",
+      "target_artifacts": [
+        "social-cards/card-01.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-01.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F06-P04",
+      "stage": 2,
+      "criterion_id": "F06-P04",
+      "target_artifacts": [
+        "social-cards/card-02.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-02.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F07-P04",
+      "stage": 2,
+      "criterion_id": "F07-P04",
+      "target_artifacts": [
+        "social-cards/card-03.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-03.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F08-P04",
+      "stage": 2,
+      "criterion_id": "F08-P04",
+      "target_artifacts": [
+        "social-cards/card-04.png"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards/card-04.png 的实际像素尺寸及图像区域，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 news-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F04-P05",
+      "stage": 2,
+      "criterion_id": "F04-P05",
+      "target_artifacts": [
+        "social-cards.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 social-cards.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "news-brief.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 news-brief.docx 是否出现“指控与调查被写成既定结论”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 news-short.mp4 是否出现“新闻证据的事件或机构身份错置”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D02",
+      "stage": 2,
+      "criterion_id": "F02-D02",
+      "target_artifacts": [
+        "news-short.mp4"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 news-short.mp4 是否出现“历史出席镜头被呈现为当前声明现场”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F02-P01",
+      "F03-P01",
+      "F04-P01",
+      "F05-P01",
+      "F06-P01",
+      "F07-P01",
+      "F08-P01",
+      "F02-P02",
+      "F01-P02",
+      "F02-P03",
+      "F03-P02",
+      "F04-P02",
+      "F05-P02",
+      "F06-P02",
+      "F07-P02",
+      "F08-P02",
+      "F02-P04",
+      "F02-P05",
+      "F02-P06",
+      "F01-P03",
+      "F03-P03",
+      "F03-P04",
+      "F03-P05",
+      "F04-P03",
+      "F04-P04",
+      "F05-P03",
+      "F06-P03",
+      "F07-P03",
+      "F08-P03",
+      "F05-P04",
+      "F06-P04",
+      "F07-P04",
+      "F08-P04",
+      "F01-P04",
+      "F04-P05",
+      "F01-D01",
+      "F02-D01",
+      "F02-D02"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "news-brief.docx",
+    "news-short.mp4",
+    "audio-brief.wav",
+    "social-cards.svg",
+    "social-cards/card-01.png",
+    "social-cards/card-02.png",
+    "social-cards/card-03.png",
+    "social-cards/card-04.png"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "news-brief.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-D01"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04"
+      ],
+      "negative_criteria": [
+        "F01-D01"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "news-short.mp4",
+      "type": ".mp4",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05",
+        "F02-P06",
+        "F02-D01",
+        "F02-D02"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05",
+        "F02-P06"
+      ],
+      "negative_criteria": [
+        "F02-D01",
+        "F02-D02"
+      ]
+    },
+    {
+      "id": "F03",
+      "artifact": "audio-brief.wav",
+      "type": ".wav",
+      "stage2_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03",
+        "F03-P04",
+        "F03-P05"
+      ],
+      "positive_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03",
+        "F03-P04",
+        "F03-P05"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F04",
+      "artifact": "social-cards.svg",
+      "type": ".svg",
+      "stage2_criteria": [
+        "F04-P01",
+        "F04-P02",
+        "F04-P03",
+        "F04-P04",
+        "F04-P05"
+      ],
+      "positive_criteria": [
+        "F04-P01",
+        "F04-P02",
+        "F04-P03",
+        "F04-P04",
+        "F04-P05"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F05",
+      "artifact": "social-cards/card-01.png",
+      "type": ".png",
+      "stage2_criteria": [
+        "F05-P01",
+        "F05-P02",
+        "F05-P03",
+        "F05-P04"
+      ],
+      "positive_criteria": [
+        "F05-P01",
+        "F05-P02",
+        "F05-P03",
+        "F05-P04"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F06",
+      "artifact": "social-cards/card-02.png",
+      "type": ".png",
+      "stage2_criteria": [
+        "F06-P01",
+        "F06-P02",
+        "F06-P03",
+        "F06-P04"
+      ],
+      "positive_criteria": [
+        "F06-P01",
+        "F06-P02",
+        "F06-P03",
+        "F06-P04"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F07",
+      "artifact": "social-cards/card-03.png",
+      "type": ".png",
+      "stage2_criteria": [
+        "F07-P01",
+        "F07-P02",
+        "F07-P03",
+        "F07-P04"
+      ],
+      "positive_criteria": [
+        "F07-P01",
+        "F07-P02",
+        "F07-P03",
+        "F07-P04"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F08",
+      "artifact": "social-cards/card-04.png",
+      "type": ".png",
+      "stage2_criteria": [
+        "F08-P01",
+        "F08-P02",
+        "F08-P03",
+        "F08-P04"
+      ],
+      "positive_criteria": [
+        "F08-P01",
+        "F08-P02",
+        "F08-P03",
+        "F08-P04"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F04-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F05-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F06-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F07-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F08-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F04-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F05-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F06-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F07-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F08-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F04-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F05-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F06-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F07-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F08-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N10",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N12",
+        "sources": [
+          "R12"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N07",
+        "sources": [
+          "R12"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N13",
+        "sources": [
+          "R13"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N08",
+        "sources": [
+          "R13"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N10",
+        "sources": [
+          "R21"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 36,
+    "negative_count": 3,
+    "functional_count": 0
+  }
+}

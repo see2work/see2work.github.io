@@ -1,0 +1,93 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Provide separately editable real 3D subjects, objects and spatial context with materials/lights, a painting-aligned camera and two oblique review cameras; package necessary local assets.",
+        "Keep stable object IDs, identifiable evidence/assumption attributes and explicit unit/relative-scale/perspective conventions linked to the evidence ledger."
+      ],
+      "format": "other",
+      "path": "scene/scene.blend",
+      "purpose": "Editable curatorial scene project."
+    },
+    {
+      "acceptance_criteria": [
+        "Provide self-contained GLB matching the project, with usable geometry/materials and checked orientation, scale and relationships; explain consequential export differences."
+      ],
+      "format": "other",
+      "path": "scene/scene.glb",
+      "purpose": "Portable scene asset for the display team."
+    },
+    {
+      "acceptance_criteria": [
+        "Deliver a 45-to-90-second video at least 1280 by 720 from the actual scene, moving from the painting-aligned view through meaningful depth/details and labeling important inferences."
+      ],
+      "format": "mp4",
+      "path": "review/scene-tour.mp4",
+      "purpose": "Curator-facing scene tour."
+    },
+    {
+      "acceptance_criteria": [
+        "Link main object/relationship decisions to IDs, local video/text locators, support limits and uncertainties. Multiple videos and genuine texts must affect identifiable choices; separate observation, narrator opinion, primary text, research and modeling assumptions."
+      ],
+      "format": "csv",
+      "path": "evidence/scene-evidence.csv",
+      "purpose": "Supporting object-level evidence ledger for curatorial checking."
+    },
+    {
+      "acceptance_criteria": [
+        "Explain region/version choice, source conflicts, credible alternative treatments and hypothetical geometry, plus opening/export/asset instructions consistent with the project and tour."
+      ],
+      "format": "md",
+      "path": "reconstruction-notes.md",
+      "purpose": "Supporting interpretation and technical handoff."
+    }
+  ],
+  "difficulty_rationale": "Reconcile painting detail, historical texts and non-surveyed pictorial space before building consistent native and review assets. Videos must add consequential evidence beyond the other inputs; a full scan plus text may make a candidate unsuitable.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use one painting/version and genuine source editions. Treat missing depth, hidden geometry and absolute dimensions as assumptions; the scene is an interpretation, not a certified unique historical reconstruction."
+  ],
+  "flexible_preferences": [
+    "Prefer a coherent narrative/activity region with substantial multi-object relations and complementary institutional footage. Historical work dates are distinct from modern source publication/upload dates."
+  ],
+  "id": "evidence-grounded-painting-scene",
+  "input_requirements": [
+    "Distinct recordings of the same identifiable painting/version, jointly connecting the overall composition with meaningful local figures, objects, structures and occlusions.",
+    "Painting identity/version records and at least two verified textual sources, including a primary historical text in a published English edition and related museum/research material, with usable edition/page/section locators.",
+    "A simulated display brief defining region, audience and review equipment; necessary original images/assets, reconstruction-method guidance and one Blender/GLB production SKILL.md.",
+    "Two real collection-archive distractors, such as another painting/version's catalog entry and an unrelated reconstruction project's object specification."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated museum display team, turn one bounded activity/space in a historical Chinese painting into an editable, browsable 3D interpretation. Reconcile complementary video views and genuine historical/research sources, keeping visible evidence, supported interpretation and modeled unknowns distinguishable for curatorial review.",
+  "occupation": "Digital heritage 3D scene designer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-10-24",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 4,
+  "video_count_min": 3,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines scene extent, relative positions and occlusion while identifying incompatible pictorial spaces.",
+      "description": "Continuous unfolding/moving views connect figures, architecture or terrain across the chosen region.",
+      "id": "cross-video-spatial-correspondence"
+    },
+    {
+      "decision_impact": "Determines painting-specific geometry, interactions and materials rather than a generic historical scene.",
+      "description": "Close views reveal consequential poses, orientations, dress, object use or construction details not fully supplied by accompanying documents/images.",
+      "id": "painting-specific-object-and-figure-detail"
+    },
+    {
+      "decision_impact": "Determines simplification, alternatives and explicitly hypothetical depth, hidden surfaces and dimensions.",
+      "description": "Changing views expose damage, omissions, ambiguity and spatial discontinuities, distinguishable from narration claims.",
+      "id": "visible-boundaries-and-interpretive-uncertainty"
+    }
+  ],
+  "workflow": "Painting evidence interpretation, bounded spatial reconstruction and museum scene handoff"
+}

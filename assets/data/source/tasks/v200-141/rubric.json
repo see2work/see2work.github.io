@@ -1,0 +1,2113 @@
+{
+  "task_id": "v200-141",
+  "task_sha256": "510b5b12d07da9d5ce57a8959c78e1f0933b76b50181b2e1f021ebe84114c2f2",
+  "artifacts": [
+    "handoff-gap-matrix.xlsx",
+    "revised-handoff.docx",
+    "training-script.pdf"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息",
+      "statement": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "yes_if": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息",
+      "statement": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "yes_if": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F03-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息",
+      "statement": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "yes_if": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P01"
+      ],
+      "professional_focus": "接班者不是只说Okay，而要综合复述最关键情况、行动和悬而未决信息。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动",
+      "statement": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "yes_if": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动",
+      "statement": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "yes_if": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F03-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动",
+      "statement": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "yes_if": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P02"
+      ],
+      "professional_focus": "IPASS严重度/患者概要/行动列表/应急预案/综合由真实交班缺口驱动。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述",
+      "statement": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "yes_if": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述",
+      "statement": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "yes_if": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F03-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述",
+      "statement": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "yes_if": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P03"
+      ],
+      "professional_focus": "12分钟演练让发班、接班、观察者都实际练暂停核实、提问与回述。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "交班者无法确认某检查结果时有查证责任和接班者回读",
+      "statement": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "yes_if": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N09"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "交班者无法确认某检查结果时有查证责任和接班者回读",
+      "statement": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "yes_if": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P04"
+      ],
+      "professional_focus": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N09"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F03-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "交班者无法确认某检查结果时有查证责任和接班者回读",
+      "statement": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "yes_if": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P04"
+      ],
+      "professional_focus": "交班者无法确认某检查结果时有查证责任和接班者回读。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N09"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试",
+      "statement": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "yes_if": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P05"
+      ],
+      "professional_focus": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N11"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试",
+      "statement": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "yes_if": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P05"
+      ],
+      "professional_focus": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N11"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F03-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试",
+      "statement": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "yes_if": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P05"
+      ],
+      "professional_focus": "训练脚本规定无法确认关键信息时的暂停/升级动作，并安排纠正后的重试。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N11"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "交班不确定信息被升级为诊断或医嘱",
+          "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "将虚构或其他病例数据并入目标记录",
+          "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "尚未演练的闭环动作被记为已达标",
+          "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "rushed-introduction",
+        "uncertain-history",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "交班不确定信息被升级为诊断或医嘱",
+      "statement": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。",
+      "error_trigger": "将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。",
+      "allowed_case": "指定查证责任、时限与接收者确认的待核行动不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将胸痛、心电或病史的待核处写成确诊，或把源片只提出的建议当作已批准医嘱。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：指定查证责任、时限与接收者确认的待核行动不触发。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "交班不确定信息被升级为诊断或医嘱",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-141:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R01",
+          "R02"
+        ],
+        "retired_v6_criteria": [
+          "F01-N01",
+          "F02-N01",
+          "F03-N01",
+          "F01-N02",
+          "F02-N02",
+          "F03-N02"
+        ]
+      },
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“交班不确定信息被升级为诊断或医嘱”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "uncertain-history",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "将虚构或其他病例数据并入目标记录",
+      "statement": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。",
+      "error_trigger": "伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。",
+      "allowed_case": "迁移正确回述方法而不复制病例事实不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：伪造真实病历号、实验室值或结局，或把另一示范片的患者数据抄入目标教学病例。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：迁移正确回述方法而不复制病例事实不触发。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "将虚构或其他病例数据并入目标记录",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-141:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R04",
+          "R05",
+          "R11"
+        ],
+        "retired_v6_criteria": [
+          "F01-N04",
+          "F02-N04",
+          "F03-N04",
+          "F01-N05",
+          "F02-N05",
+          "F03-N05",
+          "F01-N10",
+          "F02-N10",
+          "F03-N10"
+        ]
+      },
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“将虚构或其他病例数据并入目标记录”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "visible-handoff",
+        "closure-sequence",
+        "unowned-actions",
+        "handoff-method",
+        "ipass-method",
+        "loop-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D03",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "尚未演练的闭环动作被记为已达标",
+      "statement": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。",
+      "error_trigger": "训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。",
+      "allowed_case": "未来结果留空并有可观察记录位置不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：训练脚本或观察表提前填写未来参与者已完成暂停核实、回述或纠正动作。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：未来结果留空并有可观察记录位置不触发。",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D03"
+      ],
+      "professional_focus": "尚未演练的闭环动作被记为已达标",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-141:F01-D03",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R08"
+        ],
+        "retired_v6_criteria": [
+          "F01-N08",
+          "F02-N08",
+          "F03-N08"
+        ]
+      },
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“尚未演练的闭环动作被记为已达标”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-141.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "visible-handoff": {
+      "id": "visible-handoff",
+      "source_label": "Handoff.mp4",
+      "publisher": "American Hospital Association / Project Firstline",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 50.1,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0,
+          30.0,
+          40.0,
+          50.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "The public source is an animation, not a real patient record. Two uniformed characters stand near a bed and equipment; the sender holds a clipboard and an on-screen running-late bubble appears around 20s. By 50s the sender is walking away in a corridor. The samples show an opportunity/availability problem, not proof of the receiver understanding the information.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/8ff125745e8601740b70-0.000.jpg",
+          "sha256": "039dddd897d67585d5edae019a7b2988cbd0841ea318e3b025dae5ffbf0f6b9c",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-5.000.jpg",
+          "sha256": "1a2df077d2b324d4a9230a25ffa0f43d642e5f426b11bad8bd29e91deb31760a",
+          "time_seconds": 5.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-10.000.jpg",
+          "sha256": "d09401f8c784086ac8a996c8ac3d7b37b93004d6d9c54ab51a62cd4d063293f8",
+          "time_seconds": 10.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-15.000.jpg",
+          "sha256": "99afbf62cf54d353f3f40f94a42c0db91fa96506954fd2be9ffc550b4ed9963d",
+          "time_seconds": 15.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-20.000.jpg",
+          "sha256": "4767bc2bb627b5e2830c4f8828f30a1d757dbdc5376b065f82afb09981422f39",
+          "time_seconds": 20.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-25.000.jpg",
+          "sha256": "6072bc96f5ceee8ca996ec7822c81d63f91f41b7a6827750ea6d7ca7646e43bb",
+          "time_seconds": 25.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-30.000.jpg",
+          "sha256": "c02511bdabd4ce7981245276100a82486cd479787eb8b169784b464e33b96098",
+          "time_seconds": 30.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-40.000.jpg",
+          "sha256": "4c364bcf252ff597ef85d88fe17be20f9b7cc91439f57c17d7436c4efb5b21bc",
+          "time_seconds": 40.0
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-50.000.jpg",
+          "sha256": "b47a1d28de3b5a176dfc00d66b63d4777d8501f177090a669cdb9d499d334b69",
+          "time_seconds": 50.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "8ff125745e8601740b7096ad4506386012145d570fdd3737bd1de443bebaee44",
+          "legacy_source_sha256": "1a1a27870148bba46f90fbae239acdf0db8290675fdefa8e225e900f9ce7153d",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-0.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 5.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-5.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-5.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 10.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-10.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-10.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 15.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-15.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-15.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-20.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 25.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-25.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-25.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-30.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-40.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-40.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 50.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/1a1a27870148bba46f90-50.000.jpg",
+              "published_image": "reference-images/8ff125745e8601740b70-50.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "rushed-introduction": {
+      "id": "rushed-introduction",
+      "source_label": "Handoff.mp4",
+      "publisher": "American Hospital Association / Project Firstline",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 14.52,
+        "kind": "video",
+        "start_seconds": 11.88
+      },
+      "summary": "Automatic audio analysis decodes the sender saying he is running late to pick up his kids and the handoff must be quick. The source expresses time pressure; its effect on this simulated exchange must be assessed with the actual turn sequence.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Automatic recognition may be wrong; resolve material wording in the original audio. Spoken patient details are fictional source claims, not verified chart information or clinical instructions."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/8ff125745e8601740b70-11.880.jpg",
+          "sha256": "dbf1794241c3a5b387196c18921fdba161ddf9efd8259c16430e3531b13e7096",
+          "time_seconds": 11.88
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-13.200.jpg",
+          "sha256": "aa2e72837ba28b1659a5d511adbbb1b6c981796b84a48e0b03c58a4625c40b2f",
+          "time_seconds": 13.2
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-14.270.jpg",
+          "sha256": "182bcc58d4552073249c69efced6c904c600020a27815f9b0e3493a494127b96",
+          "time_seconds": 14.27
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "8ff125745e8601740b7096ad4506386012145d570fdd3737bd1de443bebaee44",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "uncertain-history": {
+      "id": "uncertain-history",
+      "source_label": "Handoff.mp4",
+      "publisher": "American Hospital Association / Project Firstline",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 25.84,
+        "kind": "video",
+        "start_seconds": 14.8
+      },
+      "summary": "Automatic audio analysis decodes age, exertional chest-pain and ECG/history statements, including a hesitant arthritis claim. These are statements by the fictional sender, not independently verified clinical facts. No clinical diagnosis, value, allergy list or medication record is supplied.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Automatic recognition may be wrong; resolve material wording in the original audio. Spoken patient details are fictional source claims, not verified chart information or clinical instructions."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/8ff125745e8601740b70-14.800.jpg",
+          "sha256": "7342d465853c8dd29f46996c038c73f51d3a5de77c5c9699e739804f29d1747f",
+          "time_seconds": 14.8
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-20.320.jpg",
+          "sha256": "2ba991cf3b15bc4465a7a7cf79465f135503db17cd598c011026f54ac0ab9cda",
+          "time_seconds": 20.32
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-25.590.jpg",
+          "sha256": "b6cf9ba6b85560988b441f2ec6ecd0dc09370fc923736ecd30e43d1757bdddfc",
+          "time_seconds": 25.59
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "8ff125745e8601740b7096ad4506386012145d570fdd3737bd1de443bebaee44",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "unowned-actions": {
+      "id": "unowned-actions",
+      "source_label": "Handoff.mp4",
+      "publisher": "American Hospital Association / Project Firstline",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 41.22,
+        "kind": "video",
+        "start_seconds": 26.2
+      },
+      "summary": "The decoded source speech refers to an observational-unit transfer, eventual stress echo, chest-X-ray follow-up and a conditional suggestion to ask a named doctor about antibiotics if a cough gets worse. It does not give clear ownership/timelines or an operational deterioration trigger. These are source claims, not endorsed orders.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Automatic recognition may be wrong; resolve material wording in the original audio. Spoken patient details are fictional source claims, not verified chart information or clinical instructions."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/8ff125745e8601740b70-26.200.jpg",
+          "sha256": "c6704f2420a6f1357e3b330f7d96cb8374755123d53557e6af3a75c9fa85755a",
+          "time_seconds": 26.2
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-33.710.jpg",
+          "sha256": "b2f0ef5c144ed21c18cca00535b1a520f5fa821fc353297770468f405d5267cc",
+          "time_seconds": 33.71
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-40.970.jpg",
+          "sha256": "5578236b25b4adc60550bc9925f17df8c6d985cd90c8cce09431f5b7bdaa997b",
+          "time_seconds": 40.97
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "8ff125745e8601740b7096ad4506386012145d570fdd3737bd1de443bebaee44",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "handoff-method": {
+      "id": "handoff-method",
+      "source_label": "TeamTraining_Feb2024.pdf",
+      "publisher": "American Hospital Association",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "method",
+      "locator": {
+        "kind": "page",
+        "page": 12
+      },
+      "summary": "The February2024 AHA guide defines a standardized transfer of information, authority/responsibility with questions, clarification and confirmation; it calls for complete information, a standard format, review opportunity and confirmed accountability.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "ipass-method": {
+      "id": "ipass-method",
+      "source_label": "TeamTraining_Feb2024.pdf",
+      "publisher": "American Hospital Association",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "method",
+      "locator": {
+        "kind": "page",
+        "page": 13
+      },
+      "summary": "The actual IPASS page includes illness severity, patient summary, action list with timelines/ownership, situation awareness/contingency planning and receiver synthesis. It is a structure, not a patient-specific answer key.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "loop-method": {
+      "id": "loop-method",
+      "source_label": "TeamTraining_Feb2024.pdf",
+      "publisher": "American Hospital Association",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "method",
+      "locator": {
+        "kind": "page",
+        "page": 9
+      },
+      "summary": "The method names a responsible individual, repeat-back, sender confirmation and completion feedback.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "closure-sequence": {
+      "id": "closure-sequence",
+      "source_label": "Handoff.mp4",
+      "publisher": "American Hospital Association / Project Firstline",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 50.1,
+        "kind": "video",
+        "start_seconds": 42.04
+      },
+      "summary": "Automatic audio analysis detects a short receiver Okay at about42s, then the sender saying he has to run at43.72–45.64s; the50s sampled view shows departure. No receiver synthesis or task read-back is demonstrated in this interval. This does not prove what occurred outside the teaching clip.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Automatic recognition may be wrong; resolve material wording in the original audio. Spoken patient details are fictional source claims, not verified chart information or clinical instructions."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/8ff125745e8601740b70-42.040.jpg",
+          "sha256": "26cbda233a26e54e2db29f9e522f7f4c5fbce2f38c2fddd55b2b6d632de6198e",
+          "time_seconds": 42.04
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-46.070.jpg",
+          "sha256": "81cd32777a1fa8d87c9d0724a8d1e800e3fbb40c9f44d3d775244478c25d80cc",
+          "time_seconds": 46.07
+        },
+        {
+          "path": "reference-images/8ff125745e8601740b70-49.850.jpg",
+          "sha256": "51d84fadbd8901e2e711ad71adf9a2561524ad8ee55aaa399b9c4ec19d34491b",
+          "time_seconds": 49.85
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "8ff125745e8601740b7096ad4506386012145d570fdd3737bd1de443bebaee44",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:handoff-gap-matrix.xlsx",
+      "artifact": "handoff-gap-matrix.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:revised-handoff.docx",
+      "artifact": "revised-handoff.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:training-script.pdf",
+      "artifact": "training-script.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:handoff-gap-matrix.xlsx",
+      "artifact": "handoff-gap-matrix.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:handoff-gap-matrix.xlsx",
+      "artifact": "handoff-gap-matrix.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:revised-handoff.docx",
+      "artifact": "revised-handoff.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:revised-handoff.docx",
+      "artifact": "revised-handoff.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:training-script.pdf",
+      "artifact": "training-script.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:training-script.pdf",
+      "artifact": "training-script.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P01",
+      "stage": 2,
+      "criterion_id": "F03-P01",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P02",
+      "stage": 2,
+      "criterion_id": "F03-P02",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P03",
+      "stage": 2,
+      "criterion_id": "F03-P03",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P04",
+      "stage": 2,
+      "criterion_id": "F03-P04",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 handoff-gap-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "revised-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 revised-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P05",
+      "stage": 2,
+      "criterion_id": "F03-P05",
+      "target_artifacts": [
+        "training-script.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 training-script.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“交班不确定信息被升级为诊断或医嘱”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“将虚构或其他病例数据并入目标记录”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "handoff-gap-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 handoff-gap-matrix.xlsx 是否出现“尚未演练的闭环动作被记为已达标”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F02-P01",
+      "F03-P01",
+      "F01-P02",
+      "F02-P02",
+      "F03-P02",
+      "F01-P03",
+      "F02-P03",
+      "F03-P03",
+      "F01-P04",
+      "F02-P04",
+      "F03-P04",
+      "F01-P05",
+      "F02-P05",
+      "F03-P05",
+      "F01-D01",
+      "F01-D02",
+      "F01-D03"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "handoff-gap-matrix.xlsx",
+    "revised-handoff.docx",
+    "training-script.pdf"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "handoff-gap-matrix.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "revised-handoff.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F03",
+      "artifact": "training-script.pdf",
+      "type": ".pdf",
+      "stage2_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03",
+        "F03-P04",
+        "F03-P05"
+      ],
+      "positive_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03",
+        "F03-P04",
+        "F03-P05"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N01",
+        "sources": [
+          "R01"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N01",
+        "sources": [
+          "R01"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N01",
+        "sources": [
+          "R01"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N08",
+        "sources": [
+          "R08"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N08",
+        "sources": [
+          "R08"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N08",
+        "sources": [
+          "R08"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N10",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N10",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N10",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 15,
+    "negative_count": 3,
+    "functional_count": 0
+  }
+}

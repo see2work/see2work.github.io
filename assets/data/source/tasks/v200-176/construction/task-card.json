@@ -1,0 +1,63 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Count distinct attempts and identify behavior that warrants additional measurement. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
+        "The table must have stable column names, one interpretable record per row, and usable source locators.",
+        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
+      ],
+      "format": "csv",
+      "path": "passage-events.csv",
+      "purpose": "Primary fish passage observation output for the commissioning recipient."
+    },
+    {
+      "acceptance_criteria": [
+        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
+        "The document must have readable figures and labels, with source or assumption notes where needed.",
+        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
+      ],
+      "format": "pdf",
+      "path": "barrier-review.pdf",
+      "purpose": "Supporting, reviewable artifact for the fish passage observation commission."
+    }
+  ],
+  "difficulty_rationale": "Requires integrating observed fish approach, failed attempts, successful passage, and changes with flow with station metadata, water level, species guide, and survey protocol, then count distinct attempts and identify behavior that warrants additional measurement.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use 6 to 9 formal input files. A single real baffled channel with distinguishable continuous observation windows explicitly replaces the rejected untreated/baffled scenario and multi-file quota. Retain distinct-attempt counting, outcome censoring, actual behavior / observation-condition decisions, native CSV and illustrated barrier review. Repeated appearances are not independent fish; window differences are not treatment effects."
+  ],
+  "flexible_preferences": [],
+  "id": "v200-176",
+  "input_requirements": [
+    "One or two complete authentic externally published underwater passage recordings with original source identity; use distinct recoverable continuous windows without treating them as independent treatment trials.",
+    "Original publisher / study / species or method context and two authentic adjacent structure / study / species records, plus explicit simulated review commission and one concise offline production SKILL.md."
+  ],
+  "max_search_rounds": 5,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "A fisheries biologist must review a complete externally published continuous underwater recording of one baffled fish-passage channel. Define recoverable observation windows and count distinguishable approach / negotiation episodes with explicit re-entry, occlusion and outcome rules. Separate event counts from individual fish abundance and verified whole-barrier passage, compare observation conditions without inferring a treatment effect, and recommend substantive hydraulic / tracking follow-up.",
+  "occupation": "Fisheries biologist",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-03",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 2,
+  "video_count_min": 1,
+  "video_requirements": [
+    {
+      "decision_impact": "The visual sequence is necessary to count distinct attempts and identify behavior that warrants additional measurement. Non-video inputs cannot establish these case-specific actions or changes.",
+      "description": "Fish approach / negotiation, retreat / loss of track, local visibility and structural context through actual continuous source windows.",
+      "id": "case-observations"
+    },
+    {
+      "decision_impact": "The second real window tests event definitions and local observation conditions without implying independent fish or treatment effects.",
+      "description": "Compare at least two recoverable windows of the same channel; keep their temporal relationship, track ambiguity and observation conditions explicit.",
+      "id": "cross-video-continuity"
+    }
+  ],
+  "workflow": "Baffled-channel fish passage event review"
+}

@@ -1,0 +1,65 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Implement connected tasks within the target screen/input boundary, with coherent shared state and visible switching, return, playback and climate feedback.",
+        "Provide a defined start/reset and interruption/resumption journey; clearly present simulated services and review-ready controls/status."
+      ],
+      "format": "other",
+      "path": "infotainment_prototype.html",
+      "purpose": "Editable, self-contained HTML review prototype."
+    },
+    {
+      "acceptance_criteria": [
+        "Locate observed flows/states in the recordings and distinguish observations, manual statements and design inference.",
+        "Compare credible alternatives in operation cost, visibility, screen use and established behavior; explain the selected prototype and remaining user-testing hypotheses."
+      ],
+      "format": "pdf",
+      "path": "interaction_design_notes.pdf",
+      "purpose": "Supporting design rationale and review journeys."
+    }
+  ],
+  "difficulty_rationale": "Reconstruct cross-video states and timing, choose among competing interactions and implement coherent behavior. Without video, actual feedback, persistence and return paths cannot be reliably established.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use compatible generation, region and software behavior within the existing screen/physical inputs. Maps, music services and vehicle control are simulated."
+  ],
+  "flexible_preferences": [
+    "Prefer continuous recordings that contribute distinct entry states, interruptions or return paths rather than duplicate demonstrations."
+  ],
+  "id": "j16-f2",
+  "input_requirements": [
+    "Complementary operation recordings from one compatible infotainment generation/configuration, covering different entry states and revisits.",
+    "A commission defining redesign scope and review conditions; complete manufacturer manuals and necessary screen/control or version records.",
+    "An applicable automotive interaction reference and one offline web-prototyping SKILL.md.",
+    "Two real product-archive distractors: an older generation's manual and a phone companion-app guide."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated automotive product team, improve navigation/music/climate switching, return paths and state feedback. Deliver an operable prototype and design rationale for product and interaction-development review.",
+  "occupation": "Digital interface designer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-10-31",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 3,
+  "video_requirements": [
+    {
+      "decision_impact": "Reconstructs actual paths and feedback order rather than static page layouts.",
+      "description": "Continuous actions expose navigation/music/climate entry, switching, return and visible feedback.",
+      "id": "cross-function-operation"
+    },
+    {
+      "decision_impact": "Determines persistent information and resumption behavior unavailable from isolated screens.",
+      "description": "Different starting states and revisits reveal background navigation/playback/climate persistence and interrupted-task context.",
+      "id": "state-continuity"
+    }
+  ],
+  "workflow": "Infotainment workflow analysis and interactive redesign"
+}

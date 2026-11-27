@@ -1,0 +1,146 @@
+/* See2Work wordmark: name, circled "2", safelight */
+
+.wordmark__name {
+  font-family: var(--font-display, "Fraunces", Georgia, serif);
+  font-weight: 600;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+  font-kerning: normal;
+  letter-spacing: -0.015em;
+  line-height: 1;
+  color: #eee8dc;
+  white-space: nowrap;
+}
+
+.wordmark__two {
+  position: relative;
+  display: inline-block;
+  margin-inline: 0.12em 0.1em;
+  font-style: italic;
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  color: #ff5a36;
+  transition: transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Pencil ring: a graphite ellipse with uneven pressure */
+.wordmark__two::before,
+.wordmark__two::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  transition:
+    transform 520ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 520ms ease;
+}
+
+.wordmark__two::before {
+  inset: 0.03em -0.15em -0.05em -0.17em;
+  border: 1px solid;
+  border-color:
+    rgba(238, 232, 220, 0.62)
+    rgba(238, 232, 220, 0.36)
+    rgba(238, 232, 220, 0.54)
+    rgba(238, 232, 220, 0.28);
+  border-radius: 54% 46% 52% 48% / 47% 55% 45% 53%;
+  transform: rotate(-6deg);
+}
+
+/* Overshoot stroke: the pencil runs past where the loop closes */
+.wordmark__two::after {
+  inset: -0.02em -0.2em 0.02em -0.13em;
+  border: 1px solid transparent;
+  border-top-color: rgba(238, 232, 220, 0.42);
+  border-radius: 50% 52% 48% 50% / 52% 48% 52% 48%;
+  opacity: 0.75;
+  transform: rotate(12deg);
+}
+
+.wordmark__safelight {
+  display: inline-block;
+  inline-size: 0.42em;
+  block-size: 0.42em;
+  margin-inline-end: 0.5em;
+  vertical-align: 0.14em;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 36% 32%, rgba(255, 214, 200, 0.9) 0 7%, transparent 34%),
+    radial-gradient(circle at 50% 50%, #ff7a5c 0%, #ff5a36 55%, #a8301a 100%);
+  box-shadow:
+    0 0 0 0.06em #08090c,
+    0 0 0 0.11em rgba(255, 90, 54, 0.22),
+    0 0 0.7em 0.04em rgba(255, 90, 54, 0.3);
+  transition:
+    box-shadow 420ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 420ms ease;
+}
+
+/* Hover / focus: the ring is re-traced and the safelight warms up */
+.wordmark:hover .wordmark__two,
+.wordmark:focus-visible .wordmark__two {
+  transform: rotate(-3deg);
+}
+
+.wordmark:hover .wordmark__two::before,
+.wordmark:focus-visible .wordmark__two::before {
+  transform: rotate(-1deg) scale(1.04);
+}
+
+.wordmark:hover .wordmark__two::after,
+.wordmark:focus-visible .wordmark__two::after {
+  opacity: 1;
+  transform: rotate(22deg) scale(1.03);
+}
+
+.wordmark:hover .wordmark__safelight,
+.wordmark:focus-visible .wordmark__safelight {
+  filter: brightness(1.08) saturate(1.1);
+  box-shadow:
+    0 0 0 0.06em #08090c,
+    0 0 0 0.11em rgba(255, 90, 54, 0.38),
+    0 0 1.1em 0.12em rgba(255, 90, 54, 0.48);
+}
+
+/* Reduced motion: keep the warmer state, drop all movement */
+@media (prefers-reduced-motion: reduce) {
+  .wordmark__two,
+  .wordmark__two::before,
+  .wordmark__two::after,
+  .wordmark__safelight {
+    transition: none;
+  }
+
+  .wordmark:hover .wordmark__two,
+  .wordmark:focus-visible .wordmark__two {
+    transform: none;
+  }
+
+  .wordmark:hover .wordmark__two::before,
+  .wordmark:focus-visible .wordmark__two::before {
+    transform: rotate(-6deg);
+  }
+
+  .wordmark:hover .wordmark__two::after,
+  .wordmark:focus-visible .wordmark__two::after {
+    transform: rotate(12deg);
+  }
+}
+
+/* Forced colors: keep the ring and lamp legible */
+@media (forced-colors: active) {
+  .wordmark__two::before {
+    border-color: CanvasText;
+  }
+
+  .wordmark__two::after {
+    border-top-color: CanvasText;
+  }
+
+  .wordmark__safelight {
+    forced-color-adjust: none;
+    background: #ff5a36;
+    box-shadow: none;
+    outline: 1px solid CanvasText;
+  }
+}

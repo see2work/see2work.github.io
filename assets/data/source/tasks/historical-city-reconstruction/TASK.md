@@ -1,0 +1,15 @@
+You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.
+
+Your work is for the simulated historical-film and exhibition unit.
+
+- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.
+- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.
+- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.
+- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.
+- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.
+- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.
+
+Use English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.
+
+Use the accompanying inputs/production-skill/SKILL.md for production methods.
+Write the following deliverables under outputs/: `historical-city-code.zip`, `historical-street.blend`, `street-walkthrough.mp4`, `historical-design-record.xlsx`.

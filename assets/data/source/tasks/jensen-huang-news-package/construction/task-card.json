@@ -1,0 +1,90 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Develop a clear news angle and essential chronology, distinguishing public statements, attributed reporting and unresolved allegations; retain consequential qualifications and source dates.",
+        "Keep the headline, body and selected quotations consistent with the video, audio and carousel while adapting the writing to readers unfamiliar with the case."
+      ],
+      "format": "docx",
+      "path": "news-brief.docx",
+      "purpose": "Editable news brief with a headline, summary and concise source notes for the commissioning editor."
+    },
+    {
+      "acceptance_criteria": [
+        "Deliver a thirty-second 9:16 edit with intelligible narration, readable captions and purposeful source-derived footage, graphics and sound.",
+        "Preserve quotation context and identify consequential source/date differences. Historical or illustrative shots must retain their actual relationship to the reported events."
+      ],
+      "format": "mp4",
+      "path": "news-short.mp4",
+      "purpose": "Thirty-second vertical news video for a mobile feed."
+    },
+    {
+      "acceptance_criteria": [
+        "Rework the story for listening, with spoken attribution and enough context to understand it without images; maintain the same factual status and cutoff as the other editions."
+      ],
+      "format": "other",
+      "path": "audio-brief.wav",
+      "purpose": "Standalone forty-five to sixty-second audio bulletin for the newsroom's audio channel."
+    },
+    {
+      "acceptance_criteria": [
+        "Build a coherent numbered sequence with distinct editorial roles, clear mobile hierarchy and accurate captions; retain editable text and graphics in the SVG.",
+        "Supply matching card-01.png through card-04.png in social-cards/, preserving the SVG's copy, visual selections and panel order."
+      ],
+      "format": "other",
+      "path": "social-cards.svg",
+      "purpose": "Editable four-panel social carousel with matching individual PNG exports under social-cards/."
+    }
+  ],
+  "difficulty_rationale": "Reconcile differently dated disclosures and audiovisual contexts, select defensible excerpts, and make four channel-specific editions whose facts, attribution and confidence agree. Removing the videos prevents reliable decisions about the actual framing, excerpt boundaries, contextual shot sequence and short-form edit.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use one explicit editorial cutoff on or before 2026-11-09 and genuine source material about this case; retain the distinction between reported claims, acknowledged conduct and company responses.",
+    "The four delivery groups are the brief, thirty-second video, audio bulletin and SVG/PNG carousel. Source attribution belongs within these products; no separate publication-audit workbook or video/audio editing project is commissioned."
+  ],
+  "flexible_preferences": [
+    "Choose the most informative angle and visual sequence after inspecting the originals; use the example short for editorial form rather than its case-specific narrative."
+  ],
+  "id": "jensen-huang-news-package",
+  "input_limits": {
+    "max_files": 16,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 15,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Five videos: four complementary recordings covering relevant public appearances, interviews and attributable reporting, including an extended context-bearing recording, plus one short-form editorial reference about another event.",
+    "Ten to eleven non-video files covering original public statements, independently reported context, authentic photographs or visual assets and applicable editorial or audio resources. Preserve recording and publication dates so historical material can be used accurately.",
+    "The non-video total includes two distinct, dated background items from the news desk's wider executive-news archive and one concise multimedia-production SKILL.md."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For a technology newsroom, produce a concise multimedia news package about Jensen Huang's November 2026 personal-conduct disclosures and NVIDIA's response. Choose a supported news angle for general readers and adapt it into a brief, a thirty-second vertical video, an audio bulletin and a social carousel, preserving attribution and context across channels.",
+  "occupation": "Senior multimedia news editor",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-09",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 5,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines usable quotations, contextual passages and transitions; written accounts do not establish whether the chosen audiovisual edit preserves these relationships.",
+      "description": "Extended exchanges and surrounding shots expose the context, speaker, visible setting and boundaries of potential quotations and excerpts.",
+      "id": "context-and-excerpt-selection"
+    },
+    {
+      "decision_impact": "Determines shot order, crops, source labels, graphic placement and pacing in an original thirty-second edit; a generic montage cannot substitute for inspecting these recordings.",
+      "description": "Complementary footage offers different framing, actions and dated contexts, while the separate reference demonstrates short-form pacing and information placement.",
+      "id": "visual-story-and-rhythm"
+    }
+  ],
+  "workflow": "Source comparison, editorial selection and coordinated text, video, audio and social-card production"
+}

@@ -1,0 +1,99 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Explain the supported financing timeline, IPO stage and governance relationships in a coherent reader journey, distinguishing completed events, intentions and unresolved information.",
+        "Use editable charts and concise source anchors; keep figures, assumptions and conclusions consistent with the workbook, notebook, graphic and video."
+      ],
+      "format": "pptx",
+      "path": "ipo-explainer.pptx",
+      "purpose": "Editable business-news explanation for the commissioning editor and presentation channels."
+    },
+    {
+      "acceptance_criteria": [
+        "Reconcile dated amounts, currencies, valuation bases and transaction types, with visible formulas and supported source locations.",
+        "Expose consequential scenario parameters and sensitivity. Separate disclosed company facts from illustrative financing or dilution assumptions and identify quantities the public record cannot determine."
+      ],
+      "format": "xlsx",
+      "path": "financing-scenarios.xlsx",
+      "purpose": "Recalculable financing and valuation workbook for comparing disclosed facts and explicit scenarios."
+    },
+    {
+      "acceptance_criteria": [
+        "Read local source data, make transformations and comparability decisions inspectable, and regenerate the consequential calculations and chart data.",
+        "Show how data limitations or reasonable parameter changes affect the interpretation, with scenario results reconciling to the workbook."
+      ],
+      "format": "other",
+      "path": "disclosure-analysis.ipynb",
+      "purpose": "Rerunnable analytical record for data reconciliation and the resulting editorial charts."
+    },
+    {
+      "acceptance_criteria": [
+        "Make entities, dated transactions, amounts and control relationships legible, retaining distinctions between ownership, governance and hypothetical scenarios; label unsupported or undisclosed quantities appropriately."
+      ],
+      "format": "other",
+      "path": "financing-and-control.svg",
+      "purpose": "Editable information graphic combining financing chronology and documented control relationships."
+    },
+    {
+      "acceptance_criteria": [
+        "Develop an intelligible short narrative with purposeful excerpts, synchronized graphics, captions and narration, preserving the dates and qualifications of management statements.",
+        "Match the other products' amounts, scenarios and IPO status at the shared publication cutoff."
+      ],
+      "format": "mp4",
+      "path": "ipo-explainer.mp4",
+      "purpose": "Forty-five to sixty-second business explainer combining authentic footage and original data graphics."
+    }
+  ],
+  "difficulty_rationale": "Reconcile incomplete public disclosures and differently timed statements, distinguish economic and governance concepts, model conditional outcomes, and maintain quantitative and editorial consistency across five products. Video inspection is necessary for contextual quotations, source imagery and the timed visual explanation.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use an explicit publication cutoff on or before 2026-11-09. Determine IPO status from actual dated evidence; private financials, an unreleased prospectus and undisclosed capitalization cannot be invented.",
+    "The analytical notebook remains a required calculation product. No separate animation/video source-code package or native editing project is commissioned."
+  ],
+  "flexible_preferences": [
+    "Choose a bounded set of financing questions supported by public evidence and use transparent normalized scenarios when actual share counts are unavailable."
+  ],
+  "id": "openai-ipo-explainer",
+  "input_limits": {
+    "max_files": 17,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 16,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Six videos: five complementary management or investor interviews, public presentations and relevant company footage, including substantive exchanges and on-screen explanations, plus one financial-visualisation reference about another case.",
+    "Ten to eleven non-video files covering genuine IPO-related announcements, financing disclosures, governance information, dated contextual reporting and relevant financial definitions or working data in their released formats.",
+    "Include two distinct dated company/financing documents from the wider business desk archive and one concise spreadsheet/notebook/presentation/video production SKILL.md within the non-video total."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For a business-news desk, explain OpenAI's publicly disclosed IPO preparations, financing and governance at a defined publication cutoff. Reconcile dated disclosures and management statements, build transparent financing scenarios, and turn the findings into an editable editorial deck, calculation products, an information graphic and a short visual explainer for general business readers.",
+  "occupation": "Financial data journalist and motion-graphics editor",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-09",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 6,
+  "video_count_min": 6,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines which statements and visual explanations support the chosen interpretation and which passages can be edited without changing their meaning or time context.",
+      "description": "Extended interviews and presentations retain questions, qualifications, changing statements and any charts or demonstrations shown during discussion.",
+      "id": "management-context-and-disclosure"
+    },
+    {
+      "decision_impact": "Determines purposeful source selections, chart-to-footage transitions and synchronized narration; documents cannot supply the commissioned audiovisual sequence.",
+      "description": "Actual footage and on-screen material provide candidate sequences for explaining the relation between the business, financing and management's stated plans; the separate reference demonstrates graphic transitions.",
+      "id": "source-led-business-animation"
+    }
+  ],
+  "workflow": "Financing-disclosure reconciliation, scenario modelling and multimedia business explanation"
+}

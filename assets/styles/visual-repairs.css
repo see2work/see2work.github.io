@@ -1,0 +1,52 @@
+/*
+ * visual-repairs.css
+ * Loaded after model-analytics.css.
+ *
+ * Repair: provider SVG logos in the analytics readout, legend and heatmap
+ * are drawn with black shapes and are nearly invisible on the dark
+ * analytics surfaces (#0e1115 / #141920).
+ *
+ * Fix: give only the analytics provider <img> icons the same warm light
+ * tile treatment the core leaderboard already uses, so the original
+ * black artwork stays legible. The logo files, the accessible text beside
+ * each logo, the data, the plot, the tables and the layout are unchanged.
+ */
+
+/* Base tile for every analytics provider icon. */
+.ma-root img.ma-icon,
+.ma-root img.ma-icon:is(.ma-readout-icon, .ma-legend-icon, .ma-heatmap-icon) {
+  /* Keep the width/height already set by model-analytics.css.
+     Padding goes inside that box instead of enlarging it. */
+  box-sizing: border-box;
+  padding: 2px;
+
+  /* Show the whole SVG at its source aspect ratio inside the box. */
+  object-fit: contain;
+  object-position: center;
+
+  /* Warm light tile behind the transparent SVG areas. */
+  background-color: #eee8dc;
+  border-radius: 3px;
+
+  /* Faint edge so the tile reads as an intentional badge on dark panels. */
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+/* Heatmap icons are usually the smallest, so use a thinner inset there
+   to leave more room for the logo shape. */
+.ma-root img.ma-icon.ma-heatmap-icon {
+  padding: 1px;
+  border-radius: 2px;
+}
+
+/* In Windows High Contrast / forced-colors mode, keep the light tile.
+   Otherwise the system canvas color can replace it and the black logo
+   disappears again. */
+@media (forced-colors: active) {
+  .ma-root img.ma-icon,
+  .ma-root img.ma-icon:is(.ma-readout-icon, .ma-legend-icon, .ma-heatmap-icon) {
+    forced-color-adjust: none;
+    background-color: #eee8dc;
+    box-shadow: 0 0 0 1px CanvasText;
+  }
+}

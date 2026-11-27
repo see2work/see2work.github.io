@@ -1,0 +1,70 @@
+/* Individual paper task cards on the theatre ground. One palette in every state. */
+#task-explorer-root { background:transparent; border:0; border-radius:0; padding:0; }
+#task-explorer-root .task-atlas { color-scheme:light; --ta-pencil:#a94f36; }
+#task-explorer-root .task-atlas__toolbar { border-radius:12px; padding:28px; gap:20px; }
+#task-explorer-root .task-atlas__toolbar::before { content:none; }
+#task-explorer-root .task-atlas__order-wrap { margin:8px 0 0; }
+#task-explorer-root :is(.task-atlas__search-input,.task-atlas__select,.task-atlas__order):is(:hover,:focus,:active) {
+  background-color:#fffefa; color:#24211e; border-color:#ae7057;
+}
+#task-explorer-root :is(input,select):focus-visible { outline:2px solid #a94f36; outline-offset:3px; box-shadow:none; }
+#task-explorer-root .task-atlas__select option { background:#fffefa; color:#24211e; }
+#task-explorer-root .task-atlas__domain-swatch { background:var(--task-color); opacity:1; transform:none; }
+#task-explorer-root .task-atlas__domain--all .task-atlas__domain-swatch {
+  border:0; border-radius:3px; transform:none;
+  background:conic-gradient(#e19e45 0deg 90deg,#72a988 90deg 180deg,#8884b7 180deg 270deg,#d58174 270deg);
+}
+#task-explorer-root .task-atlas__domain[aria-pressed="true"] { border-color:#a77956; box-shadow:none; }
+#task-explorer-root .task-atlas__domain::after { content:none; }
+#task-explorer-root .task-atlas__count { color:#f5f0e7; }
+#task-explorer-root .task-atlas__count :is(strong,span) { color:inherit; }
+#task-explorer-root .task-atlas__legend { display:flex; flex-wrap:wrap; gap:12px 22px; color:#c4bbb1; font:12px/1.6 var(--font-sans); margin:0 0 22px; }
+.task-atlas__legend-item { display:inline-flex; align-items:center; gap:7px; }
+.task-atlas__legend-mark { display:block; width:5px; height:14px; border-radius:1px; background:#c39a64; }
+.task-atlas__legend-mark--negative { background:none; border:1px solid #e38a72; }
+.task-atlas__legend-mark--functional { background:#92959c; }
+.task-atlas__legend-note { flex-basis:100%; color:#b9b2a8; }
+#task-explorer-root .task-card,
+#task-explorer-root .task-card:is(:hover,:focus-within,:active) {
+  --ta-ink:#282523; --ta-ink-2:#615b55; --ta-ink-3:#615b55; --ta-line:#d7d0c6;
+  --ta-room:#f4efe6; --ta-room-2:#fffefa; --ta-room-3:#ece5d9;
+  background:#fffefa; color:var(--ta-ink); border:1px solid #d7d0c6; border-radius:12px;
+}
+#task-explorer-root .task-card:hover { border-color:#bda17c; transform:translateY(-3px); box-shadow:0 10px 24px #0003; }
+#task-explorer-root .task-card:has(:focus-visible) { outline:2px solid #dfb682; outline-offset:3px; box-shadow:none; }
+#task-explorer-root .task-card__frame {
+  background-color:color-mix(in srgb,var(--task-color) 10%,#f5f1e8);
+  background-image:none; border-radius:11px 11px 0 0; border-color:#d7d0c6;
+}
+#task-explorer-root .task-card__frame::before,
+#task-explorer-root .task-card__frame::after { content:none; }
+#task-explorer-root .task-card__frame-number { color:color-mix(in srgb,var(--task-color) 50%,#514136); }
+#task-explorer-root .task-card__title,
+#task-explorer-root .task-card__title:is(:hover,:focus),
+#task-explorer-root .task-card__occupation-value,
+#task-explorer-root .task-card__objective-value { color:var(--ta-ink); text-decoration:none; }
+#task-explorer-root .task-card__mark--rubric[data-polarity="negative"] { box-shadow:inset 0 0 0 1px #b35440; }
+#task-explorer-root .task-card__mark--rubric[data-polarity="functional"] { background:#747983; opacity:1; }
+#task-explorer-root .task-card__mark--more { color:#615b55; }
+#task-explorer-root .task-card__formats { display:flex; gap:6px; flex-wrap:wrap; padding-top:4px; }
+#task-explorer-root .task-card__format { color:#615b55; border:1px solid #d7d0c6; border-radius:4px; padding:2px 7px; font:11px/1.5 var(--font-sans); }
+#task-explorer-root .task-card__footer { padding:0 17px 18px; }
+#task-explorer-root .task-card__open,
+#task-explorer-root .task-card__open:is(:hover,:focus,:active) { color:#282523; background:#f4efe6; border-color:#b7aa98; text-decoration:none; border-radius:6px; }
+#task-explorer-root .task-card__open::before { content:none; }
+.studio-brand { margin:0 0 10px; color:#f5f0e7; }
+.studio-brand .wordmark__name { font-size:30px; color:inherit; }
+.studio-brand .wordmark__name::after,
+.studio-brand .wordmark__two::after { display:none; }
+.td-sources > summary { font:500 20px/1.5 var(--font-display); }
+.td-sources-note { font:13px/1.6 var(--font-sans); margin-top:14px; color:var(--paper-ink-2); }
+.td-input-stats { display:flex; flex-wrap:wrap; gap:24px 44px; padding:22px 0; margin:0 0 10px; }
+.td-input-stats dd { margin:0; font:400 30px/1.2 var(--font-display); color:var(--paper-ink); }
+.td-input-stats dt { margin-top:6px; font:13px/1.5 var(--font-sans); color:var(--paper-ink-2); }
+.td-input-list > summary { padding:12px 0; color:var(--paper-ink); }
+.td-input-list[open] > summary { margin-bottom:10px; }
+@media(max-width:619px) {
+  #task-explorer-root .task-atlas__toolbar { padding:20px 16px; }
+  #task-explorer-root .task-atlas__legend { gap:8px 14px; }
+  .studio-brand .wordmark__name { font-size:26px; }
+}

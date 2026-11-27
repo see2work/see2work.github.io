@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#0D0E11">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('studio-js');</script>
+  <link rel="preload" as="image" href="assets/images/studio/preview-cast.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/studio/preview-base.webp">
+  <title>See2Work Benchmark</title>
+  <meta name="description" content="See2Work is a benchmark of 120 tasks across 9 domains and 24 scenarios, graded against 1,749 criteria.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="See2Work Benchmark">
+  <meta property="og:description" content="120 tasks across 9 domains and 24 scenarios, graded against 1,749 criteria.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/styles/tokens.css">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/site.css">
+  <link rel="stylesheet" href="assets/styles/task-detail.css">
+  <link rel="stylesheet" href="assets/styles/research-story.css">
+
+
+  <script type="module" src="assets/scripts/research-story.js"></script>
+
+  <script type="module" src="assets/scripts/task-detail.js"></script>
+  <script type="module" src="assets/scripts/hero.js"></script>
+  <script type="module" src="assets/scripts/home-tasks.js"></script>
+  <script type="module" src="assets/scripts/leaderboard.js"></script>
+
+  <script type="module" src="assets/scripts/tasks.js"></script>
+
+  <script type="module" src="assets/scripts/task-atlas-refinements.js"></script>
+  <link rel="stylesheet" href="assets/styles/working-studio.css">
+  <link rel="stylesheet" href="assets/styles/studio.css">
+  <link rel="stylesheet" href="assets/styles/results.css">
+  <link rel="stylesheet" href="assets/styles/evidence-desk.css">
+  <link rel="stylesheet" href="assets/styles/task-paper.css">
+  <link rel="stylesheet" href="assets/styles/why-see2work.css">
+  <link rel="stylesheet" href="assets/styles/research-reading.css">
+  <script type="module" src="assets/scripts/lib/routes.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="shell site-header__inner">
+      <a class="wordmark" href="?page=home" data-page="home" aria-label="See2Work home">
+        <span class="wordmark__safelight" aria-hidden="true"></span>
+        <span class="wordmark__name">See<span class="wordmark__two">2</span>Work</span>
+      </a>
+      <nav class="site-nav" id="primary-nav" aria-label="Primary"><ul class="site-nav__list">
+        <li><a class="site-nav__link" href="?page=leaderboard" data-page="leaderboard">Leaderboard</a></li>
+        <li><a class="site-nav__link" href="?page=tasks" data-page="tasks">Tasks</a></li>
+        <li><a class="site-nav__link" href="?page=research" data-page="research">Research</a></li>
+        <li><a class="site-nav__link" href="?page=run" data-page="run">Run</a></li>
+        <li><a class="site-nav__link" href="assets/papers/see2work.pdf">Paper</a></li>
+      </ul></nav>
+      <div class="nav-resources"><a href="https://github.com/CostaliyA/See2Work" aria-label="See2Work on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.08c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.1-1.25-5.1-5.54 0-1.22.44-2.22 1.15-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.22 2.68.11 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.08v3.06c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>GitHub</span></a><span class="nav-hf" aria-label="Hugging Face, coming soon"><img class="hf-mark" src="assets/icons/brands/huggingface-color.svg" alt="" width="22" height="22"><span>Hugging Face<small>Coming soon</small></span></span></div>
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="studio-home" id="overview" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="studio-intro">
+          <p class="studio-brand" aria-label="See2Work"><span class="wordmark__name">See<span class="wordmark__two">2</span>Work</span></p>
+          <h1 id="hero-title">Look closely. <em>Then do the work.</em></h1>
+          <p class="studio-question">Can agents turn visual evidence into professional work?</p>
+          <dl class="studio-stats" id="stats"><div><dd>120</dd><dt>professional tasks</dt></div><div><dd>9</dd><dt>domains of work</dt></div><div><dd>1,749</dd><dt>rubric criteria</dt></div></dl>
+          <div class="studio-actions"><a class="button button--primary" href="?page=tasks" data-page="tasks">Explore the tasks <span aria-hidden="true">↗</span></a><a class="button button--quiet" href="?page=leaderboard" data-page="leaderboard">Explore the leaderboard</a></div>
+        </div>
+        <div class="studio-frame" id="working-studio">
+          <div class="studio-stage" id="studio-stage">
+            <picture class="studio-poster"><source media="(max-width:619px)" srcset="assets/images/studio/poster-mobile.webp"><img src="assets/images/studio/poster-desktop.webp" alt="Nine Clawd-inspired professional guides in a miniature working theater." width="1280" height="420" loading="lazy"></picture>
+            <div class="studio-preview" aria-hidden="true"><img class="studio-preview__scenery" src="assets/images/studio/preview-scenery.webp" alt="" width="1280" height="460"><span class="studio-preview__actor" data-preview-station="media" style="--x:11%;--y:79%;--mx:16.66666667%;--my:56%;--sprite-x:0%;--sprite-y:0%"></span><span class="studio-preview__actor" data-preview-station="health" style="--x:30.5%;--y:79%;--mx:50.00000000%;--my:56%;--sprite-x:50%;--sprite-y:0%"></span><span class="studio-preview__actor" data-preview-station="software" style="--x:50%;--y:79%;--mx:83.33333333%;--my:56%;--sprite-x:100%;--sprite-y:0%"></span><span class="studio-preview__actor" data-preview-station="architecture" style="--x:69.5%;--y:79%;--mx:16.66666667%;--my:83%;--sprite-x:0%;--sprite-y:50%"></span><span class="studio-preview__actor" data-preview-station="business" style="--x:89%;--y:79%;--mx:50.00000000%;--my:83%;--sprite-x:50%;--sprite-y:50%"></span><span class="studio-preview__actor" data-preview-station="law" style="--x:79.25%;--y:43%;--mx:83.33333333%;--my:83%;--sprite-x:100%;--sprite-y:50%"></span><span class="studio-preview__actor" data-preview-station="education" style="--x:59.75%;--y:43%;--mx:16.66666667%;--my:29%;--sprite-x:0%;--sprite-y:100%"></span><span class="studio-preview__actor" data-preview-station="science" style="--x:40.25%;--y:43%;--mx:50.00000000%;--my:29%;--sprite-x:50%;--sprite-y:100%"></span><span class="studio-preview__actor" data-preview-station="product" style="--x:20.75%;--y:43%;--mx:83.33333333%;--my:29%;--sprite-x:100%;--sprite-y:100%"></span></div>
+            <div class="studio-controls" id="studio-controls" role="group" aria-label="Nine professional domains"></div>
+            <div class="studio-beam" id="studio-beam" aria-hidden="true"><span></span></div>
+            <div class="studio-caption" id="studio-caption" aria-live="polite"><span class="studio-caption__number">01 / 09</span><strong>Media & communication</strong><span>28 tasks to inspect</span></div>
+            <div class="studio-mobile-nav" hidden><button type="button" data-studio-prev aria-label="Previous domain">←</button><button type="button" data-studio-close>All nine</button><span data-studio-position>1 / 9</span><button type="button" data-studio-next aria-label="Next domain">→</button></div>
+          </div>
+          <div class="studio-tray" id="studio-tray" hidden></div>
+        </div>
+        <div class="studio-help"><p><span class="studio-drag-icon" aria-hidden="true">✦</span> Meet a guide. Click to see them work.</p><button id="studio-motion" aria-pressed="false">Pause motion</button></div>
+
+        <noscript><p class="studio-noscript">The nine guides represent 120 tasks. <a href="assets/data/tasks/index.json">Read the task catalog</a> or <a href="assets/papers/see2work.pdf">read the paper</a>. Interactive exploration requires JavaScript.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why-see2work" aria-labelledby="why-title"><div class="shell"><h2 id="why-title">Why See2Work?</h2><p>Connecting visual evidence to professional decisions and usable deliverables.</p><noscript><a href="assets/papers/see2work.pdf#page=2">Read the introduction and comparison in the paper ↗</a></noscript></div></section>
+
+    <section class="section leaderboard" id="leaderboard" aria-labelledby="leaderboard-title">
+      <div class="shell">
+        <header class="section__header">
+          <hgroup class="section__heading">
+            <p class="section__kicker"><span class="section__index" aria-hidden="true">01</span> Nine model–harness configurations</p>
+            <h2 class="section__title" id="leaderboard-title">Leaderboard</h2>
+          </hgroup>
+          <p class="section__lede">One benchmark. Three ways to inspect the results.</p>
+        </header>
+        <div class="leaderboard__root" id="leaderboard-root"></div>
+        <noscript><p class="noscript-note">Turn on JavaScript to view the leaderboard.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section home-task-overview" id="home-tasks" aria-labelledby="home-tasks-title" hidden><div class="shell"><header class="section__header"><hgroup><p class="section__kicker">A glimpse of the work</p><h2 class="section__title" id="home-tasks-title">Nine fields. Real commissions.</h2></hgroup><a class="button button--quiet" href="?page=tasks" data-page="tasks">Explore all 120 tasks ↗</a></header><div id="home-task-list" class="home-task-list"></div>        <div class="studio-destinations"><a href="?page=research#evidence" data-page="research" data-anchor="evidence">Follow the evidence <span aria-hidden="true">↗</span></a><a href="assets/papers/see2work.pdf">Read the paper <span aria-hidden="true">↗</span></a><a href="?page=resources" data-page="resources">Open the archive <span aria-hidden="true">↗</span></a></div></div></section>
+
+    <section class="section story-section findings" id="findings" aria-labelledby="findings-title"><div class="shell"><header class="section__header"><hgroup class="section__heading"><p class="section__kicker">01 / What we found</p><h2 class="section__title" id="findings-title">How much work did agents complete?</h2></hgroup><p class="section__lede">The strongest configuration passes 68.9% of criteria and every requirement on 14 of 120 tasks.</p></header><p class="story-note">Single-run model + harness results. Small score gaps do not establish reliable separation.</p><noscript><p>Interactive findings require JavaScript. <a href="assets/papers/see2work.pdf#page=6">Read the reported results in the paper</a>.</p></noscript></div></section>
+
+    <section class="section explorer" id="tasks" aria-labelledby="tasks-title">
+      <div class="shell">
+        <header class="section__header">
+          <hgroup class="section__heading">
+            <p class="section__kicker"><span class="section__index" aria-hidden="true">04</span> 120 professional commissions</p>
+            <h2 class="section__title" id="tasks-title">Task explorer</h2>
+          </hgroup>
+          <p class="section__lede">Browse all 120 tasks by domain and scenario.</p>
+        </header>
+        <div class="explorer__root" id="task-explorer-root"></div>
+        <noscript><p class="noscript-note">Turn on JavaScript to browse the tasks.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section story-section method" id="method" aria-labelledby="method-title"><div class="shell"><header class="section__header"><hgroup class="section__heading"><p class="section__kicker">03 / How we evaluate</p><h2 class="section__title" id="method-title">Does the delivered work actually work?</h2></hgroup><p class="section__lede">A commission, a workspace, an evidence trail — and a usable result at the other end.</p></header><p>Define the commission, assemble the workspace, map the evidence, write the working query, and review the rubric. Evaluation checks artifact validity, content and functionality.</p><noscript><p>The evidence map and metric illustration require JavaScript. <a href="assets/papers/see2work.pdf#page=4">Read the method in the paper</a>.</p></noscript></div></section>
+
+
+    <section class="section run" id="run" aria-labelledby="run-title">
+      <div class="shell">
+        <div class="run__panel">
+          <hgroup class="section__heading">
+            <p class="section__kicker"><span class="section__index" aria-hidden="true">07</span> Still developing</p>
+            <h2 class="section__title" id="run-title">Run See2Work</h2>
+          </hgroup>
+          <p class="badge badge--soon run__status" id="run-status">Coming soon</p>
+          <p class="run__text">Instructions for running the benchmark yourself will appear here. In the meantime, the paper, supplement, and code are listed under <a href="#resources">Resources</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resources" id="resources" aria-labelledby="resources-title">
+      <div class="shell">
+        <header class="section__header">
+          <hgroup class="section__heading">
+            <p class="section__kicker"><span class="section__index" aria-hidden="true">08</span> Archive</p>
+            <h2 class="section__title" id="resources-title">Resources</h2>
+          </hgroup>
+        </header>
+        <ul class="resources__list">
+          <li class="resource" id="resource-paper">
+            <h3 class="resource__title">Paper</h3>
+            <p class="resource__meta">PDF</p>
+            <a class="resource__link" href="assets/papers/see2work.pdf" type="application/pdf">Read the paper</a>
+          </li>
+          <li class="resource" id="resource-supplement">
+            <h3 class="resource__title">Supplement</h3>
+            <p class="resource__meta">PDF</p>
+            <a class="resource__link" href="assets/papers/supplementary.pdf" type="application/pdf">Read the supplement</a>
+          </li>
+          <li class="resource" id="resource-github">
+            <h3 class="resource__title">GitHub</h3>
+            <p class="resource__meta">Repository</p>
+            <a class="resource__link" href="https://github.com/CostaliyA/See2Work">View on GitHub</a>
+          </li>
+          <li class="resource resource--soon" id="resource-dataset">
+            <h3 class="resource__title">Dataset</h3>
+            <p class="resource__status">Coming soon</p>
+          </li>
+          <li class="resource resource--soon" id="resource-citation">
+            <h3 class="resource__title">Citation</h3>
+            <p class="resource__status">Coming soon</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <p class="site-footer__brand"><span class="wordmark wordmark--small">See<span class="wordmark__two">2</span>Work</span></p>
+      <p class="site-footer__summary">120 tasks · 9 domains · 24 scenarios · 1,749 criteria</p>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul class="site-footer__links">
+          <li><a href="assets/papers/see2work.pdf" type="application/pdf">Paper<span class="visually-hidden"> (PDF)</span></a></li>
+          <li><a href="assets/papers/supplementary.pdf" type="application/pdf">Supplement<span class="visually-hidden"> (PDF)</span></a></li>
+          <li><a href="https://github.com/CostaliyA/See2Work">GitHub</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__note">Data: paper Tables 1–2, Supplement Table S7 and the archived 120-task metadata. Model–harness results use default reasoning effort. Per-task model outcomes are not published. Dataset and citation: coming soon.</p>
+      <p class="site-footer__top"><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+</body>
+</html>

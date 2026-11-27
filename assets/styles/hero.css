@@ -1,0 +1,936 @@
+/* ==========================================================================
+   See2Work — Hero: “Light Table”
+   Scope: .hero and its descendants only.
+   ========================================================================== */
+
+.hero {
+  --hero-room: #08090c;
+  --hero-panel: #0e1115;
+  --hero-surface: #141920;
+  --hero-ink: #eee8dc;
+  --hero-ink-muted: #b7b2a7;
+  --hero-pencil: #ff5a36;
+  --hero-line: rgba(238, 232, 220, 0.12);
+  --hero-line-strong: rgba(238, 232, 220, 0.26);
+  --hero-line-faint: rgba(238, 232, 220, 0.045);
+  --hero-serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --hero-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --hero-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --hero-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+  padding-block: clamp(3rem, 1.5rem + 6vw, 7rem) clamp(3.5rem, 2rem + 6vw, 7.5rem);
+  background-color: var(--hero-room);
+  background-image:
+    radial-gradient(70% 60% at 80% 40%, rgba(255, 236, 206, 0.05), transparent 70%),
+    linear-gradient(180deg, #0b0d11 0%, var(--hero-room) 65%);
+  color: var(--hero-ink);
+  font-family: var(--hero-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.hero *,
+.hero *::before,
+.hero *::after {
+  box-sizing: border-box;
+}
+
+.hero [hidden] {
+  display: none !important;
+}
+
+.hero .visually-hidden {
+  position: absolute !important;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Layout
+   -------------------------------------------------------------------------- */
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.75rem, 1.5rem + 5vw, 4.5rem);
+  align-items: center;
+}
+
+@media (min-width: 64rem) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+    column-gap: clamp(3rem, 6vw, 6.5rem);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Copy column
+   -------------------------------------------------------------------------- */
+
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem);
+  min-width: 0;
+  max-width: 40rem;
+}
+
+.hero__heading {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.875rem, 0.6rem + 0.8vw, 1.25rem);
+  margin: 0;
+}
+
+.hero__kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  font-family: var(--hero-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--hero-pencil);
+}
+
+.hero__kicker::before {
+  content: "";
+  flex: none;
+  inline-size: 1.75rem;
+  block-size: 1px;
+  background: currentColor;
+}
+
+.hero__title {
+  margin: 0;
+  font-family: var(--hero-serif);
+  font-size: clamp(3.25rem, 1.6rem + 4.4vw, 6rem);
+  font-weight: 380;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 40;
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+  color: var(--hero-ink);
+  overflow-wrap: break-word;
+}
+
+.hero__line {
+  display: block;
+  text-wrap: balance;
+}
+
+.hero__line + .hero__line {
+  margin-top: 0.06em;
+  font-style: italic;
+  font-weight: 340;
+}
+
+.hero__intro {
+  margin: 0;
+  max-width: 36rem;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.1875rem);
+  line-height: 1.6;
+  color: var(--hero-ink-muted);
+  text-wrap: pretty;
+}
+
+/* Stats: four short inline columns at every width */
+
+.hero__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 36rem;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--hero-line);
+}
+
+.hero__stats .stat {
+  min-width: 0;
+  margin: 0;
+  padding: 0.75rem 0.5rem 0.875rem;
+  border-inline-start: 1px solid var(--hero-line);
+}
+
+.hero__stats .stat:first-child {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.hero__stats .stat__label {
+  font-family: var(--hero-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  color: var(--hero-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.hero__stats .stat__value {
+  margin: 0.375rem 0 0;
+  font-family: var(--hero-serif);
+  font-size: clamp(1.5rem, 0.9rem + 2.4vw, 2.5rem);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--hero-ink);
+  white-space: nowrap;
+}
+
+.hero__stats .stat__value data {
+  font: inherit;
+  color: inherit;
+}
+
+@media (min-width: 40rem) {
+  .hero__stats .stat {
+    padding: 0.875rem 1rem 1rem;
+  }
+
+  .hero__stats .stat__label {
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+}
+
+/* Actions */
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.hero__actions .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  padding: 0.625rem 1.125rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-family: var(--hero-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.hero__actions .button--primary {
+  background-color: var(--hero-pencil);
+  border-color: var(--hero-pencil);
+  color: #0b0c0f;
+}
+
+.hero__actions .button--primary:hover {
+  background-color: #ff7352;
+  border-color: #ff7352;
+}
+
+.hero__actions .button--quiet {
+  background-color: transparent;
+  border-color: var(--hero-line-strong);
+  color: var(--hero-ink);
+}
+
+.hero__actions .button--quiet:hover {
+  background-color: rgba(238, 232, 220, 0.05);
+  border-color: var(--hero-ink-muted);
+}
+
+.hero__actions .button:focus-visible {
+  outline: 2px solid var(--hero-ink);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Light table
+   -------------------------------------------------------------------------- */
+
+.light-table {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: 0.875rem;
+  inline-size: 100%;
+  min-width: 0;
+  max-width: 38rem;
+  justify-self: start;
+}
+
+.light-table::before {
+  content: "";
+  position: absolute;
+  inset: -10% -12% -6%;
+  z-index: -1;
+  background: radial-gradient(60% 55% at 50% 40%, rgba(255, 232, 196, 0.07), transparent 72%);
+  pointer-events: none;
+}
+
+@media (min-width: 64rem) {
+  .light-table {
+    justify-self: end;
+  }
+}
+
+/* Contact sheet surface */
+
+.contact-sheet {
+  position: relative;
+  margin: 0;
+  padding: 0.75rem 0.625rem 0.875rem;
+  border: 1px solid var(--hero-line);
+  border-radius: 2px;
+  background-color: var(--hero-surface);
+  background-image:
+    linear-gradient(var(--hero-line-faint) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-line-faint) 1px, transparent 1px);
+  background-size: 8px 8px;
+  background-position: -1px -1px;
+  box-shadow:
+    inset 0 1px 0 rgba(238, 232, 220, 0.06),
+    0 0 0 1px rgba(0, 0, 0, 0.35),
+    0 40px 80px -48px rgba(0, 0, 0, 0.9);
+}
+
+@media (min-width: 40rem) {
+  .contact-sheet {
+    padding: 1.125rem 1.125rem 1rem;
+  }
+}
+
+/* Registration marks */
+
+.contact-sheet::before,
+.contact-sheet::after {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  inline-size: 22px;
+  block-size: 22px;
+  background:
+    radial-gradient(circle, transparent 4.5px, var(--hero-line-strong) 5px, var(--hero-line-strong) 6px, transparent 6.5px),
+    linear-gradient(var(--hero-line-strong), var(--hero-line-strong)) 50% 50% / 1px 100% no-repeat,
+    linear-gradient(var(--hero-line-strong), var(--hero-line-strong)) 50% 50% / 100% 1px no-repeat;
+  pointer-events: none;
+}
+
+.contact-sheet::before {
+  inset-block-start: -11px;
+  inset-inline-end: -11px;
+}
+
+.contact-sheet::after {
+  inset-block-end: -11px;
+  inset-inline-start: -11px;
+}
+
+/* Film edge print */
+
+.contact-sheet__edge {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0 0 0.75rem;
+  font-family: var(--hero-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  color: var(--hero-ink-muted);
+}
+
+.contact-sheet__edge::before {
+  content: "";
+  flex: none;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--hero-pencil);
+  box-shadow: 0 0 0 3px rgba(255, 90, 54, 0.16);
+}
+
+.contact-sheet__edge::after {
+  content: "";
+  flex: 1 1 1rem;
+  min-inline-size: 1rem;
+  block-size: 5px;
+  border-radius: 1px;
+  background: repeating-linear-gradient(90deg, var(--hero-line-strong) 0 5px, transparent 5px 10px);
+}
+
+@media (min-width: 40rem) {
+  .contact-sheet__edge {
+    letter-spacing: 0.14em;
+  }
+
+  .contact-sheet__edge::after {
+    min-inline-size: 1.5rem;
+  }
+}
+
+/* Frame grid: 10 columns mobile, 12 columns from 40rem */
+
+.contact-sheet__frames {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 4px 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 40rem) {
+  .contact-sheet__frames {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 5px 3px;
+  }
+}
+
+/* Reserve the sheet's footprint while hero.js builds it (avoids layout shift) */
+@media (scripting: enabled) {
+  .contact-sheet__frames:empty {
+    aspect-ratio: 5 / 8;
+  }
+}
+
+@media (scripting: enabled) and (min-width: 40rem) {
+  .contact-sheet__frames:empty {
+    aspect-ratio: 25 / 26;
+  }
+}
+
+/* Lamp sweep: the table light passes once across the sheet */
+
+.contact-sheet__frames::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: 4;
+  background: linear-gradient(100deg, transparent 38%, rgba(255, 242, 222, 0.16) 50%, transparent 62%) no-repeat;
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  opacity: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  animation: hero-lamp-sweep 1500ms cubic-bezier(0.4, 0, 0.2, 1) 200ms both;
+}
+
+/* Individual frames */
+
+.contact-frame {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  container-type: inline-size;
+  animation: hero-frame-expose 560ms var(--hero-ease) both;
+  animation-delay: calc(140ms + var(--frame-index, 0) * 9ms);
+}
+
+.contact-frame.is-selected,
+.contact-frame:has(.is-selected),
+.contact-frame:has([aria-pressed="true"]) {
+  z-index: 2;
+}
+
+.contact-frame:hover,
+.contact-frame:focus-within {
+  z-index: 3;
+}
+
+.contact-frame__button {
+  --tone: var(--frame-color, #b7b2a7);
+
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 1px;
+  gap: max(1px, 4cqi);
+  inline-size: 100%;
+  aspect-ratio: 3 / 4;
+  margin: 0;
+  padding: 3px 2px 2px;
+  padding: 9cqi 7cqi 6cqi;
+  border: 1px solid var(--hero-line);
+  border-radius: 1px;
+  background-color: #0b0d11;
+  box-shadow: inset 0 2px 0 var(--tone);
+  color: var(--hero-ink-muted);
+  font-family: var(--hero-mono);
+  font-size: 8px;
+  font-size: clamp(7px, 20cqi, 10px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  text-align: start;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--hero-ease),
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    opacity 220ms ease;
+}
+
+@media (min-width: 40rem) {
+  .contact-frame__button {
+    aspect-ratio: 5 / 6;
+  }
+}
+
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  .contact-frame__button {
+    border-color: color-mix(in srgb, var(--tone) 38%, rgba(238, 232, 220, 0.08));
+  }
+}
+
+/* Domain tint layer */
+.contact-frame__button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, var(--tone) 0%, transparent 85%);
+  opacity: 0.14;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.contact-frame__number,
+.contact-frame__count {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: clip;
+}
+
+.contact-frame__number {
+  color: var(--hero-ink);
+}
+
+.contact-frame__count {
+  justify-self: end;
+  color: var(--hero-ink-muted);
+}
+
+/* Criteria marks: one tick per real rubric criterion (artwork) */
+.contact-frame__art {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 1px;
+  gap: max(1px, 2.4cqi);
+  align-content: end;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.contact-frame__art i {
+  display: block;
+  aspect-ratio: 1;
+  min-width: 0;
+  background: var(--tone);
+  font-style: normal;
+  opacity: 0.9;
+}
+
+.contact-frame__art i:nth-child(3n) {
+  opacity: 0.62;
+}
+
+.contact-frame__art i:nth-child(5n + 2) {
+  opacity: 0.78;
+}
+
+/* Hover (pointer devices only) */
+@media (hover: hover) {
+  .contact-frame__button:hover {
+    transform: translateY(-2px) scale(1.08);
+    border-color: var(--tone);
+    background-color: #12161c;
+    box-shadow:
+      inset 0 2px 0 var(--tone),
+      0 10px 18px -10px rgba(0, 0, 0, 0.95);
+  }
+
+  .contact-frame__button:hover::before {
+    opacity: 0.26;
+  }
+}
+
+/* Keyboard focus */
+.contact-frame__button:focus {
+  outline: none;
+}
+
+.contact-frame__button:focus-visible {
+  outline: 2px solid var(--hero-ink);
+  outline-offset: 2px;
+  border-color: var(--tone);
+}
+
+.contact-frame__button:focus-visible::before {
+  opacity: 0.26;
+}
+
+/* Selected: grease-pencil loop on the sheet */
+.contact-frame__button[aria-pressed="true"],
+.contact-frame__button.is-selected {
+  border-color: var(--hero-pencil);
+  background-color: #151a21;
+  color: var(--hero-ink);
+}
+
+.contact-frame__button[aria-pressed="true"]::before,
+.contact-frame__button.is-selected::before {
+  opacity: 0.32;
+}
+
+.contact-frame__button[aria-pressed="true"]::after,
+.contact-frame__button.is-selected::after {
+  content: "";
+  position: absolute;
+  inset: -6px -5px;
+  border: 2px solid var(--hero-pencil);
+  border-width: 2px 2.5px 2px 1.5px;
+  border-radius: 52% 46% 54% 44% / 46% 54% 44% 52%;
+  transform: rotate(-5deg);
+  pointer-events: none;
+  animation: hero-pencil-loop 360ms var(--hero-ease) both;
+}
+
+/* While a frame is selected, the rest of the sheet recedes slightly */
+.contact-sheet__frames:has([aria-pressed="true"], .is-selected)
+  .contact-frame__button:not([aria-pressed="true"], .is-selected, :hover, :focus-visible) {
+  opacity: 0.55;
+}
+
+/* Caption + noscript */
+
+.contact-sheet__caption {
+  margin: 0.75rem 0 0;
+  font-family: var(--hero-sans);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--hero-ink-muted);
+}
+
+.contact-sheet .noscript-note {
+  margin: 0;
+  padding: 1rem;
+  border: 1px dashed var(--hero-line-strong);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--hero-ink-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Readout (compact strip under the sheet)
+   -------------------------------------------------------------------------- */
+
+.readout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "title"
+    "body"
+    "action";
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.875rem 1rem 1rem;
+  border: 1px solid var(--hero-line);
+  border-radius: 2px;
+  background-color: var(--hero-panel);
+}
+
+@media (min-width: 40rem) {
+  .readout {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "title action"
+      "body body";
+    align-items: center;
+    column-gap: 1.5rem;
+    padding: 1rem 1.25rem 1.125rem;
+  }
+}
+
+.readout__title {
+  grid-area: title;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  font-family: var(--hero-serif);
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--hero-ink);
+}
+
+.readout__title::before {
+  content: "";
+  flex: none;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border: 1.5px solid var(--hero-pencil);
+  border-radius: 50%;
+}
+
+.readout__body {
+  grid-area: body;
+  min-width: 0;
+}
+
+.readout__hint {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--hero-ink-muted);
+}
+
+.readout__fields {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  row-gap: 0.625rem;
+  margin: 0;
+  padding: 0;
+}
+
+.readout__field {
+  grid-column: span 4;
+  min-width: 0;
+  margin: 0;
+  padding: 0.5rem 0.75rem 0 0;
+  border-top: 1px solid var(--hero-line);
+}
+
+.readout__field:nth-child(2) {
+  grid-column: span 8;
+}
+
+@media (min-width: 40rem) {
+  .readout__field:nth-child(1) {
+    grid-column: span 2;
+  }
+
+  .readout__field:nth-child(2) {
+    grid-column: span 10;
+  }
+
+  .readout__field:nth-child(3) {
+    grid-column: span 4;
+  }
+
+  .readout__field:nth-child(4) {
+    grid-column: span 5;
+  }
+
+  .readout__field:nth-child(5) {
+    grid-column: span 3;
+  }
+}
+
+.readout__label {
+  font-family: var(--hero-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--hero-ink-muted);
+}
+
+.readout__value {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: var(--hero-ink);
+  overflow-wrap: anywhere;
+}
+
+.readout__field:nth-child(2) .readout__value {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.readout__field:nth-child(1) .readout__value,
+.readout__field:nth-child(5) .readout__value {
+  font-family: var(--hero-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.readout__action {
+  grid-area: action;
+  justify-self: start;
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+@media (min-width: 40rem) {
+  .readout__action {
+    justify-self: end;
+  }
+}
+
+.readout__link {
+  display: inline-block;
+  padding-block: 0.375rem;
+  color: var(--hero-ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--hero-pencil);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  transition: text-decoration-thickness 140ms ease, color 140ms ease;
+}
+
+.readout__link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.readout__link:focus-visible {
+  outline: 2px solid var(--hero-ink);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+/* --------------------------------------------------------------------------
+   Motion
+   -------------------------------------------------------------------------- */
+
+@keyframes hero-frame-expose {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+    filter: brightness(1.9) saturate(0.4);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes hero-lamp-sweep {
+  0% {
+    opacity: 0;
+    background-position: 100% 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    background-position: 0% 0;
+  }
+}
+
+@keyframes hero-pencil-loop {
+  from {
+    opacity: 0;
+    transform: rotate(-14deg) scale(1.25);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-5deg) scale(1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Forced colors
+   -------------------------------------------------------------------------- */
+
+@media (forced-colors: active) {
+  .contact-frame__button {
+    border-color: ButtonText;
+  }
+
+  .contact-frame__button[aria-pressed="true"],
+  .contact-frame__button.is-selected {
+    border-color: Highlight;
+    outline: 2px solid Highlight;
+    outline-offset: 1px;
+  }
+
+  .contact-frame__button[aria-pressed="true"]::after,
+  .contact-frame__button.is-selected::after {
+    border-color: Highlight;
+  }
+
+  .contact-frame__art i {
+    forced-color-adjust: none;
+    background: ButtonText;
+  }
+
+  .contact-sheet__frames::after,
+  .light-table::before {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced motion
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-frame,
+  .contact-frame__button[aria-pressed="true"]::after,
+  .contact-frame__button.is-selected::after {
+    animation: none;
+  }
+
+  .contact-sheet__frames::after {
+    display: none;
+    animation: none;
+  }
+
+  .contact-frame__button,
+  .contact-frame__button::before,
+  .hero__actions .button,
+  .readout__link {
+    transition: none;
+  }
+
+  .contact-frame__button:hover {
+    transform: none;
+  }
+}

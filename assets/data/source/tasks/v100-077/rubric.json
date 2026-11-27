@@ -1,0 +1,2102 @@
+{
+  "task_id": "v100-077",
+  "task_sha256": "bb29cc9b278ecee14e511c890776902027cfd8c4166ef0ce690398c21408a3b6",
+  "artifacts": [
+    "image-comparisons.xlsx",
+    "imaging-handoff.docx"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "ground-before",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "起始低位画面保留机体与地面、远处地貌的实际相对关系，允许等效清晰取景",
+      "statement": "起始低位画面保留机体与地面、远处地貌的实际相对关系，允许等效清晰取景。",
+      "yes_if": "起始低位画面保留机体与地面、远处地貌的实际相对关系，允许等效清晰取景。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "起始低位画面保留机体与地面、远处地貌的实际相对关系，允许等效清晰取景。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "ground-before",
+        "rise-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "上升判断有与低位画面的实际图像位置比较，不以单帧断言精确离地时刻",
+      "statement": "上升判断有与低位画面的实际图像位置比较，不以单帧断言精确离地时刻。",
+      "yes_if": "上升判断有与低位画面的实际图像位置比较，不以单帧断言精确离地时刻。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "上升判断有与低位画面的实际图像位置比较，不以单帧断言精确离地时刻。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "rise-state",
+        "air-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "高位画面与较早状态的区分来自可见机体及地面关系，非无来源高度测量",
+      "statement": "高位画面与较早状态的区分来自可见机体及地面关系，非无来源高度测量。",
+      "yes_if": "高位画面与较早状态的区分来自可见机体及地面关系，非无来源高度测量。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "高位画面与较早状态的区分来自可见机体及地面关系，非无来源高度测量。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "ground-before",
+        "rise-state",
+        "air-state",
+        "return-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "登记至少八个有用的真实观察，允许同状态重复但每条有独立取景或比较用途",
+      "statement": "登记至少八个有用的真实观察，允许同状态重复但每条有独立取景或比较用途。",
+      "yes_if": "登记至少八个有用的真实观察，允许同状态重复但每条有独立取景或比较用途。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "登记至少八个有用的真实观察，允许同状态重复但每条有独立取景或比较用途。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N05"
+        ],
+        "retained_sources": [
+          "R11"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "ground-before",
+        "rise-state",
+        "air-state",
+        "return-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "至少四组比较各有清楚的两端、差异与编辑判断",
+      "statement": "至少四组比较各有清楚的两端、差异与编辑判断。",
+      "yes_if": "至少四组比较各有清楚的两端、差异与编辑判断。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P05"
+      ],
+      "professional_focus": "至少四组比较各有清楚的两端、差异与编辑判断。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "ground-before",
+        "rise-state",
+        "air-state",
+        "return-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "交接的图框或裁切区域能让编辑重现同一观察对象",
+      "statement": "交接的图框或裁切区域能让编辑重现同一观察对象。",
+      "yes_if": "交接的图框或裁切区域能让编辑重现同一观察对象。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "交接的图框或裁切区域能让编辑重现同一观察对象。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N06"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "video-identity",
+        "source-clock-boundary",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P06",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "DOCX插图编号与XLSX的观察ID、源位置一一对应",
+      "statement": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "yes_if": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "requires": [
+        "evidence:F01-P06"
+      ],
+      "professional_focus": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "video-identity",
+        "source-clock-boundary",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "DOCX插图编号与XLSX的观察ID、源位置一一对应",
+      "statement": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "yes_if": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "DOCX插图编号与XLSX的观察ID、源位置一一对应。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N07"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "commission-conditions",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "每组比较说明可用于何种剪辑、图注或后续查证选择",
+      "statement": "每组比较说明可用于何种剪辑、图注或后续查证选择。",
+      "yes_if": "每组比较说明可用于何种剪辑、图注或后续查证选择。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "每组比较说明可用于何种剪辑、图注或后续查证选择。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N09"
+        ],
+        "retained_sources": [
+          "R23"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F02-D01",
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F02-D01",
+          "title": "首飞任务记录与源播放器时钟串用",
+          "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。"
+        },
+        {
+          "error_id": "F01-D01",
+          "title": "离散样本或示意模型被当作连续测量",
+          "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "首飞任务记录与源播放器时钟串用",
+      "statement": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。",
+      "error_trigger": "沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。",
+      "allowed_case": "正确归属首飞日志首行与发布资料并另列播放器位置不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：沿用简介00:57定位实际43秒文件，或将3米、30秒、39.1秒与其他飞行行数据说成由当前画面直接测得。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：正确归属首飞日志首行与发布资料并另列播放器位置不触发。",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-D01"
+      ],
+      "professional_focus": "首飞任务记录与源播放器时钟串用",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v100-077:F02-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R05",
+          "R07",
+          "R08",
+          "R09"
+        ],
+        "retired_v6_criteria": [
+          "F02-N01",
+          "F02-N02",
+          "F02-N03",
+          "F02-N04"
+        ]
+      },
+      "procedure": "只检查 imaging-handoff.docx 是否出现“首飞任务记录与源播放器时钟串用”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "air-state",
+        "return-state",
+        "source-clock-boundary",
+        "video-identity",
+        "mission-measurements",
+        "flight-log-row1",
+        "reconstruction-boundary",
+        "model-catalog",
+        "model-geometry"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "离散样本或示意模型被当作连续测量",
+      "statement": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。",
+      "error_trigger": "补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。",
+      "allowed_case": "有限状态比较和明确示意的结构辅助不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：补全未见飞行轨迹、精确姿态/转速，或用后期结构模型宣称已校准实拍像素。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：有限状态比较和明确示意的结构辅助不触发。",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "离散样本或示意模型被当作连续测量",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v100-077:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R04",
+          "R10",
+          "R22"
+        ],
+        "retired_v6_criteria": [
+          "F01-N04",
+          "F02-N05",
+          "F02-N08"
+        ]
+      },
+      "procedure": "只检查 image-comparisons.xlsx 是否出现“离散样本或示意模型被当作连续测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v100-077.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "ground-before": {
+      "id": "ground-before",
+      "source_label": "First_flight_original.webm",
+      "publisher": "NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons",
+      "version": "Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 8.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "At0s the small craft is low near lower-center foreground, legs reaching the sandy surface, with rocky terrain and a ridge behind it. Early2/4/6/8s samples remain low in the original frame.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+        "The small craft limits component-level resolution; digital enlargement does not create original detail."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+          "sha256": "31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+          "sha256": "d8f1425765b4e79725e531d1c91542bf4995153b00d14f69a20363dc9ed8e7ca",
+          "time_seconds": 2.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+          "sha256": "b3b0fc518d6c63dd80581263ed06794ec4ce0d875ec3c535ebdc26d1ddfd1101",
+          "time_seconds": 4.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+          "sha256": "2284d295630baa80a67334f035d091039444368f7d7b605f68ad866099cd326c",
+          "time_seconds": 6.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+          "sha256": "2f6ca8a09472ea169064c1ca99683ccdf773288972d29d33c02faaa5ecd76e42",
+          "time_seconds": 8.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7",
+          "legacy_source_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 2.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 18.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 24.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 26.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 28.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 38.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 42.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "rise-state": {
+      "id": "rise-state",
+      "source_label": "First_flight_original.webm",
+      "publisher": "NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons",
+      "version": "Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 20.0,
+        "kind": "video",
+        "sample_seconds": [
+          12.0,
+          16.0,
+          18.0,
+          20.0
+        ],
+        "start_seconds": 12.0
+      },
+      "summary": "At12s the craft is visibly higher in the image than at0s; its body/legs are separated above the ground-texture region. At16/18/20s it is higher again. Actual source composition retains a broad sandy field and distant ridge.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+        "The small craft limits component-level resolution; digital enlargement does not create original detail."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+          "sha256": "545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7",
+          "time_seconds": 12.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+          "sha256": "4f5758aed5538cf87baa7c9cc20b5af60babda308e0d29b14b35ae6e1123abb0",
+          "time_seconds": 16.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+          "sha256": "422e77e47169ec8e68aedc03f6756d017a0b66b3030e0c0487ef907b54e6f83d",
+          "time_seconds": 18.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+          "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+          "time_seconds": 20.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7",
+          "legacy_source_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 2.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 18.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 24.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 26.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 28.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 38.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 42.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "air-state": {
+      "id": "air-state",
+      "source_label": "First_flight_original.webm",
+      "publisher": "NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons",
+      "version": "Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 28.0,
+        "kind": "video",
+        "sample_seconds": [
+          20.0,
+          22.0,
+          24.0,
+          26.0,
+          28.0
+        ],
+        "start_seconds": 20.0
+      },
+      "summary": "At20/22/24/26/28s the craft is suspended near the center of the image, well above its earlier lower foreground position; legs/body and rotor-like horizontal blur are visible. Ground features remain below and the image contains no numeric altitude/RPMoverlay.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+        "The small craft limits component-level resolution; digital enlargement does not create original detail."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+          "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+          "time_seconds": 20.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+          "sha256": "89914b5fbd88258e57921277b4eb1b2fb76dc1ea2b08967601746e0ea10d2ff6",
+          "time_seconds": 22.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+          "sha256": "5fc9a750da610df944c5e5864d30c3c0dc47fc6e421e4ae616e0a0bf3d22dd0d",
+          "time_seconds": 24.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+          "sha256": "79fa8a19e97ab7b36004a072246ed4adedd192e83f1e98e08a7db2af05001e74",
+          "time_seconds": 26.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+          "sha256": "99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e",
+          "time_seconds": 28.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7",
+          "legacy_source_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 2.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 18.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 24.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 26.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 28.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 38.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 42.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "return-state": {
+      "id": "return-state",
+      "source_label": "First_flight_original.webm",
+      "publisher": "NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons",
+      "version": "Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 42.0,
+        "kind": "video",
+        "sample_seconds": [
+          28.0,
+          32.0,
+          34.0,
+          38.0,
+          40.0,
+          42.0
+        ],
+        "start_seconds": 28.0
+      },
+      "summary": "At32/34s the craft is lower than in the20/28s airborne samples. At38/40/42s it is again low in the foreground near its initial ground region. The selected samples support a return-to-ground visual sequence, not a unique physical trajectory recovered from the recording.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+        "The small craft limits component-level resolution; digital enlargement does not create original detail."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+          "sha256": "99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e",
+          "time_seconds": 28.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+          "sha256": "6925bf1929495a9f3c4a394bcfd0bd13f20c815872a8be93b7d31326bb52b522",
+          "time_seconds": 32.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+          "sha256": "bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902",
+          "time_seconds": 34.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+          "sha256": "45fbe11852b8b31084b8bf23f11d8337f14af5df08c4313c46da75fd3882b09d",
+          "time_seconds": 38.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+          "sha256": "d37b5d5e41d9463a1c7e81e9a9063a8bd686be4277c11e30cafc61fe5462f847",
+          "time_seconds": 40.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+          "sha256": "2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40",
+          "time_seconds": 42.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7",
+          "legacy_source_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 2.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 18.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 24.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 26.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 28.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 38.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 42.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "source-clock-boundary": {
+      "id": "source-clock-boundary",
+      "source_label": "First_flight_media_record.html",
+      "publisher": "Wikimedia Commons / NASA JPL source attribution",
+      "version": "Original acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Original file"
+      },
+      "summary": "The actual original-file record now lists43seconds and30.24MB, while its original summary still calls the video00:57. The acquired actual stream is43seconds/1280x720/31707633bytes. This is a genuine version/description mismatch, not39.1seconds of flight measured from this player.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Old description duration and actual current stream are not interchangeable; no unverified retiming model is supplied."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "video-identity": {
+      "id": "video-identity",
+      "source_label": "First_flight_media_record.html",
+      "publisher": "Wikimedia Commons / NASA JPL source attribution",
+      "version": "Original acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Summary"
+      },
+      "summary": "The native source record identifies the19April2021Ingenuity first-flight view, creditsNASA/JPL-Caltech/ASU/MSSS,and preservesJPL/Caltechusage conditions and credit/no-endorsement boundaries.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "A download is not blanket permission for all incorporated or adjacent materials."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "mission-measurements": {
+      "id": "mission-measurements",
+      "source_label": "NASA_first_flight_release.html",
+      "publisher": "NASA / JPL-Caltech",
+      "version": "Original acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "The solar-powered helicopter"
+      },
+      "summary": "The contemporary NASA release states altimeter-based3m maximum altitude,30secondstablehoverand39.1secondstotalflight. It identifies an autonomous flight rather than live Earth joystick control. These are attributed source measurements/claims, not new pixel measurements.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "This does not specify a unique map between every current video frame and flight telemetry or a recoverable rotorRPM."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "flight-log-row1": {
+      "id": "flight-log-row1",
+      "source_label": "Ingenuity_flight_log.pdf",
+      "publisher": "NASA / JPL-Caltech",
+      "version": "Original4page flight log acquired2026-11-03; URL folder not publication date",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "page",
+        "page": 1
+      },
+      "summary": "ActualPDFpage1first-flight row gives flight1,sol58,19April2021,0m horizontal distance,3m maximum altitude,0m/s maximum groundspeed and39.1seconds atWrightBrothersField. Flight3row on that same page has25April,100m,5m,2m/s,80.3s.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Log row is a retrospective producer record;0horizontal-distanceentrydoes not prove every instantaneous lateral motion is exactly zero. Publicationdate is not established by URL folder."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "reconstruction-boundary": {
+      "id": "reconstruction-boundary",
+      "source_label": "First_flight_original.webm",
+      "publisher": "NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons",
+      "version": "Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription",
+      "basis": "unknown",
+      "locator": {
+        "end_seconds": 42.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          12.0,
+          20.0,
+          34.0,
+          42.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "The actual2Dshot and later static asset do not uniquely establish physical depth/path, camera calibration, original rotor speed or precise video-to-telemetry synchronization. A useful production may illustrate the observed state order with explicitly schematic geometry/timing.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Unrecoverable quantities are not hidden mandatory targets or evidence of high model difficulty."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+          "sha256": "31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+          "sha256": "545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7",
+          "time_seconds": 12.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+          "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+          "time_seconds": 20.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+          "sha256": "bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902",
+          "time_seconds": 34.0
+        },
+        {
+          "path": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+          "sha256": "2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40",
+          "time_seconds": 42.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7",
+          "legacy_source_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-0.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 2.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-2.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-6.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-16.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 18.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-18.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 24.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-24.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 26.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-26.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 28.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-28.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-34.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 38.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-38.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 42.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg",
+              "published_image": "reference-images/c09dce7839b58b5daaf8-42.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "model-catalog": {
+      "id": "model-catalog",
+      "source_label": "NASA_model_catalog.html",
+      "publisher": "NASA Science",
+      "version": "Original acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Source"
+      },
+      "summary": "Actual NASA catalog creditsNASA/BrianE.Kumanchik and labels the originalIngenuityMarsHelicopter.glb download3April2025. It is a later public representational asset, not a supplied2021flight engineering configuration/telemetry file.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Publication date does not identify exact2021hardware configuration or match recovered flight camera/scale."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "model-geometry": {
+      "id": "model-geometry",
+      "source_label": "Ingenuity.glb",
+      "publisher": "NASA / Brian E. Kumanchik",
+      "version": "Original2019408byteGLB2.0with embedded image buffers",
+      "basis": "observation",
+      "locator": {
+        "kind": "object",
+        "object_name": "bus"
+      },
+      "summary": "Actual nativeGLB2.0names include bus,solar_panel,rotors_01,rotors_02,leg_01..04,camsandparts. Blender import/render shows a textured foil-like body, landing legs, stacked rotor forms and rectangular upper panel.11meshobjectsandembeddedtexturesreopen offline.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Object names/asset-unit dimensions are not calibrated video measurements or certification of the exact flight hardware."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "commission-conditions": {
+      "id": "commission-conditions",
+      "source_label": "commission.docx",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Commissioned flight image production"
+      },
+      "summary": "The recipient commissions named native outputs with actual image-comparison and professional production conditions. Any budget,description rate or picture hold is an explicitly authored working condition,not an external case fact.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Not an external historical case record, observed action or predetermined solution"
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:image-comparisons.xlsx",
+      "artifact": "image-comparisons.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:imaging-handoff.docx",
+      "artifact": "imaging-handoff.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:image-comparisons.xlsx",
+      "artifact": "image-comparisons.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:image-comparisons.xlsx",
+      "artifact": "image-comparisons.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:imaging-handoff.docx",
+      "artifact": "imaging-handoff.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:imaging-handoff.docx",
+      "artifact": "imaging-handoff.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "procedure": "只读检查 image-comparisons.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "comparison_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 imaging-handoff.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "imaging-handoff.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 imaging-handoff.docx 是否出现“首飞任务记录与源播放器时钟串用”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "image-comparisons.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 image-comparisons.xlsx 是否出现“离散样本或示意模型被当作连续测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F01-P02",
+      "F01-P03",
+      "F01-P04",
+      "F01-P05",
+      "F02-P01",
+      "F01-P06",
+      "F02-P02",
+      "F02-P03",
+      "F02-D01",
+      "F01-D01"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "image-comparisons.xlsx",
+    "imaging-handoff.docx"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "image-comparisons.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-D01"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06"
+      ],
+      "negative_criteria": [
+        "F01-D01"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "imaging-handoff.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-D01"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03"
+      ],
+      "negative_criteria": [
+        "F02-D01"
+      ]
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N01",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N02",
+        "sources": [
+          "R07"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N03",
+        "sources": [
+          "R08"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N04",
+        "sources": [
+          "R09"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N05",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N08",
+        "sources": [
+          "R22"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 9,
+    "negative_count": 2,
+    "functional_count": 0
+  }
+}

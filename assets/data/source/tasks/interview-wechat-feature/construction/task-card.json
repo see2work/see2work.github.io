@@ -1,0 +1,80 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Present an original reader journey with a supported headline, lead, thematic structure and conclusion; explain necessary technical terms and distinguish interview claims from independently supported context.",
+        "Integrate purposeful source-derived stills and short motion selections with accurate captions and readable mobile layout; preserve exchange context and use editor-compatible article content.",
+        "Package cover/body media with stable filenames for operator reuse, keeping preview interactions separate from the article content intended for the publishing editor."
+      ],
+      "format": "other",
+      "path": "feature/index.html",
+      "purpose": "WeChat-oriented article layout and offline mobile preview, with publication media inside feature/."
+    },
+    {
+      "acceptance_criteria": [
+        "Match the article's final facts, quotations and structure, with media placement cues and concise headline/summary alternatives."
+      ],
+      "format": "docx",
+      "path": "editorial-copy.docx",
+      "purpose": "Editable copy for commissioning-editor review."
+    },
+    {
+      "acceptance_criteria": [
+        "Map consequential claims and media selections to source locations, attribution, filenames and captions so the editor can verify and assemble the feature.",
+        "Identify recording/publication timing, unresolved checks and relevant source-use status for editorial decisions before publication."
+      ],
+      "format": "xlsx",
+      "path": "publication-handoff.xlsx",
+      "purpose": "Supporting source, media-placement and publication-check register."
+    }
+  ],
+  "difficulty_rationale": "Restructure a long conversation into a compelling feature while preserving qualifications, chronology and attribution. Integrate visual editing with source comparison and mobile production; a transcript-only summary cannot determine valid visual selections or their contextual placement.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Treat a guest's account and visible presentation as attributed source material; expressions or gestures do not establish credibility or disputed events.",
+    "Deliver a local publication handoff with consistent copy and media identifiers. Actual account publication is outside this commission."
+  ],
+  "flexible_preferences": [
+    "Prefer a complete substantive interview and add complementary recordings only when they materially improve context or visual storytelling."
+  ],
+  "id": "interview-wechat-feature",
+  "input_limits": {
+    "max_files": 15,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 1,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Commission context for an interview-led feature and its intended readership; select the individual source and publication materials during task construction."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated technology publication, turn a substantive interview into an English-language WeChat feature for readers unfamiliar with the guest. Develop a clear editorial angle, preserve the interview's qualifications and disagreements, and combine original writing with purposeful visual selections in a publication-ready package.",
+  "occupation": "Technology features editor and multimedia producer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-05",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 3,
+  "video_count_min": 1,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines the narrative structure, quotation boundaries and how to convey a speaker's account without turning it into an established fact.",
+      "description": "Extended exchanges retain questions, answers, follow-ups, revisions and visible interactions rather than isolated quotations.",
+      "id": "interview-context"
+    },
+    {
+      "decision_impact": "Determines accurate captions, crops, sequence boundaries and placement. Audio or a transcript cannot supply the commissioned visual edit.",
+      "description": "Actual interview framing, gestures, interactions and any on-screen material provide candidate stills and short motion sequences.",
+      "id": "visual-editorial-selections"
+    }
+  ],
+  "workflow": "Long-form interview adaptation, visual editing and WeChat publication handoff"
+}

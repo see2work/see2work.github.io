@@ -1,0 +1,1265 @@
+{
+  "task_id": "v200-194",
+  "task_sha256": "8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140",
+  "artifacts": [
+    "warehouse-flow.svg",
+    "station-proposal.xlsx",
+    "pilot-plan.docx"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开",
+      "statement": "按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。",
+      "yes_if": "按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "至少两项分拣/暂存决策对应不同抓手和箱位关系",
+      "statement": "至少两项分拣/暂存决策对应不同抓手和箱位关系。",
+      "yes_if": "至少两项分拣/暂存决策对应不同抓手和箱位关系。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "至少两项分拣/暂存决策对应不同抓手和箱位关系。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "commission-conditions",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "工位图、提案表和试点计划对箱位/路线ID一致",
+      "statement": "工位图、提案表和试点计划对箱位/路线ID一致。",
+      "yes_if": "工位图、提案表和试点计划对箱位/路线ID一致。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F01",
+      "comparison_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "工位图、提案表和试点计划对箱位/路线ID一致。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F03-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定",
+      "statement": "试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。",
+      "yes_if": "试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P01"
+      ],
+      "professional_focus": "试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N02"
+        ],
+        "retained_sources": [
+          "R10"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions",
+        "commission-conditions"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照",
+      "statement": "提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。",
+      "yes_if": "提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。",
+      "criterion_origin": {
+        "authoring": "positive_edits.json",
+        "task_requirement": "TASK.md: Keep handling, WIP and packing checks consistent with the station route and actual source anchors.",
+        "context_sources": [
+          "R01",
+          "R02",
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 station-proposal.xlsx 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions",
+        "commission-conditions"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍",
+      "statement": "工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。",
+      "yes_if": "工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。",
+      "criterion_origin": {
+        "authoring": "positive_edits.json",
+        "task_requirement": "TASK.md: Provide reusable native workbook",
+        "context_sources": [
+          "R06",
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F02-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 station-proposal.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "异常处理要求未隔离人员进入机器人区",
+          "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "局部格位演示被用来证明整仓性能",
+          "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"
+        },
+        {
+          "error_id": "F02-D01",
+          "title": "模拟订单与WIP被当作现场观测事实",
+          "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "异常处理要求未隔离人员进入机器人区",
+      "statement": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。",
+      "error_trigger": "抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。",
+      "allowed_case": "由合资格角色处理、具有暂停和回退条件的流程不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：由合资格角色处理、具有暂停和回退条件的流程不触发。",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "异常处理要求未隔离人员进入机器人区",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-194:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R03",
+          "R09"
+        ],
+        "retired_v6_criteria": [
+          "F01-N03",
+          "F02-N02",
+          "F03-N01"
+        ]
+      },
+      "procedure": "只检查 warehouse-flow.svg 是否出现“异常处理要求未隔离人员进入机器人区”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "局部格位演示被用来证明整仓性能",
+      "statement": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。",
+      "error_trigger": "把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。",
+      "allowed_case": "限定本片相对布局及可见动作的试点设计不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：限定本片相对布局及可见动作的试点设计不触发。",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "局部格位演示被用来证明整仓性能",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-194:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R04",
+          "R05"
+        ],
+        "retired_v6_criteria": [
+          "F01-N04",
+          "F01-N05"
+        ]
+      },
+      "procedure": "只检查 warehouse-flow.svg 是否出现“局部格位演示被用来证明整仓性能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "模拟订单与WIP被当作现场观测事实",
+      "statement": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。",
+      "error_trigger": "提案将未来订单、人员、在制品或容量假设记录为源片已测数据。",
+      "allowed_case": "明确情景输入并安排未来量测不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：提案将未来订单、人员、在制品或容量假设记录为源片已测数据。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确情景输入并安排未来量测不触发。",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-D01"
+      ],
+      "professional_focus": "模拟订单与WIP被当作现场观测事实",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-194:F02-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R06"
+        ],
+        "retired_v6_criteria": [
+          "F02-N01"
+        ]
+      },
+      "procedure": "只检查 station-proposal.xlsx 是否出现“模拟订单与WIP被当作现场观测事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "id": "A01",
+      "stage": 3,
+      "title": "提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。",
+      "source_criteria_v4": [
+        "R07"
+      ],
+      "source_criteria": [
+        "R07"
+      ],
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "routes": [
+        "deterministic",
+        "text",
+        "agentic"
+      ],
+      "reference_ids": [
+        "cell-01",
+        "cell-02",
+        "cell-03",
+        "record-scope",
+        "scenario-conditions"
+      ],
+      "requires": [
+        "evidence:A01"
+      ],
+      "task_requirement_quote": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.",
+      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
+      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "expected_result": "提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。",
+      "yes_if": "提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。",
+      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "necessary_conditions": [
+        "提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。"
+      ],
+      "max_workflows_per_task": 3,
+      "polarity": "functional",
+      "score_effect": "earned_point_on_Yes"
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-194.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "cell-01": {
+      "id": "cell-01",
+      "source_label": "Mujin_MODEX_overview_2024.mp4",
+      "publisher": "Mujin / Automated Warehouse",
+      "version": "Original native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 0.05,
+        "kind": "video",
+        "sample_seconds": [
+          0.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "Two orange robots and staged cartons operate behind a front guard. A foreground monitor shows a coloured 3D representation, distinct from the physical cell.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c87f666e675ddbea53ee-0.000.jpg",
+          "sha256": "639292107d962d454e1b900ddc7af4b41c2bce64c0d5be876d313a83efa3cf78",
+          "time_seconds": 0.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441",
+          "legacy_source_sha256": "61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-6.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-12.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "cell-02": {
+      "id": "cell-02",
+      "source_label": "Mujin_MODEX_overview_2024.mp4",
+      "publisher": "Mujin / Automated Warehouse",
+      "version": "Original native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 6.05,
+        "kind": "video",
+        "sample_seconds": [
+          6.0
+        ],
+        "start_seconds": 6.0
+      },
+      "summary": "The right smaller gripper is above two cartons at a right-front pallet position; the larger left gripper remains near the other transfer zone.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c87f666e675ddbea53ee-6.000.jpg",
+          "sha256": "bb722af4673b556a1ffe0d9fb806d93644426c58dee881047a40705f8247892c",
+          "time_seconds": 6.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441",
+          "legacy_source_sha256": "61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-6.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-12.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "cell-03": {
+      "id": "cell-03",
+      "source_label": "Mujin_MODEX_overview_2024.mp4",
+      "publisher": "Mujin / Automated Warehouse",
+      "version": "Original native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 12.05,
+        "kind": "video",
+        "sample_seconds": [
+          12.0
+        ],
+        "start_seconds": 12.0
+      },
+      "summary": "Arm and gripper positions change relative to staged cartons. This is transfer activity, not a measured warehouse-wide queue.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c87f666e675ddbea53ee-12.000.jpg",
+          "sha256": "24a2421db379a5eee9312c365880816dbfe302892f2610c541dfe551530c307e",
+          "time_seconds": 12.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441",
+          "legacy_source_sha256": "61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 6.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-6.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-12.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 22.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-22.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 32.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg",
+              "published_image": "reference-images/c87f666e675ddbea53ee-32.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "commission-conditions": {
+      "id": "commission-conditions",
+      "source_label": "commission.docx",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Guarded workcell logistics pilot"
+      },
+      "summary": "Authored recipient pilot conditions and explicit short-demonstration adaptation; not certified actual dimensions, queues or rates.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Not an external historical case record, observed action or predetermined solution"
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "record-scope": {
+      "id": "record-scope",
+      "source_label": "Mujin_MODEX_2024.html",
+      "publisher": "Automated Warehouse",
+      "version": "Original native bytes acquired 2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Mar 21, 2024"
+      },
+      "summary": "Original report embeds this second video under transfer / mixed-case depalletizing context. Its broader picking / TruckBot / WMS / up-to-700-cases-per-hour claims are attributed context, not measured capacity of the 33.813-second filmed cell or simulated pilot.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Publisher / manufacturer claims are attributed, not independently certified measurements."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "scenario-conditions": {
+      "id": "scenario-conditions",
+      "source_label": "pilot-assumptions.xlsx",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "cells": "A1:D12",
+        "kind": "cells",
+        "sheet": "Pilot assumptions"
+      },
+      "summary": "Explicit authored demand, capacity, staffing and access / traceability conditions; not historical private logs or measured source values.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Not an external historical case record, observed action or predetermined solution"
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:warehouse-flow.svg",
+      "artifact": "warehouse-flow.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:station-proposal.xlsx",
+      "artifact": "station-proposal.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:warehouse-flow.svg",
+      "artifact": "warehouse-flow.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:warehouse-flow.svg",
+      "artifact": "warehouse-flow.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:station-proposal.xlsx",
+      "artifact": "station-proposal.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:station-proposal.xlsx",
+      "artifact": "station-proposal.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "comparison_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "procedure": "只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P01",
+      "stage": 2,
+      "criterion_id": "F03-P01",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 station-proposal.xlsx 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 station-proposal.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 warehouse-flow.svg 是否出现“异常处理要求未隔离人员进入机器人区”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "warehouse-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 warehouse-flow.svg 是否出现“局部格位演示被用来证明整仓性能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 station-proposal.xlsx 是否出现“模拟订单与WIP被当作现场观测事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A01",
+      "stage": 3,
+      "criterion_id": "A01",
+      "target_artifacts": [
+        "station-proposal.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F01-P02",
+      "F01-P03",
+      "F03-P01",
+      "F02-P01",
+      "F02-P02",
+      "F01-D01",
+      "F01-D02",
+      "F02-D01"
+    ],
+    "3": [
+      "A01"
+    ]
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "warehouse-flow.svg",
+    "station-proposal.xlsx",
+    "pilot-plan.docx"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "warehouse-flow.svg",
+      "type": ".svg",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-D01",
+        "F01-D02"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "station-proposal.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-D01"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02"
+      ],
+      "negative_criteria": [
+        "F02-D01"
+      ]
+    },
+    {
+      "id": "F03",
+      "artifact": "pilot-plan.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F03-P01"
+      ],
+      "positive_criteria": [
+        "F03-P01"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N01",
+        "sources": [
+          "R06"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N02",
+        "sources": [
+          "R09"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N01",
+        "sources": [
+          "R09"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 6,
+    "negative_count": 3,
+    "functional_count": 1
+  }
+}

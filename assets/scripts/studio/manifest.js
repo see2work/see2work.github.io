@@ -1,0 +1,115 @@
+/** Original See2Work guides. These are domain metaphors, not model identities. */
+export const stations = [
+  {
+    key: "media",
+    label: "Media",
+    name: "Media & communication",
+    source: "媒体与传播",
+    color: "#F59E3B",
+    count: 28,
+    seed: "v100-012",
+    role: "Camera operator",
+    duration: 2600,
+  },
+  {
+    key: "health",
+    label: "Care",
+    name: "Healthcare & care",
+    source: "医疗与照护",
+    color: "#4FD1A1",
+    count: 7,
+    seed: "v200-141",
+    role: "Healthcare guide",
+    duration: 2600,
+  },
+  {
+    key: "software",
+    label: "Software",
+    name: "Software & interaction",
+    source: "软件与交互",
+    color: "#6E9CFF",
+    count: 14,
+    seed: "v100-059",
+    role: "Interface developer",
+    duration: 2600,
+  },
+  {
+    key: "architecture",
+    label: "Architecture",
+    name: "Architecture & infrastructure",
+    source: "建筑与基础设施",
+    color: "#CDB08A",
+    count: 5,
+    seed: "v200-161",
+    role: "Architect",
+    duration: 2600,
+  },
+  {
+    key: "business",
+    label: "Business",
+    name: "Business & operations",
+    source: "商业与运营",
+    color: "#EA7BC6",
+    count: 20,
+    seed: "v100-029",
+    role: "Production manager",
+    duration: 2600,
+  },
+  {
+    key: "law",
+    label: "Law",
+    name: "Law & public safety",
+    source: "法律与公共安全",
+    color: "#A48BFA",
+    count: 7,
+    seed: "v200-181",
+    role: "Judge and legal guide",
+    duration: 2600,
+  },
+  {
+    key: "education",
+    label: "Education",
+    name: "Education & coaching",
+    source: "教育与教练",
+    color: "#F2D057",
+    count: 17,
+    seed: "v100-007",
+    role: "Museum guide",
+    duration: 2600,
+  },
+  {
+    key: "science",
+    label: "Science",
+    name: "Science, environment & geography",
+    source: "科学、环境与地理",
+    color: "#3BC4D6",
+    count: 10,
+    seed: "v100-062",
+    role: "Cartographer",
+    duration: 2600,
+  },
+  {
+    key: "product",
+    label: "Product",
+    name: "Product & manufacturing",
+    source: "产品与制造",
+    color: "#A6D45C",
+    count: 12,
+    seed: "v200-109",
+    role: "Industrial designer",
+    duration: 2600,
+  },
+];
+export function layout(width, height) {
+  const mobile = width < 620;
+  const order = mobile ? [6, 7, 8, 0, 1, 2, 3, 4, 5] : [0, 1, 2, 3, 4, 8, 7, 6, 5];
+  return stations.map((_, i) => {
+    const slot = order.indexOf(i);
+    const row = mobile ? Math.floor(slot / 3) : slot < 5 ? 1 : 0;
+    return {
+      x: mobile ? width * ((slot % 3 + .5) / 3) : width * (slot < 5 ? (.11 + slot * .195) : (.2075 + (slot - 5) * .195)),
+      y: height * (mobile ? [.29, .56, .83][row] : row ? .79 : .43),
+      row, back: row === 0,
+    };
+  });
+}

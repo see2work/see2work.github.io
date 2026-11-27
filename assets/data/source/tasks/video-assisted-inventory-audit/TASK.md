@@ -1,0 +1,15 @@
+You are an auditor and internal-control reviewer. Prepare supporting inventory and cutoff workpapers for a simulated engagement over the five supplied DaRA session-2 laboratory warehouse recordings. The review manager needs to understand what the visible handling supports, how it compares with the records, and what requires follow-up. Use the two-item sample, reporting units and 240.000-second S06 clip cutoff in inputs/engagement/exercise-assertions.xlsx. Its management counts and postings are explicitly fictional assertions to test. The separate DaRA WMS file and complete documentation retain their genuine source claims.
+
+Use the supplied ASA 501 and ASA 230 editions as the inventory/cutoff and documentation methods for this exercise. Prepare review workpapers and a follow-up programme within the stated evidence limits. This commission does not call for a complete audit opinion or an assertion that footage replaces every professional physical procedure.
+
+Your work is for the simulated engagement team's review manager.
+
+- Reconcile supported visible counts, stock/location relationships and movements with the supplied inventory assertions at the declared cutoff, applying the exercise reporting units. Retain uncertainty where identity, handling, occlusion or timing prevents confirmation.
+- Keep inputs and formulas editable, calculate differences from referenced cells, and link working entries to records and video intervals. Distinguish confirmed observations, potential mismatches and missing evidence without turning an unknown into zero.
+- Provide an editable offline timeline and replay at evidence/index.html with local assets under evidence/. Let the reviewer select a stock item, location or exception and replay contextual passages with stable workpaper identifiers, original case/time references and alignment qualifications.
+- Explain evidence-supported exceptions and review limitations in an editable Word document. Prioritize recounts, document requests and control checks with reasons and identifiers consistent with the workbook and replay.
+
+Use English for notes, code, intermediate work and deliverables. Work offline within this task workspace using the supplied materials and installed tools. Source URLs are provenance. Keep working files in the workspace and the three requested deliverables under outputs/. Separate actual physical observations, genuine documentary claims and simulated exercise assertions. Preserve unreadable barcodes, occluded contents, unsupported identity links and uncertain timing as unresolved where necessary. The WMS full-recording frame/time fields have no confirmed mapping to elapsed time in the publisher-selected test clips. Validate any mapping you use and show its limits. Distinguish observer-assigned item/cart/location labels from actual business IDs.
+
+Use the accompanying inputs/production-skill/SKILL.md for production methods.
+Write the following deliverables under outputs/: `inventory-workpapers.xlsx`, `evidence/index.html`, `exceptions-and-follow-up.docx`.

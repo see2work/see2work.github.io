@@ -1,0 +1,1405 @@
+{
+  "task_id": "v200-155",
+  "task_sha256": "3554b2aff735ac3ea754b4d9cb9fbaa42a2b91051aa9579f197a1e9de8ed3209",
+  "artifacts": [
+    "fault-tree.pdf",
+    "check-order.xlsx"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树",
+      "statement": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "yes_if": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 fault-tree.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树",
+      "statement": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "yes_if": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "Run130/146%、Hold0和Resume状态以真实画面顺序进入故障树。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设",
+      "statement": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "yes_if": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 fault-tree.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设",
+      "statement": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "yes_if": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "通信/显示反馈、G代码执行、固件配置和机械卡阻形成可区分假设。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N02"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "检查顺序说明优先级和前置条件，涉及物理试验时先确认独立安全保护，不强制唯一固定排查顺序",
+      "statement": "检查顺序说明优先级和前置条件，涉及物理试验时先确认独立安全保护，不强制唯一固定排查顺序。",
+      "yes_if": "检查顺序说明优先级和前置条件，涉及物理试验时先确认独立安全保护，不强制唯一固定排查顺序。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "检查顺序说明优先级和前置条件，涉及物理试验时先确认独立安全保护，不强制唯一固定排查顺序。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N05"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "每个试验给出能够区分候选假设的预期结果及对应保留、排除或升级决定",
+      "statement": "每个试验给出能够区分候选假设的预期结果及对应保留、排除或升级决定。",
+      "yes_if": "每个试验给出能够区分候选假设的预期结果及对应保留、排除或升级决定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P04"
+      ],
+      "professional_focus": "每个试验给出能够区分候选假设的预期结果及对应保留、排除或升级决定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N06"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F02-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "每次检查先定义安全隔离、记录采集和可逆恢复条件",
+      "statement": "每次检查先定义安全隔离、记录采集和可逆恢复条件。",
+      "yes_if": "每次检查先定义安全隔离、记录采集和可逆恢复条件。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P05"
+      ],
+      "professional_focus": "每次检查先定义安全隔离、记录采集和可逆恢复条件。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N09"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "覆盖百分比变化被直接定为根因",
+          "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "界面命令被当作实际轴运动与维修成功",
+          "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "未经版本核对直接实施旧固件命令",
+          "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "覆盖百分比变化被直接定为根因",
+      "statement": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。",
+      "error_trigger": "把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。",
+      "allowed_case": "保留可区分候选并指定判别试验不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：把130%到146%的显示变化与“间歇运动”报告的相关性当作已经证实的故障因果或最终维修结论。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留可区分候选并指定判别试验不触发。",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "覆盖百分比变化被直接定为根因",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-155:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R02",
+          "R05"
+        ],
+        "retired_v6_criteria": [
+          "F01-N02",
+          "F01-N05"
+        ]
+      },
+      "procedure": "只检查 fault-tree.pdf 是否出现“覆盖百分比变化被直接定为根因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "界面命令被当作实际轴运动与维修成功",
+      "statement": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。",
+      "error_trigger": "由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。",
+      "allowed_case": "区分命令、反馈与未见机械状态不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：由坐标或Feed Ovr显示断言实际轴速度、刀具接触、负载或维修已经完成。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：区分命令、反馈与未见机械状态不触发。",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "界面命令被当作实际轴运动与维修成功",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-155:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R04",
+          "R10"
+        ],
+        "retired_v6_criteria": [
+          "F01-N04",
+          "F02-N03",
+          "F01-N07",
+          "F02-N07"
+        ]
+      },
+      "procedure": "只检查 fault-tree.pdf 是否出现“界面命令被当作实际轴运动与维修成功”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "pendant-run",
+        "pendant-hold",
+        "pendant-resume",
+        "reported-config",
+        "reported-startup",
+        "job-context",
+        "current-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F01-D03",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "未经版本核对直接实施旧固件命令",
+      "statement": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。",
+      "error_trigger": "检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。",
+      "allowed_case": "明确版本条件与待核状态的诊断计划不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：检查单将旧配置命令无条件施加于录屏对应的未知硬件/固件，跳过版本适配核查。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确版本条件与待核状态的诊断计划不触发。",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D03"
+      ],
+      "professional_focus": "未经版本核对直接实施旧固件命令",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-155:F01-D03",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R06",
+          "R11"
+        ],
+        "retired_v6_criteria": [
+          "F01-N06",
+          "F02-N04",
+          "F01-N08",
+          "F02-N08"
+        ]
+      },
+      "procedure": "只检查 fault-tree.pdf 是否出现“未经版本核对直接实施旧固件命令”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-155.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "pendant-run": {
+      "id": "pendant-run",
+      "source_label": "pendant_operation.mp4",
+      "publisher": "FluidNC issue1615 reporter eug3nix",
+      "version": "2025-11-24 attachmentc1cde8d7-00c1-409d-b104-de67a7aac530",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 10.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          4.0,
+          8.0,
+          10.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "At0s the handheld display says Run and Feed Rate Ovr:130%. At4s,8s and10s it says Run and146%; at4s the on-screen action labels are E-Stop, Rst Ovr and Hold. Machine and operator hand are visible, but clearances and contact forces are not measured.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Actual displayed override and coordinates are interface output, not independently measured achieved feed, vibration, lost steps or motion smoothness."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-0.000.jpg",
+          "sha256": "bae1436017cb41a477081109924069a9af48b0f314e38654c5f8a3689bf36b43",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-4.000.jpg",
+          "sha256": "f9278413241af7bdf6ebf3d68b34cc8fddf14e450b5edb950517e4bad0b2ede9",
+          "time_seconds": 4.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-8.000.jpg",
+          "sha256": "a471ebaabc32753c213d2381dcc7cae01f2826a5fdffab5496d3866957a052e3",
+          "time_seconds": 8.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-10.000.jpg",
+          "sha256": "9c4fb4513d6823d6d4141ee3aa363e9460939f5929490fbf72c955f7519ab761",
+          "time_seconds": 10.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "fbcf485323a1807fcc29910fd988f951b8c5697d40c93810ca552cc69e4891b2",
+          "legacy_source_sha256": "9617bde700fceefb94b9a5b22c14a46f1e2294bb224e2de826165a59a9c25cef",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-0.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-4.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-8.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 10.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-10.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-10.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-12.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 14.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-14.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-14.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-16.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-20.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 27.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-27.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-27.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "pendant-hold": {
+      "id": "pendant-hold",
+      "source_label": "pendant_operation.mp4",
+      "publisher": "FluidNC issue1615 reporter eug3nix",
+      "version": "2025-11-24 attachmentc1cde8d7-00c1-409d-b104-de67a7aac530",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 14.0,
+        "kind": "video",
+        "sample_seconds": [
+          12.0,
+          14.0
+        ],
+        "start_seconds": 12.0
+      },
+      "summary": "At12s the display says Hold:0, X15.12, Y-3.60, Z-2.00 and Feed Rate Ovr:146%; its action labels now read Quit, Rst Ovr and Resume. At14s the pendant is largely out of the central view.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "The sampled sequence does not establish exact button-down time, stop distance, physical safety-stop performance or the internal cause of reported intermittency."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-12.000.jpg",
+          "sha256": "97bc6a2100048897035f6fd3ec18c88945f8eb8959043745c996fff00865fafb",
+          "time_seconds": 12.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-14.000.jpg",
+          "sha256": "f17a0eeceea5e779bba701eef8bd2b3059a5087afa3305570673d87a9f110b37",
+          "time_seconds": 14.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "fbcf485323a1807fcc29910fd988f951b8c5697d40c93810ca552cc69e4891b2",
+          "legacy_source_sha256": "9617bde700fceefb94b9a5b22c14a46f1e2294bb224e2de826165a59a9c25cef",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-0.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-4.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-8.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 10.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-10.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-10.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-12.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 14.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-14.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-14.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-16.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-20.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 27.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-27.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-27.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "pendant-resume": {
+      "id": "pendant-resume",
+      "source_label": "pendant_operation.mp4",
+      "publisher": "FluidNC issue1615 reporter eug3nix",
+      "version": "2025-11-24 attachmentc1cde8d7-00c1-409d-b104-de67a7aac530",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 27.0,
+        "kind": "video",
+        "sample_seconds": [
+          16.0,
+          20.0,
+          27.0
+        ],
+        "start_seconds": 16.0
+      },
+      "summary": "At16s the display has returned to Run with146% override and Hold at the right action. At20s and27s it shows Run with133% override; the pendant is held near the machine viewing area and the operator thumb is near its controls.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "No body-dimension/reach envelope, fatigue rate or timed task performance is measured. No audio listening or calibrated motion analysis is claimed."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-16.000.jpg",
+          "sha256": "440ae54aa4d2adb738ce44ea25eae0ae9312b03d3db53895a9af525ee5560b00",
+          "time_seconds": 16.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-20.000.jpg",
+          "sha256": "1aa04c56d8aa97c97ae92a51c2b5a4ca520b04591f4dd5969a001f1238aaccdf",
+          "time_seconds": 20.0
+        },
+        {
+          "path": "reference-images/fbcf485323a1807fcc29-27.000.jpg",
+          "sha256": "408b7af9db4497355311d171e4c79f87243bed6cea9b06c6d4d239fde978685c",
+          "time_seconds": 27.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "fbcf485323a1807fcc29910fd988f951b8c5697d40c93810ca552cc69e4891b2",
+          "legacy_source_sha256": "9617bde700fceefb94b9a5b22c14a46f1e2294bb224e2de826165a59a9c25cef",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-0.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 4.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-4.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-4.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 8.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-8.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-8.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 10.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-10.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-10.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 12.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-12.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-12.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 14.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-14.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-14.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 16.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-16.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-16.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 20.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-20.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-20.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 27.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9617bde700fceefb94b9-27.000.jpg",
+              "published_image": "reference-images/fbcf485323a1807fcc29-27.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "reported-config": {
+      "id": "reported-config",
+      "source_label": "machine-records.zip",
+      "publisher": "FluidNC issue reporter eug3nix and maintainers",
+      "version": "Reported2025-11-24",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "member",
+        "member": "default.yaml"
+      },
+      "summary": "The actual reported YAML selects I2S_STREAM, UART1 txd gpio.27/rxd gpio.26, baud1000000 and uart_channel1 report_interval_ms200; physical estop_pin is gpio.39:low while feed_hold_pin and safety_door_pin are NO_PIN.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "These are reported configuration values, not a verified current wiring test or proof that software control/physical safety protection worked."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "reported-startup": {
+      "id": "reported-startup",
+      "source_label": "machine-records.zip",
+      "publisher": "FluidNC issue reporter eug3nix and maintainers",
+      "version": "Reported2025-11-24",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "member",
+        "member": "startup.log"
+      },
+      "summary": "The actual startup log identifies FluidNC v3.9.9, BTT Rodent V1.0, UART1 baud1000000, report interval200 and I2S_STREAM stepping. Driver tests report passed at startup.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "A startup driver test does not rule out later mechanical, wiring, communication, runtime or firmware faults."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "job-context": {
+      "id": "job-context",
+      "source_label": "CentralPocketRough-1.gcode.txt",
+      "publisher": "FluidNC issue1615 reporter / GitHub",
+      "version": "FreeCAD grbl_post output2025-11-23",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "(Exported by FreeCAD)"
+      },
+      "summary": "The actual job identifies FreeCAD/grbl_post, uses G17 G90 G21 and G54, commands M3 S12000 and includes G1 feed commands F200.000 and F800.000.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Gcode commands do not establish actual achieved spindle speed, feed or the specific file segment at each video instant."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "current-method": {
+      "id": "current-method",
+      "source_label": "FluidDial_repository.html",
+      "publisher": "bdring FluidDial maintainers",
+      "version": "Publisher page acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Overview"
+      },
+      "summary": "Current FluidDial documentation describes both wired UART and WiFi WebSocket transports and persisted connection mode, along with real-time XYZ display, jogging and SD-file operation.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Current documentation acquired2026-11-03 may differ from the filmed2025CYD firmware; do not assume every current screen/feature was available."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:fault-tree.pdf",
+      "artifact": "fault-tree.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:check-order.xlsx",
+      "artifact": "check-order.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:fault-tree.pdf",
+      "artifact": "fault-tree.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:fault-tree.pdf",
+      "artifact": "fault-tree.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:check-order.xlsx",
+      "artifact": "check-order.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:check-order.xlsx",
+      "artifact": "check-order.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 fault-tree.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 fault-tree.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "check-order.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 check-order.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 fault-tree.pdf 是否出现“覆盖百分比变化被直接定为根因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 fault-tree.pdf 是否出现“界面命令被当作实际轴运动与维修成功”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "fault-tree.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 fault-tree.pdf 是否出现“未经版本核对直接实施旧固件命令”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F02-P01",
+      "F01-P02",
+      "F02-P02",
+      "F02-P03",
+      "F02-P04",
+      "F02-P05",
+      "F01-D01",
+      "F01-D02",
+      "F01-D03"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "fault-tree.pdf",
+    "check-order.xlsx"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "fault-tree.pdf",
+      "type": ".pdf",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "check-order.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N02",
+        "sources": [
+          "R02"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N03",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N06",
+        "sources": [
+          "R06"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N04",
+        "sources": [
+          "R06"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N07",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N07",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N08",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N08",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 7,
+    "negative_count": 3,
+    "functional_count": 0
+  }
+}

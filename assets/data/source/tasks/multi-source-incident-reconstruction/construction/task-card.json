@@ -1,0 +1,109 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Connect material conclusions to locatable evidence, distinguish observations, testimony and inference, and compare plausible explanations against supporting and conflicting evidence.",
+        "Explain unresolved alternatives and the additional evidence that could discriminate them; prioritize prevention measures within the supported mechanism and site scope."
+      ],
+      "format": "docx",
+      "path": "incident-investigation.docx",
+      "purpose": "Panel report explaining the reconstruction, hypothesis comparison and prevention priorities."
+    },
+    {
+      "acceptance_criteria": [
+        "Record event IDs, source clock/time, aligned time or bounds, locations and source anchors, retaining uncertainty and disagreement rather than manufacturing precise synchronization."
+      ],
+      "format": "csv",
+      "path": "event-timeline.csv",
+      "purpose": "Supporting event register for checking the report and reconstruction."
+    },
+    {
+      "acceptance_criteria": [
+        "Provide inspectable geometry, source-aligned viewpoints, a common timeline and separately selectable supported alternative sequences or uncertainty bounds.",
+        "Keep measured geometry, estimated placements and illustrative elements identifiable; a viewpoint must not imply visibility through an actual obstruction."
+      ],
+      "format": "other",
+      "path": "incident-reconstruction.blend",
+      "purpose": "Editable spatial and temporal reconstruction for panel examination."
+    },
+    {
+      "acceptance_criteria": [
+        "Render from the delivered project, with readable event/time identifiers and clear transitions between original evidence and modelled views.",
+        "Show the consequential differences between supported explanations and the limits imposed by missing or occluded evidence."
+      ],
+      "format": "mp4",
+      "path": "incident-reconstruction.mp4",
+      "purpose": "Annotated reconstruction and alternative-sequence comparison for review."
+    },
+    {
+      "acceptance_criteria": [
+        "Use local source data and transparent assumptions to test the consequential timing, geometric or physical bounds behind the competing explanations.",
+        "Show how reasonable parameter uncertainty changes the admissible conclusions, with results consistent with the event register and reconstruction."
+      ],
+      "format": "other",
+      "path": "hypothesis-and-sensitivity.ipynb",
+      "purpose": "Rerunnable calculation record for timing, motion or mechanism uncertainty."
+    },
+    {
+      "acceptance_criteria": [
+        "Locate proposed monitoring, visibility, separation or operating-layout changes against genuine site geometry, linking each intervention to an evidenced failure pathway and applicable technical basis."
+      ],
+      "format": "other",
+      "path": "site-prevention-plan.dxf",
+      "purpose": "Editable site plan of targeted prevention proposals."
+    }
+  ],
+  "difficulty_rationale": "Align asynchronous evidence without overstating precision, reconstruct spatially occluded processes, evaluate rival causal sequences and propagate uncertainty into an editable reconstruction and practical safety proposals. A narrated incident summary cannot supply the required visual and quantitative relations.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use one real incident and genuine primary materials. Do not fabricate camera views, logs, witness accounts, timestamps, measurements or technical rules; derived estimates must retain their evidential basis.",
+    "Select the incident after verifying complementary footage and corresponding factual/site records. Final causal reports, conclusion-bearing official animations and ready-made target reconstructions remain outside the solver inputs.",
+    "Evaluate observable mechanisms and prevention decisions; causal confidence must reflect evidence coverage and uncertainty."
+  ],
+  "flexible_preferences": [
+    "Prefer public factual dockets or institutional archives with multiple usable recordings and native records, rather than news compilations repeating one camera view.",
+    "Choose a bounded mechanism and reconstruction detail that the footage and available geometry support. Photorealism is secondary to inspectable reasoning and temporal/spatial consistency."
+  ],
+  "id": "multi-source-incident-reconstruction",
+  "input_limits": {
+    "max_files": 20,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 16,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Six to eight genuine videos, including at least four complementary primary recordings of the same incident or its connected phases. Remaining recordings may document the real site, equipment or an applicable method; distinguish them from contemporaneous incident evidence.",
+    "Ten to twelve non-video files covering original factual investigation records, available event/instrument logs or statements, site geometry, photographs, equipment documentation and applicable investigation methods. Preserve original timestamps, units, versions and distinctions between testimony, measurements and analyst interpretation.",
+    "Include two distinct real investigation-archive documents and one concise reconstruction/notebook/CAD production SKILL.md within the non-video total. Select factual materials that permit analysis without supplying the target incident's final causal findings or completed reconstruction."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For an independent safety review panel, reconstruct a documented transport or industrial incident from original video evidence and factual records. Reconcile clocks, viewpoints, occlusions and equipment states, compare plausible explanations, and deliver an editable spatial reconstruction with a reproducible uncertainty analysis and targeted prevention proposals.",
+  "occupation": "Accident investigator and safety engineer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-07",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 8,
+  "video_count_min": 6,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines defensible clock offsets, event order, motion bounds and visibility limits; timestamps and written accounts alone cannot establish these relations.",
+      "description": "Primary recordings reveal overlapping landmarks, event transitions, changing visibility and relative movement across differently timed or edited views.",
+      "id": "time-and-viewpoint-reconciliation"
+    },
+    {
+      "decision_impact": "Determines which proposed sequences remain compatible with the evidence and where uncertainty prevents selecting a single explanation.",
+      "description": "Connected visual evidence shows which actions, equipment states and propagation paths are observable before, during and after the incident.",
+      "id": "hypothesis-discrimination"
+    }
+  ],
+  "workflow": "Multi-source event reconstruction, competing-hypothesis testing and prevention planning"
+}

@@ -1,0 +1,1261 @@
+{
+  "task_id": "v200-176",
+  "task_sha256": "a994c30873cbc8edb39437eeaab9b9cd6df77b360b0a9bf1bd331e1434f3fb49",
+  "artifacts": [
+    "passage-events.csv",
+    "barrier-review.pdf"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "fish-01",
+        "fish-02",
+        "fish-03",
+        "record-scope"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "字段名、行ID及计算汇总",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "黄尾轨迹的局部折返与红暗色鱼的未决去向分别计数",
+      "statement": "黄尾轨迹的局部折返与红暗色鱼的未决去向分别计数。",
+      "yes_if": "黄尾轨迹的局部折返与红暗色鱼的未决去向分别计数。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "artifact_type": ".csv",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "黄尾轨迹的局部折返与红暗色鱼的未决去向分别计数。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 passage-events.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "连续采样和重叠鱼影被算成独立个体",
+          "error_trigger": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "轨迹消失被判成整障成败或原因",
+          "error_trigger": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "设施年度数据被移植为短窗观测结果",
+          "error_trigger": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "fish-01",
+        "fish-02",
+        "fish-03",
+        "record-scope"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "PDF示例窗与CSV事件ID、时段和状态相符",
+      "statement": "PDF示例窗与CSV事件ID、时段和状态相符。",
+      "yes_if": "PDF示例窗与CSV事件ID、时段和状态相符。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "PDF示例窗与CSV事件ID、时段和状态相符。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 barrier-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "连续采样和重叠鱼影被算成独立个体",
+          "error_trigger": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "轨迹消失被判成整障成败或原因",
+          "error_trigger": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "设施年度数据被移植为短窗观测结果",
+          "error_trigger": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "fish-01",
+        "fish-02",
+        "fish-03",
+        "record-scope"
+      ],
+      "routes": [
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、图表/正文位置",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "后续监测按水力、另一机位和重识别缺口排序",
+      "statement": "后续监测按水力、另一机位和重识别缺口排序。",
+      "yes_if": "后续监测按水力、另一机位和重识别缺口排序。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "artifact_type": ".pdf",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "后续监测按水力、另一机位和重识别缺口排序。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N02"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 barrier-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "连续采样和重叠鱼影被算成独立个体",
+          "error_trigger": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "轨迹消失被判成整障成败或原因",
+          "error_trigger": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "设施年度数据被移植为短窗观测结果",
+          "error_trigger": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "commission-conditions",
+        "record-scope"
+      ],
+      "routes": [
+        "deterministic",
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "字段名、行ID及计算汇总",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "CSV按稳定字段记录窗口、事件和有界/删失/未决状态",
+      "statement": "CSV按稳定字段记录窗口、事件和有界/删失/未决状态；根据现有行及明确分类规则可重新算得对应分类汇总。",
+      "yes_if": "CSV按稳定字段记录窗口、事件和有界/删失/未决状态；根据现有行及明确分类规则可重新算得对应分类汇总。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "artifact_type": ".csv",
+      "artifact_group": "F01",
+      "comparison_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "CSV按稳定字段记录窗口、事件和有界/删失/未决状态；根据现有行及明确分类规则可重新算得对应分类汇总。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 passage-events.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "连续采样和重叠鱼影被算成独立个体",
+          "error_trigger": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "轨迹消失被判成整障成败或原因",
+          "error_trigger": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "设施年度数据被移植为短窗观测结果",
+          "error_trigger": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "fish-01",
+        "fish-02",
+        "fish-03",
+        "record-scope"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "字段名、行ID及计算汇总",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "连续采样和重叠鱼影被算成独立个体",
+      "statement": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。",
+      "error_trigger": "将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。",
+      "allowed_case": "按局部事件计数并保留身份未决，不把它当整障通过率分母，不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将连续帧各计为新鱼/新尝试，或在前景重叠无法重识别时虚构唯一鱼数及无依据上下界。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：按局部事件计数并保留身份未决，不把它当整障通过率分母，不触发。",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "artifact_type": ".csv",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "连续采样和重叠鱼影被算成独立个体",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-176:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R01",
+          "R03",
+          "R04"
+        ],
+        "retired_v6_criteria": [
+          "F01-N01",
+          "F01-N03",
+          "F01-N04"
+        ]
+      },
+      "procedure": "只检查 passage-events.csv 是否出现“连续采样和重叠鱼影被算成独立个体”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "fish-01",
+        "fish-02",
+        "fish-03",
+        "record-scope",
+        "fish-04",
+        "fish-06"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "字段名、行ID及计算汇总",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "轨迹消失被判成整障成败或原因",
+      "statement": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。",
+      "error_trigger": "将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。",
+      "allowed_case": "将删失与未决状态列入事件台账不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将左删失的接近起点或之后失去轨迹判为整障成功/失败，并在缺同步水力和方向证据时确定原因。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：将删失与未决状态列入事件台账不触发。",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "artifact_type": ".csv",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "轨迹消失被判成整障成败或原因",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-176:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R05",
+          "R16"
+        ],
+        "retired_v6_criteria": [
+          "F01-N05",
+          "F01-N07"
+        ]
+      },
+      "procedure": "只检查 passage-events.csv 是否出现“轨迹消失被判成整障成败或原因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "record-scope"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "字段名、行ID及计算汇总",
+      "id": "F01-D03",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "设施年度数据被移植为短窗观测结果",
+      "statement": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。",
+      "error_trigger": "把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。",
+      "allowed_case": "明确标为设施背景并与窗口观察分开不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：把Stockdale Dam/Eel River年度数量或性能声称当作三个给定短窗的个体数或通过结果。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确标为设施背景并与窗口观察分开不触发。",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "artifact_type": ".csv",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D03"
+      ],
+      "professional_focus": "设施年度数据被移植为短窗观测结果",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-176:F01-D03",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R25"
+        ],
+        "retired_v6_criteria": [
+          "F01-N08"
+        ]
+      },
+      "procedure": "只检查 passage-events.csv 是否出现“设施年度数据被移植为短窗观测结果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-176.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "fish-01": {
+      "id": "fish-01",
+      "source_label": "Stockdale_Fish_Ladder_2019.mp4",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 34.05,
+        "kind": "video",
+        "sample_seconds": [
+          34.0
+        ],
+        "start_seconds": 34.0
+      },
+      "summary": "Large fish bodies begin overlapping the foreground and obscure the smaller fish / corner view.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Camera axis versus upstream, exact whole-barrier outcomes, unique individuals and synchronized hydraulics are not established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/560d84da59737635d627-34.000.jpg",
+          "sha256": "24b8d1d85669c2e8de7656cbb0a8c5e1f8024b0804847fc79ffeb85dc8f70aaf",
+          "time_seconds": 34.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "560d84da59737635d627496a7745841a015592a60e277962a5e99b72b012d0a5",
+          "legacy_source_sha256": "4e0a789ba502b9892ec4c25561cc0af49766a56bcd3ef1e81480bcc7d550e2cd",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-34.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-34.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 36.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-36.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-36.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-40.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 144.7,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-144.700.jpg",
+              "published_image": "reference-images/560d84da59737635d627-144.700.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.1,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.100.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.100.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.4,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.400.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.400.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 156.75,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-156.750.jpg",
+              "published_image": "reference-images/560d84da59737635d627-156.750.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 157.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-157.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-157.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "fish-02": {
+      "id": "fish-02",
+      "source_label": "Stockdale_Fish_Ladder_2019.mp4",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 36.05,
+        "kind": "video",
+        "sample_seconds": [
+          36.0
+        ],
+        "start_seconds": 36.0
+      },
+      "summary": "Several foreground bodies / fins overlap. Reidentifying each individual or treating each sampled silhouette as a new attempt is not defensible.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Camera axis versus upstream, exact whole-barrier outcomes, unique individuals and synchronized hydraulics are not established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/560d84da59737635d627-36.000.jpg",
+          "sha256": "68a70897fa29122167cc6647466090fd054ba2f3b21dc0b0cc3c42db3963f32f",
+          "time_seconds": 36.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "560d84da59737635d627496a7745841a015592a60e277962a5e99b72b012d0a5",
+          "legacy_source_sha256": "4e0a789ba502b9892ec4c25561cc0af49766a56bcd3ef1e81480bcc7d550e2cd",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-34.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-34.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 36.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-36.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-36.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-40.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 144.7,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-144.700.jpg",
+              "published_image": "reference-images/560d84da59737635d627-144.700.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.1,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.100.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.100.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.4,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.400.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.400.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 156.75,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-156.750.jpg",
+              "published_image": "reference-images/560d84da59737635d627-156.750.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 157.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-157.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-157.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "fish-03": {
+      "id": "fish-03",
+      "source_label": "Stockdale_Fish_Ladder_2019.mp4",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 40.05,
+        "kind": "video",
+        "sample_seconds": [
+          40.0
+        ],
+        "start_seconds": 40.0
+      },
+      "summary": "Foreground overlap continues beside the pale right-side channel wall. No complete whole-ladder passage is visible in this image.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Camera axis versus upstream, exact whole-barrier outcomes, unique individuals and synchronized hydraulics are not established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/560d84da59737635d627-40.000.jpg",
+          "sha256": "ce6b490100e75176ccfb938631340ca5379d10e0d847898a3ef6e9c2b0b2edaa",
+          "time_seconds": 40.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "560d84da59737635d627496a7745841a015592a60e277962a5e99b72b012d0a5",
+          "legacy_source_sha256": "4e0a789ba502b9892ec4c25561cc0af49766a56bcd3ef1e81480bcc7d550e2cd",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-34.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-34.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 36.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-36.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-36.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-40.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 144.7,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-144.700.jpg",
+              "published_image": "reference-images/560d84da59737635d627-144.700.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.1,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.100.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.100.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.4,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.400.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.400.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 156.75,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-156.750.jpg",
+              "published_image": "reference-images/560d84da59737635d627-156.750.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 157.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-157.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-157.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "commission-conditions": {
+      "id": "commission-conditions",
+      "source_label": "commission.docx",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Fish-passage monitoring review"
+      },
+      "summary": "Authored monitoring windows / deliverables / eligibility boundaries; not a fish count, species / flow measurement or solved event ledger.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Not an external historical case record, observed action or predetermined solution"
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "fish-04": {
+      "id": "fish-04",
+      "source_label": "Stockdale_Fish_Ladder_2019.mp4",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 144.75,
+        "kind": "video",
+        "sample_seconds": [
+          144.7
+        ],
+        "start_seconds": 144.7
+      },
+      "summary": "A reddish / dark fish is already close to the right-side structure / wall region. This local episode starts with approach already in progress, so onset is left-censored.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Camera axis versus upstream, exact whole-barrier outcomes, unique individuals and synchronized hydraulics are not established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/560d84da59737635d627-144.700.jpg",
+          "sha256": "f8927115f587d10ba3a4090f1682d9a093f71f8f6d1b6f6f4502ed08047f8d0c",
+          "time_seconds": 144.7
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "560d84da59737635d627496a7745841a015592a60e277962a5e99b72b012d0a5",
+          "legacy_source_sha256": "4e0a789ba502b9892ec4c25561cc0af49766a56bcd3ef1e81480bcc7d550e2cd",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-34.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-34.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 36.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-36.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-36.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-40.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 144.7,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-144.700.jpg",
+              "published_image": "reference-images/560d84da59737635d627-144.700.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.1,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.100.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.100.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.4,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.400.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.400.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 156.75,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-156.750.jpg",
+              "published_image": "reference-images/560d84da59737635d627-156.750.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 157.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-157.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-157.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "fish-06": {
+      "id": "fish-06",
+      "source_label": "Stockdale_Fish_Ladder_2019.mp4",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 145.45000000000002,
+        "kind": "video",
+        "sample_seconds": [
+          145.4
+        ],
+        "start_seconds": 145.4
+      },
+      "summary": "The reddish track becomes unresolved near the right-side wall / frame region. Its later whole-barrier outcome cannot be inferred.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Camera axis versus upstream, exact whole-barrier outcomes, unique individuals and synchronized hydraulics are not established."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/560d84da59737635d627-145.400.jpg",
+          "sha256": "aa6d1145309615ff0f3ce6122e71575666dfdcf6910b8a76697adc7215f9dc7b",
+          "time_seconds": 145.4
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "560d84da59737635d627496a7745841a015592a60e277962a5e99b72b012d0a5",
+          "legacy_source_sha256": "4e0a789ba502b9892ec4c25561cc0af49766a56bcd3ef1e81480bcc7d550e2cd",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 34.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-34.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-34.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 36.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-36.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-36.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 40.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-40.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-40.000.jpg",
+              "gray_correlation": 0.9999999999999998,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 144.7,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-144.700.jpg",
+              "published_image": "reference-images/560d84da59737635d627-144.700.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.1,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.100.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.100.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 145.4,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-145.400.jpg",
+              "published_image": "reference-images/560d84da59737635d627-145.400.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.000.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 155.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-155.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-155.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 156.75,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-156.750.jpg",
+              "published_image": "reference-images/560d84da59737635d627-156.750.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 157.5,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/4e0a789ba502b9892ec4-157.500.jpg",
+              "published_image": "reference-images/560d84da59737635d627-157.500.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "record-scope": {
+      "id": "record-scope",
+      "source_label": "BK_Riverfish_work.html",
+      "publisher": "BK Riverfish",
+      "version": "Original retained native bytes acquired 2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "August 2017"
+      },
+      "summary": "Original provider page identifies Stockdale Dam / Eel River, the 2017 installation and exact video URL. Its annual fish / species and ladder-performance claims are source-attributed context, not counts, species IDs or confirmed whole-barrier outcomes for selected movie windows.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Publisher claims do not replace target trajectory review or synchronized field measurements."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:passage-events.csv",
+      "artifact": "passage-events.csv",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:barrier-review.pdf",
+      "artifact": "barrier-review.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:passage-events.csv",
+      "artifact": "passage-events.csv",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:passage-events.csv",
+      "artifact": "passage-events.csv",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:barrier-review.pdf",
+      "artifact": "barrier-review.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:barrier-review.pdf",
+      "artifact": "barrier-review.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 passage-events.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 barrier-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 barrier-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "comparison_artifacts": [
+        "barrier-review.pdf"
+      ],
+      "procedure": "只读检查 passage-events.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 passage-events.csv 是否出现“连续采样和重叠鱼影被算成独立个体”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 passage-events.csv 是否出现“轨迹消失被判成整障成败或原因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "passage-events.csv"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 passage-events.csv 是否出现“设施年度数据被移植为短窗观测结果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F02-P01",
+      "F02-P02",
+      "F01-P02",
+      "F01-D01",
+      "F01-D02",
+      "F01-D03"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "passage-events.csv",
+    "barrier-review.pdf"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "passage-events.csv",
+      "type": ".csv",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "barrier-review.pdf",
+      "type": ".pdf",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N01",
+        "sources": [
+          "R01"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N07",
+        "sources": [
+          "R16"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N08",
+        "sources": [
+          "R25"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 4,
+    "negative_count": 3,
+    "functional_count": 0
+  }
+}

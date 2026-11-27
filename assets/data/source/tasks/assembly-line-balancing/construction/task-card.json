@@ -1,0 +1,66 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Code observed cycles' activities, stations and source intervals, distinguishing work, waiting and exceptions. State inclusion rules, comparability and sample limits; keep summaries traceable.",
+        "Use editable formulas to compare baseline and proposed assignments, station loads, cycle time and capacity. Preserve precedence and resource constraints; identify time bases, assumptions and sensitivity to cycle variation without presenting estimates as realized output.",
+        "Include load/balance charts, task/resource assignments and a pilot sheet specifying implementation order, responsible roles, quality boundaries, observable checks and unresolved assumptions. Explain tradeoffs and bottleneck transfer using the layout's station/process IDs."
+      ],
+      "format": "xlsx",
+      "path": "timing-and-capacity.xlsx",
+      "purpose": "Timing, load, capacity and pilot workbook for engineering review."
+    },
+    {
+      "acceptance_criteria": [
+        "Show stations, task assignments, operators, equipment, material flow, handoffs and necessary buffers with workbook-matching IDs; make changes and shared-resource dependencies inspectable.",
+        "Use sourced dimensions and units where available; otherwise label the arrangement schematic. The proposed layout and intermediate handoffs must support the workbook's feasible allocation and pilot sequence."
+      ],
+      "format": "other",
+      "path": "station-layout.svg",
+      "purpose": "Editable baseline and proposed station arrangements for the production lead."
+    }
+  ],
+  "difficulty_rationale": "Integrate repeated cycles and station interactions, separate variability from structural waiting, and reallocate work under precedence, staffing and quality constraints. Without video, documents cannot establish actual action timing or handoff dependencies.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "One assembly process, two to three supporting-material groups and two delivery items; groups do not define exported-file counts.",
+    "Use observed timings and sourced process constraints. Standard-time adjustments require a valid basis; missing measurements or quality history cannot be invented. No minimum improvement is prescribed."
+  ],
+  "flexible_preferences": [
+    "Prefer substantial continuous production with repeated cycles and meaningful balancing options; scope capacity claims to the observed process and conditions."
+  ],
+  "id": "assembly-line-balancing",
+  "input_requirements": [
+    "Three continuous recordings of one assembly process, showing repeated cycles, handoffs, waiting and visible rework. Establish synchronization or comparable product/configuration conditions across recordings.",
+    "Native process/product specifications, resource constraints and matched order/quality records where needed; complete time-study and balancing references distinguishing observed time, standard time and demand takt. The commission identifies simulated future demand and pilot resources.",
+    "One spreadsheet-and-vector-production SKILL.md, plus at least two distinct real archive distractors, such as another product revision and a different equipment configuration, retaining identifiers and dates."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a manufacturing team, rebalance one assembly process within staffing, equipment and quality limits. Deliver a recalculable capacity workbook and editable station layout for a production pilot.",
+  "occupation": "Industrial engineer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-10-24",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 3,
+  "video_count_min": 3,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines coding, representative ranges and exception treatment; a fastest cycle cannot establish sustainable capacity.",
+      "description": "Repeated cycles expose variation in work, waiting, transport and exceptions, with checkable cycle boundaries and comparable conditions.",
+      "id": "cycle-variation-and-waiting"
+    },
+    {
+      "decision_impact": "Determines feasible task reallocations and whether an apparent improvement transfers the bottleneck.",
+      "description": "Handoffs, shared equipment and operator movements reveal dependencies between stations.",
+      "id": "precedence-and-station-interaction"
+    }
+  ],
+  "workflow": "Cycle observation, station balancing and pilot capacity planning"
+}

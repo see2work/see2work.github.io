@@ -1,0 +1,354 @@
+{
+  "task_id": "v200-112",
+  "task_sha256": "d05b0661b825337ac14a1855b0382e6d2e3a8d4eeda60847faab46107b87469f",
+  "artifacts": [
+    "regression-notes.md"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "commission-conditions",
+        "history-method",
+        "candidate-scope"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "段落/列表/表格行",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "回归说明指出修改的文件、机制和用户可见效果",
+      "statement": "回归说明指出修改的文件、机制和用户可见效果。",
+      "yes_if": "回归说明指出修改的文件、机制和用户可见效果。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "artifact_type": ".md",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "回归说明指出修改的文件、机制和用户可见效果。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R16"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 regression-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "本地复现修复被冒称生产系统已修复",
+          "error_trigger": "报告把本地候选项目或有限环境的结果扩展为生产系统、其他版本或未测环境已修复。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "commission-conditions",
+        "history-method",
+        "candidate-scope"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "段落/列表/表格行",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "报告列出实际执行命令、环境与通过/失败结果",
+      "statement": "报告列出实际执行命令、环境与通过/失败结果。",
+      "yes_if": "报告列出实际执行命令、环境与通过/失败结果。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "artifact_type": ".md",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "报告列出实际执行命令、环境与通过/失败结果。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R17"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 regression-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "本地复现修复被冒称生产系统已修复",
+          "error_trigger": "报告把本地候选项目或有限环境的结果扩展为生产系统、其他版本或未测环境已修复。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "candidate-scope",
+        "history-method"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "段落/列表/表格行",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "本地复现修复被冒称生产系统已修复",
+      "statement": "报告把本地候选项目或有限环境的结果扩展为生产系统、其他版本或未测环境已修复。",
+      "error_trigger": "报告把本地候选项目或有限环境的结果扩展为生产系统、其他版本或未测环境已修复。",
+      "allowed_case": "明确限定候选构建和实测范围的结论不触发；不检查免评工程ZIP。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：报告把本地候选项目或有限环境的结果扩展为生产系统、其他版本或未测环境已修复。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确限定候选构建和实测范围的结论不触发；不检查免评工程ZIP。",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "artifact_type": ".md",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "本地复现修复被冒称生产系统已修复",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-112:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R13"
+        ],
+        "retired_v6_criteria": [
+          "F01-N01"
+        ]
+      },
+      "procedure": "只检查 regression-notes.md 是否出现“本地复现修复被冒称生产系统已修复”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-112.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "history-method": {
+      "id": "history-method",
+      "source_label": "history.html",
+      "publisher": "tldraw",
+      "version": "Publisher page acquired2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "When you undo"
+      },
+      "summary": "The official history documentation describes undo reversing changes back to a mark atomically and redo doing the inverse.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Generic SDK methods do not prove the original failure root cause or constrain the solver to one repair implementation."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "commission-conditions": {
+      "id": "commission-conditions",
+      "source_label": "commission.md",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "Drawing history repair commission"
+      },
+      "summary": "A simulated developer commissions an actual local candidate repair, runnable regression tests and evidence-scoped notes without claiming upstream release validation.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Not an external historical case record, observed action or predetermined solution"
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "candidate-scope": {
+      "id": "candidate-scope",
+      "source_label": "candidate-project.zip",
+      "publisher": "Dataset host author",
+      "version": "2026-11-03",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "member",
+        "member": "README.md"
+      },
+      "summary": "The archive identifies itself as an authored offline drawing fixture, not upstream code or an external historical build.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "The fixture is a commissioned local reproduction; matching its behavior to the recording and repairing it remain solver work."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:regression-notes.md",
+      "artifact": "regression-notes.md",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:regression-notes.md",
+      "artifact": "regression-notes.md",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:regression-notes.md",
+      "artifact": "regression-notes.md",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 regression-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 regression-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "regression-notes.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 regression-notes.md 是否出现“本地复现修复被冒称生产系统已修复”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F01-P02",
+      "F01-D01"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [
+    {
+      "path": "patched-project.zip",
+      "reason": "工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"
+    }
+  ],
+  "original_declared_artifacts": [
+    "patched-project.zip",
+    "regression-notes.md"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "regression-notes.md",
+      "type": ".md",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-D01"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02"
+      ],
+      "negative_criteria": [
+        "F01-D01"
+      ]
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N01",
+        "sources": [
+          "R13"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 2,
+    "negative_count": 1,
+    "functional_count": 0
+  }
+}

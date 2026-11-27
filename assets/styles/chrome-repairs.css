@@ -1,0 +1,18 @@
+/* See2Work chrome repair: restore paper and supplement covers at >=640px.
+   Load after chrome.css. */
+
+@media (min-width: 640px) {
+  /* The base rule sets align-self: start on the cover. In the flex-column
+     layout, that alignment applies to the horizontal axis. The empty
+     pseudo-element then shrinks to zero width, so aspect-ratio resolves to
+     zero height. Stretching the cover across the card's content box gives it
+     a definite width. The existing 4 / 3 ratio then derives the height,
+     background-size: 100% auto keeps the artwork at full card width, and the
+     existing right margin keeps room for the stacked-page shadows. */
+  .resource:where(#resource-paper, #resource-supplement)::before {
+    align-self: stretch;
+    width: auto;
+    height: auto;
+    min-width: 0;
+  }
+}

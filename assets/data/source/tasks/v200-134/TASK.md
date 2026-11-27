@@ -1,0 +1,18 @@
+You are a training and development specialist. As a training and development specialist, prepare individualized service-demonstration coaching for the teller role in the supplied public2021 Equator coursework roleplay. Compare needs clarification, service/form presentation and actual language/time objection-response sequences across this single virtual interaction. Deliver sales-feedback.xlsx, coaching-clips.mp4 and editable practice-script.docx in English. Preserve the actual counterpart turns and visible shared presentation context; do not invent two employees, co-location, physical handoff or prior performance.
+
+Give at least three specific feedback priorities including useful strengths and targeted changes, with actual audiovisual locators, counterpart response, concrete action and a next-practice check. Make readable source-derived clips with original speech/context, explicit authored coaching captions and output-to-source mapping. Build a short next simulated exercise with customer prompts, teller conditional actions, observer success/retry and follow-up; future results/scores stay blank.
+
+Use the adopted general UMN coaching cycle and inspect the two related guide scopes. Do not score personal traits, hiring/promotion readiness or career preferences. This is fictional public coursework: source fees/rates/policy/processing/arrival statements are not verified actual bank facts or current financial advice. Separate observed behavior, source claim, professional proposal and unknown. Supported alternative priorities, wording and clip order are acceptable. Use inputs/production-skill/SKILL.md and put all three outputs under outputs/.
+
+Your work is for Training specialist providing individualized virtual-service demonstration coaching and a reusable next roleplay.
+
+- Compare the same teller role across actual service phases. Give at least three specific needs/demonstration/objection/response feedback priorities with actual audiovisual locators, counterpart response and concrete next action; retain useful strengths and changes.
+- Separate visible virtual presentation, performed/source dialogue, coaching proposals and unknown. Do not infer co-location, physical handoff, intent/traits, real transaction completion or verified policy/rates/arrival from the fictional roleplay.
+- Apply the adopted coaching cycle to specific current-role skill focus, practice, assessment/reflection and follow-up; inspect readiness/career guide scope without inferring future-role potential or employee career preferences.
+- Provide a concrete next simulated service roleplay with targeted teller action, customer objection/check-back prompts, observer success/retry criteria and follow-up. Keep future outcomes/scores blank and align the script, feedback workbook and selected audiovisual clips.
+- Deliver readable editable XLSX/DOCX and playable source-traceable MP4 with original audio, clear authored captions, actual source/output mapping and useful excerpt boundaries. Actually decode/inspect clips and edit/save/reopen documents.
+
+Work offline in English. Public fictional coursework, not real banking/customer or employee history. One teller role across two service phases, not two independent staff performances. Actual original audio automatically analyzed; no manually certified listening or financial compliance certification. Native UMN general coaching guides adopted explicitly for development, not as bank policy or an individual career-selection oracle.
+
+Use the accompanying inputs/production-skill/SKILL.md for production methods.
+Write the following deliverables under outputs/: `sales-feedback.xlsx`, `coaching-clips.mp4`, `practice-script.docx`.

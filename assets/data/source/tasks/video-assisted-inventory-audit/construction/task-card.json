@@ -1,0 +1,81 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Reconcile observed units, supported movements and record assertions at the cutoff, retaining stock/location IDs and applicable unit conversions.",
+        "Use editable inputs and formulas for differences; link entries to source intervals/records and distinguish confirmed observations, potential mismatches and missing evidence."
+      ],
+      "format": "xlsx",
+      "path": "inventory-workpapers.xlsx",
+      "purpose": "Primary recalculable count, movement and cutoff workpapers."
+    },
+    {
+      "acceptance_criteria": [
+        "Let a reviewer select a stock item, location or exception and replay the relevant contextual passages; preserve original case/time references, alignment uncertainty and stable workpaper links."
+      ],
+      "format": "other",
+      "path": "evidence/index.html",
+      "purpose": "Editable offline evidence timeline and replay interface with local assets in evidence/."
+    },
+    {
+      "acceptance_criteria": [
+        "Explain evidence-supported exceptions and review limitations; prioritize re-counts, document requests and control checks with rationale and identifiers consistent with the workbook and replay."
+      ],
+      "format": "docx",
+      "path": "exceptions-and-follow-up.docx",
+      "purpose": "Editable exception summary and follow-up work programme."
+    }
+  ],
+  "difficulty_rationale": "Track stock across views and time, resolve unit and cutoff differences, and distinguish an apparent discrepancy from missing evidence. Ledger arithmetic alone cannot establish physical handling, repeated appearances or the effects of occlusion.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use one coherent inventory review with an explicit cutoff, unit rules and assurance scope. Distinguish observed physical evidence, documentary assertions and simulated exercise conditions.",
+    "Deliver supporting workpapers for engagement-team follow-up. Keep unseen container contents, unsupported stock identity and unconfirmed timing as unresolved evidence needs."
+  ],
+  "flexible_preferences": [
+    "Prefer sustained count/handling sequences with readable identifiers and consequential cross-view movement, rather than isolated counting demonstrations."
+  ],
+  "id": "video-assisted-inventory-audit",
+  "input_limits": {
+    "max_files": 13,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 1,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Five complementary recordings from one coherent warehouse/counting window: continuous count coverage plus receiving, relocation or dispatch evidence. Retain identifiable stock/location relationships, movement context and actual clock-alignment limits.",
+    "Editable inventory/count records, relevant receipt/dispatch/transfer documents, location/unit rules and a cutoff/sampling brief. Identify genuine records versus explicitly simulated exercise assertions; simulations cannot establish unseen physical movements or contents.",
+    "Complete applicable inventory-observation, transaction/cutoff and workpaper references, with a declared review framework; one workbook-and-replay production SKILL.md. Preserve necessary local document/media resources.",
+    "Two genuine archive records, such as another warehouse's count instructions and a different product's packing specification, retaining site/date/product identity. Aim for six to eight necessary non-video files, including the records and skill."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated engagement team, reconcile visible stock counts and movements with inventory records around one declared cutoff. Deliver recalculable workpapers, replayable evidence and prioritized exceptions or follow-up requests supporting the team's inventory review.",
+  "occupation": "Auditor and internal-control reviewer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-05",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 5,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines supported counts, cross-view identity links, duplicate-count risks and items requiring another observation.",
+      "description": "Connected views reveal physical handling, location changes, repeated appearances and what is actually visible through occlusion or packaging.",
+      "id": "stock-identity-and-movement"
+    },
+    {
+      "decision_impact": "Determines reconciliation adjustments, confirmed exceptions and unresolved timing or documentary questions.",
+      "description": "Event order across count and transfer passages establishes which movements can be aligned to the recorded balances and declared cutoff.",
+      "id": "cutoff-and-record-reconciliation"
+    }
+  ],
+  "workflow": "Video-assisted inventory observation, movement reconciliation and cutoff review"
+}

@@ -1,0 +1,65 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Preserve locked picture, frame rate and duration; deliver 48 kHz stereo aligned to picture zero without drift.",
+        "Match action timing, material and force, with coherent distance, direction, occlusion and cross-cut ambience; meet the brief's loudness and clean-mix requirements."
+      ],
+      "format": "mp4",
+      "path": "sound_redesign.mp4",
+      "purpose": "Synchronized Foley and environmental-sound review film."
+    },
+    {
+      "acceptance_criteria": [
+        "Retain functional tracks, clip edits, routing and spatial/level automation; the collected native session reopens and reproduces the review mix in the specified environment.",
+        "Include the matching full-length 48 kHz, 24-bit stereo PCM WAV master and concise session/credit notes explaining consequential sync and perspective decisions."
+      ],
+      "format": "other",
+      "path": "sound_project.zip",
+      "purpose": "Editable sound session, media, mix master and handover."
+    }
+  ],
+  "difficulty_rationale": "Infer events from motion, adapt a limited sound palette and maintain spatial continuity across cuts. Without the film, the recordings cannot establish this sequence's cue timing or listening perspective.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Keep picture locked. Scope covers Foley, effects and ambience, with no added dialogue or music; the original soundtrack and existing target sound work stay outside solver inputs."
+  ],
+  "flexible_preferences": [
+    "Prefer a complete three-to-six-minute film with substantive action and spatial variation, and an installed DAW with included processors. Realistic or restrained stylized sound is acceptable."
+  ],
+  "id": "j06-f3",
+  "input_requirements": [
+    "One silent, visually driven short with varied contacts, motion, spatial changes and cross-cut events; preserve its picture and timing.",
+    "A production brief specifying style, stereo web review, sync origin, loudness and installed DAW/plugins.",
+    "Prefer eight to ten independent WAV/FLAC recordings covering actions and ambience, with a neutral sound/credit inventory and no aligned target cues.",
+    "Complete Foley/sound-design and DAW references, one audio-production SKILL.md, and two real archive distractors such as broadcast and music-master delivery guides."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated film studio, rebuild a short film's sound from silent locked picture. Deliver a synchronized review film and editable multitrack session for director review and later sound revisions.",
+  "occupation": "Sound engineer for film sound design and Foley",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-10-31",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 1,
+  "video_count_min": 1,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines onset, duration, rhythm and material treatment unavailable from sound-file labels.",
+      "description": "Continuous picture exposes preparations, contacts, sustained motion and stops across different materials and intensities.",
+      "id": "contact-motion-timing"
+    },
+    {
+      "decision_impact": "Determines spatial processing and sound continuity across cuts; the silent picture supplies the missing cue relationships.",
+      "description": "Source movement, distance, occlusion and camera/environment changes remain visible through connected events.",
+      "id": "perspective-occlusion-continuity"
+    }
+  ],
+  "workflow": "Foley, environmental sound and editable mix handoff"
+}

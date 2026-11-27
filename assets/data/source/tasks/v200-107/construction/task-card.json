@@ -1,0 +1,58 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Distinguish documented repair failures from individual accounts that need corroboration. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
+        "The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.",
+        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
+      ],
+      "format": "other",
+      "path": "housing-investigation.html",
+      "purpose": "Primary housing-repair delay investigation output for the commissioning recipient."
+    },
+    {
+      "acceptance_criteria": [
+        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
+        "The table must have stable column names, one interpretable record per row, and usable source locators.",
+        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
+      ],
+      "format": "csv",
+      "path": "case-evidence.csv",
+      "purpose": "Supporting, reviewable artifact for the housing-repair delay investigation commission."
+    }
+  ],
+  "difficulty_rationale": "Requires integrating observed recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work with work-order summaries, housing policy, inspection reports, and interview permissions, then distinguish documented repair failures from individual accounts that need corroboration.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Work with a retrospective publication cutoff of 30 March 2021 for the feature; later records in the archive do not establish what was known in the initial reporting window. No private work orders or fresh interviews are supplied. Video stills are essential to the observable-condition reporting."
+  ],
+  "flexible_preferences": [],
+  "id": "v200-107",
+  "input_requirements": [
+    "Two complete authentic ITV News videos: the original filmed housing-condition report and the council-leader response with their recoverable publication identity.",
+    "Original native council response and two genuine adjacent records about other housing cases or later oversight periods; an explicitly simulated editorial commission and a concise offline production skill."
+  ],
+  "max_search_rounds": 5,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "An investigative journalist must prepare an offline retrospective accountability feature about the Regina Road housing-repair controversy using ITV’s filmed tenant walkthrough/report and the council-leader response. Distinguish observable housing conditions, attributed tenant/report claims, the public council response and facts still requiring records. Deliver an HTML feature and a traceable CSV evidence ledger.",
+  "occupation": "News journalist",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-03",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 3,
+  "video_count_min": 2,
+  "video_requirements": [
+    {
+      "decision_impact": "The visual sequence is necessary to distinguish documented repair failures from individual accounts that need corroboration. Non-video inputs cannot establish these case-specific actions or changes.",
+      "description": "Legible task footage must show recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work in enough continuous context for the commission.",
+      "id": "case-observations"
+    }
+  ],
+  "workflow": "Regina Road housing repair accountability explainer"
+}

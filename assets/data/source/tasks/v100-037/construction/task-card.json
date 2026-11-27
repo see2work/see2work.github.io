@@ -1,0 +1,75 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Ingest every supplied feature page without silently dropping tail records;retain native layer/identity/geometry/attributes and explicit source nulls. Include at least six actual video-view records across four visible impact types and at least three useful source-feature context associations.",
+        "Keep the SQLite dataset and ETL genuinely reusable offline;provide a documented rebuild command and useful queries for conditions,context versus unresolved review and source/version trace.",
+        "Retain actual original source/player and feature-ID/version scope;explicitly separate broad context from precise damage locations or current operational access."
+      ],
+      "format": "other",
+      "path": "archive-dataset.zip",
+      "purpose": "Portable native SQLite database,readable ETL source,source checksum/lineage metadata,layout documentation and useful executable query examples."
+    },
+    {
+      "acceptance_criteria": [
+        "Show at least four actual sourced view examples and practical dataset/query decisions;make the technical handoff useful for the archive team.",
+        "Keep the handoff aligned with actual native tables,query examples,dependencies and documented rebuild steps.",
+        "Distinguish visible observations,publisher caption identities,native source versions,unresolved matches and newly authored engineering choices."
+      ],
+      "format": "docx",
+      "path": "engineering-handoff.docx",
+      "purpose": "Concise illustrated archive-team handoff explaining dataset design,actual source/view choices,query use,rebuild operation and material scope/gaps."
+    }
+  ],
+  "difficulty_rationale": "Initial intent integrates video-condition classification,cross-file native identity/version joins,complete source ingestion and reproducible database/ETL production. Final estimate follows actual evidence dependencies and professional work rather than feature/file counts or unresolvable location gaps.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Complete all supplied original road/trail page ingestion with checkable source lineage and native values preserved.",
+    "Provide queryable source-specific video conditions and defensible geographic-context links;unresolved matches may stay unresolved with useful reasons."
+  ],
+  "flexible_preferences": [
+    "Different legitimate table/column layouts,view selections,condition taxonomies,context choices and ETL implementations are acceptable."
+  ],
+  "id": "v100-037",
+  "input_limits": {
+    "max_files": 15,
+    "max_images": 2,
+    "max_records": 14,
+    "min_files": 8,
+    "min_images": 0,
+    "min_records": 5
+  },
+  "input_requirements": [
+    "The current collection original flood-impact recording and authentic related institution/library records.",
+    "All original published road/trail GeoJSON pages and their native layer/schema definitions.",
+    "An authored archive-engineering commission and generic offline SQLite/JSON production skill."
+  ],
+  "max_search_rounds": 5,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "Build a portable reproducible SQLite-based archive dataset that lets colleagues query actual recorded flood-impact views and their defensible native geographic context. Complete source ingestion,correct video-condition records and useful joins must work together. This is an authored data-engineering commission for the current Yellowstone collection.",
+  "occupation": "Geospatial data engineer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-03",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 1,
+  "video_count_min": 1,
+  "video_requirements": [
+    {
+      "decision_impact": "Feature names and dated recovery pages do not identify the actual recorded visible condition or the source position needed for useful condition searches.",
+      "description": "Concrete visible pavement,bank,water,bridge or trail conditions and actual source-player positions for queryable media records.",
+      "id": "condition-queries"
+    },
+    {
+      "decision_impact": "The engineer must link particular recorded views to useful native context without turning a current line into a uniquely surveyed damage site.",
+      "description": "Actual source-caption and visible-condition relationships that justify broad feature-context links or unresolved review disposition.",
+      "id": "view-feature-context"
+    }
+  ],
+  "workflow": "Queryable footage and native-feature database delivery"
+}

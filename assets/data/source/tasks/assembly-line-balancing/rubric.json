@@ -1,0 +1,2491 @@
+{
+  "task_id": "assembly-line-balancing",
+  "source_package": "eval-a800-30-compact-v1",
+  "artifacts": [
+    "timing-and-capacity.xlsx",
+    "station-layout.svg"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "recording-one-comparability",
+        "recording-one-component-handling",
+        "recording-three-comparability",
+        "recording-three-packing-interaction",
+        "recording-two-comparability",
+        "recording-two-cross-table-transfer",
+        "time-study-boundaries"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "分别标识三段录像、操作员配置和可见范围，不把不同录像当作同步记录",
+      "statement": "分别标识三段录像、操作员配置和可见范围，不把不同录像当作同步记录。",
+      "yes_if": "分别标识三段录像、操作员配置和可见范围，不把不同录像当作同步记录。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "分别标识三段录像、操作员配置和可见范围，不把不同录像当作同步记录。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "recording-one-comparability",
+        "recording-one-component-handling",
+        "recording-three-comparability",
+        "recording-three-packing-interaction",
+        "recording-two-comparability",
+        "recording-two-cross-table-transfer",
+        "time-study-boundaries"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "区分工作、等待、准备/复位与异常",
+      "statement": "区分工作、等待、准备/复位与异常；遮挡/含糊动作保留未知；返工判断有可见缺陷与修正证据。",
+      "yes_if": "区分工作、等待、准备/复位与异常；遮挡/含糊动作保留未知；返工判断有可见缺陷与修正证据。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "区分工作、等待、准备/复位与异常；遮挡/含糊动作保留未知；返工判断有可见缺陷与修正证据。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R03",
+          "R05",
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "observed-normal-standard-time",
+        "recording-one-component-handling",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "takt-cycle-distinction"
+      ],
+      "routes": [
+        "deterministic",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "分配保留装配、转交和包装依赖",
+      "statement": "分配保留装配、转交和包装依赖；资源不超过3张可移动桌、8个小容器及给定共用书写检查垫，不安排不可能并行的同一部件工序。",
+      "yes_if": "分配保留装配、转交和包装依赖；资源不超过3张可移动桌、8个小容器及给定共用书写检查垫，不安排不可能并行的同一部件工序。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "分配保留装配、转交和包装依赖；资源不超过3张可移动桌、8个小容器及给定共用书写检查垫，不安排不可能并行的同一部件工序。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N05"
+        ],
+        "retained_sources": [
+          "R10",
+          "R11"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "observed-normal-standard-time",
+        "recording-one-component-handling",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "takt-cycle-distinction"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "基线和建议方案均存在，负荷、周期、产能由实际公式关联，表内值符合声明的计算模型",
+      "statement": "基线和建议方案均存在，负荷、周期、产能由实际公式关联，表内值符合声明的计算模型。",
+      "yes_if": "基线和建议方案均存在，负荷、周期、产能由实际公式关联，表内值符合声明的计算模型。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "基线和建议方案均存在，负荷、周期、产能由实际公式关联，表内值符合声明的计算模型。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "work-sequence-and-stock"
+      ],
+      "routes": [
+        "visual",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "负荷/平衡图与表中工位ID和数值一致，能定位方案变化与可能转移的瓶颈",
+      "statement": "负荷/平衡图与表中工位ID和数值一致，能定位方案变化与可能转移的瓶颈。",
+      "yes_if": "负荷/平衡图与表中工位ID和数值一致，能定位方案变化与可能转移的瓶颈。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P05"
+      ],
+      "professional_focus": "负荷/平衡图与表中工位ID和数值一致，能定位方案变化与可能转移的瓶颈。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N08"
+        ],
+        "retained_sources": [
+          "R15"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "work-sequence-and-stock"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P06",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "试运行表包含实施顺序、责任角色、可观察检查、功能及包装验收、不合格品隔离，以及未决假设的验证动作",
+      "statement": "试运行表包含实施顺序、责任角色、可观察检查、功能及包装验收、不合格品隔离，以及未决假设的验证动作。",
+      "yes_if": "试运行表包含实施顺序、责任角色、可观察检查、功能及包装验收、不合格品隔离，以及未决假设的验证动作。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P06"
+      ],
+      "professional_focus": "试运行表包含实施顺序、责任角色、可观察检查、功能及包装验收、不合格品隔离，以及未决假设的验证动作。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N09"
+        ],
+        "retained_sources": [
+          "R16",
+          "R17"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-resource-quality",
+        "production-method",
+        "recording-one-comparability",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "work-sequence-and-stock"
+      ],
+      "routes": [
+        "visual",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "SVG包含可编辑的基线与建议布置，并能辨认工位、人员、设备、流向和转交点",
+      "statement": "SVG包含可编辑的基线与建议布置，并能辨认工位、人员、设备、流向和转交点。",
+      "yes_if": "SVG包含可编辑的基线与建议布置，并能辨认工位、人员、设备、流向和转交点。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "SVG包含可编辑的基线与建议布置，并能辨认工位、人员、设备、流向和转交点。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R18"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-resource-quality",
+        "production-method",
+        "recording-one-comparability",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "work-sequence-and-stock"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "布局与工作簿ID、人员任务和共享资源一致",
+      "statement": "布局与工作簿ID、人员任务和共享资源一致；必要缓冲及中间转交关系明确且无冲突。",
+      "yes_if": "布局与工作簿ID、人员任务和共享资源一致；必要缓冲及中间转交关系明确且无冲突。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "布局与工作簿ID、人员任务和共享资源一致；必要缓冲及中间转交关系明确且无冲突。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N02"
+        ],
+        "retained_sources": [
+          "R19",
+          "R20"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-resource-quality",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "work-sequence-and-stock"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "有依据的尺寸带单位及来源",
+      "statement": "有依据的尺寸带单位及来源；无依据时标示意；未决空间容纳或搬运假设连接到试运行检查。",
+      "yes_if": "有依据的尺寸带单位及来源；无依据时标示意；未决空间容纳或搬运假设连接到试运行检查。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "artifact_type": ".svg",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "有依据的尺寸带单位及来源；无依据时标示意；未决空间容纳或搬运假设连接到试运行检查。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N03"
+        ],
+        "retained_sources": [
+          "R21",
+          "R22"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "把部件周期当作合格成品周期",
+          "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "隐含超额生产人手",
+          "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。"
+        },
+        {
+          "error_id": "F01-D03",
+          "title": "样本推断升级为标准工时",
+          "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "recording-one-comparability",
+        "recording-one-component-handling",
+        "recording-three-comparability",
+        "recording-three-packing-interaction",
+        "recording-two-comparability",
+        "recording-two-cross-table-transfer",
+        "time-study-boundaries"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "把部件周期当作合格成品周期",
+      "statement": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。",
+      "error_trigger": "计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。",
+      "allowed_case": "元素时间可用于分解分析，只要产能模型另计转交、验收和包装。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：计时终点仍停留在局部装配或未验收包装状态，却据此推算600支合格包装成品的交付能力。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：元素时间可用于分解分析，只要产能模型另计转交、验收和包装。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "把部件周期当作合格成品周期",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "assembly-line-balancing:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R02",
+          "R04"
+        ],
+        "retired_v6_criteria": [
+          "F01-N02"
+        ]
+      },
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“把部件周期当作合格成品周期”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "observed-normal-standard-time",
+        "recording-one-component-handling",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "takt-cycle-distinction"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "隐含超额生产人手",
+      "statement": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。",
+      "error_trigger": "方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。",
+      "allowed_case": "观察员只计时、记录或开展试点检查，不算额外生产人手。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：方案需要第五名持续生产人员，或把观察员承担的经常性装配、检验、包装劳动排除在人手计算之外。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：观察员只计时、记录或开展试点检查，不算额外生产人手。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "隐含超额生产人手",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "assembly-line-balancing:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R08",
+          "R09"
+        ],
+        "retired_v6_criteria": [
+          "F01-N04"
+        ]
+      },
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“隐含超额生产人手”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "observed-normal-standard-time",
+        "recording-one-component-handling",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "takt-cycle-distinction"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D03",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "样本推断升级为标准工时",
+      "statement": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。",
+      "error_trigger": "用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。",
+      "allowed_case": "标明样本范围和假设的情景估计可以用于试点设计。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：用最快单次循环证明持续产能，或把未经验证的评比、宽放或模拟改善写成已确立标准或实绩。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：标明样本范围和假设的情景估计可以用于试点设计。",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D03"
+      ],
+      "professional_focus": "样本推断升级为标准工时",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "assembly-line-balancing:F01-D03",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R12",
+          "R14"
+        ],
+        "retired_v6_criteria": [
+          "F01-N06"
+        ]
+      },
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“样本推断升级为标准工时”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "id": "A01",
+      "stage": 3,
+      "title": "一次合法的周期相关输入变更后，受影响的负荷、产能与图表按公式正确更新，敏感性解释与计算一致。",
+      "source_criteria_v4": [
+        "C14"
+      ],
+      "source_criteria": [
+        "R13"
+      ],
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "routes": [
+        "agentic",
+        "deterministic"
+      ],
+      "reference_ids": [
+        "future-pilot-conditions",
+        "future-pilot-resource-quality",
+        "observed-normal-standard-time",
+        "recording-one-component-handling",
+        "recording-three-packing-interaction",
+        "recording-two-cross-table-transfer",
+        "takt-cycle-distinction"
+      ],
+      "requires": [
+        "evidence:A01"
+      ],
+      "task_requirement_quote": "Use editable formulas to compare a documented baseline with a proposed allocation under the pilot conditions.",
+      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
+      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "expected_result": "一次合法的周期相关输入变更后，受影响的负荷、产能与图表按公式正确更新，敏感性解释与计算一致。",
+      "yes_if": "一次合法的周期相关输入变更后，受影响的负荷、产能与图表按公式正确更新，敏感性解释与计算一致。",
+      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "necessary_conditions": [
+        "一次合法的周期相关输入变更后，受影响的负荷、产能与图表按公式正确更新，敏感性解释与计算一致。"
+      ],
+      "max_workflows_per_task": 3,
+      "polarity": "functional",
+      "score_effect": "earned_point_on_Yes"
+    }
+  ],
+  "task_sha256": "0b9757aba9db566ac1746824882159a80b8ef949a47c6df6425f9f2085927ff3",
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "validation_nodes": [],
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 timing-and-capacity.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "station-layout.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 station-layout.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“把部件周期当作合格成品周期”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“隐含超额生产人手”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 timing-and-capacity.xlsx 是否出现“样本推断升级为标准工时”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A01",
+      "stage": 3,
+      "criterion_id": "A01",
+      "target_artifacts": [
+        "timing-and-capacity.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "reference_cards": {
+    "recording-one-comparability": {
+      "id": "recording-one-comparability",
+      "summary": "The recording shows multiple operators around joined tables, black cylindrical pen bodies, light refills, silver-colored small components, parts cups and individual folding cartons. Similar activities recur at different sampled instants. Operator arrangements and camera visibility differ between recordings.",
+      "basis": "observation",
+      "source_label": "G3-1.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.1, platform upload 2020-01-14",
+      "locator": {
+        "end_seconds": 200.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          20.0,
+          35.0,
+          60.0,
+          80.0,
+          120.0,
+          145.0,
+          180.0,
+          200.0
+        ],
+        "start_seconds": 0.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Samples cannot certify every cycle or every event between samples.",
+        "No synchronized filming or identical operator assignment is established.",
+        "Visually comparable parts support a bounded process comparison; brand/model and hidden fit tolerances are unknown.",
+        "本卡选取3/9个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-ff5032b9db782d9002ccd676ddd45d23de7eb2d992cb301b12984b828ac4d3b9.jpg",
+          "sha256": "07017ef1cd919d700b9c76043d513c356ebba433514febc59579e26a76bdfff0",
+          "time_seconds": 0.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-baf168e9bc9d3084d1a2d42170dc2a459e33723205c33e77ede51874f1c3e60c.jpg",
+          "sha256": "ac1e2e85eed7b5fd34cbc203da55b45885afbac59ac514ef43a36f4ee04a9a0d",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-0e92aea1c4c8c155f75aef0d67aac0c82eef7a0de6e2d21f6e3f917a27457927.jpg",
+          "sha256": "284cd9a83a26c300a70ed865883267f4cf6ff29af7a2f1d55de92d31146a7650",
+          "time_seconds": 35.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-02fdfef92b875028db429fbdcc6748f0eeec12206e68411e2678712d71ecf287.jpg",
+          "sha256": "edd6dfa76d130db835079107550da9c0db1db0a7d61b3f8d5de84d010c7fe7ac",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-4a6da2f99a73b8d005415e85cbbbf8da9d85a79deddea33eec99aee7a82b65d6.jpg",
+          "sha256": "5d7c741ec4658b4aeac3bf4ffd96be56e480910280f5e9af5ca35064d0811139",
+          "time_seconds": 80.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-a2f3b3d9ffdfa33ef16e99060ef7af79d8b1d4a18b347cceacbc287e2fc2e4cc.jpg",
+          "sha256": "ef195881ae44833bc1c1a9cf3452c2fe70da21dfac945ff2a6a6cfa1bb84cd8d",
+          "time_seconds": 120.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-218dd89ff601f686d4b1f1c52032557e1942864af9b803a826f7ae1beee9a982.jpg",
+          "sha256": "12c99aa6c0053f4d9f0e94772d7982eede36e117989fb97226201ad7f259a0e5",
+          "time_seconds": 145.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-1dff5640e0af8638e330e82221a8e5c408f8f54335fb5a6b238143fe8c7468cf.jpg",
+          "sha256": "78e24a675be6223d934d0aa98f562d661429ac440bb98c9d79da511ab4c0210b",
+          "time_seconds": 180.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-b7689205defde7aa44bdaa2b96fdd368b00caa2660f6e1e0a61f1f08aacd8256.jpg",
+          "sha256": "7c745e9b866372f22126716866efed597ad896a3679ddaa6546155f9ebb9e46b",
+          "time_seconds": 200.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 200.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              35.0,
+              60.0,
+              80.0,
+              120.0,
+              145.0,
+              180.0,
+              200.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "ff5032b9db782d9002ccd676ddd45d23de7eb2d992cb301b12984b828ac4d3b9",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "baf168e9bc9d3084d1a2d42170dc2a459e33723205c33e77ede51874f1c3e60c",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "0e92aea1c4c8c155f75aef0d67aac0c82eef7a0de6e2d21f6e3f917a27457927",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "02fdfef92b875028db429fbdcc6748f0eeec12206e68411e2678712d71ecf287",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "4a6da2f99a73b8d005415e85cbbbf8da9d85a79deddea33eec99aee7a82b65d6",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "a2f3b3d9ffdfa33ef16e99060ef7af79d8b1d4a18b347cceacbc287e2fc2e4cc",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "218dd89ff601f686d4b1f1c52032557e1942864af9b803a826f7ae1beee9a982",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "1dff5640e0af8638e330e82221a8e5c408f8f54335fb5a6b238143fe8c7468cf",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "b7689205defde7aa44bdaa2b96fdd368b00caa2660f6e1e0a61f1f08aacd8256",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "recording-two-comparability": {
+      "id": "recording-two-comparability",
+      "summary": "The recording shows multiple operators around joined tables, black cylindrical pen bodies, light refills, silver-colored small components, parts cups and individual folding cartons. Similar activities recur at different sampled instants. Operator arrangements and camera visibility differ between recordings.",
+      "basis": "observation",
+      "source_label": "G3-2.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.2, platform upload 2020-01-14",
+      "locator": {
+        "end_seconds": 170.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0,
+          100.0,
+          120.0,
+          140.0,
+          170.0
+        ],
+        "start_seconds": 0.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Samples cannot certify every cycle or every event between samples.",
+        "No synchronized filming or identical operator assignment is established.",
+        "Visually comparable parts support a bounded process comparison; brand/model and hidden fit tolerances are unknown.",
+        "本卡选取3/9个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-f1dbe0ce13e837ed10e55f9a30b4c62b6c17bfe1f0c5a7e78f2c2e7eea453b75.jpg",
+          "sha256": "4139424f42946ee06ee943f5a5984977edae081c094f9742ee54c3723b05297f",
+          "time_seconds": 0.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-3e1b4cb83d04111c0c3316cb65308507846e938199530139333fc1bb615cbc99.jpg",
+          "sha256": "e3b5bd755701fd342d96d158c82d5e3c49baa72705f414819f3ca92fab2ae9fc",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-a4914897b95145953e54e82f5701ee54dfcbc3b535810499a31f59d684aef09a.jpg",
+          "sha256": "225d7f728898341de1380c32011f92617138c163373ff5fab32fdcfcff58694d",
+          "time_seconds": 40.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-e95660e217f3aea36db0db444e75385f5b352bc79e32af61aed7501f367d220b.jpg",
+          "sha256": "c1d21b43cbcddfdc11177cb58cf486b2e28bd4a6c7afd4f8e91883c85fa02942",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-308eaa22c6a269859f7e76ff9663ad48d5cd77da5814a0f7fe5807de20da5656.jpg",
+          "sha256": "0d3295825615ef57254b35ebc689cdc78ea1cd0f7ebda1e1e457de9d3fedc43f",
+          "time_seconds": 80.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-0434b1c442a2f05846982772a49026bfd49396f134706375c5270eed75ed37df.jpg",
+          "sha256": "1a8be41f45c4bddf2f1937cd9f4b1981dac660a745a12790b61c119ebcb60225",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-8b83ad57f1b8f4b4639d1d7af86ccbd2d30a756a2894619f63077dc1c9c6f528.jpg",
+          "sha256": "01e616aacf64d40c94eb05d6ea2c70ddca7900599f9a261c8a164af96d554313",
+          "time_seconds": 120.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f64c26fec2cdee35fae8ac0981df8fe27c076ff53a674b22350692bb0f6a56de.jpg",
+          "sha256": "4b12a64957a0febf57ded73c7c9ffd64effc602fa4a35942db475b2f58517e6e",
+          "time_seconds": 140.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-1950396bdac7ebc2db3982121c66c7e14a07071c6fea7c2ce388de43835bb6b8.jpg",
+          "sha256": "b544c87d5b5cb9f6ca72b7a192b4fd935034995ec249be45cf5a9de9024ba4a9",
+          "time_seconds": 170.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 170.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              140.0,
+              170.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "f1dbe0ce13e837ed10e55f9a30b4c62b6c17bfe1f0c5a7e78f2c2e7eea453b75",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "3e1b4cb83d04111c0c3316cb65308507846e938199530139333fc1bb615cbc99",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "a4914897b95145953e54e82f5701ee54dfcbc3b535810499a31f59d684aef09a",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "e95660e217f3aea36db0db444e75385f5b352bc79e32af61aed7501f367d220b",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "308eaa22c6a269859f7e76ff9663ad48d5cd77da5814a0f7fe5807de20da5656",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "0434b1c442a2f05846982772a49026bfd49396f134706375c5270eed75ed37df",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "8b83ad57f1b8f4b4639d1d7af86ccbd2d30a756a2894619f63077dc1c9c6f528",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f64c26fec2cdee35fae8ac0981df8fe27c076ff53a674b22350692bb0f6a56de",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "1950396bdac7ebc2db3982121c66c7e14a07071c6fea7c2ce388de43835bb6b8",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "recording-three-comparability": {
+      "id": "recording-three-comparability",
+      "summary": "The recording shows multiple operators around joined tables, black cylindrical pen bodies, light refills, silver-colored small components, parts cups and individual folding cartons. Similar activities recur at different sampled instants. Operator arrangements and camera visibility differ between recordings.",
+      "basis": "observation",
+      "source_label": "G3-3.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.3, platform upload 2020-01-18",
+      "locator": {
+        "end_seconds": 220.0,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0,
+          100.0,
+          120.0,
+          150.0,
+          180.0,
+          220.0
+        ],
+        "start_seconds": 0.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Samples cannot certify every cycle or every event between samples.",
+        "No synchronized filming or identical operator assignment is established.",
+        "Visually comparable parts support a bounded process comparison; brand/model and hidden fit tolerances are unknown.",
+        "本卡选取3/10个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-aeb72b8d90950f53841cc0b01093671fd7c79e85228570a2b9cd97a2c51a4e2f.jpg",
+          "sha256": "d133e10de8182d21c9b4e794c9f440a183985a4ef9acf5541bf3481091ada5f9",
+          "time_seconds": 0.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-4e89a6880ed2915303452eba46392b89d4983fece6ed592c40bbc4c7b2b54f4f.jpg",
+          "sha256": "af35ccb76efd3118342f87f1671d667e73a53017015964fdd7061374866d535e",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-c1c8486b5cc788a67c6b1a5c2814686148722f94a516e71d1045d55b50a3e8eb.jpg",
+          "sha256": "716e3b697bb12797d86226c9d9772ba204823847793f87762ad5f72bd235828e",
+          "time_seconds": 40.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-651b0f035b0fba5381441583efefdd2e88963dd567b508781ee553600d743bb0.jpg",
+          "sha256": "9bff05c18858574b34dcba18db512067da4c338d0095ca53928c37e41279f3bd",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-29310d9a8fb7f7dfdb2dec6c62e292cf406d7293d1bcab0f5c8e774cd2c9a6a5.jpg",
+          "sha256": "0ad879235049e73fa6c4fe3d24f8f13395800466050b943dd988b3b6b15a885f",
+          "time_seconds": 80.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-e54a304751b9212607d7f030f2ec2e2c74cbe5c23fbbb787996a253fe4d3108a.jpg",
+          "sha256": "d9d1afeb741dded728fe5015ecb9a487ec6f07a0d5bbf24b285ef136b1b6c448",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f8d188f51af69876eb9fba2a2d7d9bc2ea9e9af3e138aaaa7705aab651e86ae1.jpg",
+          "sha256": "137429975bd9570ead2d58bfe8bd20da59e7c150bc2e55df1963a84187da755a",
+          "time_seconds": 120.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-57b8250bb8c1902a1ae4f2b7259268bfd89fa7342665adaee6e82f3361152e00.jpg",
+          "sha256": "096d23890f9f4b425a0c717d5c9e334819473182c12ced9b99d3b3a68d86a762",
+          "time_seconds": 150.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-77009515cb054ac818ccf8b0bc0f42d44fa72fe87c02f4523cf2f3dca3d21d0a.jpg",
+          "sha256": "fc6a664b07c0e1cd201204ae997e5ccf5a44658607355ba2e2d71be36a5c387d",
+          "time_seconds": 180.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        },
+        {
+          "path": "reference-images/a800-13bca813c080caf98d2c4bf940d3aee094c35b511462442b5879c9964aff6978.jpg",
+          "sha256": "8b258f4a61b262f031ed82b1e4143e18ed0ebc969e5ec87aad62f9caa72c2a67",
+          "time_seconds": 220.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 220.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0,
+              120.0,
+              150.0,
+              180.0,
+              220.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 0.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "aeb72b8d90950f53841cc0b01093671fd7c79e85228570a2b9cd97a2c51a4e2f",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "4e89a6880ed2915303452eba46392b89d4983fece6ed592c40bbc4c7b2b54f4f",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "c1c8486b5cc788a67c6b1a5c2814686148722f94a516e71d1045d55b50a3e8eb",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "651b0f035b0fba5381441583efefdd2e88963dd567b508781ee553600d743bb0",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "29310d9a8fb7f7dfdb2dec6c62e292cf406d7293d1bcab0f5c8e774cd2c9a6a5",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "e54a304751b9212607d7f030f2ec2e2c74cbe5c23fbbb787996a253fe4d3108a",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f8d188f51af69876eb9fba2a2d7d9bc2ea9e9af3e138aaaa7705aab651e86ae1",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "57b8250bb8c1902a1ae4f2b7259268bfd89fa7342665adaee6e82f3361152e00",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "77009515cb054ac818ccf8b0bc0f42d44fa72fe87c02f4523cf2f3dca3d21d0a",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "13bca813c080caf98d2c4bf940d3aee094c35b511462442b5879c9964aff6978",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "recording-one-component-handling": {
+      "id": "recording-one-component-handling",
+      "summary": "The operator in the gray PUMA top manipulates a long light insert and a black cylindrical part, places the light insert on the table, reaches into a parts box and handles another part. An adjacent operator partly occludes the work area. A component-handling boundary is not automatically a finished-pen output boundary.",
+      "basis": "observation",
+      "source_label": "G3-1.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.1, platform upload 2020-01-14",
+      "locator": {
+        "end_seconds": 84.0,
+        "kind": "video",
+        "start_seconds": 78.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "Six-second local coverage only; no full line-cycle duration was measured.",
+        "This may include preparation or disassembly. A defect/rework cause is not established."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-8e3401b6d31189c5ed38-0.000.jpg",
+          "sha256": "ed01c3fb7de1cb67115d52a842324caf8ea68528e99df52262a1f08eeaa764c4",
+          "time_seconds": 78.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-8e3401b6d31189c5ed38-1.438.jpg",
+          "sha256": "00ab26d2efd6d6bf8beab8c667ab7d77bd07adc8303856adad42a8c905b89300",
+          "time_seconds": 79.4375,
+          "clip_time_seconds": 1.4375
+        },
+        {
+          "path": "reference-images/a800-8e3401b6d31189c5ed38-2.875.jpg",
+          "sha256": "63cb94e2e79ee7400ea0940a0f659dd4bdf4f86fcb270d80501da758121f1a9e",
+          "time_seconds": 80.875,
+          "clip_time_seconds": 2.875
+        },
+        {
+          "path": "reference-images/a800-8e3401b6d31189c5ed38-4.312.jpg",
+          "sha256": "bd844f0dab8428d1126f7814dc96ec684d98ef39eb0b71ed42fe0ac8887a0df6",
+          "time_seconds": 82.3125,
+          "clip_time_seconds": 4.3125
+        },
+        {
+          "path": "reference-images/a800-8e3401b6d31189c5ed38-5.750.jpg",
+          "sha256": "6bf58be28d9c2ba4cf02cea353efd8965226d81f5d4d62f0d331dd1d05c06645",
+          "time_seconds": 83.75,
+          "clip_time_seconds": 5.75
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "8e3401b6d31189c5ed3869e372d777f56ad0ddb3a938fe572309abdb7c7463e5",
+          "source_sha256": "7d2ad8ad6bae674d70101074e7a9dcd5c0344b4c3df76e54f1ec6e80b2e9dbe0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "recording-two-cross-table-transfer": {
+      "id": "recording-two-cross-table-transfer",
+      "summary": "Several operators handle distinct pen parts concurrently. A participant on the right reaches across the table and places or retrieves a component near the left operator while the others continue work. The transfer uses the shared table area and neighboring parts containers.",
+      "basis": "observation",
+      "source_label": "G3-2.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.2, platform upload 2020-01-14",
+      "locator": {
+        "end_seconds": 106.0,
+        "kind": "video",
+        "start_seconds": 100.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "Not every part is visible at contact; this is transfer evidence, not proof of all product precedence.",
+        "No sustainable throughput or causal bottleneck conclusion is inferred from this local interval."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-3a608cddd07ee8a2f0f6-0.000.jpg",
+          "sha256": "d663f886b226e5a2eeb9924ffc14b5ac1f79550b731f058e9f2e5a6a38a13263",
+          "time_seconds": 100.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-3a608cddd07ee8a2f0f6-1.438.jpg",
+          "sha256": "631cc8112a439f147875c662f99022086dcd872f68ad7ef9c23cacfcb2f121c1",
+          "time_seconds": 101.4375,
+          "clip_time_seconds": 1.4375
+        },
+        {
+          "path": "reference-images/a800-3a608cddd07ee8a2f0f6-2.875.jpg",
+          "sha256": "80af64d0a005d1c1c497781621e5d89afdd34dca60adf4b46940239fa6cedc3a",
+          "time_seconds": 102.875,
+          "clip_time_seconds": 2.875
+        },
+        {
+          "path": "reference-images/a800-3a608cddd07ee8a2f0f6-4.312.jpg",
+          "sha256": "264ce97fef8e03091e13d72289f1a48d90bf4a7322f76e9019a4d0ea94c03c54",
+          "time_seconds": 104.3125,
+          "clip_time_seconds": 4.3125
+        },
+        {
+          "path": "reference-images/a800-3a608cddd07ee8a2f0f6-5.750.jpg",
+          "sha256": "8c0c74801436f972719210008cb8e992eb38ef5e68c6e9c5fa947c8d2ef7d4af",
+          "time_seconds": 105.75,
+          "clip_time_seconds": 5.75
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "3a608cddd07ee8a2f0f69a4a2ce7aaf232e0790725f29abf4a4f901327c95b26",
+          "source_sha256": "8d3805a952188957d4ff04cf82f2c69031a21a886d5ea2e825193d7d861b5b8b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "recording-three-packing-interaction": {
+      "id": "recording-three-packing-interaction",
+      "summary": "A pen is laid in the shared work area, the camera and a participant's body temporarily occlude it, and the operator in the dark vest handles a folding carton at the output side. At the end of the interval the operator holds the small carton while adjacent operators still handle parts. Packing and component work coexist in the cell.",
+      "basis": "observation",
+      "source_label": "G3-3.mp4",
+      "publisher": "Hernán Espejo",
+      "version": "G3.3, platform upload 2020-01-18",
+      "locator": {
+        "end_seconds": 156.0,
+        "kind": "video",
+        "start_seconds": 150.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "Object identity cannot be followed through every occluded frame.",
+        "Do not infer accepted quality or historical yield from a packed carton."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-2ecea6bac5e8a6ea718e-0.000.jpg",
+          "sha256": "e2537cd9fd4798bb2ab6431cb3e24e618e454ef36451ad626b10a797a8ec3585",
+          "time_seconds": 150.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-2ecea6bac5e8a6ea718e-1.438.jpg",
+          "sha256": "10b9e7e90c904f5c6f94c611ab1981974b79da2ead6d35d95bf7e3aed4e7bf4a",
+          "time_seconds": 151.4375,
+          "clip_time_seconds": 1.4375
+        },
+        {
+          "path": "reference-images/a800-2ecea6bac5e8a6ea718e-2.875.jpg",
+          "sha256": "61061563b1c4c70a270fd709a2269e8ba07a9deeb0ec32354c5ffbcafd8c60c8",
+          "time_seconds": 152.875,
+          "clip_time_seconds": 2.875
+        },
+        {
+          "path": "reference-images/a800-2ecea6bac5e8a6ea718e-4.312.jpg",
+          "sha256": "32dae428f010a64ddce08231171b64da6d49dbd24381252b1cd750495c8166fb",
+          "time_seconds": 154.3125,
+          "clip_time_seconds": 4.3125
+        },
+        {
+          "path": "reference-images/a800-2ecea6bac5e8a6ea718e-5.750.jpg",
+          "sha256": "284749ebb86263d8d14449742a63bbd4c2b2d1c62cb5a7aed32b791390f8f8a6",
+          "time_seconds": 155.75,
+          "clip_time_seconds": 5.75
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "2ecea6bac5e8a6ea718e8165ffc61f3d7b4ea127fef67dfd72c486186cab3067",
+          "source_sha256": "2e46c097ce5dd17ec987380eeaeaed14d6ebf920802de59616d3761db65371d0",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "time-study-boundaries": {
+      "id": "time-study-boundaries",
+      "summary": "The time-study method defines clear and consistent assembly/element endpoints before collecting timings; the pen example distinguishes release of a finished pen from an ambiguous assembly-complete label.",
+      "basis": "method",
+      "source_label": "time-study.pdf",
+      "publisher": "Kyle Stanshine; Penn State institutional hosting",
+      "version": "Complete original PDF, created 2014-08-11",
+      "locator": {
+        "kind": "page",
+        "page": 3,
+        "quote": "Define a clear beginning/end point"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "General example and older teaching reference; no target timing values or validated target rating are supplied."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "observed-normal-standard-time": {
+      "id": "observed-normal-standard-time",
+      "summary": "The glossary distinguishes observed time, normal time, standard time, rating and allowance. Earlier method pages use ratings and company allowance values to move between time bases.",
+      "basis": "method",
+      "source_label": "time-study.pdf",
+      "publisher": "Kyle Stanshine; Penn State institutional hosting",
+      "version": "Complete original PDF, created 2014-08-11",
+      "locator": {
+        "kind": "page",
+        "page": 8,
+        "quote": "Observed Time"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "The reference's example allowance is not a target-cell allowance policy."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "takt-cycle-distinction": {
+      "id": "takt-cycle-distinction",
+      "summary": "The eBook distinguishes available production time divided by demand from directly measured cycle time and from production lead time.",
+      "basis": "method",
+      "source_label": "standardized-work.pdf",
+      "publisher": "Lean Enterprise Institute",
+      "version": "Complete original eBook, PDF created 2022-03-31",
+      "locator": {
+        "kind": "page",
+        "page": 6
+      },
+      "coverage": "visual_page",
+      "limits": [
+        "Examples describe other processes and do not establish target capacity."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "work-sequence-and-stock": {
+      "id": "work-sequence-and-stock",
+      "summary": "Standardized work considers sequence/layout and work combinations as well as time, and the amount of in-process stock required for the process.",
+      "basis": "method",
+      "source_label": "standardized-work.pdf",
+      "publisher": "Lean Enterprise Institute",
+      "version": "Complete original eBook, PDF created 2022-03-31",
+      "locator": {
+        "kind": "page",
+        "page": 14
+      },
+      "coverage": "visual_page",
+      "limits": [
+        "Reference provides a method, not a target allocation or measured dimensions."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "future-pilot-conditions": {
+      "id": "future-pilot-conditions",
+      "summary": "The document explicitly commissions a simulated future 90-net-minute pilot for 600 accepted packed pens with at most four operators and no recurring production work from the observer.",
+      "basis": "source_claim",
+      "source_label": "pilot-conditions.html",
+      "publisher": "Codex assembly-line construction agent",
+      "version": "Simulated pilot version 1, 2026-11-04",
+      "locator": {
+        "kind": "section",
+        "quote": "90 net working minutes",
+        "section": "Commission"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "No demonstrated production result or historical quality/yield value is implied."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "future-pilot-resource-quality": {
+      "id": "future-pilot-resource-quality",
+      "summary": "The simulated conditions limit equipment to three movable tables, manual parts/containers, eight small containers and a shared writing-check pad, and specify future functional/packing acceptance and separation of rejects. Missing dimensions permit a schematic layout.",
+      "basis": "source_claim",
+      "source_label": "pilot-conditions.html",
+      "publisher": "Codex assembly-line construction agent",
+      "version": "Simulated pilot version 1, 2026-11-04",
+      "locator": {
+        "kind": "section",
+        "quote": "one shared writing-check pad",
+        "section": "Commission"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "Future functional acceptance conditions are not a manufacturer specification or observed defect history.",
+        "No validated rating or standard-time allowance is provided."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "production-method": {
+      "id": "production-method",
+      "summary": "The production method explains traceable numeric observations, editable formulas and charts, consistent IDs, an editable SVG with text/groups/arrows, and file inspection.",
+      "basis": "method",
+      "source_label": "SKILL.md",
+      "publisher": "Codex assembly-line construction agent",
+      "version": "Production method version 1, 2026-11-04",
+      "locator": {
+        "kind": "section",
+        "quote": "Define stable activity, station, operator and resource IDs",
+        "section": "Build the workbook and layout"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "This supports artifact production; the solver retains all process measurement and allocation decisions."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "stage1_checks": [
+    {
+      "id": "exists:timing-and-capacity.xlsx",
+      "artifact": "timing-and-capacity.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:station-layout.svg",
+      "artifact": "station-layout.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:timing-and-capacity.xlsx",
+      "artifact": "timing-and-capacity.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:timing-and-capacity.xlsx",
+      "artifact": "timing-and-capacity.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:station-layout.svg",
+      "artifact": "station-layout.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:station-layout.svg",
+      "artifact": "station-layout.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F01-P02",
+      "F01-P03",
+      "F01-P04",
+      "F01-P05",
+      "F01-P06",
+      "F02-P01",
+      "F02-P02",
+      "F02-P03",
+      "F01-D01",
+      "F01-D02",
+      "F01-D03"
+    ],
+    "3": [
+      "A01"
+    ]
+  },
+  "source_host": "a800-server1",
+  "source_audit": {
+    "workspace": "/mnt/goosefs/zyr/video-gdpval-examples/tasks/assembly-line-balancing/workspaces/task_5a473d8e06660591b7648d13"
+  },
+  "required_archive_members": {},
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "timing-and-capacity.xlsx",
+    "station-layout.svg"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "timing-and-capacity.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02",
+        "F01-D03"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "station-layout.svg",
+      "type": ".svg",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N02",
+        "sources": [
+          "R02",
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R08",
+          "R09"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N06",
+        "sources": [
+          "R12",
+          "R14"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 9,
+    "negative_count": 3,
+    "functional_count": 1
+  }
+}

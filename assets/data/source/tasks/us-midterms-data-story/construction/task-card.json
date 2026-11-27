@@ -1,0 +1,99 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Present a clear editorial explanation and let readers inspect regions or races, the historical comparison and reporting status through coherent selections and filters.",
+        "Show the reporting universe, cutoff, source attribution and consequential limits of comparison; keep narrative, map, counts and audiovisual excerpts consistent."
+      ],
+      "format": "other",
+      "path": "story/index.html",
+      "purpose": "Interactive election-news story with local maps, charts and contextual excerpts."
+    },
+    {
+      "acceptance_criteria": [
+        "Use stable geographic and race identifiers, appropriate coordinate information and understandable fields; retain source/update status and distinguish unreported, uncontested and inapplicable values.",
+        "Keep temporal/geographic join decisions and derived measures inspectable through dataset fields and metadata, with totals agreeing with the published products."
+      ],
+      "format": "other",
+      "path": "election-results.gpkg",
+      "purpose": "Reusable spatial dataset linking the reported measures, electoral units and geographic boundaries."
+    },
+    {
+      "acceptance_criteria": [
+        "Open with local relative data links and retain editable layers, classification, labels, legends and publication layouts for the selected comparisons.",
+        "Use suitable projections and visual encodings, making reporting coverage and meaningful uncertainty visible rather than depicting missing data as an electoral result."
+      ],
+      "format": "other",
+      "path": "election-maps.qgz",
+      "purpose": "Working cartographic product for the graphics desk, using the delivered spatial dataset."
+    },
+    {
+      "acceptance_criteria": [
+        "Answer a clear reader question through readable geography, comparison graphics, legends and annotations, matching the dataset, map project and story at the same cutoff."
+      ],
+      "format": "other",
+      "path": "election-map.svg",
+      "purpose": "Editable one-page news map and comparison graphic for publication."
+    },
+    {
+      "acceptance_criteria": [
+        "Explain the consequential pattern through synchronized maps, contextual excerpts, captions and narration, retaining the real dates and places of source footage.",
+        "Maintain consistent numbers, classifications and certainty across the video, story and maps; distinguish reported counts, media calls and certified results where applicable."
+      ],
+      "format": "mp4",
+      "path": "election-explainer.mp4",
+      "purpose": "Forty-five to sixty-second map-led news video combining data animation and authentic source footage."
+    }
+  ],
+  "difficulty_rationale": "Reconcile asynchronous results and footage, define comparable electoral units and baselines, and coordinate geographic joins, map design, interaction and timed reporting. Removing video prevents reliable contextual excerpt selection and the commissioned place-specific audiovisual narrative.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Cover the 2026 congressional midterms with an explicit publication cutoff on or before 2026-11-09 and a reporting universe supported by genuine released data. State the geographic and historical scope rather than implying unsupported completeness.",
+    "Retain the QGIS map and spatial dataset as cartographic products. No separate data-processing notebook/program or native video-editing project is commissioned."
+  ],
+  "flexible_preferences": [
+    "Prefer a national chamber overview with a consistently mapped Senate or bounded House comparison, selected after checking data availability and boundary comparability."
+  ],
+  "id": "us-midterms-data-story",
+  "input_limits": {
+    "max_files": 18,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 17,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Seven videos: six complementary public statements, interviews or field/results reports spanning relevant places and reporting times, plus one election-map storytelling reference about another election. Include contextual footage that permits examination of selected excerpts and visible reporting conditions.",
+    "Ten to eleven non-video files covering genuinely released result data, a comparable historical baseline, relevant geographic boundaries, race/seat identifiers, source status and applicable election/cartographic references.",
+    "The non-video total includes two distinct election-desk archive items with identifiable dates or geographic scope and one concise mapping/web/video production SKILL.md."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For a general-interest newsroom, produce a data-led explanation of the 2026 United States congressional midterms. Reconcile released results and public statements at a common cutoff, compare a documented historical baseline, and deliver an interactive story, reusable spatial data, a working map, a publication graphic and a short map-led video.",
+  "occupation": "Data journalist and news cartographer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-09",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 7,
+  "video_count_min": 7,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines whether an excerpt represents an expectation, a contemporaneous update or a later assessment and how it relates to the selected data cutoff.",
+      "description": "Different recordings retain update times, speaker context, on-screen geography and the surrounding exchange or sequence behind candidate excerpts.",
+      "id": "reporting-time-and-statement-context"
+    },
+    {
+      "decision_impact": "Determines contextual shot selection, geographic labels and synchronized map/video sequences; a results spreadsheet cannot supply these production decisions.",
+      "description": "Target footage supplies actual places, speakers and reporting sequences, while the separate reference demonstrates map-to-footage transitions and explanatory timing.",
+      "id": "geographic-visual-narrative"
+    }
+  ],
+  "workflow": "Election-result reconciliation, geographic comparison and interactive/animated news production"
+}

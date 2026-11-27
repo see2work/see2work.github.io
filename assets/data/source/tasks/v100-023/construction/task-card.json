@@ -1,0 +1,75 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Classify actual visible impact conditions and distinguish supported feature identity from caption/alias-based candidate matching.",
+        "Keep the result useful offline and preserve genuinely editable structures and necessary dependencies.",
+        "Retain actual source-player,feature-ID,version and uncertainty trace without claiming unprovided physical/camera measurements."
+      ],
+      "format": "xlsx",
+      "path": "media-feature-register.xlsx",
+      "purpose": "Editable catalogue of actual source views,feature candidates,identity/condition basis,source version and review disposition."
+    },
+    {
+      "acceptance_criteria": [
+        "Make the catalogue useful for later reuse while keeping different event dates,current dataset scope and unresolved camera/site detail explicit.",
+        "Keep the result useful offline and preserve genuinely editable structures and necessary dependencies.",
+        "Retain actual source-player,feature-ID,version and uncertainty trace without claiming unprovided physical/camera measurements."
+      ],
+      "format": "other",
+      "path": "catalogue-review.html",
+      "purpose": "Self-contained offline illustrated review with useful filters for matched versus unresolved source/feature records."
+    }
+  ],
+  "difficulty_rationale": "Initial intent:cross-modal view/feature association,geographic identity/version scoping and editable professional production. Final estimate follows inspected geometry and source subgraph,not feature/file counts.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Classify actual visible impact conditions and distinguish supported feature identity from caption/alias-based candidate matching.",
+    "Make the catalogue useful for later reuse while keeping different event dates,current dataset scope and unresolved camera/site detail explicit."
+  ],
+  "flexible_preferences": [
+    "Different defensible feature associations,scoped uncertainty dispositions and professional layouts are acceptable."
+  ],
+  "id": "v100-023",
+  "input_limits": {
+    "max_files": 15,
+    "max_images": 2,
+    "max_records": 14,
+    "min_files": 8,
+    "min_images": 0,
+    "min_records": 5
+  },
+  "input_requirements": [
+    "The current collection originalNPS2022floodrecording and authentic publication/recovery/library records.",
+    "Original authoritativeNPSpublicroad/trailfeature responses and source service/schema metadata with exact request/version/SHA provenance.",
+    "Authored archive recipient conditions and a generic offline geospatial production skill."
+  ],
+  "max_search_rounds": 5,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "Prepare a reusable reconciled media/feature catalogue for an archive team,linking actual flood-impact views to genuine public geographic feature records and flagging alias,version and support gaps for review. This is an authored historical archive/GIS commission;it does not certify current access or engineering conditions.",
+  "occupation": "Geospatial data librarian",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-03",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 1,
+  "video_count_min": 1,
+  "video_requirements": [
+    {
+      "decision_impact": "A geographic feature name or recovery article cannot establish the actual recorded pavement,bank,water,bridge or trail condition used in the spatial/media catalogue.",
+      "description": "Actual visible impact types,subject/framing and source-player positions from distinct recorded scenes.",
+      "id": "visible-condition-index"
+    },
+    {
+      "decision_impact": "The work must relate particular recorded conditions to appropriate geographic context rather than list every feature or map unrelated coordinates.",
+      "description": "Source-caption locality context and actual visual differences across recorded scenes for candidate feature association and uncertainty handling.",
+      "id": "source-feature-alignment"
+    }
+  ],
+  "workflow": "Yellowstone video and feature catalogue reconciliation"
+}

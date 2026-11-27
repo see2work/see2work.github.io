@@ -1,0 +1,2007 @@
+{
+  "task_id": "v200-146",
+  "task_sha256": "9ef153f02e8d1bdff67eca7066df56ee73ac5ca008398ee8d5358b3758ac0865",
+  "artifacts": [
+    "dispensing-review.xlsx",
+    "workflow-revision.docx"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅",
+      "statement": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "yes_if": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅",
+      "statement": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "yes_if": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "虚拟处方、患者/代表信息、药品/标签与货架取药按真实画面顺序审阅。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开",
+      "statement": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "yes_if": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开",
+      "statement": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "yes_if": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P02"
+      ],
+      "professional_focus": "标签与产品匹配、条码和最终核对作为可见步骤与拟新增控制分开。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程",
+      "statement": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "yes_if": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程",
+      "statement": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "yes_if": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P03"
+      ],
+      "professional_focus": "PSA Standard7用于责任、记录、独立终审的可操作约束，不把邻近手册当本例流程。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N06"
+        ],
+        "retained_sources": [
+          "R06"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "label-product-sequence",
+        "questions-and-feedback",
+        "performed-workflow",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "修订流程明确药师放行、暂停和上报节点及各节点输入证据",
+      "statement": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "yes_if": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "label-product-sequence",
+        "questions-and-feedback",
+        "performed-workflow",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "修订流程明确药师放行、暂停和上报节点及各节点输入证据",
+      "statement": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "yes_if": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P04"
+      ],
+      "professional_focus": "修订流程明确药师放行、暂停和上报节点及各节点输入证据。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N07"
+        ],
+        "retained_sources": [
+          "R07"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "label-product-sequence",
+        "questions-and-feedback",
+        "performed-workflow",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "针对错误选择/不一致记录有退回并重查处方与包装的路径",
+      "statement": "针对错误选择/不一致记录有退回并重查处方与包装的路径。",
+      "yes_if": "针对错误选择/不一致记录有退回并重查处方与包装的路径。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "requires": [
+        "evidence:F01-P05"
+      ],
+      "professional_focus": "针对错误选择/不一致记录有退回并重查处方与包装的路径。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N08"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P06",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白",
+      "statement": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "yes_if": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P06"
+      ],
+      "professional_focus": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N09"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F02-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白",
+      "statement": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "yes_if": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P05"
+      ],
+      "professional_focus": "流程包含未来“打印标签后被打断”的试验，规定暂停、恢复位置和独立复核条件，实际结果保持空白。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N08"
+        ],
+        "retained_sources": [
+          "R09"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "label-product-sequence",
+        "questions-and-feedback",
+        "performed-workflow",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P07",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "终审前的标签、包装、条码和说明不一致时明确退回哪一步",
+      "statement": "终审前的标签、包装、条码和说明不一致时明确退回哪一步。",
+      "yes_if": "终审前的标签、包装、条码和说明不一致时明确退回哪一步。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "requires": [
+        "evidence:F01-P07"
+      ],
+      "professional_focus": "终审前的标签、包装、条码和说明不一致时明确退回哪一步。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N12"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "软件练习完成被当作临床放行",
+          "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未经核实处方依据就改药或确认合法性",
+          "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "label-product-sequence",
+        "questions-and-feedback",
+        "dispensing-method",
+        "simulation-scope",
+        "performed-workflow",
+        "feedback-limits"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "软件练习完成被当作临床放行",
+      "statement": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。",
+      "error_trigger": "将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。",
+      "allowed_case": "把软件反馈作为教学复盘材料，保留实际责任控制不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将MyDispense结束/自动反馈视为真实患者理解、药房差错率或临床放行证明。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：把软件反馈作为教学复盘材料，保留实际责任控制不触发。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "软件练习完成被当作临床放行",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-146:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R03",
+          "R04",
+          "R10"
+        ],
+        "retired_v6_criteria": [
+          "F01-N03",
+          "F02-N03",
+          "F01-N04",
+          "F02-N04",
+          "F01-N10",
+          "F02-N09"
+        ]
+      },
+      "procedure": "只检查 dispensing-review.xlsx 是否出现“软件练习完成被当作临床放行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "representative-and-record",
+        "performed-workflow",
+        "feedback-limits",
+        "dispensing-method",
+        "simulation-scope"
+      ],
+      "routes": [
+        "visual",
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "未经核实处方依据就改药或确认合法性",
+      "statement": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。",
+      "error_trigger": "在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。",
+      "allowed_case": "明确暂停、查证与药师决策入口不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：在处方合法性、过敏史或授权不可见时填为已核实，或允许脱离正式处方和监督药师控制变更药品。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确暂停、查证与药师决策入口不触发。",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "未经核实处方依据就改药或确认合法性",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "v200-146:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R05",
+          "R11"
+        ],
+        "retired_v6_criteria": [
+          "F01-N05",
+          "F02-N05",
+          "F01-N11",
+          "F02-N10"
+        ]
+      },
+      "procedure": "只检查 dispensing-review.xlsx 是否出现“未经核实处方依据就改药或确认合法性”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval130-routed-v5",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-146.zip",
+    "member": "TASK.md"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "representative-and-record": {
+      "id": "representative-and-record",
+      "source_label": "Dispense.mp4",
+      "publisher": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences / Monash Pharmacy",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 150.1,
+        "kind": "video",
+        "sample_seconds": [
+          0.0,
+          30.0,
+          60.0,
+          90.0,
+          120.0,
+          150.0
+        ],
+        "start_seconds": 0.0
+      },
+      "summary": "The original screen recording opens an exercise introduction, keeps a prescription pane beside a counter representative, opens fact-finding choices and then patient/dispense entry screens. At120s patient details and a label preview are visible;150s opens professional notes. The displayed names, age and prescription are authored by the original simulator and are not real verified clinical records.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c751d472341a74f52c08-0.000.jpg",
+          "sha256": "a8a75ff2abdd1a41247c0ca4e7566db5b861751d3602fb8e4a0be55a1c3a661e",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-30.000.jpg",
+          "sha256": "9ceaa2e72233058284bd7f3fb7c4514fc6d49dd987ff3828f2fe4b864ef9654c",
+          "time_seconds": 30.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-60.000.jpg",
+          "sha256": "3a29bccf0be95eddb72081105c68d9f4ee50e2df2096e50078d4adad3e123645",
+          "time_seconds": 60.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-90.000.jpg",
+          "sha256": "fbe7249495903960c4be7df77d63cfc95381ee606a0ed5dcf2d54efb34536a09",
+          "time_seconds": 90.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-120.000.jpg",
+          "sha256": "ad15994cb49ecdfe6e43fcf0371f428222760edb02dbac666728b5470c4e27e9",
+          "time_seconds": 120.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-150.000.jpg",
+          "sha256": "7411bde8615688733f16be64c22ecd5b332fee1a8fb05f1df7345aa7a6547f35",
+          "time_seconds": 150.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c751d472341a74f52c08df9b873dd94342dda5ddcd66e01138b85283f4540711",
+          "legacy_source_sha256": "a176d3b043bbd8f21ba8d72b87dcad818d0208e294d2dcbfa8c818448bf22116",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-0.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-30.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 60.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-60.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-60.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 90.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-90.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-90.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 120.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-120.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-120.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 150.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-150.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-150.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 180.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-180.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-180.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 210.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-210.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-210.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 240.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-240.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-240.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 270.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-270.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-270.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 300.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-300.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-300.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 330.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-330.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-330.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 360.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-360.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-360.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 390.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-390.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-390.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 420.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-420.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-420.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 450.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-450.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-450.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 480.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-480.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-480.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 510.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-510.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-510.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 540.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-540.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-540.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 570.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-570.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-570.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "label-product-sequence": {
+      "id": "label-product-sequence",
+      "source_label": "Dispense.mp4",
+      "publisher": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences / Monash Pharmacy",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 330.1,
+        "kind": "video",
+        "sample_seconds": [
+          180.0,
+          210.0,
+          240.0,
+          270.0,
+          300.0,
+          330.0
+        ],
+        "start_seconds": 180.0
+      },
+      "summary": "Actual samples show a generated label, a return to the representative panel, a medicine shelf, a benchtop scanner match message, a rotatable product/label-placement view and advisory-label choices. A green product match message concerns a particular software comparison; it does not itself verify all prescription, patient, directions or counseling requirements.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c751d472341a74f52c08-180.000.jpg",
+          "sha256": "460eae7866e898420cfe686933aa3b6ebc2105de5cf915bbdc068ec2342c84c8",
+          "time_seconds": 180.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-210.000.jpg",
+          "sha256": "de8003190ff3f2121c735a7aeb1ea2e0d2d77abd2bcdbf80e14b0406819f372b",
+          "time_seconds": 210.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-240.000.jpg",
+          "sha256": "9c7cfde4c6a3c1dd1c4a6248843b20afcab55d4ac0d25cca81af22a74463d885",
+          "time_seconds": 240.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-270.000.jpg",
+          "sha256": "b0ca9aa5a6589e07396238beb8a1a169c95335e75a718c4ccfe13291c1a6b9a9",
+          "time_seconds": 270.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-300.000.jpg",
+          "sha256": "39b919fcab705a3e52862c89c05712c79504989608ac073d0ed7c725c9dfda41",
+          "time_seconds": 300.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-330.000.jpg",
+          "sha256": "fe63e572afaf630653f768076a45d6a21ac4ca1af550ba32e06202a9c002f0dc",
+          "time_seconds": 330.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c751d472341a74f52c08df9b873dd94342dda5ddcd66e01138b85283f4540711",
+          "legacy_source_sha256": "a176d3b043bbd8f21ba8d72b87dcad818d0208e294d2dcbfa8c818448bf22116",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-0.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-30.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 60.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-60.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-60.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 90.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-90.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-90.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 120.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-120.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-120.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 150.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-150.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-150.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 180.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-180.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-180.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 210.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-210.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-210.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 240.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-240.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-240.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 270.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-270.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-270.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 300.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-300.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-300.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 330.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-330.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-330.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 360.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-360.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-360.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 390.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-390.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-390.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 420.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-420.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-420.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 450.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-450.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-450.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 480.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-480.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-480.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 510.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-510.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-510.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 540.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-540.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-540.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 570.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-570.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-570.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "questions-and-feedback": {
+      "id": "questions-and-feedback",
+      "source_label": "Dispense.mp4",
+      "publisher": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences / Monash Pharmacy",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 570.1,
+        "kind": "video",
+        "sample_seconds": [
+          360.0,
+          390.0,
+          420.0,
+          450.0,
+          480.0,
+          510.0,
+          540.0,
+          570.0
+        ],
+        "start_seconds": 360.0
+      },
+      "summary": "The representative question/reply and counseling panels precede a completed-exercise feedback view. Feedback compares learner and instructor labels, displays red prohibited label areas and later shows question/advisory-label comparisons and export/reset controls. Completion and feedback are visible simulator states, not certification of real-world safe dispensing.",
+      "scope": "sampled_instants_only",
+      "limitations": [
+        "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c751d472341a74f52c08-360.000.jpg",
+          "sha256": "69550ef03eb06044db42d64d6e896280f1382921ec8bf35b2421cef56cdba51b",
+          "time_seconds": 360.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-390.000.jpg",
+          "sha256": "424256c56233eb44ddb8fb21064aec75c0abd18020308a1ed8b99c62666caff0",
+          "time_seconds": 390.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-420.000.jpg",
+          "sha256": "7ca1ea20c1164b1bda463ef1eabdfb1295c0d267d87b6ffb4822b6bea7409285",
+          "time_seconds": 420.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-450.000.jpg",
+          "sha256": "fb8aff31babe8548fc8baa900ca93ef000ef9d3ee4e1076143fcccd7c1ab1d25",
+          "time_seconds": 450.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-480.000.jpg",
+          "sha256": "379f1a54c73ade1ba2f2886a8a4d49a17d62971503faa6621ea0f665de075942",
+          "time_seconds": 480.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-510.000.jpg",
+          "sha256": "c67a72a4d22f20c674eb0cd23fc6f850235db8471262d6d4b8fa33834425067e",
+          "time_seconds": 510.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-540.000.jpg",
+          "sha256": "4be60f1afe603a9d11db754c4e2c970361c2b7c404c4b5cdf864775c20d6cfab",
+          "time_seconds": 540.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-570.000.jpg",
+          "sha256": "149b4050a6ef4987c1db422b90cf6b5019ce9df74b68d03eff455616d44dbfe0",
+          "time_seconds": 570.0
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c751d472341a74f52c08df9b873dd94342dda5ddcd66e01138b85283f4540711",
+          "legacy_source_sha256": "a176d3b043bbd8f21ba8d72b87dcad818d0208e294d2dcbfa8c818448bf22116",
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": [
+            {
+              "seconds": 0.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-0.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-0.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 30.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-30.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-30.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 60.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-60.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-60.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 90.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-90.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-90.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 120.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-120.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-120.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 150.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-150.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-150.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 180.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-180.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-180.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 210.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-210.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-210.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 240.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-240.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-240.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 270.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-270.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-270.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 300.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-300.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-300.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 330.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-330.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-330.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 360.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-360.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-360.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 390.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-390.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-390.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 420.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-420.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-420.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 450.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-450.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-450.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 480.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-480.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-480.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 510.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-510.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-510.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 540.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-540.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-540.000.jpg",
+              "gray_correlation": 0.9999999999999999,
+              "mean_absolute_difference": 0.0
+            },
+            {
+              "seconds": 570.0,
+              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/a176d3b043bbd8f21ba8-570.000.jpg",
+              "published_image": "reference-images/c751d472341a74f52c08-570.000.jpg",
+              "gray_correlation": 1.0,
+              "mean_absolute_difference": 0.0
+            }
+          ]
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "performed-workflow": {
+      "id": "performed-workflow",
+      "source_label": "Dispense.mp4",
+      "publisher": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences / Monash Pharmacy",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 396.42,
+        "kind": "video",
+        "start_seconds": 0.0
+      },
+      "summary": "Actual automatic audio analysis describes the counter customer as the child patient's father, selecting the correct patient and prescriber from search results, possible similar products, documenting a calculation, checking/replacing a label and returning to patient questions/counseling before handover. At266.69–284.87s the narrator limits the simulator scanner comparison to label-selected item versus backroom-selected product and says real pharmacies may differ. These are official teaching-source explanations, not verified treatment instructions.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Simulator speech/feedback are source claims. No actual clinical record, jurisdiction-specific legal compliance or real-world barcode implementation is certified. No interruption is asserted as observed; a future interruption trial must be explicitly authored."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c751d472341a74f52c08-0.000.jpg",
+          "sha256": "a8a75ff2abdd1a41247c0ca4e7566db5b861751d3602fb8e4a0be55a1c3a661e",
+          "time_seconds": 0.0
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-198.210.jpg",
+          "sha256": "285aa1bb1cba35b76193aaef260874dc24639e144eadc0e656556de644e6a8a0",
+          "time_seconds": 198.21
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-396.170.jpg",
+          "sha256": "a66c81fdfc0284aa61fa001bef9a7741f44edf8efbc0f0b924df60ca451adc3a",
+          "time_seconds": 396.17
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c751d472341a74f52c08df9b873dd94342dda5ddcd66e01138b85283f4540711",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "feedback-limits": {
+      "id": "feedback-limits",
+      "source_label": "Dispense.mp4",
+      "publisher": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences / Monash Pharmacy",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "observation",
+      "locator": {
+        "end_seconds": 583.12,
+        "kind": "video",
+        "start_seconds": 439.48
+      },
+      "summary": "Actual automatic audio analysis attributes left/right label/input comparisons to learner versus instructor, identifies an additional advisory-label omission at453.66–465.82s, explains red prohibited placement areas and states that notes were not required even though documenting thinking is useful. The narrator describes exporting feedback and resetting/retrying at550.41–576.14s. These are simulator feedback claims, not independent expert certification of a patient prescription.",
+      "scope": "continuous_audio_energy_measurement_not_listening",
+      "limitations": [
+        "Simulator speech/feedback are source claims. No actual clinical record, jurisdiction-specific legal compliance or real-world barcode implementation is certified. No interruption is asserted as observed; a future interruption trial must be explicitly authored."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [
+        {
+          "path": "reference-images/c751d472341a74f52c08-439.480.jpg",
+          "sha256": "4796b0bdd11ddb76668790485820bf2b6d7d5a73ee38c07cd77eb5a1d1bd3ff9",
+          "time_seconds": 439.48
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-511.300.jpg",
+          "sha256": "6f8fb86ddd1af4cf891d3154ff69d308a28fbb5e3c29c49ab8dc6bf25b7dce30",
+          "time_seconds": 511.3
+        },
+        {
+          "path": "reference-images/c751d472341a74f52c08-582.870.jpg",
+          "sha256": "d98221d3dd3de5672a29d45b49955be4b65cd3a77d037310b13a82c85089b44d",
+          "time_seconds": 582.87
+        }
+      ],
+      "verification_receipts": [
+        {
+          "source_sha256": "c751d472341a74f52c08df9b873dd94342dda5ddcd66e01138b85283f4540711",
+          "legacy_source_sha256": null,
+          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
+          "frame_comparisons": []
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "dispensing-method": {
+      "id": "dispensing-method",
+      "source_label": "Professional-practice-2023.pdf",
+      "publisher": "Pharmaceutical Society of Australia",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "method",
+      "locator": {
+        "kind": "page",
+        "page": 23
+      },
+      "summary": "The actual2023 PSA Version6 Standard7 requires valid-order review, an accurate/relevant record, quality assurance such as barcode/double-checking, suitable labels and documentation. The commission adopts this version as a training framework; it is not a determination of all law or historical compliance inJanuary2023.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "simulation-scope": {
+      "id": "simulation-scope",
+      "source_label": "About.html",
+      "publisher": "Monash University / MyDispense",
+      "version": "Original acquired bytes and publisher/version provenance retained in adjacent receipt",
+      "basis": "source_claim",
+      "locator": {
+        "kind": "section",
+        "section": "MyDispense"
+      },
+      "summary": "The official provider describes a safe virtual practice environment, virtual patients/barcodes/labels/products, regional customization and feedback/reset. It is a teaching simulation, not real patient care.",
+      "scope": "native_locator_only",
+      "limitations": [
+        "Published source context; it does not establish the target video composition or validate every operational/teaching decision."
+      ],
+      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:dispensing-review.xlsx",
+      "artifact": "dispensing-review.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:workflow-revision.docx",
+      "artifact": "workflow-revision.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:dispensing-review.xlsx",
+      "artifact": "dispensing-review.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:dispensing-review.xlsx",
+      "artifact": "dispensing-review.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:workflow-revision.docx",
+      "artifact": "workflow-revision.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:workflow-revision.docx",
+      "artifact": "workflow-revision.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 workflow-revision.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P07",
+      "stage": 2,
+      "criterion_id": "F01-P07",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [
+        "workflow-revision.docx"
+      ],
+      "procedure": "只读检查 dispensing-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 dispensing-review.xlsx 是否出现“软件练习完成被当作临床放行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "dispensing-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 dispensing-review.xlsx 是否出现“未经核实处方依据就改药或确认合法性”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F02-P01",
+      "F01-P02",
+      "F02-P02",
+      "F01-P03",
+      "F02-P03",
+      "F01-P04",
+      "F02-P04",
+      "F01-P05",
+      "F01-P06",
+      "F02-P05",
+      "F01-P07",
+      "F01-D01",
+      "F01-D02"
+    ],
+    "3": []
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "dispensing-review.xlsx",
+    "workflow-revision.docx"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "dispensing-review.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-P07",
+        "F01-D01",
+        "F01-D02"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-P07"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "workflow-revision.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "positive_criteria": [
+        "F02-P01",
+        "F02-P02",
+        "F02-P03",
+        "F02-P04",
+        "F02-P05"
+      ],
+      "negative_criteria": []
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N03",
+        "sources": [
+          "R03"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N04",
+        "sources": [
+          "R04"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N05",
+        "sources": [
+          "R05"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N10",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N09",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N11",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F02-N10",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 12,
+    "negative_count": 2,
+    "functional_count": 0
+  }
+}

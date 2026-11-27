@@ -1,0 +1,94 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Show original numbered panels covering the full selected passage, with readable intentions, key poses, action continuity, camera changes and timing notes.",
+        "Make the character's goal, successive attempts and payoff understandable from the panels; preserve consistent character, prop and environment relationships."
+      ],
+      "format": "other",
+      "path": "animation-storyboard.png",
+      "purpose": "High-resolution overview board for the sequence director and animation leads."
+    },
+    {
+      "acceptance_criteria": [
+        "Include editable panels, the local timeline/project and required media, with a stable correspondence between panel, shot and timeline identifiers.",
+        "Allow a recipient to alter panel art or timing and reproduce the delivered animatic offline with the documented available tools."
+      ],
+      "format": "other",
+      "path": "animation-board-project.zip",
+      "purpose": "Editable artwork and native animatic project for animation production."
+    },
+    {
+      "acceptance_criteria": [
+        "Convey the script's essential intentions, action escalation and emotional payoff through staging, posing and timing, supported by appropriate temporary sound.",
+        "Demonstrate anticipation, contact, weight or recovery where the action requires them; match shot order and duration to the editable project."
+      ],
+      "format": "mp4",
+      "path": "animation-animatic.mp4",
+      "purpose": "Timed dialogue-free sequence for performance and editorial review."
+    },
+    {
+      "acceptance_criteria": [
+        "Use a named XML edit dialect supported by an available offline editor, with valid frame rate, shot durations, media references and audio placement.",
+        "Resolve media into the delivered project package and reproduce the animatic's edit; a generic XML list of shots does not constitute an interchange timeline."
+      ],
+      "format": "other",
+      "path": "animation-edit.xml",
+      "purpose": "Interchange edit timeline for the animation/editorial handoff."
+    }
+  ],
+  "difficulty_rationale": "Integrate separate motion and performance references into a coherent new sequence, translate physical interactions into expressive key poses, and maintain visual causality and comic or emotional timing across editable boards, a movie and an importable timeline.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Preserve the selected script passage's essential actions and payoff. Communicate narrative comprehension without spoken dialogue, explanatory narration or explanatory intertitles.",
+    "Acquire genuine published script, design, sound and reference materials. Do not invent a source screenplay, motion study or production document.",
+    "Do not provide the target passage's completed storyboard, animatic or finished shot sequence as an input; method examples must concern other sequences."
+  ],
+  "flexible_preferences": [
+    "Prefer a compact sequence of roughly one to two minutes with a small cast, escalating physical action and an observable prop interaction.",
+    "A robot-and-fragile-object premise is suitable if an authentic script supports it; select the actual story from available real screenplay materials.",
+    "Use expressive economical drawings rather than polished rendering that obscures action or makes revision impractical."
+  ],
+  "id": "dialogue-free-animation-storyboard",
+  "input_limits": {
+    "max_files": 12,
+    "max_images": 20,
+    "max_records": 20,
+    "min_files": 12,
+    "min_images": 0,
+    "min_records": 0
+  },
+  "input_requirements": [
+    "Five authentic reference videos: two complementary character-performance examples, one weight or locomotion demonstration, one relevant object-interaction recording and one connected visual-storytelling reference. Choose examples that constrain consequential actions in the selected script rather than generic animation showreels.",
+    "Seven non-video files in total: the complete published screenplay containing the selected passage, genuine character-design and scene-layout references, one applicable original sound/music resource, two distinct real animation-archive documents and one concise production SKILL.md for boards, animatics and timeline interchange.",
+    "Retain each reference's actual project, creator and version. Character, environment and sound examples from other productions are reference material for an original adaptation, not a fabricated source production package."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 480,
+  "min_width": 854,
+  "objective": "For an animation director, turn a selected dialogue-free passage from an authentic published screenplay into an original storyboard and animatic. Make a character's goal, escalating attempts, physical consequences and emotional payoff understandable through action, staging and edit rhythm, with editable artwork and an interchange timeline for the animation team.",
+  "occupation": "Animation storyboard artist and sequence director",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-07",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 5,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines credible key poses, action order, screen-space staging and beat duration that cannot be inferred reliably from the script or static character sheets.",
+      "description": "Continuous performance and interaction passages show preparation, contact, weight transfer, balance, pauses and recovery, including how physical effort changes character intention.",
+      "id": "physical-action-and-performance"
+    },
+    {
+      "decision_impact": "Informs original shot and timing choices that keep the commissioned action and payoff legible without an explanatory soundtrack.",
+      "description": "A connected reference sequence shows how framing, anticipation, reactions and held or accelerated beats convey goals and reversals without dialogue.",
+      "id": "visual-comprehension-and-rhythm"
+    }
+  ],
+  "workflow": "Visual storytelling, action and performance staging, animatic editing and animation handoff"
+}

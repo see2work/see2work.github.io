@@ -1,0 +1,73 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Compare all products' actions, grip/support changes and state confirmation with source intervals and model-specific references. Separate observation, user differences and interpretation; explain transfer limits.",
+        "Use action, flow and component diagrams to explain the complete operation, alternatives and tradeoffs. Link choices to observations, constraints and model parts; resolve consequential source conflicts."
+      ],
+      "format": "pdf",
+      "path": "design-review.pdf",
+      "purpose": "Concise illustrated concept review for the development meeting."
+    },
+    {
+      "acceptance_criteria": [
+        "Provide editable major parts, motion relationships and operating points, plus a neutral export. Source critical dimensions and label new geometry or undocumented internals as assumptions.",
+        "Implement the complete operation and retained functions, making retention, support and intermediate clearance inspectable through repeatable motion checks; identify load/locking performance requiring later validation."
+      ],
+      "format": "other",
+      "path": "design-model.zip",
+      "purpose": "Editable concept model with neutral export and concise inspection instructions."
+    },
+    {
+      "acceptance_criteria": [
+        "Show the carrying/stored state through deployment and confirmation back to storage, making available hands, supports, operating points and retention changes visible.",
+        "Match the model and review book. Show critical intermediate poses and label unresolved steps; skipped difficult actions or a static model turntable cannot substitute for the operation."
+      ],
+      "format": "mp4",
+      "path": "operation-demo.mp4",
+      "purpose": "Model-based demonstration of complete deployment and storage."
+    }
+  ],
+  "difficulty_rationale": "Reconcile continuous actions, dimensions and use conditions, trading handling convenience against retention and motion space. Video supplies grip transitions and intermediate dependencies missing from specifications.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Three target products, five operating videos, two to three supporting-material groups and three delivery items. Scope is an engineering concept for review; do not claim reconstruction of hidden original mechanisms or validated production performance."
+  ],
+  "flexible_preferences": [
+    "Prefer comparable strollers, carts or similar products with complete repeated use. Select tools and object type around available evidence."
+  ],
+  "id": "folding-product-redesign",
+  "input_requirements": [
+    "Five operating videos covering three comparable products: one continuous deployment/storage cycle each, plus two complementary views, repeated uses or conditions. Preserve preparation, support and retries.",
+    "A simulated brief defining available hands, supports, start/end states, retained functions and dimensional limits; complete model-matched dimensional/operating originals and references on mechanisms, retention, handling and clearance.",
+    "One modeling-and-animation SKILL.md and at least two distinct real archive distractors, such as a nearby-model specification and older-configuration manual, retaining identifiers. Source essential dimensions; undocumented internals remain unknown."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a product development team, compare three folding products and design an easier-to-operate concept for a specified scenario, such as solo use with one hand occupied. Deliver an illustrated review, editable mechanism model and complete operation demonstration.",
+  "occupation": "Industrial product designer",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-10-24",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 5,
+  "video_count_min": 5,
+  "video_requirements": [
+    {
+      "decision_impact": "Determines handling burdens and the proposed sequence; one demonstrator's performance is not a universal user finding.",
+      "description": "Continuous use reveals grip changes, support, release order, deployment, storage and any adjustments across the three products.",
+      "id": "handling-and-action-order"
+    },
+    {
+      "decision_impact": "Connects operating evidence and sourced dimensions to mechanism, retention and clearance decisions that static product images cannot establish.",
+      "description": "Relative motion, state confirmation, occupied space and potential interference evolve through intermediate poses.",
+      "id": "folding-motion-and-feedback"
+    }
+  ],
+  "workflow": "Handling analysis, folding-mechanism concept design and motion demonstration"
+}

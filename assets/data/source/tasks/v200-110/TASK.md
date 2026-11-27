@@ -1,0 +1,14 @@
+You are a fashion designer. Prepare a testable outerwear fit-revision proposal that separates the actual model/garment behavior from styling, deliberate hem adjustment and missing mobility tests.
+
+Your work is for a simulated commuter outerwear design team.
+
+- Prepare a testable outerwear fit-revision proposal that separates the actual model/garment behavior from styling, deliberate hem adjustment and missing mobility tests. Deliver fit-revision.pdf with illustrated garment findings, at least two consequential retain/change decisions and a practical follow-up wear-test protocol. Deliver pattern-change-list.xlsx with editable garment area, source position, conditional trial change, units/range, seam/dependency implications and acceptance/retest criteria. The simulated recipient is adapting a packable insulated jacket concept for commuter use. No production pattern, wearer dimensions or repeat trials are supplied: numerical changes must be conditional prototype trials rather than cut-ready instructions or measurements recovered from the film. Compare relaxed, bent-arm, hem-adjustment and recovery pictures; identify absent sitting/backpack/repeated-reaching tests. A justified decision to retain a part pending tests is valid. Distinguish the retailer2026listingfromthefilmedgarment’sunconfirmedexactrevision.
+- Retain useful source/player trace and separate observations,manufacturer/retailerclaims,newproposalsanduntestedhypotheses.
+- Align the companion with actual primary decisions and meaningful source/player positions,retainingproposal/testboundaries.
+- Deliver the named usable editable pattern-change workbook with units,conditionaltrials,seamdependenciesandacceptancecriteria.
+- Meet the named native formats and actual readable illustrated PDF production and editable planning handoff.
+
+Work offline in English. Deliver fit-revision.pdf with illustrated garment findings, at least two consequential retain/change decisions and a practical follow-up wear-test protocol. Deliver pattern-change-list.xlsx with editable garment area, source position, conditional trial change, units/range, seam/dependency implications and acceptance/retest criteria. The simulated recipient is adapting a packable insulated jacket concept for commuter use. No production pattern, wearer dimensions or repeat trials are supplied: numerical changes must be conditional prototype trials rather than cut-ready instructions or measurements recovered from the film. Compare relaxed, bent-arm, hem-adjustment and recovery pictures; identify absent sitting/backpack/repeated-reaching tests. A justified decision to retain a part pending tests is valid. Distinguish the retailer2026listingfromthefilmedgarment’sunconfirmedexactrevision.
+
+Use the accompanying inputs/production-skill/SKILL.md for production methods.
+Write the following deliverables under outputs/: `fit-revision.pdf`, `pattern-change-list.xlsx`.

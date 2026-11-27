@@ -1,0 +1,87 @@
+{
+  "deliverables": [
+    {
+      "acceptance_criteria": [
+        "Provide game/phase/theme and source/perspective navigation, local playback and event links for inspecting preparation, decision and consequence.",
+        "Connect readable states and cross-game comparisons to continuous evidence, distinguishing observation, explanation, alternatives and unknown player information.",
+        "Maintain shared event IDs and aligned game clocks/source times, with working local media and editable event data.",
+        "For interviews used, link attributable statements to relevant events and identify support, contradiction or untestable claims without treating interview time as game time."
+      ],
+      "format": "other",
+      "path": "review/index.html",
+      "purpose": "Editable offline tactical-review dashboard with local assets inside review/."
+    },
+    {
+      "acceptance_criteria": [
+        "Show source-linked phase states, positioning/resources and ordered actions through editable symbols/arrows/text; distinguish observed and proposed states.",
+        "Compare feasible alternatives with roles, triggers, costs and limiting examples linked to dashboard events; label approximate geometry and inferred paths."
+      ],
+      "format": "other",
+      "path": "tactics/ig-tes-tactical-boards.svg",
+      "purpose": "Editable coaching boards for objective setups and alternative team decisions."
+    },
+    {
+      "acceptance_criteria": [
+        "Turn prioritized findings into conditional role actions, preparation, commit/abort and fallback cues, with tradeoffs and observable practice checks.",
+        "Group concise phase cards with clear handoffs and links to tactical-board/dashboard events and supplied resources."
+      ],
+      "format": "pdf",
+      "path": "ig-tes-execution-cards.pdf",
+      "purpose": "Printable role and decision-cue cards for team practice."
+    }
+  ],
+  "difficulty_rationale": "Align partial views and clocks, trace resource dependencies, compare compositions and cross-check participant explanations before creating navigable review and conditional team actions. Video supplies spatial relationships, action order and alternative costs.",
+  "distractor_count_min": 2,
+  "duration": null,
+  "fixed_constraints": [
+    "Use all three games of the specified series. Observer vision and retrospective statements do not establish players' original knowledge or missing communications.",
+    "Use native 1280x720 or higher for full-game/full-series, supplementary gameplay/POV/replay and interview recordings. Preserve original source resolution and sufficient readability of the relevant HUD, minimap, actions and participant context."
+  ],
+  "flexible_preferences": [
+    "Prefer clean broadcasts, useful contrasting role/player views and one or two relevant interviews. Authenticated observer/replay angles may replace unavailable personal POVs; avoid duplicate commentary and completed target-analysis videos."
+  ],
+  "id": "lol-ig-tes-series-review",
+  "input_requirements": [
+    "All three complete games, including drafts, readable HUD/minimap, continuous gameplay and endings, in series or full-game recordings.",
+    "Additional same-series footage/context: prioritize different players or roles through identifiable POVs, complementary observer/replay angles and relevant post-match player/coach interviews. Verify event/viewpoint identity; every addition must contribute useful information.",
+    "Authentic match/roster/draft/patch records and a simulated preparation brief. Complete compatible mechanics/macro references and one dashboard/vector/print-card production SKILL.md.",
+    "Two real archive distractors, such as another patch's objective rules and another tournament's draft handbook, preserving dates and applicability."
+  ],
+  "max_search_rounds": 3,
+  "min_height": 720,
+  "min_width": 1280,
+  "objective": "For a simulated iG coaching commission, review all three iG-TES LPL Split 3 games of 2025-08-16. Reconcile gameplay perspectives and relevant participant statements in a review dashboard, editable tactical boards and printable execution cards.",
+  "occupation": "League of Legends strategy analyst",
+  "source_policy": {
+    "allow_platform_upload_dates": true,
+    "as_of": "2026-11-04",
+    "max_age_years": 10,
+    "require_permissions": false
+  },
+  "version": "1.0",
+  "video_count_max": 8,
+  "video_count_min": 4,
+  "video_requirements": [
+    {
+      "decision_impact": "Explains accumulated advantages and opportunity costs beyond final statistics.",
+      "description": "Continuous phases expose lane movement, resources, recalls, map pressure and subsequent exchanges.",
+      "id": "resource-and-tempo-development"
+    },
+    {
+      "decision_impact": "Separates preparation from execution and constrains feasible alternatives across roles.",
+      "description": "Fight/objective sequences and complementary views retain waves, positioning, vision/resources and ability states through commitment and conversion.",
+      "id": "objective-and-teamfight-setup"
+    },
+    {
+      "decision_impact": "Tests transfer across compositions and states without treating results as causal proof.",
+      "description": "Different drafts and situations provide comparable decisions and limiting examples across all three games.",
+      "id": "cross-game-adjustment"
+    },
+    {
+      "decision_impact": "Aligns role-specific information and cross-checks retrospective explanations against visible preparation, choices and outcomes.",
+      "description": "Supplementary POVs/replays and any post-match interviews have identifiable players/speakers, event context and source locations.",
+      "id": "additional-perspectives-and-statements"
+    }
+  ],
+  "workflow": "Cross-game macro review, tactical-board design and team execution planning"
+}

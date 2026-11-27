@@ -1,0 +1,140 @@
+/* See2Work · design tokens
+   The Light Table: a dark room, nine domain gels, a grease pencil and a paper print. */
+
+:root {
+  color-scheme: dark;
+
+  /* Room surfaces */
+  --room-0: #08090c;
+  --room-1: #0e1115;
+  --room-2: #141920;
+  --room-3: #1c222a;
+  --room-4: #252c36;
+  --line: rgba(236, 229, 214, 0.1);
+  --line-strong: rgba(236, 229, 214, 0.2);
+  --line-bright: rgba(236, 229, 214, 0.34);
+
+  /* Ink on the dark room */
+  --ink-hi: #eee8dc;
+  --ink-mid: #b7b2a7;
+  --ink-low: #918e86;
+  --glow: #fff3d6;
+
+  /* Grease pencil + polarity */
+  --pencil: #ff5a36;
+  --pencil-soft: rgba(255, 90, 54, 0.16);
+  --pol-pos: #eee8dc;
+  --pol-neg: #ff5a36;
+  --pol-fn: #8ccbff;
+
+  /* Paper print (task drawer) */
+  --paper: #f3eee3;
+  --paper-2: #e8e1d2;
+  --paper-3: #dcd3c1;
+  --paper-line: rgba(23, 25, 28, 0.14);
+  --paper-ink: #17191c;
+  --paper-ink-2: #4a4d52;
+  --paper-pencil: #b8331a;
+  --paper-fn: #1b64a0;
+
+  /* Domain gels (dark) */
+  --d-media: #f59e3b;
+  --d-health: #4fd1a1;
+  --d-software: #6e9cff;
+  --d-architecture: #cdb08a;
+  --d-business: #ea7bc6;
+  --d-law: #a48bfa;
+  --d-education: #f2d057;
+  --d-science: #3bc4d6;
+  --d-product: #a6d45c;
+
+  /* Domain inks (on paper) */
+  --dk-media: #9a5408;
+  --dk-health: #11734f;
+  --dk-software: #2350b8;
+  --dk-architecture: #6e5331;
+  --dk-business: #9b2775;
+  --dk-law: #5b3cc4;
+  --dk-education: #7a6206;
+  --dk-science: #0b6e7c;
+  --dk-product: #4d6e14;
+
+  /* Harness bands (echo the paper's coloured bands, subdued) */
+  --h-codex: #7fa7d9;
+  --h-claude: #e0a47f;
+  --h-opencode: #8fc7a8;
+
+  /* Type */
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --fs-meta: 0.8125rem;   /* 13px */
+  --fs-label: 0.875rem;   /* 14px */
+  --fs-ui: 0.9375rem;     /* 15px */
+  --fs-body: 1.0625rem;   /* 17px */
+  --fs-lede: 1.25rem;     /* 20px */
+  --fs-h3: 1.5rem;
+  --fs-h2: clamp(2.25rem, 4.6vw + 0.5rem, 3.75rem);
+  --fs-h1: clamp(4rem, 11vw, 9.5rem);
+
+  /* Space */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 144px;
+
+  --container: 1240px;
+  --gutter: 24px;
+  --radius-1: 4px;
+  --radius-2: 8px;
+  --radius-3: 14px;
+  --topbar-h: 64px;
+
+  /* Motion */
+  --ease-develop: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-pencil: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-press: 120ms;
+  --t-state: 220ms;
+  --t-layout: 420ms;
+  --t-develop: 700ms;
+  --t-pencil: 900ms;
+
+  /* Elevation */
+  --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-print: 0 30px 80px rgba(0, 0, 0, 0.55), 0 2px 0 rgba(255, 255, 255, 0.5) inset;
+
+  /* Z layers */
+  --z-topbar: 50;
+  --z-toast: 90;
+}
+
+@media (max-width: 560px) {
+  :root {
+    --gutter: 16px;
+    --topbar-h: 56px;
+  }
+}
+
+/* Domain helper: set --dc (gel on dark) and --dk (ink on paper) from a domain key. */
+[data-domain="media"] { --dc: var(--d-media); --dk: var(--dk-media); }
+[data-domain="health"] { --dc: var(--d-health); --dk: var(--dk-health); }
+[data-domain="software"] { --dc: var(--d-software); --dk: var(--dk-software); }
+[data-domain="architecture"] { --dc: var(--d-architecture); --dk: var(--dk-architecture); }
+[data-domain="business"] { --dc: var(--d-business); --dk: var(--dk-business); }
+[data-domain="law"] { --dc: var(--d-law); --dk: var(--dk-law); }
+[data-domain="education"] { --dc: var(--d-education); --dk: var(--dk-education); }
+[data-domain="science"] { --dc: var(--d-science); --dk: var(--dk-science); }
+[data-domain="product"] { --dc: var(--d-product); --dk: var(--dk-product); }
+
+/* Harness helper: set --hc from a harness id (ids follow assets/data/leaderboard.json). */
+[data-harness="codex-cli"] { --hc: var(--h-codex); }
+[data-harness="claude-code"] { --hc: var(--h-claude); }
+[data-harness="opencode"] { --hc: var(--h-opencode); }

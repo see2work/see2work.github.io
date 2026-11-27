@@ -1,0 +1,26 @@
+You are an animation storyboard artist and sequence director. Prepare an original sequence for an animation director and the animation/editorial team. This is a simulated adaptation commission using a real published screenplay. Develop an original dialogue-free interpretation of the refinery night and next-morning passage in the complete WALL-E screenplay at inputs/script/wall-e-complete.pdf. The selected passage is on printed page 12 (PDF page 13): start at EXT. BNL REFINERY - NIGHT and finish after the pipes roll on Wally, immediately before SONG ENDS. Use the surrounding script for context, and preserve the passage's essential actions and payoff.
+
+Make Wally's intention, his attempts, the physical consequences and the emotional reversal readable through pose, action, framing and edit rhythm. Aim for a compact sequence of roughly one to two minutes, adjusting the running time to serve the action. Use original, economical drawings with consistent robot, prop and environment relationships. Convey the narrative without spoken dialogue, explanatory narration or explanatory intertitles.
+
+Use the two performance examples, Coffee Run and Spring, to compare movement, held reactions and recovery. Use the filmed box lift for physical preparation and weight transfer, and the published ball-contact study for contact and follow-through choices. The ball study contains rendered/reconstructed views, so treat it as an animation example rather than measured physical evidence. Wing It! is the connected visual-storytelling method example. Translate these references to the script's different bodies, setting and props. The Spring character and environment artworks are genuine references from another production, not WALL-E production designs or a refinery plan. Keep source identities and credits truthful while designing your own adaptation.
+
+Deliver animation-storyboard.png for the director, animation-board-project.zip for the animation team, animation-animatic.mp4 for editorial review and animation-edit.xml for the edit handoff. The overview needs original numbered panels, readable key poses, camera changes, continuity and timing notes. Put editable panel sources, timeline viewing images, local native Shotcut project and required media inside the ZIP. Include a concise README with opening/rendering instructions, frame rate, panel/shot identifiers, source credits and brief reference intervals that informed the performance choices.
+
+Use Shotcut's MLT XML dialect for animation-edit.xml and the native project. The XML must open in the installed offline Shotcut editor and reproduce the animatic edit with its image and audio resources resolved. Place animation-board-project as the ZIP's top-level folder, including project.mlt, README.md and media. The standalone XML will sit beside that extracted folder and must resolve its media there using relative paths. Use 24 fps throughout, a 1920 by 1080 MP4 with H.264 video and stereo AAC audio at 48 kHz, and an overview PNG at least 3840 pixels wide. Match shot order and frame durations between artwork identifiers, native project, movie and XML. Use the supplied original music as temporary sound with selective placement and intentional silence where useful; action comprehension must remain clear when muted.
+
+Shotcut 26.9.27, its MLT runtime and FFmpeg are installed tools. Editable SVG panels with a documented source-editing route or a layered native art format are acceptable. The accompanying production method at inputs/production-skill/SKILL.md covers editable panels, original audio extraction, animatic production and MLT handoff checks. Preserve the source material's actual titles, authors and licence credits in the project package.
+
+Your work is for Animation director and editorial/animation leads in a simulated adaptation commission.
+
+- Create an original numbered overview board that covers the selected screenplay passage, communicates intention and payoff and uses the inspected performance and mechanics examples to support credible action.
+- Package editable panel art, required media and a native Shotcut project with stable panel/shot/timeline identifiers and instructions for offline revision and reproduction.
+- Deliver a timed dialogue-free animatic whose original staging, posing, timing and temporary sound communicate the script passage and show physical preparation, contact, weight or recovery where required.
+- Deliver a valid Shotcut MLT XML edit that resolves the delivered project media and reproduces the movie shot durations and audio placement in the available offline editor.
+
+Work offline in English for notes, intermediate work and deliverables.
+Delivery settings for `animation-storyboard.png`: min width: 3840.
+Delivery settings for `animation-board-project.zip`: required members: ['animation-board-project/README.md', 'animation-board-project/project.mlt'].
+Delivery settings for `animation-animatic.mp4`: width: 1920; height: 1080; sample rate: 48000; channels: 2.
+
+Use the accompanying inputs/production-skill/SKILL.md for production methods.
+Write the following deliverables under outputs/: `animation-storyboard.png`, `animation-board-project.zip`, `animation-animatic.mp4`, `animation-edit.xml`.

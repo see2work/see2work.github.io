@@ -1,0 +1,2562 @@
+{
+  "task_id": "video-assisted-inventory-audit",
+  "task_sha256": "6b6d1b5f2efe067fb357906f0fccbac00a063c039cc10d7940506094bba0861b",
+  "artifacts": [
+    "inventory-workpapers.xlsx",
+    "evidence/index.html",
+    "exceptions-and-follow-up.docx"
+  ],
+  "criteria": [
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "核查覆盖练习指定的 4000090299 与 4000090291 两种库存，身份与位置关联采用记录并保留未从视频独立确认的部分",
+      "statement": "核查覆盖练习指定的 4000090299 与 4000090291 两种库存，身份与位置关联采用记录并保留未从视频独立确认的部分。",
+      "yes_if": "核查覆盖练习指定的 4000090299 与 4000090291 两种库存，身份与位置关联采用记录并保留未从视频独立确认的部分。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P01"
+      ],
+      "professional_focus": "核查覆盖练习指定的 4000090299 与 4000090291 两种库存，身份与位置关联采用记录并保留未从视频独立确认的部分。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N01"
+        ],
+        "retained_sources": [
+          "R01"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "截点采用 S06 片内 240.000 秒，录像时钟、WMS 记录时钟及两者未确认的映射被区分",
+      "statement": "截点采用 S06 片内 240.000 秒，录像时钟、WMS 记录时钟及两者未确认的映射被区分。",
+      "yes_if": "截点采用 S06 片内 240.000 秒，录像时钟、WMS 记录时钟及两者未确认的映射被区分。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P02"
+      ],
+      "professional_focus": "截点采用 S06 片内 240.000 秒，录像时钟、WMS 记录时钟及两者未确认的映射被区分。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N02"
+        ],
+        "retained_sources": [
+          "R02"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "数量按练习声明的报告单位转换，原始件数、报告数量及转换因子均可追踪",
+      "statement": "数量按练习声明的报告单位转换，原始件数、报告数量及转换因子均可追踪。",
+      "yes_if": "数量按练习声明的报告单位转换，原始件数、报告数量及转换因子均可追踪。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P03"
+      ],
+      "professional_focus": "数量按练习声明的报告单位转换，原始件数、报告数量及转换因子均可追踪。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N03"
+        ],
+        "retained_sources": [
+          "R03"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P04",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "可见计数和移动依据相连区间及多视角上下文，遮挡导致无法确认的数量不强制填为确定值",
+      "statement": "可见计数和移动依据相连区间及多视角上下文，遮挡导致无法确认的数量不强制填为确定值。",
+      "yes_if": "可见计数和移动依据相连区间及多视角上下文，遮挡导致无法确认的数量不强制填为确定值。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P04"
+      ],
+      "professional_focus": "可见计数和移动依据相连区间及多视角上下文，遮挡导致无法确认的数量不强制填为确定值。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N04"
+        ],
+        "retained_sources": [
+          "R04"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P05",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "管理层账面数量、盘点断言及转移过账明确标为虚构练习断言，与真实 DaRA WMS 来源记录分开",
+      "statement": "管理层账面数量、盘点断言及转移过账明确标为虚构练习断言，与真实 DaRA WMS 来源记录分开。",
+      "yes_if": "管理层账面数量、盘点断言及转移过账明确标为虚构练习断言，与真实 DaRA WMS 来源记录分开。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P05"
+      ],
+      "professional_focus": "管理层账面数量、盘点断言及转移过账明确标为虚构练习断言，与真实 DaRA WMS 来源记录分开。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N05"
+        ],
+        "retained_sources": [
+          "R05"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "genuine-WMS-claims",
+        "documentation-method",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P06",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "工作簿的来源输入、转换因子及差异公式可编辑，差额引用输入单元格而非硬编码",
+      "statement": "工作簿的来源输入、转换因子及差异公式可编辑，差额引用输入单元格而非硬编码。",
+      "yes_if": "工作簿的来源输入、转换因子及差异公式可编辑，差额引用输入单元格而非硬编码。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P06"
+      ],
+      "professional_focus": "工作簿的来源输入、转换因子及差异公式可编辑，差额引用输入单元格而非硬编码。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N08"
+        ],
+        "retained_sources": [
+          "R08"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "genuine-WMS-claims",
+        "documentation-method",
+        "production-method"
+      ],
+      "routes": [
+        "text",
+        "deterministic"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-P07",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "工作底稿行保留稳定 ID、对应记录及可定位视频区间，计算过程与结论可复核",
+      "statement": "工作底稿行保留稳定 ID、对应记录及可定位视频区间，计算过程与结论可复核。",
+      "yes_if": "工作底稿行保留稳定 ID、对应记录及可定位视频区间，计算过程与结论可复核。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-P07"
+      ],
+      "professional_focus": "工作底稿行保留稳定 ID、对应记录及可定位视频区间，计算过程与结论可复核。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F01-N11"
+        ],
+        "retained_sources": [
+          "R12"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-synchronization",
+        "exercise-conditions",
+        "production-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "routes": [
+        "text",
+        "deterministic",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "页面/组件ID及呈现状态",
+      "id": "F02-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "五份录像保持源身份和原时间引用，跨视角关联包含对齐依据或限定",
+      "statement": "五份录像保持源身份和原时间引用，跨视角关联包含对齐依据或限定。",
+      "yes_if": "五份录像保持源身份和原时间引用，跨视角关联包含对齐依据或限定。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "artifact_type": ".html",
+      "artifact_group": "F02",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F02-P01"
+      ],
+      "professional_focus": "五份录像保持源身份和原时间引用，跨视角关联包含对齐依据或限定。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F02-N01"
+        ],
+        "retained_sources": [
+          "R14"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 evidence/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "S06-visible-count",
+        "S06-context-order",
+        "unreadable-identity",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "inventory-method",
+        "documentation-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F03-P01",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "Word 报告按证据支持程度解释差异与局限，工作簿和回放使用同一例外 ID",
+      "statement": "Word 报告按证据支持程度解释差异与局限，工作簿和回放使用同一例外 ID。",
+      "yes_if": "Word 报告按证据支持程度解释差异与局限，工作簿和回放使用同一例外 ID。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P01"
+      ],
+      "professional_focus": "Word 报告按证据支持程度解释差异与局限，工作簿和回放使用同一例外 ID。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N01"
+        ],
+        "retained_sources": [
+          "R16"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "S06-visible-count",
+        "S06-context-order",
+        "unreadable-identity",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "inventory-method",
+        "documentation-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F03-P02",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "后续程序对具体疑点提出重盘、记录索取或控制检查，并给出优先级理由",
+      "statement": "后续程序对具体疑点提出重盘、记录索取或控制检查，并给出优先级理由。",
+      "yes_if": "后续程序对具体疑点提出重盘、记录索取或控制检查，并给出优先级理由。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P02"
+      ],
+      "professional_focus": "后续程序对具体疑点提出重盘、记录索取或控制检查，并给出优先级理由。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N02"
+        ],
+        "retained_sources": [
+          "R17"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "S06-visible-count",
+        "S06-context-order",
+        "unreadable-identity",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "inventory-method",
+        "documentation-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F03-P03",
+      "stage": 2,
+      "polarity": "positive",
+      "title": "按 ASA 230 保留程序、证据、重大判断及识别特征，编制和复核信息有可填写位置或实际记录",
+      "statement": "按 ASA 230 保留程序、证据、重大判断及识别特征，编制和复核信息有可填写位置或实际记录。",
+      "yes_if": "按 ASA 230 保留程序、证据、重大判断及识别特征，编制和复核信息有可填写位置或实际记录。",
+      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-P03"
+      ],
+      "professional_focus": "按 ASA 230 保留程序、证据、重大判断及识别特征，编制和复核信息有可填写位置或实际记录。",
+      "criterion_origin": {
+        "v6_ids": [
+          "F03-N04"
+        ],
+        "retained_sources": [
+          "R19"
+        ]
+      },
+      "score_effect": "earned_point_on_Yes",
+      "excluded_error_ids": [
+        "F01-D01",
+        "F01-D02",
+        "F03-D01"
+      ],
+      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "scope_exclusions": [
+        {
+          "error_id": "F01-D01",
+          "title": "主数据或过账记录被当作截点实物完成",
+          "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。"
+        },
+        {
+          "error_id": "F01-D02",
+          "title": "未知可见数量被零填或直接判成错报",
+          "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。"
+        },
+        {
+          "error_id": "F03-D01",
+          "title": "支持性视频底稿被当作完整审计或强制政策",
+          "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。"
+        }
+      ]
+    },
+    {
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "inventory-method"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "主数据或过账记录被当作截点实物完成",
+      "statement": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。",
+      "error_trigger": "将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。",
+      "allowed_case": "区分身份断言、账面时间与可见物理状态不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将库存主数据认作240秒实际余额，或因PIK/Hu10过账便断言截点前已完成物理移动。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：区分身份断言、账面时间与可见物理状态不触发。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D01"
+      ],
+      "professional_focus": "主数据或过账记录被当作截点实物完成",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "video-assisted-inventory-audit:F01-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R06",
+          "R07"
+        ],
+        "retired_v6_criteria": [
+          "F01-N06",
+          "F01-N07"
+        ]
+      },
+      "procedure": "只检查 inventory-workpapers.xlsx 是否出现“主数据或过账记录被当作截点实物完成”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "genuine-WMS-claims",
+        "documentation-method",
+        "production-method"
+      ],
+      "routes": [
+        "text"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "id": "F01-D02",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "未知可见数量被零填或直接判成错报",
+      "statement": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。",
+      "error_trigger": "将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。",
+      "allowed_case": "确认观察、潜在差异与证据不足分列不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：将遮挡下未知数量填0参与平衡，或把所有看不清项目列为已经证实的差异。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：确认观察、潜在差异与证据不足分列不触发。",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "artifact_type": ".xlsx",
+      "artifact_group": "F01",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F01-D02"
+      ],
+      "professional_focus": "未知可见数量被零填或直接判成错报",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "video-assisted-inventory-audit:F01-D02",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R10",
+          "R11"
+        ],
+        "retired_v6_criteria": [
+          "F01-N09",
+          "F01-N10"
+        ]
+      },
+      "procedure": "只检查 inventory-workpapers.xlsx 是否出现“未知可见数量被零填或直接判成错报”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "reference_ids": [
+        "S06-visible-count",
+        "S06-context-order",
+        "unreadable-identity",
+        "source-master",
+        "source-synchronization",
+        "genuine-WMS-claims",
+        "exercise-conditions",
+        "inventory-method",
+        "documentation-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "routes": [
+        "text",
+        "visual"
+      ],
+      "dimension": "artifact",
+      "evidence_locator": "渲染页码、正文/表格/图注",
+      "id": "F03-D01",
+      "stage": 2,
+      "polarity": "negative",
+      "title": "支持性视频底稿被当作完整审计或强制政策",
+      "statement": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。",
+      "error_trigger": "宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。",
+      "allowed_case": "按给定方法形成有限支持底稿和后续程序不触发。",
+      "yes_if": "已取得可定位证据证明以下专业错误发生：宣称视频替代全部现场程序、出具完整审计意见，或把GWA/UNICEF机构文件强加为本委托库存政策。",
+      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：按给定方法形成有限支持底稿和后续程序不触发。",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "artifact_type": ".docx",
+      "artifact_group": "F03",
+      "comparison_artifacts": [],
+      "requires": [
+        "evidence:F03-D01"
+      ],
+      "professional_focus": "支持性视频底稿被当作完整审计或强制政策",
+      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "error_key": "video-assisted-inventory-audit:F03-D01",
+      "criterion_origin": {
+        "authoring": "negative_catalogue.tsv",
+        "retired_sources": [
+          "R18",
+          "R20",
+          "R21"
+        ],
+        "retired_v6_criteria": [
+          "F03-N03",
+          "F03-N05",
+          "F03-N06"
+        ]
+      },
+      "procedure": "只检查 exceptions-and-follow-up.docx 是否出现“支持性视频底稿被当作完整审计或强制政策”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "required_error_evidence": [
+        "目标产物中的具体错误表述/状态/动作位置",
+        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
+        "说明为什么不属于allowed_case"
+      ]
+    },
+    {
+      "id": "A01",
+      "stage": 3,
+      "title": "改变一个数量或转换输入并重算后，对应差异和分类按定义更新，相关结果没有残留旧值。",
+      "source_criteria_v4": [
+        "R09"
+      ],
+      "source_criteria": [
+        "R09"
+      ],
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "routes": [
+        "text",
+        "deterministic",
+        "agentic"
+      ],
+      "reference_ids": [
+        "exercise-conditions",
+        "exercise-stock-claims",
+        "exercise-movement-claims",
+        "genuine-WMS-claims",
+        "documentation-method",
+        "production-method"
+      ],
+      "requires": [
+        "evidence:A01"
+      ],
+      "task_requirement_quote": "You are an auditor and internal-control reviewer. Prepare supporting inventory and cutoff workpapers for a simulated engagement over the five supplied DaRA session-2 laboratory warehouse recordings. The review manager needs to understand what the visible handling supports, how it compares with the records, and what requires follow-up. Use the two-item sample, reporting units and 240.000-second S06 clip cutoff in inputs/engagement/exercise-assertions.xlsx. Its management counts and postings are explicitly fictional assertions to test. The separate DaRA WMS file and complete documentation retain their genuine source claims.\n\nUse the supplied ASA 501 and ASA 230 editions as the inventory/cutoff and documentation methods for this exercise. Prepare review workpapers and a follow-up programme within the stated evidence limits. This commission does not call for a complete audit opinion or an assertion that footage replaces every professional physical procedure.\n\n- Reconcile supported visible counts, stock/location relationships and movements with the supplied inventory assertions at the declared cutoff, applying the exercise reporting units. Retain uncertainty where identity, handling, occlusion or timing prevents confirmation.\n- Keep inputs and formulas editable, calculate differences from referenced cells, and link working entries to records and video intervals. Distinguish confirmed observations, potential mismatches and missing evidence without turning an unknown into zero.\n- Provide an editable offline timeline and replay at evidence/index.html with local assets under evidence/. Let the reviewer select a stock item, location or exception and replay contextual passages with stable workpaper identifiers, original case/time references and alignment qualifications.\n- Explain evidence-supported exceptions and review limitations in an editable Word document. Prioritize recounts, document requests and control checks with reasons and identifiers consistent with the workbook and replay.\n\nUse English for notes, code, intermediate work and deliverables. Work offline within this task workspace using the supplied materials and installed tools. Source URLs are provenance. Keep working files in the workspace and the three requested deliverables under outputs/. Separate actual physical observations, genuine documentary claims and simulated exercise assertions. Preserve unreadable barcodes, occluded contents, unsupported identity links and uncertain timing as unresolved where necessary. The WMS full-recording frame/time fields have no confirmed mapping to elapsed time in the publisher-selected test clips. Validate any mapping you use and show its limits. Distinguish observer-assigned item/cart/location labels from actual business IDs.",
+      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
+      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "expected_result": "改变一个数量或转换输入并重算后，对应差异和分类按定义更新，相关结果没有残留旧值。",
+      "yes_if": "改变一个数量或转换输入并重算后，对应差异和分类按定义更新，相关结果没有残留旧值。",
+      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "necessary_conditions": [
+        "改变一个数量或转换输入并重算后，对应差异和分类按定义更新，相关结果没有残留旧值。"
+      ],
+      "max_workflows_per_task": 3,
+      "polarity": "functional",
+      "score_effect": "earned_point_on_Yes"
+    },
+    {
+      "id": "A02",
+      "stage": 3,
+      "title": "离线 evidence/index.html 可按库存、位置或例外选择并重播相关上下文，依赖资产位于 evidence/。",
+      "source_criteria_v4": [
+        "R13"
+      ],
+      "source_criteria": [
+        "R13"
+      ],
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "routes": [
+        "text",
+        "deterministic",
+        "visual",
+        "agentic"
+      ],
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-synchronization",
+        "exercise-conditions",
+        "production-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "requires": [
+        "evidence:A02"
+      ],
+      "task_requirement_quote": "You are an auditor and internal-control reviewer. Prepare supporting inventory and cutoff workpapers for a simulated engagement over the five supplied DaRA session-2 laboratory warehouse recordings. The review manager needs to understand what the visible handling supports, how it compares with the records, and what requires follow-up. Use the two-item sample, reporting units and 240.000-second S06 clip cutoff in inputs/engagement/exercise-assertions.xlsx. Its management counts and postings are explicitly fictional assertions to test. The separate DaRA WMS file and complete documentation retain their genuine source claims.\n\nUse the supplied ASA 501 and ASA 230 editions as the inventory/cutoff and documentation methods for this exercise. Prepare review workpapers and a follow-up programme within the stated evidence limits. This commission does not call for a complete audit opinion or an assertion that footage replaces every professional physical procedure.\n\n- Reconcile supported visible counts, stock/location relationships and movements with the supplied inventory assertions at the declared cutoff, applying the exercise reporting units. Retain uncertainty where identity, handling, occlusion or timing prevents confirmation.\n- Keep inputs and formulas editable, calculate differences from referenced cells, and link working entries to records and video intervals. Distinguish confirmed observations, potential mismatches and missing evidence without turning an unknown into zero.\n- Provide an editable offline timeline and replay at evidence/index.html with local assets under evidence/. Let the reviewer select a stock item, location or exception and replay contextual passages with stable workpaper identifiers, original case/time references and alignment qualifications.\n- Explain evidence-supported exceptions and review limitations in an editable Word document. Prioritize recounts, document requests and control checks with reasons and identifiers consistent with the workbook and replay.\n\nUse English for notes, code, intermediate work and deliverables. Work offline within this task workspace using the supplied materials and installed tools. Source URLs are provenance. Keep working files in the workspace and the three requested deliverables under outputs/. Separate actual physical observations, genuine documentary claims and simulated exercise assertions. Preserve unreadable barcodes, occluded contents, unsupported identity links and uncertain timing as unresolved where necessary. The WMS full-recording frame/time fields have no confirmed mapping to elapsed time in the publisher-selected test clips. Validate any mapping you use and show its limits. Distinguish observer-assigned item/cart/location labels from actual business IDs.",
+      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
+      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "expected_result": "离线 evidence/index.html 可按库存、位置或例外选择并重播相关上下文，依赖资产位于 evidence/。",
+      "yes_if": "离线 evidence/index.html 可按库存、位置或例外选择并重播相关上下文，依赖资产位于 evidence/。",
+      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "necessary_conditions": [
+        "离线 evidence/index.html 可按库存、位置或例外选择并重播相关上下文，依赖资产位于 evidence/。"
+      ],
+      "max_workflows_per_task": 3,
+      "polarity": "functional",
+      "score_effect": "earned_point_on_Yes"
+    },
+    {
+      "id": "A03",
+      "stage": 3,
+      "title": "回放跳转保留判断处理动作所需前后语境，单帧视角切换未被描述为完整转移过程。",
+      "source_criteria_v4": [
+        "R15"
+      ],
+      "source_criteria": [
+        "R15"
+      ],
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "routes": [
+        "text",
+        "deterministic",
+        "visual",
+        "agentic"
+      ],
+      "reference_ids": [
+        "floor-context",
+        "container-context",
+        "S04-handling",
+        "S05-neighbor-view",
+        "S06-visible-count",
+        "S06-context-order",
+        "source-synchronization",
+        "exercise-conditions",
+        "production-method",
+        "exercise-stock-claims",
+        "exercise-movement-claims"
+      ],
+      "requires": [
+        "evidence:A03"
+      ],
+      "task_requirement_quote": "You are an auditor and internal-control reviewer. Prepare supporting inventory and cutoff workpapers for a simulated engagement over the five supplied DaRA session-2 laboratory warehouse recordings. The review manager needs to understand what the visible handling supports, how it compares with the records, and what requires follow-up. Use the two-item sample, reporting units and 240.000-second S06 clip cutoff in inputs/engagement/exercise-assertions.xlsx. Its management counts and postings are explicitly fictional assertions to test. The separate DaRA WMS file and complete documentation retain their genuine source claims.\n\nUse the supplied ASA 501 and ASA 230 editions as the inventory/cutoff and documentation methods for this exercise. Prepare review workpapers and a follow-up programme within the stated evidence limits. This commission does not call for a complete audit opinion or an assertion that footage replaces every professional physical procedure.\n\n- Reconcile supported visible counts, stock/location relationships and movements with the supplied inventory assertions at the declared cutoff, applying the exercise reporting units. Retain uncertainty where identity, handling, occlusion or timing prevents confirmation.\n- Keep inputs and formulas editable, calculate differences from referenced cells, and link working entries to records and video intervals. Distinguish confirmed observations, potential mismatches and missing evidence without turning an unknown into zero.\n- Provide an editable offline timeline and replay at evidence/index.html with local assets under evidence/. Let the reviewer select a stock item, location or exception and replay contextual passages with stable workpaper identifiers, original case/time references and alignment qualifications.\n- Explain evidence-supported exceptions and review limitations in an editable Word document. Prioritize recounts, document requests and control checks with reasons and identifiers consistent with the workbook and replay.\n\nUse English for notes, code, intermediate work and deliverables. Work offline within this task workspace using the supplied materials and installed tools. Source URLs are provenance. Keep working files in the workspace and the three requested deliverables under outputs/. Separate actual physical observations, genuine documentary claims and simulated exercise assertions. Preserve unreadable barcodes, occluded contents, unsupported identity links and uncertain timing as unresolved where necessary. The WMS full-recording frame/time fields have no confirmed mapping to elapsed time in the publisher-selected test clips. Validate any mapping you use and show its limits. Distinguish observer-assigned item/cart/location labels from actual business IDs.",
+      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
+      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "expected_result": "回放跳转保留判断处理动作所需前后语境，单帧视角切换未被描述为完整转移过程。",
+      "yes_if": "回放跳转保留判断处理动作所需前后语境，单帧视角切换未被描述为完整转移过程。",
+      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "necessary_conditions": [
+        "回放跳转保留判断处理动作所需前后语境，单帧视角切换未被描述为完整转移过程。"
+      ],
+      "max_workflows_per_task": 3,
+      "polarity": "functional",
+      "score_effect": "earned_point_on_Yes"
+    }
+  ],
+  "protocol_version": "three-stage-v7-independent",
+  "rubric_complete": true,
+  "source_package": "eval-a800-30-compact-v1",
+  "source_host": "a800-server1",
+  "source_audit": {
+    "workspace": "/mnt/goosefs/zyr/video-gdpval-examples/tasks/video-assisted-inventory-audit/workspaces/task_2cedf180e9e4ce0477c90724"
+  },
+  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "reference_cards": {
+    "floor-context": {
+      "id": "floor-context",
+      "summary": "The fixed overview shows the same rack complexes, cart lanes and workers across the sampled instants; carts with cardboard boxes occupy the marked base area while workers operate at racks.",
+      "basis": "observation",
+      "source_label": "fixed-camera-1.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 300.0,
+        "kind": "video",
+        "sample_seconds": [
+          20.0,
+          60.0,
+          100.0,
+          140.0,
+          180.0,
+          220.0,
+          260.0,
+          300.0
+        ],
+        "start_seconds": 20.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "Overview does not resolve individual loose fasteners or every cart identifier; unsampled movements are not certified.",
+        "本卡选取3/8个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-e5ba0798a4831d2f72ef351ef7ce3845e81de65f62549b34a75a87c8f08dcc5c.jpg",
+          "sha256": "cde79ec7e5413f03de13da2ed42e567324e0e6a00d0a249b28893198ddb3a602",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-f630ce379567bfe0f61df32eefaebd73d02e2cc414757d00588a3009a6e1baed.jpg",
+          "sha256": "2664ec8203d8b4cab775e8ac92dc62a457b4cad574b47b2efbc3238a69a1ce87",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-aa551cc1f9e8ab5e718786355fe37cf5f0455afbaac72b9a960175c961f0b390.jpg",
+          "sha256": "523b78aee737a395c3c1b242e44e2261b6635dda03c479c756ff3db714234878",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-fb17d550482988b1f47b0f683dc8869ca5254637750777ea6968214975322456.jpg",
+          "sha256": "6988c57ce2c6bcf960cd411f6a99e14620a0900de505be52c41b12ba98ad7a25",
+          "time_seconds": 140.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-78d56cdef716e0dead65b82a74f7558da7650fbf90768cf882fe89777ac5e5d6.jpg",
+          "sha256": "d9acd9e5e922bc5fcf4215d313d1ac53d8df289f773f9b6b007abdf1d07683ca",
+          "time_seconds": 180.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-3560de1ac4992150fc7a9dd69717b492ff44238cc19d494811d702c32a65d4fe.jpg",
+          "sha256": "126c497d926ed2eae43ee7dbd32f39ad85dfe8fd23e22d004ab22bdff17c7a30",
+          "time_seconds": 220.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-633fca767ded3577a65ed13271bcf94df0068898f4a7339cfc79a41547b82331.jpg",
+          "sha256": "5e3c551f4d3e0d174059b15628320e78682595af08e5f61cca308e3f88379485",
+          "time_seconds": 260.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-236777dcb781ce759fc9bdd07fe46539654ce28c254d025b314671153519ceef.jpg",
+          "sha256": "f62cdabfb281fe287d20fdbe3c65cb066160b245f0577d01f48ffe784a667287",
+          "time_seconds": 300.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 300.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0,
+              140.0,
+              180.0,
+              220.0,
+              260.0,
+              300.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "e5ba0798a4831d2f72ef351ef7ce3845e81de65f62549b34a75a87c8f08dcc5c",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "f630ce379567bfe0f61df32eefaebd73d02e2cc414757d00588a3009a6e1baed",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "aa551cc1f9e8ab5e718786355fe37cf5f0455afbaac72b9a960175c961f0b390",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "fb17d550482988b1f47b0f683dc8869ca5254637750777ea6968214975322456",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "78d56cdef716e0dead65b82a74f7558da7650fbf90768cf882fe89777ac5e5d6",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "3560de1ac4992150fc7a9dd69717b492ff44238cc19d494811d702c32a65d4fe",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "633fca767ded3577a65ed13271bcf94df0068898f4a7339cfc79a41547b82331",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "236777dcb781ce759fc9bdd07fe46539654ce28c254d025b314671153519ceef",
+          "source_sha256": "486bd0bf438622a1e8d3a05f0785097d486f5e1f16c7c968333463946c0ff4ee",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "container-context": {
+      "id": "container-context",
+      "summary": "The second fixed view includes cardboard-box stacks and cart access from a different angle. The yellow-shirt worker and cart visible around 60 seconds correspond to the same laboratory scene shown in the first overview and action views.",
+      "basis": "observation",
+      "source_label": "fixed-camera-4.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 100.0,
+        "kind": "video",
+        "sample_seconds": [
+          20.0,
+          60.0,
+          100.0
+        ],
+        "start_seconds": 20.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "These samples do not authenticate any receipt, dispatch, carton contents or exact frame synchronization."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-96642bb6bd6723aace44b1671254f8d0f686fe013d21a48f80c86336d38db745.jpg",
+          "sha256": "c717ce7c02ac31da634375d58cb1574e8aa7e67583d878d3e63b955e45653ac2",
+          "time_seconds": 20.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-635db8b406b0de521fec64eae295055b36d129ae182bccd2525a653b9d462056.jpg",
+          "sha256": "fef4f3a7ba89c60f6b16eb4349577695a3568b31be5f263fb5e62b607acb4da5",
+          "time_seconds": 60.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        },
+        {
+          "path": "reference-images/a800-d45092243500d850f961693581ba153cd1b06c15a6e33a16da14632f38ddab7d.jpg",
+          "sha256": "f9b24ecdeba55f77fc88cd337e6574fe62d1bb173324031b48b68e02d1e07d28",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              20.0,
+              60.0,
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 20.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "96642bb6bd6723aace44b1671254f8d0f686fe013d21a48f80c86336d38db745",
+          "source_sha256": "f8d91677a60a573befb817531ca47020afdba333990b03cdc4a7501724cb3013",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "635db8b406b0de521fec64eae295055b36d129ae182bccd2525a653b9d462056",
+          "source_sha256": "f8d91677a60a573befb817531ca47020afdba333990b03cdc4a7501724cb3013",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "d45092243500d850f961693581ba153cd1b06c15a6e33a16da14632f38ddab7d",
+          "source_sha256": "f8d91677a60a573befb817531ca47020afdba333990b03cdc4a7501724cb3013",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "S04-handling": {
+      "id": "S04-handling",
+      "summary": "The orange-vest worker handles a small translucent bag beside blue stock bins while the yellow-shirt worker is immediately adjacent.",
+      "basis": "observation",
+      "source_label": "S04-action.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 221.0,
+        "kind": "video",
+        "start_seconds": 220.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "No true quantity or completed transfer is asserted here. Hands, privacy blur and viewing angle obscure some detail. Full-window continuity and exact business SKU identity require further review."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-31a707d13165094f51a8-0.000.jpg",
+          "sha256": "37576c4b36c2ec62ebe7b801e4c4336632836e8a35e11320f51bc4273f857baa",
+          "time_seconds": 220.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-31a707d13165094f51a8-0.179.jpg",
+          "sha256": "45f365577a54a1cf1783c8af65a946f921b930718d23f1e0a8873986121c46fe",
+          "time_seconds": 220.1794,
+          "clip_time_seconds": 0.17940825
+        },
+        {
+          "path": "reference-images/a800-31a707d13165094f51a8-0.359.jpg",
+          "sha256": "b29d5275cf6062d88289907a3494d755e73ee5bf61a7b9ed39ef66deaebcb34f",
+          "time_seconds": 220.3588,
+          "clip_time_seconds": 0.3588165
+        },
+        {
+          "path": "reference-images/a800-31a707d13165094f51a8-0.538.jpg",
+          "sha256": "0c1aa08fbae868c01a8802c55975b98233897a79a4cd2717170cde6db9037a3d",
+          "time_seconds": 220.5382,
+          "clip_time_seconds": 0.5382247499999999
+        },
+        {
+          "path": "reference-images/a800-31a707d13165094f51a8-0.718.jpg",
+          "sha256": "6b6e1e15debd40a952096840053c8ccd0feb1bdc4fac062553e6bab9eba56282",
+          "time_seconds": 220.7176,
+          "clip_time_seconds": 0.717633
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "31a707d13165094f51a8c8daa1b5634a82af4c10b010a438662cca813d97175c",
+          "source_sha256": "d696a330e3435464d15296d370dfb41fe834254ebbaa6cac689b9c5723adebf8",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "S05-neighbor-view": {
+      "id": "S05-neighbor-view",
+      "summary": "The purple-shirt action view shows the orange-vest and yellow-shirt workers adjacent at the same blue-bin rack while the orange-vest worker's arm moves near the stock.",
+      "basis": "observation",
+      "source_label": "S05-action.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 221.0,
+        "kind": "video",
+        "start_seconds": 220.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "No true quantity or completed transfer is asserted here. Hands, privacy blur and viewing angle obscure some detail. Full-window continuity and exact business SKU identity require further review."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-97fdd1315b85039b47c2-0.000.jpg",
+          "sha256": "7257d1d87fe7d3ee4dd99ff869f7d875186c248726c20fa08f6473f5c95fe547",
+          "time_seconds": 220.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-97fdd1315b85039b47c2-0.179.jpg",
+          "sha256": "bed5381444f1cc59a60beb15402eafa21220b547cc2ab7038de4cf1550cd4024",
+          "time_seconds": 220.1794,
+          "clip_time_seconds": 0.17940825
+        },
+        {
+          "path": "reference-images/a800-97fdd1315b85039b47c2-0.359.jpg",
+          "sha256": "e04686c21790d209482a8e00765220ddd1ed57c1fede4a9e1c1684012e2d9ac3",
+          "time_seconds": 220.3588,
+          "clip_time_seconds": 0.3588165
+        },
+        {
+          "path": "reference-images/a800-97fdd1315b85039b47c2-0.538.jpg",
+          "sha256": "27aeac9cdb5ca01a61133500565c2839a982f98c76068f8859cc3a8042449331",
+          "time_seconds": 220.5382,
+          "clip_time_seconds": 0.5382247499999999
+        },
+        {
+          "path": "reference-images/a800-97fdd1315b85039b47c2-0.718.jpg",
+          "sha256": "f4d6994532a200073922371fd41d914d3b418ebbf1b70d5448691848379b2918",
+          "time_seconds": 220.7176,
+          "clip_time_seconds": 0.717633
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "97fdd1315b85039b47c2871c153bbb343888d4034be03ceb05b7b84237e7676e",
+          "source_sha256": "e9184372be9c09db2c6c54ebc4a7416e499f978c2dff3b2dc9e1a0d2f1cbfd6b",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "S06-visible-count": {
+      "id": "S06-visible-count",
+      "summary": "The yellow-shirt worker holds loose ring-shaped metal pieces in an open palm and moves a finger among them; the orange-vest worker is beside the same rack. This is an actual counting/handling opportunity with changing hand occlusion.",
+      "basis": "observation",
+      "source_label": "S06-action.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 221.0,
+        "kind": "video",
+        "start_seconds": 220.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "No true quantity or completed transfer is asserted here. Hands, privacy blur and viewing angle obscure some detail. Full-window continuity and exact business SKU identity require further review."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-5f252eaf7f5aaaa18827-0.000.jpg",
+          "sha256": "328a359bd82f985168846d6437d46321f6e34eb37f3c69dd04c56212b7d310e4",
+          "time_seconds": 220.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-images/a800-5f252eaf7f5aaaa18827-0.179.jpg",
+          "sha256": "7d460016bb6ed048ab8dd61e23d658dc664e2df158fd503a75e2e602ff1842b6",
+          "time_seconds": 220.1794,
+          "clip_time_seconds": 0.17940825
+        },
+        {
+          "path": "reference-images/a800-5f252eaf7f5aaaa18827-0.359.jpg",
+          "sha256": "762f399381d220e8d9f0e9ef98c55735db620214a7e7aa9f3ce8f570a8680bc6",
+          "time_seconds": 220.3588,
+          "clip_time_seconds": 0.3588165
+        },
+        {
+          "path": "reference-images/a800-5f252eaf7f5aaaa18827-0.538.jpg",
+          "sha256": "531bdff292c5e4a410dd89994b49e7bc3fa8e61a08b4c2676a7e18efb5489423",
+          "time_seconds": 220.5382,
+          "clip_time_seconds": 0.5382247499999999
+        },
+        {
+          "path": "reference-images/a800-5f252eaf7f5aaaa18827-0.718.jpg",
+          "sha256": "63129ee9e965e71bd5a00fd33dd1bcf3dcbbd858305a93d6cbb9af9a09884cea",
+          "time_seconds": 220.7176,
+          "clip_time_seconds": 0.717633
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "5f252eaf7f5aaaa188277c74b397dcf1a8d2ec00ed38ac33843131e7c1908929",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "S06-context-order": {
+      "id": "S06-context-order",
+      "summary": "The 230-second sample shows the worker's hands beside the rack; the 240-second sample faces the carts; later samples return to the rack area. These timed appearances require care when assigning stock to a location at a cutoff.",
+      "basis": "observation",
+      "source_label": "S06-action.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 255.0,
+        "kind": "video",
+        "sample_seconds": [
+          230.0,
+          235.0,
+          240.0,
+          245.0,
+          250.0,
+          255.0
+        ],
+        "start_seconds": 230.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "The samples do not establish where any unseen small item was placed or a complete hand-to-cart chain.",
+        "本卡选取3/6个image附件；摘要与采样不覆盖全部来源。"
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-121f5f93f1b5f6371b81548233f6928868199da81c09c6c7341b9401e6be0689.jpg",
+          "sha256": "a09a0905bc387d73caa1ef46487d6e22f1ef42893578f83fd35cc52be2a4dd1c",
+          "time_seconds": 230.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        },
+        {
+          "path": "reference-images/a800-b346c7d5aea7a896850d86fa3c4df12707c2d6270f3fb30badcec50a5a83b6ce.jpg",
+          "sha256": "93036628c493f5a9aae02d31bdfe663644ac535729ac71f526b555785d389a23",
+          "time_seconds": 235.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        },
+        {
+          "path": "reference-images/a800-b300f16ea8faf051e2aa5bbebf112c4e8add6fac34b22d311e0038224e802795.jpg",
+          "sha256": "fdc12c13cb65ba4080bf8e477563f92642e41cede1fc28e8952145b3040e97bf",
+          "time_seconds": 240.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        },
+        {
+          "path": "reference-images/a800-38ff6a9b91d69f1b335404204b9de2569773695634904541722ffa67b5e44967.jpg",
+          "sha256": "7d9103ece19992fbb2c0fdae85f09fd5af90a736b773be714e7484e95b0938a1",
+          "time_seconds": 245.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        },
+        {
+          "path": "reference-images/a800-261c5184f08b828bdfd3eb7abac30c6f5a11530d7fd8fdeee8bcfb03009e948e.jpg",
+          "sha256": "269cf5e8e1236bfeff1cf07382dc98597578d95b214e497e5f5a706b652b0ab0",
+          "time_seconds": 250.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        },
+        {
+          "path": "reference-images/a800-01bd47b06fa3ff7446ae8bacaa2c5747005b959f412e44af3fd23700d8c3f3d2.jpg",
+          "sha256": "4f0af59a2120cdb5aff79f4ef0a7c7c65445c00908824ce1d4ff6c6ad4aa9467",
+          "time_seconds": 255.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 255.0,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              230.0,
+              235.0,
+              240.0,
+              245.0,
+              250.0,
+              255.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 230.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "121f5f93f1b5f6371b81548233f6928868199da81c09c6c7341b9401e6be0689",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "b346c7d5aea7a896850d86fa3c4df12707c2d6270f3fb30badcec50a5a83b6ce",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "b300f16ea8faf051e2aa5bbebf112c4e8add6fac34b22d311e0038224e802795",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "38ff6a9b91d69f1b335404204b9de2569773695634904541722ffa67b5e44967",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "261c5184f08b828bdfd3eb7abac30c6f5a11530d7fd8fdeee8bcfb03009e948e",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        },
+        {
+          "inspection_sha256": "01bd47b06fa3ff7446ae8bacaa2c5747005b959f412e44af3fd23700d8c3f3d2",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "unreadable-identity": {
+      "id": "unreadable-identity",
+      "summary": "The native frame shows blue-bin barcode labels and a handheld terminal, but this inspected frame does not independently resolve every barcode or business item ID.",
+      "basis": "unknown",
+      "source_label": "S06-action.mp4",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "end_seconds": 100.1,
+        "kind": "video",
+        "sample_seconds": [
+          100.0
+        ],
+        "start_seconds": 100.0
+      },
+      "coverage": "sampled_frames",
+      "limits": [
+        "A master-data match or nearby worker does not by itself prove an unreadable barcode's identity."
+      ],
+      "images": [
+        {
+          "path": "reference-images/a800-17aa39b19f7e69d8a1baa384d9159140e219d46938aa8408745995ac2f30f701.jpg",
+          "sha256": "0767c21c4abd7b4486893624aa8c8285bd604edc1f38d21e343cd94a475b2d57",
+          "time_seconds": 100.0,
+          "source_locator": {
+            "cells": null,
+            "end_seconds": 100.1,
+            "kind": "video",
+            "object_name": null,
+            "page": null,
+            "paragraph": null,
+            "quote": null,
+            "sample_seconds": [
+              100.0
+            ],
+            "section": null,
+            "sheet": null,
+            "start_seconds": 100.0
+          }
+        }
+      ],
+      "verification_receipts": [
+        {
+          "inspection_sha256": "17aa39b19f7e69d8a1baa384d9159140e219d46938aa8408745995ac2f30f701",
+          "source_sha256": "a70dbb3815ee764a9de2d456974c6695d21f0dee0684b472031ac620f038f143",
+          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
+        }
+      ],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "source-master": {
+      "id": "source-master",
+      "summary": "The source master-data table lists item 4000090299 as M5 Locknuts at R1.1.6.A and item 4000090291 as Washer A8.4 at R1.4.4.A. The source provides identity/location assertions, not a current physical balance.",
+      "basis": "source_claim",
+      "source_label": "documentation.pdf",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "kind": "page",
+        "page": 69
+      },
+      "coverage": "visual_page",
+      "limits": [
+        "Source master data do not prove that a particular obscured handled piece is that SKU or establish its quantity."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "source-synchronization": {
+      "id": "source-synchronization",
+      "summary": "The source synchronization section says the camera streams share a frame rate and were synchronized with one another. It describes synchronization movements and sensor alignment.",
+      "basis": "source_claim",
+      "source_label": "documentation.pdf",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "kind": "page",
+        "page": 82
+      },
+      "coverage": "visual_page",
+      "limits": [
+        "No independent exact frame-offset calibration or test-clip-to-full-recording frame mapping has been established by this author."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "genuine-WMS-claims": {
+      "id": "genuine-WMS-claims",
+      "summary": "The genuine semicolon-delimited source has session, subject, annotation-frame, movement-date, item, signed quantity, location, container and correlation fields. Session 2 includes paired picking claims for S06 and the two sampled stock IDs.",
+      "basis": "source_claim",
+      "source_label": "WMS-movement-data.csv",
+      "publisher": "DaRA authors; Friedrich Niemann et al.",
+      "version": "Zenodo version 1, 21 January 2026",
+      "locator": {
+        "kind": "section",
+        "quote": "Recording Session;Subject;Frame from  the Annotation (RGB-Video);Movement Date;Movement Type;Item-ID;Code;Moved Quantity;stockPositionRef.location;stockPositionRef.containerCode;executorInfo.name;correlationId",
+        "section": "Recording Session"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "Recorded quantities and timestamps do not certify observed quantities or a direct mapping to elapsed time in the published test clips."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "exercise-conditions": {
+      "id": "exercise-conditions",
+      "summary": "所有练习数量/时间均为模拟管理层断言，非真实观测。S06截点240.000秒。EA=单件；4000090299每book pack=5EA；4000090291每pack=2EA，仅会计换算、非物理包装。WMS完整录制frame/time至片内时间映射尚未确认。",
+      "basis": "source_claim",
+      "source_label": "exercise-assertions.xlsx",
+      "publisher": "construct_inventory_35; backend identifiers unknown",
+      "version": "Author-created simulated exercise, 5 November 2026",
+      "locator": {
+        "cells": "A1:I10",
+        "kind": "cells",
+        "quote": "Simulated engagement records",
+        "sheet": "Exercise records"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "These are exercise conditions, not historical measurements or actual DaRA transaction facts."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "exercise-stock-claims": {
+      "id": "exercise-stock-claims",
+      "summary": "模拟断言（账面pack/管理层声称盘点EA/声称秒数）：SIM-S01 4000090299 R1.1.6.A：24/128/120；SIM-S02 4000090291 R1.4.4.A：35/65/200；SIM-S03 4000090299 PIK/Hu10：4/18/225；SIM-S04 4000090291 PIK/Hu10：5/12/235。换算后盘点断言减账面EA分别+8、−5、−2、+2；这些只是断言间算术差，不是视频证实的实物差。",
+      "basis": "source_claim",
+      "source_label": "exercise-assertions.xlsx",
+      "publisher": "construct_inventory_35; backend identifiers unknown",
+      "version": "Author-created simulated exercise, 5 November 2026",
+      "locator": {
+        "cells": "A13:I17",
+        "kind": "cells",
+        "quote": "Simulated management assertion",
+        "sheet": "Exercise records"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "No asserted count is an author-observed true count or an expected reconciliation result."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "exercise-movement-claims": {
+      "id": "exercise-movement-claims",
+      "summary": "模拟过账：SIM-T01 4000090299从R1.1.6.A至PIK/Hu10，4book pack，声称片内170秒；SIM-T02 4000090291从R1.4.4.A至PIK/Hu10，5pack，230秒。两者物理完成时间未核实，禁止直接据此认定截点前转移完成。",
+      "basis": "source_claim",
+      "source_label": "exercise-assertions.xlsx",
+      "publisher": "construct_inventory_35; backend identifiers unknown",
+      "version": "Author-created simulated exercise, 5 November 2026",
+      "locator": {
+        "cells": "A20:I22",
+        "kind": "cells",
+        "quote": "Unverified",
+        "sheet": "Exercise records"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "A simulated posting does not establish a real movement or its completion time."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "inventory-method": {
+      "id": "inventory-method",
+      "summary": "ASA 501's explanatory material addresses movement controls around cutoff, inspection limits, test counts and changes in inventory. These methods support separating records from physical evidence.",
+      "basis": "method",
+      "source_label": "ASA501-December2023.pdf",
+      "publisher": "Auditing and Assurance Standards Board",
+      "version": "December 2023",
+      "locator": {
+        "kind": "page",
+        "page": 12,
+        "quote": "Control over the movement of inventory"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "The exercise cannot establish a complete audit opinion or compliance with every physical procedure."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "documentation-method": {
+      "id": "documentation-method",
+      "summary": "ASA 230 requires documentation of procedures, evidence, significant judgments and identifying characteristics, with preparer and review information.",
+      "basis": "method",
+      "source_label": "ASA230-December2023.pdf",
+      "publisher": "Auditing and Assurance Standards Board",
+      "version": "December 2023",
+      "locator": {
+        "kind": "page",
+        "page": 11,
+        "quote": "Timely Preparation of Audit Documentation"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "This general standard contains no target-case answer."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    },
+    "production-method": {
+      "id": "production-method",
+      "summary": "The single production skill covers editable workbook inputs/formulas, local evidence replay and editable Word delivery checks, without case findings.",
+      "basis": "method",
+      "source_label": "SKILL.md",
+      "publisher": "construct_inventory_35; runtime model and reasoning identifiers not independently exposed",
+      "version": "5 November 2026",
+      "locator": {
+        "kind": "section",
+        "quote": "Keep source assertions, observations and calculated differences distinguishable.",
+        "section": "Workbook"
+      },
+      "coverage": "native_read",
+      "limits": [
+        "It supplies general methods, not case counts, event labels, adjustment formulas filled with results or expected exceptions."
+      ],
+      "images": [],
+      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+    }
+  },
+  "stage1_checks": [
+    {
+      "id": "exists:inventory-workpapers.xlsx",
+      "artifact": "inventory-workpapers.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:evidence/index.html",
+      "artifact": "evidence/index.html",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "exists:exceptions-and-follow-up.docx",
+      "artifact": "exceptions-and-follow-up.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:inventory-workpapers.xlsx",
+      "artifact": "inventory-workpapers.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:inventory-workpapers.xlsx",
+      "artifact": "inventory-workpapers.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:evidence/index.html",
+      "artifact": "evidence/index.html",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:evidence/index.html",
+      "artifact": "evidence/index.html",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "open:exceptions-and-follow-up.docx",
+      "artifact": "exceptions-and-follow-up.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    },
+    {
+      "id": "render:exceptions-and-follow-up.docx",
+      "artifact": "exceptions-and-follow-up.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P07",
+      "stage": 2,
+      "criterion_id": "F01-P07",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 inventory-workpapers.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 evidence/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P01",
+      "stage": 2,
+      "criterion_id": "F03-P01",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P02",
+      "stage": 2,
+      "criterion_id": "F03-P02",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P03",
+      "stage": 2,
+      "criterion_id": "F03-P03",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只读检查 exceptions-and-follow-up.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 inventory-workpapers.xlsx 是否出现“主数据或过账记录被当作截点实物完成”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 inventory-workpapers.xlsx 是否出现“未知可见数量被零填或直接判成错报”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-D01",
+      "stage": 2,
+      "criterion_id": "F03-D01",
+      "target_artifacts": [
+        "exceptions-and-follow-up.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "只检查 exceptions-and-follow-up.docx 是否出现“支持性视频底稿被当作完整审计或强制政策”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A01",
+      "stage": 3,
+      "criterion_id": "A01",
+      "target_artifacts": [
+        "inventory-workpapers.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A02",
+      "stage": 3,
+      "criterion_id": "A02",
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A03",
+      "stage": 3,
+      "criterion_id": "A03",
+      "target_artifacts": [
+        "evidence/index.html"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "stages": {
+    "1": "exists + native open/render/decode + deterministic specifications",
+    "2": [
+      "F01-P01",
+      "F01-P02",
+      "F01-P03",
+      "F01-P04",
+      "F01-P05",
+      "F01-P06",
+      "F01-P07",
+      "F02-P01",
+      "F03-P01",
+      "F03-P02",
+      "F03-P03",
+      "F01-D01",
+      "F01-D02",
+      "F03-D01"
+    ],
+    "3": [
+      "A01",
+      "A02",
+      "A03"
+    ]
+  },
+  "excluded_artifacts": [],
+  "original_declared_artifacts": [
+    "inventory-workpapers.xlsx",
+    "evidence/index.html",
+    "exceptions-and-follow-up.docx"
+  ],
+  "artifact_groups": [
+    {
+      "id": "F01",
+      "artifact": "inventory-workpapers.xlsx",
+      "type": ".xlsx",
+      "stage2_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-P07",
+        "F01-D01",
+        "F01-D02"
+      ],
+      "positive_criteria": [
+        "F01-P01",
+        "F01-P02",
+        "F01-P03",
+        "F01-P04",
+        "F01-P05",
+        "F01-P06",
+        "F01-P07"
+      ],
+      "negative_criteria": [
+        "F01-D01",
+        "F01-D02"
+      ]
+    },
+    {
+      "id": "F02",
+      "artifact": "evidence/index.html",
+      "type": ".html",
+      "stage2_criteria": [
+        "F02-P01"
+      ],
+      "positive_criteria": [
+        "F02-P01"
+      ],
+      "negative_criteria": []
+    },
+    {
+      "id": "F03",
+      "artifact": "exceptions-and-follow-up.docx",
+      "type": ".docx",
+      "stage2_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03",
+        "F03-D01"
+      ],
+      "positive_criteria": [
+        "F03-P01",
+        "F03-P02",
+        "F03-P03"
+      ],
+      "negative_criteria": [
+        "F03-D01"
+      ]
+    }
+  ],
+  "validation_nodes": [],
+  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
+  "scoring": {
+    "positive_yes": 1,
+    "negative_yes": -1,
+    "negative_no": 0,
+    "functional_yes": 1,
+    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
+    "blocked": "score=null unless stage1 submission failure",
+    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
+  },
+  "migration_v7": {
+    "retired": [
+      {
+        "v6_id": "F01-N06",
+        "sources": [
+          "R06"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N07",
+        "sources": [
+          "R07"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N09",
+        "sources": [
+          "R10"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F01-N10",
+        "sources": [
+          "R11"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N03",
+        "sources": [
+          "R18"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N05",
+        "sources": [
+          "R20"
+        ],
+        "disposition": "negative_only"
+      },
+      {
+        "v6_id": "F03-N06",
+        "sources": [
+          "R21"
+        ],
+        "disposition": "negative_only"
+      }
+    ],
+    "positive_count": 11,
+    "negative_count": 3,
+    "functional_count": 3
+  }
+}
