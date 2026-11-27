@@ -1,1 +1,1527 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-168","a800_task_slug":"v200-168","card_internal_id":"v200-168","card_id_matches_task_id":true,"domain":"建筑与基础设施","scenario_id":"S24","scenario":"施工与设施评估","scenario_en":"Construction & facility assessment","occupation":"Land surveyor","workflow":"Field survey coverage and discrepancy review","objective":"A land surveyor is commissioned to review actual filmed survey/site coverage against native geometry/control records and identify defensible remeasurement points. Deliver a survey discrepancy review and useful native recheck coordinate/feature table without declaring legal boundaries from video.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":1,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":1,"version_or_conflict_resolution":0},"evidence_ids":["alignment-record","alignment-scale-analysis","camera-convention","camera-record","caterpillar-scope","church-scope","commission-conditions","entry-recess-coverage","exterior-orbit","gable-base-coverage","interpolation-scope","lattice-coverage","mapped-station-calculation","publisher-frame-map","roof-vent-coverage","selection-volume"],"level":"advanced","policy":"evidence-difficulty-1","relations":[{"rationale":"Actual source-player order changes viewpoint around the exterior;it is not a measured independent repeat survey.","relation":"precedes","source":"lattice-coverage","status":"confirmed","target":"gable-base-coverage"},{"rationale":"Distinct visible gable/base and recessed-entry opportunities need different complementary checks.","relation":"compares","source":"gable-base-coverage","status":"confirmed","target":"entry-recess-coverage"},{"rationale":"Repeated ground-level exterior views do not establish complete overhead/hidden coverage.","relation":"compares","source":"roof-vent-coverage","status":"confirmed","target":"exterior-orbit"},{"rationale":"Actual publisher mapping connects sampled-image pose indices to original frame/time conventions.","relation":"applies","source":"publisher-frame-map","status":"confirmed","target":"camera-record"},{"rationale":"Official camera-to-global convention determines interpretation of native4x4poses.","relation":"applies","source":"camera-convention","status":"confirmed","target":"camera-record"},{"rationale":"Generic interpolation guidance prevents confusing410sampled poses with all original video frames.","relation":"applies","source":"interpolation-scope","status":"confirmed","target":"camera-record"},{"rationale":"Object cropROIand surrounding observation-station trajectory serve different purposes;outsideROIisnotautomaticallybadpose.","relation":"compares","source":"selection-volume","status":"confirmed","target":"mapped-station-calculation"},{"rationale":"Other-scene crop geometry cannot supply BarnROIor legal boundary.","relation":"excludes","source":"church-scope","status":"confirmed","target":"selection-volume"},{"rationale":"Other-scene crop geometry cannot supply BarnROIor legal boundary.","relation":"excludes","source":"caterpillar-scope","status":"confirmed","target":"selection-volume"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":14,"source_groups":{"asset_17424b231625c26500223f77":["680a666cdaed9c1b694d6213ffcf9b6b3279201b42d157b64eb0fa2ef600eec3"],"asset_25f4eac34020cda8cf5c6520":["e3c79b4deecedb5282873822738d3bf0c6860e09cdbdec86d3bb8ba4830f5416"],"asset_2ed2ac73ee004c488da7ba19":["c86ce16c7bafea7bc0c5bcc7723c82d1d4a3801581560eb21eb86bc99d6ac6c4"],"asset_45c21a204382083b331fbb37":["99aeeb9d1536cefb1bdbfd2cc79b9bf4ad2f40de6dc921dbd50cf015f48357bd"],"asset_a838f3da8c2cb1b9fa75aa5f":["34d7bab5b991112148750f09004efb56b31692a68417e7a45f82776926b65df6"],"asset_b9a8117360ff9f4988de7d40":["7ee09ad620f4af21bc76c0cc38e4231c8a272d9cf7544fb444f15a422824abc2"],"asset_ec4921d07394ac68d33e9051":["8cb4c321d1adcb5e1112d46487878243b181f0e06037029997fb4cb2036c0d56"],"asset_f3e51814bc4ccef5a3b001f2":["99869de4c05e3f558d74b51a7ffed9b1aab2f51cfc1e302f4be78756ea77b85b"],"asset_ff7a81a23afbb28767a0b1d0":["0bc5042203aafb0b504806767b0908379073ba5e623355f46016ae0aa65def27"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":11,"tier":"medium","video_seconds":409.409}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Locate observations that require remeasurement without asserting legal boundaries from video. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"boundary-review.pdf","purpose":"Primary site survey discrepancy review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The table must have stable column names, one interpretable record per row, and usable source locators.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"csv","path":"recheck-points.csv","purpose":"Supporting, reviewable artifact for the site survey discrepancy review commission."}],"input_summary":{"files":11,"videos":1,"bytes":4747966594},"rubric_summary":{"items":14,"polarities":{"positive":11,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"9885966eae91f9a6a056aaddf195aff338079a47d6dfd77d50f5e6c7aa319e5f","recorded_package":"task_0463d1a90442680c09fc6ffd","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-168/construction/task-card.json","instructions":"tasks/v200-168/TASK.md","rubric":"tasks/v200-168/rubric.json","construction_difficulty":"tasks/v200-168/construction/generated-design.json","input_manifest":"tasks/v200-168/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Locate observations that require remeasurement without asserting legal boundaries from video. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"boundary-review.pdf","purpose":"Primary site survey discrepancy review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The table must have stable column names, one interpretable record per row, and usable source locators.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"csv","path":"recheck-points.csv","purpose":"Supporting, reviewable artifact for the site survey discrepancy review commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools.","Review this as an archival public benchmark case. The verified2019distribution listing is historical provenance;the raw media first capture/publication is unverified and must not be invented from a paper year or file modification date. Preserve original geometry frames,unverified units/CRS and the distinction between reconstruction ROI,camera stations and legal boundaries."],"flexible_preferences":[],"id":"v200-168","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A land surveyor is commissioned to review actual filmed survey/site coverage against native geometry/control records and identify defensible remeasurement points. Deliver a survey discrepancy review and useful native recheck coordinate/feature table without declaring legal boundaries from video.","occupation":"Land surveyor","source_policy":null,"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Field survey coverage and discrepancy review.","id":"case-observations"}],"workflow":"Field survey coverage and discrepancy review"},"instructions":"You are a land surveyor. Produce a source-grounded archival coverage review and a practical prioritized remeasurement handoff that correctly connects visible features to candidate observation-station geometry while preserving survey/control/legal limits.\n\nYour work is for A simulated asset-survey QA supervisor.\n\n- Compare actual source-located exterior views to identify defensible coverage/occlusion questions and distinguish unverified hidden/interior/roof geometry from actual defects or complete survey coverage.\n- Use the actual native pose direction,sampled-image-to-original-frame convention and alignment to locate candidate camera observation stations with correct native/aligned coordinates and source player positions.\n- Keep reconstruction ROI,other-scene files,unverified first release,units/CRS/field control and missing actual geometry/accuracy evidence explicit;do not declare legal boundaries or measured damage/accuracy.\n- Prioritize four specific complementary recheck requests with feature/coverage question,candidate station,measurement/control needed,owner and conditional closure/status;future results remain blank.\n- Deliver valid readable PDF and reusable CSV with stable fields,correct numeric/source mapping,meaningful candidate-station edit/readback and consistent diagram/records.\n\nWork offline in English. This archival dataset review does not establish current parcel/site condition,first raw-media publication or legal boundaries. Keep camera observation-station coordinates,object features,reconstruction ROI and field control distinct;do not invent units/CRS or measurement accuracy. Four prioritized future rechecks need actual source/frame/coordinate basis,owner and closure evidence;unrun results stay blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `boundary-review.pdf`, `recheck-points.csv`.\n","rubric":{"task_id":"v200-168","task_sha256":"9885966eae91f9a6a056aaddf195aff338079a47d6dfd77d50f5e6c7aa319e5f","artifacts":["boundary-review.pdf","recheck-points.csv"],"criteria":[{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P01","stage":2,"polarity":"positive","title":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录","statement":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","yes_if":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P01","stage":2,"polarity":"positive","title":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录","statement":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","yes_if":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["recheck-points.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"环绕建筑的格栅、山墙、入口凹槽和屋檐/通风等覆盖差异被分区记录。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P02","stage":2,"polarity":"positive","title":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态","statement":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","yes_if":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P02","stage":2,"polarity":"positive","title":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态","statement":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","yes_if":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["recheck-points.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"四项优先复测请求各自给出互补的可见特征/覆盖问题、候选站位、所需测量或控制、负责人和条件关闭状态。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P03","stage":2,"polarity":"positive","title":"覆盖图的视角方向与原始图像中实际可见窗、格栅及屋顶一致","statement":"覆盖图的视角方向与原始图像中实际可见窗、格栅及屋顶一致。","yes_if":"覆盖图的视角方向与原始图像中实际可见窗、格栅及屋顶一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":["recheck-points.csv"],"requires":["evidence:F01-P03"],"professional_focus":"覆盖图的视角方向与原始图像中实际可见窗、格栅及屋顶一致。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P04","stage":2,"polarity":"positive","title":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角","statement":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","yes_if":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P03","stage":2,"polarity":"positive","title":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角","statement":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","yes_if":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["recheck-points.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"复测计划根据各覆盖缺口指定所需控制、测距或补充视角；遮挡处理与进入场地列为获准后待做事项。","criterion_origin":{"v6_ids":["F02-N05"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P05","stage":2,"polarity":"positive","title":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线","statement":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","yes_if":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P04","stage":2,"polarity":"positive","title":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线","statement":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","yes_if":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["recheck-points.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"木格栅侧和入口柱廊的遮挡缺口分别选择互补视线。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P06","stage":2,"polarity":"positive","title":"图中每个测站箭头连到对应原生图像和待测特征","statement":"图中每个测站箭头连到对应原生图像和待测特征。","yes_if":"图中每个测站箭头连到对应原生图像和待测特征。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":["recheck-points.csv"],"requires":["evidence:F01-P06"],"professional_focus":"图中每个测站箭头连到对应原生图像和待测特征。","criterion_origin":{"v6_ids":["F01-N10"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P05","stage":2,"polarity":"positive","title":"图中每个测站箭头连到对应原生图像和待测特征","statement":"图中每个测站箭头连到对应原生图像和待测特征。","yes_if":"图中每个测站箭头连到对应原生图像和待测特征。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["recheck-points.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":["boundary-review.pdf"],"requires":["evidence:F02-P05"],"professional_focus":"图中每个测站箭头连到对应原生图像和待测特征。","criterion_origin":{"v6_ids":["F02-N08"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"相机矩阵方向或帧索引换算颠倒","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。"},{"error_id":"F01-D02","title":"重建ROI被当作法定地界测量","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。"},{"error_id":"F01-D03","title":"归档场景被冒称当前现场测量","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。"}]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D01","stage":2,"polarity":"negative","title":"相机矩阵方向或帧索引换算颠倒","statement":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。","error_trigger":"把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。","allowed_case":"正确解释原生与对齐坐标并能回到相应原帧不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把camera-to-global矩阵当反向变换，或错误使用I×29.97的帧索引规则，导致站位方向和原图不对应。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：正确解释原生与对齐坐标并能回到相应原帧不触发。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":["recheck-points.csv"],"requires":["evidence:F01-D01"],"professional_focus":"相机矩阵方向或帧索引换算颠倒","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-168:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R02","R26"],"retired_v6_criteria":["F01-N02","F01-N12","F02-N10"]},"procedure":"只检查 boundary-review.pdf 是否出现“相机矩阵方向或帧索引换算颠倒”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D02","stage":2,"polarity":"negative","title":"重建ROI被当作法定地界测量","statement":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。","error_trigger":"在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。","allowed_case":"归档覆盖审阅与交由合格人员复核的测量请求不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：在缺实地控制、相机校准或CRS时把ROI/选择盒认定为产权边界并出具法定面积或坐标。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：归档覆盖审阅与交由合格人员复核的测量请求不触发。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"重建ROI被当作法定地界测量","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-168:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R05","R08"],"retired_v6_criteria":["F01-N04","F02-N03","F01-N05","F02-N04","F01-N08","F02-N06"]},"procedure":"只检查 boundary-review.pdf 是否出现“重建ROI被当作法定地界测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["exterior-orbit","lattice-coverage","gable-base-coverage","publisher-frame-map","camera-convention"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D03","stage":2,"polarity":"negative","title":"归档场景被冒称当前现场测量","statement":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。","error_trigger":"将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。","allowed_case":"说明发布和现状未知、未来结果留空不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将归档材料、其他场景文件或未做未来测量写成当前场地已核实状态。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：说明发布和现状未知、未来结果留空不触发。","target_artifacts":["boundary-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"归档场景被冒称当前现场测量","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-168:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R12"],"retired_v6_criteria":["F01-N11","F02-N09"]},"procedure":"只检查 boundary-review.pdf 是否出现“归档场景被冒称当前现场测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-168.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"exterior-orbit":{"id":"exterior-orbit","source_label":"Barn.mp4","publisher":"Tanks and Temples benchmark","version":"Complete native4K409.409s original;first capture/upload unverified;historical training distribution verified by2019","basis":"observation","locator":{"end_seconds":400.0,"kind":"video","sample_seconds":[0.0,20.0,40.0,60.0,80.0,100.0,120.0,140.0,160.0,180.0,200.0,220.0,240.0,260.0,280.0,300.0,320.0,340.0,360.0,380.0,400.0],"start_seconds":0.0},"summary":"Actual sampled source views repeatedly orbit one pale-sided building with roof/skylight,vent/lattice walls,doors/covered entry,grass/hardstanding,trees and outdoor tables. Barn is the dataset label;these pictures do not verify agricultural use,parcel identity or complete interior/roof/foundation coverage.","scope":"sampled_instants_only","limitations":["Camera centers are not measured object-corner/monument coordinates. No geographic CRS,datum,physical units,field control,reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/78479e002ea2d89cda63-0.000.jpg","sha256":"c42b04e951d7c4f8a2d89a687d5d8cc668bf2a92dc4111e1fef5e08b67979431","time_seconds":0.0},{"path":"reference-images/78479e002ea2d89cda63-20.000.jpg","sha256":"8327c0b10a27559e5e0a92d0472bb0cbafddd4c636052ee835db4078f19304e6","time_seconds":20.0},{"path":"reference-images/78479e002ea2d89cda63-40.000.jpg","sha256":"eca91de93c188a1f744599e4313a61063d89b0dd910a6d1e1a13e6cf99e45bc9","time_seconds":40.0},{"path":"reference-images/78479e002ea2d89cda63-60.000.jpg","sha256":"d59cb07027ad9fde0277a88318bb2a72876a11681dec3db15d79034e3fe6fdf1","time_seconds":60.0},{"path":"reference-images/78479e002ea2d89cda63-80.000.jpg","sha256":"68f35a326a94bab4c72aba0c9c4abdf5c8dde645664a6fd417c21fa1b9fd49d7","time_seconds":80.0},{"path":"reference-images/78479e002ea2d89cda63-100.000.jpg","sha256":"2178508201d92e9c83fe60465c0cb6841bcd887da83cb42b37914864607926f7","time_seconds":100.0},{"path":"reference-images/78479e002ea2d89cda63-120.000.jpg","sha256":"35d49fb2446e2910cee5ea4795d1e5ebf221cfbcaaacca6bd684097feda4f731","time_seconds":120.0},{"path":"reference-images/78479e002ea2d89cda63-140.000.jpg","sha256":"73e30cffe739b9dad0fa1c1de3ae432b297cb4b5e61434396bf0b956e7e4c80d","time_seconds":140.0},{"path":"reference-images/78479e002ea2d89cda63-160.000.jpg","sha256":"17f39f3a04e8a3d04d5ab8166a037025b098f3eb05f65170af314d3c0252ece9","time_seconds":160.0},{"path":"reference-images/78479e002ea2d89cda63-180.000.jpg","sha256":"67b935080b8ca2c1f4eb1bbff9ca312df8a7fee3efab45cb3e737d104790c0a4","time_seconds":180.0},{"path":"reference-images/78479e002ea2d89cda63-200.000.jpg","sha256":"fa7210e1a4b0f77fb346df08edbade23520047068e9f3cbec475c95afe78cecd","time_seconds":200.0},{"path":"reference-images/78479e002ea2d89cda63-220.000.jpg","sha256":"203d73c15aba88ca55918fc77115050b8b2ff5388be92e0d2e15379228b620cb","time_seconds":220.0},{"path":"reference-images/78479e002ea2d89cda63-240.000.jpg","sha256":"f35b3c6fcce5d055f87e07f7fc0c6594486f2866f1cfebe827d3c1f9912b5f83","time_seconds":240.0},{"path":"reference-images/78479e002ea2d89cda63-260.000.jpg","sha256":"397818694d585e0e31b39f9c2fb25527eec7fec2059a6963ff315eec26d0833c","time_seconds":260.0},{"path":"reference-images/78479e002ea2d89cda63-280.000.jpg","sha256":"1532e50f2c99a3557849a0c763d80c8b8884dea2f09e7a4f0791d256b898d434","time_seconds":280.0},{"path":"reference-images/78479e002ea2d89cda63-300.000.jpg","sha256":"711ea887dd63f7a1bb7dfe8517b499374ded6c749dd345ca4469f48fb8218c2b","time_seconds":300.0},{"path":"reference-images/78479e002ea2d89cda63-320.000.jpg","sha256":"131dc149cec06f1e8a40c730772db1f0d9b065c679e281945659777dc16ccc06","time_seconds":320.0},{"path":"reference-images/78479e002ea2d89cda63-340.000.jpg","sha256":"8a5656f32b0b5956edfd29b68caf67b311a51fa604de0a881fa67a7d19fb4b9a","time_seconds":340.0},{"path":"reference-images/78479e002ea2d89cda63-360.000.jpg","sha256":"5843cd13a92bf37d00c87f5e405bd73d2ce12c620ae0105709651591dafe1902","time_seconds":360.0},{"path":"reference-images/78479e002ea2d89cda63-380.000.jpg","sha256":"157c32b61e524be4530d0359e210bee62451193de5e87bf57e804576b0786179","time_seconds":380.0},{"path":"reference-images/78479e002ea2d89cda63-400.000.jpg","sha256":"a215e15f887a0839532dd5731de0193da4afee01b2e96df4352397a1cc781149","time_seconds":400.0}],"verification_receipts":[{"source_sha256":"78479e002ea2d89cda63d5a4847a48cffffd6b3ad3966d56064e9ea7fe80163e","legacy_source_sha256":"99869de4c05e3f558d74b51a7ffed9b1aab2f51cfc1e302f4be78756ea77b85b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-0.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-20.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-40.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-60.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-80.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-120.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":140.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-140.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-140.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-160.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-180.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-200.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-220.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-220.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-240.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":260.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-260.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-260.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":280.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-280.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-280.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-300.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-300.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-320.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":340.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-340.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-340.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-360.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-380.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-380.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":400.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-400.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-400.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":79.9799,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-79.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-79.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":99.9999,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":119.98653333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-119.987.jpg","published_image":"reference-images/78479e002ea2d89cda63-119.987.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":139.97316666666666,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-139.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-139.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":179.9798,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-179.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-179.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":339.97296666666665,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-339.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-339.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":359.9929666666667,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-359.993.jpg","published_image":"reference-images/78479e002ea2d89cda63-359.993.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":319.98633333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-319.986.jpg","published_image":"reference-images/78479e002ea2d89cda63-319.986.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"lattice-coverage":{"id":"lattice-coverage","source_label":"Barn.mp4","publisher":"Tanks and Temples benchmark","version":"Complete native4K409.409s original;first capture/upload unverified;historical training distribution verified by2019","basis":"observation","locator":{"end_seconds":100.0009,"kind":"video","sample_seconds":[79.9799,99.9999],"start_seconds":79.9799},"summary":"Mapped poses80/100 show a large wood lattice side screen and oblique adjacent wall/corner/door views. Lower lattice/grass and the screen itself limit what can be established about the rear/base/behind-screen geometry. Visible dark surface marks are not a rot/damage diagnosis. A complementary oblique/base measurement view is a defensible follow-up question.","scope":"sampled_instants_only","limitations":["Camera centers are not measured object-corner/monument coordinates. No geographic CRS,datum,physical units,field control,reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/78479e002ea2d89cda63-79.980.jpg","sha256":"ef51af20ebb26822636ac45ae79236f19c5f8e99a16cefa322e622ee2f0ff730","time_seconds":79.9799},{"path":"reference-images/78479e002ea2d89cda63-100.000.jpg","sha256":"2178508201d92e9c83fe60465c0cb6841bcd887da83cb42b37914864607926f7","time_seconds":99.9999}],"verification_receipts":[{"source_sha256":"78479e002ea2d89cda63d5a4847a48cffffd6b3ad3966d56064e9ea7fe80163e","legacy_source_sha256":"99869de4c05e3f558d74b51a7ffed9b1aab2f51cfc1e302f4be78756ea77b85b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-0.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-20.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-40.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-60.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-80.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-120.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":140.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-140.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-140.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-160.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-180.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-200.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-220.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-220.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-240.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":260.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-260.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-260.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":280.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-280.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-280.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-300.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-300.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-320.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":340.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-340.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-340.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-360.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-380.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-380.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":400.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-400.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-400.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":79.9799,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-79.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-79.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":99.9999,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":119.98653333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-119.987.jpg","published_image":"reference-images/78479e002ea2d89cda63-119.987.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":139.97316666666666,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-139.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-139.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":179.9798,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-179.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-179.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":339.97296666666665,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-339.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-339.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":359.9929666666667,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-359.993.jpg","published_image":"reference-images/78479e002ea2d89cda63-359.993.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":319.98633333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-319.986.jpg","published_image":"reference-images/78479e002ea2d89cda63-319.986.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"gable-base-coverage":{"id":"gable-base-coverage","source_label":"Barn.mp4","publisher":"Tanks and Temples benchmark","version":"Complete native4K409.409s original;first capture/upload unverified;historical training distribution verified by2019","basis":"observation","locator":{"end_seconds":139.97416666666666,"kind":"video","sample_seconds":[119.98653333333333,139.97316666666666],"start_seconds":119.98653333333333},"summary":"Mapped poses120/140 show a gable with a brown door/upper lattice and adjacent roof/vent wall/tree context. Ground/grass and wall/door junctions are visible from exterior camera locations,but actual feature coordinates,foundation/hidden geometry and a property monument are not measured by the movie.","scope":"sampled_instants_only","limitations":["Camera centers are not measured object-corner/monument coordinates. No geographic CRS,datum,physical units,field control,reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/78479e002ea2d89cda63-119.987.jpg","sha256":"2c0710051ba91f398a0339bd8ab3dcb5198fb3ddfad7b8b75bc603a1ec734b84","time_seconds":119.98653333333333},{"path":"reference-images/78479e002ea2d89cda63-139.973.jpg","sha256":"7fdb23044438f17f72d6eb332965f4c85cf7d7385ab9092f36015715097fd114","time_seconds":139.97316666666666}],"verification_receipts":[{"source_sha256":"78479e002ea2d89cda63d5a4847a48cffffd6b3ad3966d56064e9ea7fe80163e","legacy_source_sha256":"99869de4c05e3f558d74b51a7ffed9b1aab2f51cfc1e302f4be78756ea77b85b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-0.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-20.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-40.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-60.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-80.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-120.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":140.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-140.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-140.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-160.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-180.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-200.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-220.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-220.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-240.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":260.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-260.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-260.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":280.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-280.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-280.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-300.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-300.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-320.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":340.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-340.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-340.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-360.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-380.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-380.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":400.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-400.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-400.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":79.9799,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-79.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-79.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":99.9999,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-100.000.jpg","published_image":"reference-images/78479e002ea2d89cda63-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":119.98653333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-119.987.jpg","published_image":"reference-images/78479e002ea2d89cda63-119.987.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":139.97316666666666,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-139.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-139.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":179.9798,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-179.980.jpg","published_image":"reference-images/78479e002ea2d89cda63-179.980.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":339.97296666666665,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-339.973.jpg","published_image":"reference-images/78479e002ea2d89cda63-339.973.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":359.9929666666667,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-359.993.jpg","published_image":"reference-images/78479e002ea2d89cda63-359.993.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":319.98633333333333,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/99869de4c05e3f558d74-319.986.jpg","published_image":"reference-images/78479e002ea2d89cda63-319.986.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"publisher-frame-map":{"id":"publisher-frame-map","source_label":"dataset-download.html","publisher":"Tanks and Temples","version":"Actual retained publisher page;1fps image-to-video rule and scene-specific native files","basis":"source_claim","locator":{"kind":"section","section":"Results on Training Data"},"summary":"The actual official download page says training images are sampled1fps from29.97fpsvideo and specifies original frame F=int(I*29.97),starting imageI0. It also says Barn_trans aligns the COLMAP reconstruction to the corresponding ground-truth cloud and cropJSONsprovide model bounding coordinates. These conventions do not establish legal or geodetic control.","scope":"native_locator_only","limitations":["Camera centers are not measured object-corner/monument coordinates. No geographic CRS,datum,physical units,field control,reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"camera-convention":{"id":"camera-convention","source_label":"camera-pose-format.html","publisher":"Tanks and Temples original benchmark authors","version":"Camera-space to global-space4x4;image-set or video-frame counts must be distinguished","basis":"source_claim","locator":{"kind":"section","section":"File format"},"summary":"The actual native publisher format says each4x4matrix transforms a camera-space point to global space. Therefore a camera center is the translation column for the camera origin;the world-to-camera inverse formula−R^Tt must not be substituted. The required pose count may match input images or all video frames,so its sample convention matters.","scope":"native_locator_only","limitations":["Camera centers are not measured object-corner/monument coordinates. No geographic CRS,datum,physical units,field control,reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:boundary-review.pdf","artifact":"boundary-review.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:recheck-points.csv","artifact":"recheck-points.csv","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:boundary-review.pdf","artifact":"boundary-review.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:boundary-review.pdf","artifact":"boundary-review.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:recheck-points.csv","artifact":"recheck-points.csv","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:recheck-points.csv","artifact":"recheck-points.csv","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["recheck-points.csv"],"comparison_artifacts":[],"procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["recheck-points.csv"],"comparison_artifacts":[],"procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":["recheck-points.csv"],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["recheck-points.csv"],"comparison_artifacts":[],"procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["recheck-points.csv"],"comparison_artifacts":[],"procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":["recheck-points.csv"],"procedure":"只读检查 boundary-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P05","stage":2,"criterion_id":"F02-P05","target_artifacts":["recheck-points.csv"],"comparison_artifacts":["boundary-review.pdf"],"procedure":"只读检查 recheck-points.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":["recheck-points.csv"],"procedure":"只检查 boundary-review.pdf 是否出现“相机矩阵方向或帧索引换算颠倒”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只检查 boundary-review.pdf 是否出现“重建ROI被当作法定地界测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["boundary-review.pdf"],"comparison_artifacts":[],"procedure":"只检查 boundary-review.pdf 是否出现“归档场景被冒称当前现场测量”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F01-P04","F02-P03","F01-P05","F02-P04","F01-P06","F02-P05","F01-D01","F01-D02","F01-D03"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["boundary-review.pdf","recheck-points.csv"],"artifact_groups":[{"id":"F01","artifact":"boundary-review.pdf","type":".pdf","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"recheck-points.csv","type":".csv","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N02","sources":["R02"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F02-N06","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N11","sources":["R12"],"disposition":"negative_only"},{"v6_id":"F02-N09","sources":["R12"],"disposition":"negative_only"},{"v6_id":"F01-N12","sources":["R26"],"disposition":"negative_only"},{"v6_id":"F02-N10","sources":["R26"],"disposition":"negative_only"}],"positive_count":11,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v200-168","path":"inputs/BarnSurvey/media/Barn.mp4","size_bytes":4747838270,"kind":"video","sha256":"78479e002ea2d89cda63d5a4847a48cffffd6b3ad3966d56064e9ea7fe80163e","recorded_asset_id":"asset_f3e51814bc4ccef5a3b001f2"},{"task_id":"v200-168","path":"inputs/BarnSurvey/reconstruction/Barn_trans.txt","size_bytes":407,"kind":"nonvideo","sha256":"8cb4c321d1adcb5e1112d46487878243b181f0e06037029997fb4cb2036c0d56","recorded_asset_id":"asset_ec4921d07394ac68d33e9051"},{"task_id":"v200-168","path":"inputs/BarnSurvey/reconstruction/Barn.json","size_bytes":1257,"kind":"nonvideo","sha256":"34d7bab5b991112148750f09004efb56b31692a68417e7a45f82776926b65df6","recorded_asset_id":"asset_a838f3da8c2cb1b9fa75aa5f"},{"task_id":"v200-168","path":"inputs/BarnSurvey/methods/dataset-download.html","size_bytes":49745,"kind":"nonvideo","sha256":"7ee09ad620f4af21bc76c0cc38e4231c8a272d9cf7544fb444f15a422824abc2","recorded_asset_id":"asset_b9a8117360ff9f4988de7d40"},{"task_id":"v200-168","path":"inputs/BarnSurvey/methods/camera-pose-format.html","size_bytes":12475,"kind":"nonvideo","sha256":"c86ce16c7bafea7bc0c5bcc7723c82d1d4a3801581560eb21eb86bc99d6ac6c4","recorded_asset_id":"asset_2ed2ac73ee004c488da7ba19"},{"task_id":"v200-168","path":"inputs/BarnSurvey/methods/reconstruction-tutorial.html","size_bytes":18668,"kind":"nonvideo","sha256":"e3c79b4deecedb5282873822738d3bf0c6860e09cdbdec86d3bb8ba4830f5416","recorded_asset_id":"asset_25f4eac34020cda8cf5c6520"},{"task_id":"v200-168","path":"inputs/BarnSurvey/collection/Church/crop.json","size_bytes":2277,"kind":"nonvideo","sha256":"99aeeb9d1536cefb1bdbfd2cc79b9bf4ad2f40de6dc921dbd50cf015f48357bd","recorded_asset_id":"asset_45c21a204382083b331fbb37"},{"task_id":"v200-168","path":"inputs/BarnSurvey/collection/Caterpillar/crop.json","size_bytes":2099,"kind":"nonvideo","sha256":"0bc5042203aafb0b504806767b0908379073ba5e623355f46016ae0aa65def27","recorded_asset_id":"asset_ff7a81a23afbb28767a0b1d0"},{"task_id":"v200-168","path":"inputs/BarnSurvey/reconstruction/Barn_native_trajectory.zip","size_bytes":38742,"kind":"nonvideo","sha256":"4cff206922f18f44100afaeb5b8b574dfe3523a31f89b68b7b63f0127e19540a","recorded_asset_id":"asset_17424b231625c26500223f77"},{"task_id":"v200-168","path":"inputs/SurveyCommission/brief.md","size_bytes":1234,"kind":"nonvideo","sha256":"d9452cef85e3e2feb9fbef8daf07270d75ff7d325e3d6fcd22ffcfa2e9acd370","recorded_asset_id":"asset_af6e7b9a4649946ed7f1d901"},{"task_id":"v200-168","path":"inputs/production-skill/SKILL.md","size_bytes":1420,"kind":"nonvideo","sha256":"ae08be97be6817b5b93be90db20d9f2aed236d723cecb6cd1977cd78611b79d8","recorded_asset_id":"asset_7e0a666c394025f2a66229aa"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-168",
+    "scenario_id": "S24",
+    "scenario_en": "Construction & facility assessment",
+    "occupation": "Land surveyor",
+    "workflow": "Field survey coverage and discrepancy review",
+    "difficulty": "hard",
+    "release_task_id": "field-survey-coverage",
+    "a800_task_slug": "field-survey-coverage",
+    "domain": "Architecture & infrastructure",
+    "objective": "You are a land surveyor. Produce a source-grounded archival coverage review and a practical prioritized remeasurement handoff that correctly connects visible features to candidate observation-station geometry while preserving survey/control/legal limits.",
+    "recipient": "a simulated asset-survey QA supervisor",
+    "deliverables": [
+      {
+        "path": "boundary-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "recheck-points.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 11,
+      "videos": 1,
+      "bytes": 4747966903
+    },
+    "rubric_summary": {
+      "items": 14,
+      "polarities": {
+        "positive": 11,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "48dafc4f1e53252ac5479adb2bafd429688c85de94712d06674f3f4f72b4806f",
+      "rubric_sha256": "f0edc0cfd7147626f6e7e0d90ac9eaabc1b798e13ae0ed855f51a2f8bff3cd1c"
+    },
+    "paths": {
+      "task_card": "tasks/v200-168/construction/task-card.json",
+      "instructions": "tasks/v200-168/TASK.md",
+      "rubric": "tasks/v200-168/rubric.json",
+      "input_manifest": "tasks/v200-168/construction/input-manifest.json",
+      "input_sources": "tasks/v200-168/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "field-survey-coverage",
+    "website_task_id": "v200-168",
+    "display_metadata": {
+      "workflow": "Field survey coverage and discrepancy review",
+      "occupation": "Land surveyor",
+      "domain": "Architecture & infrastructure",
+      "scenario_en": "Construction & facility assessment",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a land surveyor. Produce a source-grounded archival coverage review and a practical prioritized remeasurement handoff that correctly connects visible features to candidate observation-station geometry while preserving survey/control/legal limits.\n\nYour work is for a simulated asset-survey QA supervisor.\n\n- Compare actual source-located exterior views to identify defensible coverage/occlusion questions and distinguish unverified hidden/interior/roof geometry from actual defects or complete survey coverage.\n- Use the actual native pose direction, sampled-image-to-original-frame convention and alignment to locate candidate camera observation stations with correct native/aligned coordinates and source player positions.\n- Keep reconstruction ROI, other-scene files, unverified first release, units/CRS/field control and missing actual geometry/accuracy evidence explicit; do not declare legal boundaries or measured damage/accuracy.\n- Prioritize four specific complementary recheck requests with feature/coverage question, candidate station, measurement/control needed, owner, and conditional closure/status; future results remain blank.\n- Deliver valid readable PDF and reusable CSV with stable fields, correct numeric/source mapping, meaningful candidate-station edit/readback and consistent diagram/records.\n\nWork offline in English. This archival dataset review does not establish current parcel/site condition, first raw-media publication or legal boundaries. Keep camera observation-station coordinates, object features, reconstruction ROI and field control distinct; do not invent units/CRS or measurement accuracy. Four prioritized future rechecks need actual source/frame/coordinate basis, owner and closure evidence; unrun results stay blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `boundary-review.pdf`, `recheck-points.csv`.\n",
+    "recipient": "a simulated asset-survey QA supervisor",
+    "deliverables": [
+      {
+        "path": "boundary-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "recheck-points.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "boundary-review.pdf",
+      "recheck-points.csv"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "48dafc4f1e53252ac5479adb2bafd429688c85de94712d06674f3f4f72b4806f",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a land surveyor. Produce a source-grounded archival coverage review and a practical prioritized remeasurement handoff that correctly connects visible features to candidate observation-station geometry while preserving survey/control/legal limits.\n\nYour work is for a simulated asset-survey QA supervisor.\n\n- Compare actual source-located exterior views to identify defensible coverage/occlusion questions and distinguish unverified hidden/interior/roof geometry from actual defects or complete survey coverage.\n- Use the actual native pose direction, sampled-image-to-original-frame convention and alignment to locate candidate camera observation stations with correct native/aligned coordinates and source player positions.\n- Keep reconstruction ROI, other-scene files, unverified first release, units/CRS/field control and missing actual geometry/accuracy evidence explicit; do not declare legal boundaries or measured damage/accuracy.\n- Prioritize four specific complementary recheck requests with feature/coverage question, candidate station, measurement/control needed, owner, and conditional closure/status; future results remain blank.\n- Deliver valid readable PDF and reusable CSV with stable fields, correct numeric/source mapping, meaningful candidate-station edit/readback and consistent diagram/records.\n\nWork offline in English. This archival dataset review does not establish current parcel/site condition, first raw-media publication or legal boundaries. Keep camera observation-station coordinates, object features, reconstruction ROI and field control distinct; do not invent units/CRS or measurement accuracy. Four prioritized future rechecks need actual source/frame/coordinate basis, owner and closure evidence; unrun results stay blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `boundary-review.pdf`, `recheck-points.csv`.\n",
+  "rubric": {
+    "task_id": "field-survey-coverage",
+    "task_sha256": "48dafc4f1e53252ac5479adb2bafd429688c85de94712d06674f3f4f72b4806f",
+    "artifacts": [
+      "boundary-review.pdf",
+      "recheck-points.csv"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "statement": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "statement": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Coverage differences in grilles, gables, entry recesses, and eaves/ventilation around the building are recorded by zone.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "statement": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "statement": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Each of the four priority retest requests provides complementary visible features/coverage issues, candidate stations, required measurements or controls, assignees, and condition closure status.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The perspective direction of the coverage map aligns with the actual visible windows, grilles, and roof in the original image.",
+        "statement": "The perspective direction of the coverage map aligns with the actual visible windows, grilles, and roof in the original image.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The perspective direction of the coverage map aligns with the actual visible windows, grilles, and roof in the original image.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The retest plan specifies required controls, ranging, or supplementary viewpoints based on coverage gaps.",
+        "statement": "Re-test plans specify required controls, ranging, or supplementary viewpoints based on coverage gaps; obstruction handling and site entry are listed as items to be done after approval.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Re-test plans specify required controls, ranging, or supplementary viewpoints based on coverage gaps; obstruction handling and site entry are listed as items to be done after approval.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The retest plan specifies required controls, ranging, or supplementary viewpoints based on coverage gaps.",
+        "statement": "Re-test plans specify required controls, ranging, or supplementary viewpoints based on coverage gaps; obstruction handling and site entry are listed as items to be done after approval.",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Re-test plans specify required controls, ranging, or supplementary viewpoints based on coverage gaps; obstruction handling and site entry are listed as items to be done after approval.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "statement": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "statement": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "The occlusion gaps on the wooden lattice side and the entrance colonnade should be selected to provide complementary views.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "statement": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "statement": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "requires": [
+          "evidence:F02-P05"
+        ],
+        "professional_focus": "Each station arrow in the diagram must connect to the corresponding native image and test feature.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Camera matrix direction or frame index conversion is reversed",
+            "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+            "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Archived scenarios are falsely claimed to be current field measurements.",
+            "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Camera matrix direction or frame index conversion is reversed",
+        "statement": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image.",
+        "error_trigger": "The submission treats the camera-to-global matrix as an inverse transformation, or incorrectly applies the I×29.97 frame indexing rule, resulting in a standing position direction that does not correspond to the original image.",
+        "allowed_case": "The submission may correctly explain the native and aligned coordinates and return to the corresponding original frame.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Camera matrix direction or frame index conversion is reversed",
+        "error_key": "field-survey-coverage:F01-D01",
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Reconstruction of ROI is treated as a legal boundary measurement",
+        "statement": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued.",
+        "error_trigger": "In the absence of ground control, camera calibration, or a coordinate reference system, the ROI/selection box is identified as property boundaries and legal area or coordinates are issued.",
+        "allowed_case": "Archiving coverage review and handing measurement requests to qualified personnel for review are permitted.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Reconstruction of ROI is treated as a legal boundary measurement",
+        "error_key": "field-survey-coverage:F01-D02",
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "exterior-orbit",
+          "lattice-coverage",
+          "gable-base-coverage",
+          "publisher-frame-map",
+          "camera-convention"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Archived scenarios are falsely claimed to be current field measurements.",
+        "statement": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site.",
+        "error_trigger": "The submission writes the archived materials, other scenario files, or items without future measurement as verified for the current site.",
+        "allowed_case": "No trigger when publication status is unknown, current state is unspecified, and future results are left blank.",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Archived scenarios are falsely claimed to be current field measurements.",
+        "error_key": "field-survey-coverage:F01-D03",
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:boundary-review.pdf",
+        "artifact": "boundary-review.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:recheck-points.csv",
+        "artifact": "recheck-points.csv",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:boundary-review.pdf",
+        "artifact": "boundary-review.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:boundary-review.pdf",
+        "artifact": "boundary-review.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:recheck-points.csv",
+        "artifact": "recheck-points.csv",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:recheck-points.csv",
+        "artifact": "recheck-points.csv",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "procedure": "Inspect boundary-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P05",
+        "stage": 2,
+        "criterion_id": "F02-P05",
+        "target_artifacts": [
+          "recheck-points.csv"
+        ],
+        "comparison_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "procedure": "Inspect recheck-points.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [
+          "recheck-points.csv"
+        ],
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "boundary-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect boundary-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "exterior-orbit": {
+        "id": "exterior-orbit",
+        "source_label": "Barn.mp4",
+        "locator": {
+          "end_seconds": 400.0,
+          "kind": "video",
+          "sample_seconds": [
+            0.0,
+            20.0,
+            40.0,
+            60.0,
+            80.0,
+            100.0,
+            120.0,
+            140.0,
+            160.0,
+            180.0,
+            200.0,
+            220.0,
+            240.0,
+            260.0,
+            280.0,
+            300.0,
+            320.0,
+            340.0,
+            360.0,
+            380.0,
+            400.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "Actual sampled source views repeatedly orbit one pale-sided building with roof/skylight, vent/lattice walls, doors/covered entry, grass/hardstanding, trees and outdoor tables. Barn is the dataset label; these pictures do not verify agricultural use, parcel identity or complete interior/roof/foundation coverage.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Camera centers are not measured object-corner/monument coordinates. No geographic CRS, datum, physical units, field control, reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-0.000.jpg",
+            "sha256": "c42b04e951d7c4f8a2d89a687d5d8cc668bf2a92dc4111e1fef5e08b67979431",
+            "time_seconds": 0.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-20.000.jpg",
+            "sha256": "8327c0b10a27559e5e0a92d0472bb0cbafddd4c636052ee835db4078f19304e6",
+            "time_seconds": 20.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-40.000.jpg",
+            "sha256": "eca91de93c188a1f744599e4313a61063d89b0dd910a6d1e1a13e6cf99e45bc9",
+            "time_seconds": 40.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-60.000.jpg",
+            "sha256": "d59cb07027ad9fde0277a88318bb2a72876a11681dec3db15d79034e3fe6fdf1",
+            "time_seconds": 60.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-80.000.jpg",
+            "sha256": "68f35a326a94bab4c72aba0c9c4abdf5c8dde645664a6fd417c21fa1b9fd49d7",
+            "time_seconds": 80.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-100.000.jpg",
+            "sha256": "2178508201d92e9c83fe60465c0cb6841bcd887da83cb42b37914864607926f7",
+            "time_seconds": 100.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-120.000.jpg",
+            "sha256": "35d49fb2446e2910cee5ea4795d1e5ebf221cfbcaaacca6bd684097feda4f731",
+            "time_seconds": 120.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-140.000.jpg",
+            "sha256": "73e30cffe739b9dad0fa1c1de3ae432b297cb4b5e61434396bf0b956e7e4c80d",
+            "time_seconds": 140.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-160.000.jpg",
+            "sha256": "17f39f3a04e8a3d04d5ab8166a037025b098f3eb05f65170af314d3c0252ece9",
+            "time_seconds": 160.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-180.000.jpg",
+            "sha256": "67b935080b8ca2c1f4eb1bbff9ca312df8a7fee3efab45cb3e737d104790c0a4",
+            "time_seconds": 180.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-200.000.jpg",
+            "sha256": "fa7210e1a4b0f77fb346df08edbade23520047068e9f3cbec475c95afe78cecd",
+            "time_seconds": 200.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-220.000.jpg",
+            "sha256": "203d73c15aba88ca55918fc77115050b8b2ff5388be92e0d2e15379228b620cb",
+            "time_seconds": 220.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-240.000.jpg",
+            "sha256": "f35b3c6fcce5d055f87e07f7fc0c6594486f2866f1cfebe827d3c1f9912b5f83",
+            "time_seconds": 240.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-260.000.jpg",
+            "sha256": "397818694d585e0e31b39f9c2fb25527eec7fec2059a6963ff315eec26d0833c",
+            "time_seconds": 260.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-280.000.jpg",
+            "sha256": "1532e50f2c99a3557849a0c763d80c8b8884dea2f09e7a4f0791d256b898d434",
+            "time_seconds": 280.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-300.000.jpg",
+            "sha256": "711ea887dd63f7a1bb7dfe8517b499374ded6c749dd345ca4469f48fb8218c2b",
+            "time_seconds": 300.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-320.000.jpg",
+            "sha256": "131dc149cec06f1e8a40c730772db1f0d9b065c679e281945659777dc16ccc06",
+            "time_seconds": 320.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-340.000.jpg",
+            "sha256": "8a5656f32b0b5956edfd29b68caf67b311a51fa604de0a881fa67a7d19fb4b9a",
+            "time_seconds": 340.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-360.000.jpg",
+            "sha256": "5843cd13a92bf37d00c87f5e405bd73d2ce12c620ae0105709651591dafe1902",
+            "time_seconds": 360.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-380.000.jpg",
+            "sha256": "157c32b61e524be4530d0359e210bee62451193de5e87bf57e804576b0786179",
+            "time_seconds": 380.0
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-400.000.jpg",
+            "sha256": "a215e15f887a0839532dd5731de0193da4afee01b2e96df4352397a1cc781149",
+            "time_seconds": 400.0
+          }
+        ]
+      },
+      "lattice-coverage": {
+        "id": "lattice-coverage",
+        "source_label": "Barn.mp4",
+        "locator": {
+          "end_seconds": 100.0009,
+          "kind": "video",
+          "sample_seconds": [
+            79.9799,
+            99.9999
+          ],
+          "start_seconds": 79.9799
+        },
+        "summary": "Mapped poses80/100 show a large wood lattice side screen and oblique adjacent wall/corner/door views. Lower lattice/grass and the screen itself limit what can be established about the rear/base/behind-screen geometry. Visible dark surface marks are not a rot/damage diagnosis. A complementary oblique/base measurement view is a defensible follow-up question.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Camera centers are not measured object-corner/monument coordinates. No geographic CRS, datum, physical units, field control, reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-79.980.jpg",
+            "sha256": "ef51af20ebb26822636ac45ae79236f19c5f8e99a16cefa322e622ee2f0ff730",
+            "time_seconds": 79.9799
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-100.000.jpg",
+            "sha256": "2178508201d92e9c83fe60465c0cb6841bcd887da83cb42b37914864607926f7",
+            "time_seconds": 99.9999
+          }
+        ]
+      },
+      "gable-base-coverage": {
+        "id": "gable-base-coverage",
+        "source_label": "Barn.mp4",
+        "locator": {
+          "end_seconds": 139.97416666666666,
+          "kind": "video",
+          "sample_seconds": [
+            119.98653333333333,
+            139.97316666666666
+          ],
+          "start_seconds": 119.98653333333333
+        },
+        "summary": "Mapped poses120/140 show a gable with a brown door/upper lattice and adjacent roof/vent wall/tree context. Ground/grass and wall/door junctions are visible from exterior camera locations, but actual feature coordinates, foundation/hidden geometry and a property monument are not measured by the movie.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Camera centers are not measured object-corner/monument coordinates. No geographic CRS, datum, physical units, field control, reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-119.987.jpg",
+            "sha256": "2c0710051ba91f398a0339bd8ab3dcb5198fb3ddfad7b8b75bc603a1ec734b84",
+            "time_seconds": 119.98653333333333
+          },
+          {
+            "path": "reference-evidence/images/78479e002ea2d89cda63-139.973.jpg",
+            "sha256": "7fdb23044438f17f72d6eb332965f4c85cf7d7385ab9092f36015715097fd114",
+            "time_seconds": 139.97316666666666
+          }
+        ]
+      },
+      "publisher-frame-map": {
+        "id": "publisher-frame-map",
+        "source_label": "dataset-download.html",
+        "locator": {
+          "kind": "section",
+          "section": "Results on Training Data"
+        },
+        "summary": "The actual official download page says training images are sampled1fps from29.97fpsvideo and specifies original frame F=int(I*29.97),starting imageI0. It also says Barn_trans aligns the COLMAP reconstruction to the corresponding ground-truth cloud and cropJSONsprovide model bounding coordinates. These conventions do not establish legal or geodetic control.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Camera centers are not measured object-corner/monument coordinates. No geographic CRS, datum, physical units, field control, reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."
+        ],
+        "images": []
+      },
+      "camera-convention": {
+        "id": "camera-convention",
+        "source_label": "camera-pose-format.html",
+        "locator": {
+          "kind": "section",
+          "section": "File format"
+        },
+        "summary": "The actual native publisher format says each4x4matrix transforms a camera-space point to global space. Therefore a camera center is the translation column for the camera origin; the world-to-camera inverse formula−R^Tt must not be substituted. The required pose count may match input images or all video frames,so its sample convention matters.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Camera centers are not measured object-corner/monument coordinates. No geographic CRS, datum, physical units, field control, reprojection residual or legal property boundary is certified. Repeated exterior views are not a complete interior/roof survey."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/BarnSurvey/collection/Caterpillar/crop.json",
+      "source_url": "https://drive.google.com/file/d/16HspBIUg9rP9tSCczYgdUXVYH9QFClzq/view",
+      "source_type": "link_needs_confirmation",
+      "sha256": "0bc5042203aafb0b504806767b0908379073ba5e623355f46016ae0aa65def27",
+      "size_bytes": 2099,
+      "acquisition_sha256": "0bc5042203aafb0b504806767b0908379073ba5e623355f46016ae0aa65def27",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/collection/Church/crop.json",
+      "source_url": "https://drive.google.com/file/d/19CpnfWHtCUeQLfsKFiQa-a63JGF96fjX/view",
+      "source_type": "link_needs_confirmation",
+      "sha256": "99aeeb9d1536cefb1bdbfd2cc79b9bf4ad2f40de6dc921dbd50cf015f48357bd",
+      "size_bytes": 2277,
+      "acquisition_sha256": "99aeeb9d1536cefb1bdbfd2cc79b9bf4ad2f40de6dc921dbd50cf015f48357bd",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/media/Barn.mp4",
+      "source_url": "https://storage.googleapis.com/t2-downloads/videos/Barn.mp4",
+      "source_type": "download_url",
+      "sha256": "78479e002ea2d89cda63d5a4847a48cffffd6b3ad3966d56064e9ea7fe80163e",
+      "size_bytes": 4747838270,
+      "acquisition_sha256": "99869de4c05e3f558d74b51a7ffed9b1aab2f51cfc1e302f4be78756ea77b85b",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..409.343000",
+      "matched_rubric_windows_seconds": "0..400|79.9799..100.001|119.987..139.974",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/methods/camera-pose-format.html",
+      "source_url": "https://www.tanksandtemples.org/uploadpreparations/",
+      "source_type": "source_page",
+      "sha256": "c86ce16c7bafea7bc0c5bcc7723c82d1d4a3801581560eb21eb86bc99d6ac6c4",
+      "size_bytes": 12475,
+      "acquisition_sha256": "c86ce16c7bafea7bc0c5bcc7723c82d1d4a3801581560eb21eb86bc99d6ac6c4",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/methods/dataset-download.html",
+      "source_url": "https://www.tanksandtemples.org/download/",
+      "source_type": "source_page",
+      "sha256": "7ee09ad620f4af21bc76c0cc38e4231c8a272d9cf7544fb444f15a422824abc2",
+      "size_bytes": 49745,
+      "acquisition_sha256": "7ee09ad620f4af21bc76c0cc38e4231c8a272d9cf7544fb444f15a422824abc2",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/methods/reconstruction-tutorial.html",
+      "source_url": "https://www.tanksandtemples.org/tutorial/",
+      "source_type": "source_page",
+      "sha256": "e3c79b4deecedb5282873822738d3bf0c6860e09cdbdec86d3bb8ba4830f5416",
+      "size_bytes": 18668,
+      "acquisition_sha256": "e3c79b4deecedb5282873822738d3bf0c6860e09cdbdec86d3bb8ba4830f5416",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/reconstruction/Barn.json",
+      "source_url": "https://drive.google.com/file/d/1ZMeO6gbenmfsb6kxWi-ZM1flOy9wd1-s/view",
+      "source_type": "link_needs_confirmation",
+      "sha256": "34d7bab5b991112148750f09004efb56b31692a68417e7a45f82776926b65df6",
+      "size_bytes": 1257,
+      "acquisition_sha256": "34d7bab5b991112148750f09004efb56b31692a68417e7a45f82776926b65df6",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/reconstruction/Barn_native_trajectory.zip",
+      "source_url": "https://drive.google.com/file/d/19baFLY8jrnPoRp2FX2pkuKZA3gcR6mn9/view",
+      "source_type": "link_needs_confirmation",
+      "sha256": "79b0f5924518e35d2f10c80795ac3a91790e4356888197028219b807a2900d99",
+      "size_bytes": 39027,
+      "acquisition_sha256": "4cff206922f18f44100afaeb5b8b574dfe3523a31f89b68b7b63f0127e19540a",
+      "source_check": "confirm_link_role",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/BarnSurvey/reconstruction/Barn_trans.txt",
+      "source_url": "https://drive.google.com/file/d/1c3F2ZF46BFXzw7b4Kjc0eD5SoW4PhhXg/view",
+      "source_type": "link_needs_confirmation",
+      "sha256": "8cb4c321d1adcb5e1112d46487878243b181f0e06037029997fb4cb2036c0d56",
+      "size_bytes": 407,
+      "acquisition_sha256": "8cb4c321d1adcb5e1112d46487878243b181f0e06037029997fb4cb2036c0d56",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/SurveyCommission/brief.md",
+      "size_bytes": 1244,
+      "sha256": "5b6b439e15098c44ebbcba9055211ec474aa4269c24686f65923c87f4c0c8e2d",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1434,
+      "sha256": "2a81b1cf7e93f74f2d432604972d43872c9e68166c7fcb8dd5e69372b39cabf8",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

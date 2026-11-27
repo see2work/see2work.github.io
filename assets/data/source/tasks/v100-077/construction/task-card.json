@@ -1,75 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "aviation-imaging-handoff",
+  "website_task_id": "v100-077",
+  "display_metadata": {
+    "workflow": "Aviation imaging comparison handoff",
+    "occupation": "Scientific imaging specialist",
+    "domain": "Media & communication",
+    "scenario_en": "Media curation & archives",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a scientific imaging specialist. Prepare a source-bound imaging selection register for an aviation science editor comparing actual craft/ground separation and return-to-ground views in the original first-flight recording.\n\nYour work is for a museum and moving-image archive production team.\n\n- Prepare a source-bound imaging selection register for an aviation science editor comparing actual craft/ground separation and return-to-ground views in the original first-flight recording. Catalogue at least eight useful source observations covering the supported flight states, with four comparisons useful to an editor. Repeated observations may clarify a supported state without pretending they are eight separate physical phases.\n- Retain useful source/player identity and distinguish observed appearance, attributed mission/log measurements, later model scope and new production choices.\n- Keep the companion aligned with actual source observations, locators and the delivered primary outcome.\n- Illustrated selection and support-boundary handoff with actual image regions and source/reference alignment. Distinguish visible craft/ground image relationships from attributed altitude, hover duration and a later representational model. No pixel-derived precise 3D trajectory or rotor RPM is required.\n- Meet named native output, editability, local dependencies and explicit commissioned media/production constraints.\n\nWork offline in English. Catalogue at least eight useful source observations covering the supported flight states, with four comparisons useful to an editor. Repeated observations may clarify a supported state without pretending they are eight separate physical phases. Distinguish visible craft/ground image relationships from attributed altitude, hover duration and a later representational model. No pixel-derived precise 3D trajectory or rotor RPM is required. Keep useful original-player references and distinguish actual image observations, source-stated context, later representational assets and newly authored production.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `image-comparisons.xlsx`, `imaging-handoff.docx`.\n",
+  "recipient": "a museum and moving-image archive production team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Catalogue at least eight useful source observations covering the supported flight states,with four comparisons useful to an editor. Repeated observations may clarify a supported state without pretending they are eight separate physical phases.",
-        "Make named native output practical for its recipient with useful editable/replayable structures and local assets.",
-        "Retain useful source/player identity and support limits."
-      ],
-      "format": "xlsx",
       "path": "image-comparisons.xlsx",
-      "purpose": "Editable catalogue with at least eight genuine observed image-state entries,four substantive comparisons and useful source positions."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Distinguish visible craft/ground image relationships from attributed altitude,hover duration and a later representational model. No pixel-derived precise3DtrajectoryorrotorRPMisrequired.",
-        "Make named native output practical for its recipient with useful editable/replayable structures and local assets.",
-        "Retain useful source/player identity and support limits."
-      ],
-      "format": "docx",
       "path": "imaging-handoff.docx",
-      "purpose": "Illustrated selection and support-boundary handoff with actual image regions and source/reference alignment."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial difficulty follows actual state comparisons,cross-file log/source/model-version scope,professional selection/tradeoffs and native production,not file count or missing physical calibration.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Catalogue at least eight useful source observations covering the supported flight states,with four comparisons useful to an editor. Repeated observations may clarify a supported state without pretending they are eight separate physical phases.",
-    "Distinguish visible craft/ground image relationships from attributed altitude,hover duration and a later representational model. No pixel-derived precise3DtrajectoryorrotorRPMisrequired."
+  "assessed_artifacts": [
+    "image-comparisons.xlsx",
+    "imaging-handoff.docx"
   ],
-  "flexible_preferences": [
-    "Different supported source views,comparison wording,edit intervals,layouts,allocations,schemas and implementation routes are acceptable."
-  ],
-  "id": "v100-077",
-  "input_limits": {
-    "max_files": 12,
-    "max_images": 2,
-    "max_records": 10,
-    "min_files": 5,
-    "min_images": 0,
-    "min_records": 3
-  },
-  "input_requirements": [
-    "Original first-flight recording and its authentic source/version record.",
-    "Original mission release/native flight log and later native public craft model with original catalog record.",
-    "Two genuine related but different-flight/mission-era archive records plus explicitly authored commission and generic offline methods."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 540,
-  "min_width": 960,
-  "objective": "Prepare a source-bound imaging selection register for an aviation science editor comparing actual craft/ground separation and return-to-ground views in the original first-flight recording. This is an authored aviation museum/archive commission using an already inspected real project collection.",
-  "occupation": "Scientific imaging specialist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Published telemetry and model geometry do not establish actual chosen view framing or complete core observed-image production choices.",
-      "description": "Actual recorded low,rising,airborne and returning craft/ground image relationships and useful source-player comparisons.",
-      "id": "flight-observed-states"
-    },
-    {
-      "decision_impact": "The output must distinguish observed image relationships from published physical measurements and new production choices.",
-      "description": "Actual visible flight-state order and bounded comparison against authentic source/version/mission records.",
-      "id": "image-versus-source-scope"
-    }
-  ],
-  "workflow": "Aviation imaging comparison handoff"
+  "excluded_artifacts": [],
+  "task_sha256": "47198d0c160b8c3addef216a53eeb68b6b4c9d80a536f24b59e7bb2728cfa361",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

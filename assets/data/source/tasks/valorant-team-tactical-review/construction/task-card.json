@@ -1,80 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "valorant-team-tactical-review",
+  "website_task_id": "valorant-team-tactical-review",
+  "display_metadata": {
+    "workflow": "Match review, tactical diagnosis and practice planning",
+    "occupation": "VALORANT team analyst",
+    "domain": "Education & coaching",
+    "scenario_en": "Music, sports & esports coaching",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are EDG's team analyst. This is a simulated commission following the September 26, 2026 LOUD versus EDG series. Prepare a review that the head coach can use to decide what the team should change and rehearse before its next match. The complete primary maps, Lotus and Summit, are in `inputs/matches/loud-edg-map1-lotus.mp4` and `inputs/matches/loud-edg-map2-summit.mp4`. The required October 2 GE versus EDG comparison is in `inputs/matches/ge-edg-map1-summit.mp4` and `inputs/matches/ge-edg-map2-sunset.mp4`. Use both matches to test the recommendations rather than judging choices by the final score.\n\nYour work is for EDG's head coach and five-player team in a simulated post-match coaching commission.\n\n- In `review/index.html`, prioritize three team patterns from the LOUD match. Support each with at least two primary-match rounds and replayable source intervals that preserve setup, commitment and consequence. Show the relevant positions, roles, utility, economy and information constraints; distinguish recurring coordination problems from isolated execution errors.\n- For each priority, compare a feasible tactical alternative with the observed choice, including its cost and when to abandon it. Use the GE match to test transfer, with a same-map Summit comparison where relevant. Include a counterexample or boundary case and separate visible facts, interpretation and unknown player information.\n- In `tactical-playbook.svg`, turn the priority changes into editable boards with role positions, ordered actions, utility dependencies and commit/abort cues. Link each board to review events.\n- Label observed setups and proposed variants separately on the boards. Show a fallback and the resource or positioning cost of each variant, so the coach can identify when it is usable.\n- In `practice-plan.xlsx`, allocate the available sessions to prioritized drills, with responsible roles, required players, setup, duration and an observable success measure. Explain the priority order and link every drill to its review events and playbook boards.\n- Make the workbook editable for recording repetitions, results, coach notes and a decision about competition readiness. Define how the results would change the next practice choice, and use the same event and board identifiers throughout the package.\n\nPlan for two 180-minute team sessions, each including a 15-minute break. Five players, the head coach and one analyst are available, with a private custom lobby on both days. A partner team is available for only 60 minutes on day two. These are simulated commission conditions. Work offline and use English for notes, intermediate work and all deliverables. Keep recommendations specific to EDG and the filmed conditions. Observer vision does not establish player knowledge; absent communications remain unknown. The official fundamentals article and dated patch pages are in `inputs/archive/`. Check their dates and scope before using them. The fundamentals article's text and diagrams are the offline reference; its online tutorial links are ancillary. Treat exact tournament patch parameters as unknown unless the supplied material establishes them. Keep editable event data inside `review/`, use relative local media links, and preserve consistent event and board IDs across all outputs. The review must work without public internet; include a brief local startup note if it needs a local server.\nDelivery settings for `tactical-playbook.svg`: editable text required: True.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `review/index.html`, `tactical-playbook.svg`, `practice-plan.xlsx`.\n",
+  "recipient": "EDG's head coach and five-player team in a simulated post-match coaching commission",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Connect prioritized team patterns to replayable rounds and source times, retaining enough context to inspect preparation, commitment and consequence.",
-        "Explain role interactions, plausible alternatives and counterexamples; distinguish visible facts, tactical interpretation and unknown player information."
-      ],
-      "format": "other",
       "path": "review/index.html",
-      "purpose": "Offline coaching review with local media links and editable event data inside review/."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Translate priority adjustments into readable role positions, ordered actions, utility dependencies and commit/abort cues linked to review events.",
-        "Separate observed setups from proposed variants and show fallback choices and the costs of each variant."
-      ],
-      "format": "other",
       "path": "tactical-playbook.svg",
-      "purpose": "Editable tactical boards for coaching discussion and rehearsal."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Prioritize drills by tactical impact and available practice resources, with role responsibilities, setup conditions and observable success measures.",
-        "Link drills to review/playbook items and provide usable fields for recording results and deciding whether an adjustment is ready for competition."
-      ],
-      "format": "xlsx",
       "path": "practice-plan.xlsx",
-      "purpose": "Coach-editable practice schedule and progress tracker."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Trace information and utility dependencies across rounds, distinguish shared causes from coincident outcomes, and convert diagnosis into conditional team actions and measurable practice. Narration and scoreboards cannot establish the spatial relationships and action timing needed for these decisions.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep recommendations specific to the commissioned team and observed match conditions. Observer vision does not establish player knowledge, and absent communications remain unknown.",
-    "Use consistent round/event identifiers across the review, playbook and practice plan."
+  "assessed_artifacts": [
+    "review/index.html",
+    "tactical-playbook.svg",
+    "practice-plan.xlsx"
   ],
-  "flexible_preferences": [
-    "Prefer complete competitive sequences and complementary perspectives over highlight-only coverage; use another match to test transfer when it adds meaningful contrast."
-  ],
-  "id": "valorant-team-tactical-review",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Commission context for team review and practice planning; select the individual archive materials during task construction."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated professional team's coaching staff, turn match footage into an actionable team review. Explain consequential round patterns, test tactical alternatives against the information and resources available, and prioritize changes the team can rehearse before its next match.",
-  "occupation": "VALORANT team analyst",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 6,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "Distinguishes repeatable preparation or coordination problems from isolated execution errors and outcome-based explanations.",
-      "description": "Connected round sequences expose positioning, utility, information gathering, timing and the transition from initial setup to commitment and recovery.",
-      "id": "round-development"
-    },
-    {
-      "decision_impact": "Tests whether a proposed adjustment is feasible and when it should be abandoned; supports cross-match comparison when coverage permits.",
-      "description": "Comparable and contrasting rounds reveal how choices change with economy, composition, opponent responses and remaining resources.",
-      "id": "tactical-comparison"
-    }
-  ],
-  "workflow": "Match review, tactical diagnosis and practice planning"
+  "excluded_artifacts": [],
+  "task_sha256": "5f406574fc41b50816aedea7b421683c9461194a1cddab8d4c7856e0a70bdc23",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

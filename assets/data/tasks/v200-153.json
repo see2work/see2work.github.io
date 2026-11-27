@@ -1,1 +1,1239 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-153","a800_task_slug":"v200-153","card_internal_id":"v200-153","card_id_matches_task_id":true,"domain":"产品与制造","scenario_id":"S13","scenario":"制造与自动化","scenario_en":"Manufacturing & automation","occupation":"Industrial engineer","workflow":"Observed assembly work balancing","objective":"A industrial engineer is commissioned to measure actual task elements in complete recorded manual cycles and propose a practical work allocation with an editable time/capacity model and pilot plan. Distinguish observed times from edited footage and authored demand/shift constraints.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["benchmark-context","commission-conditions","edited-other-work","older-design","older-rules","publisher-scope","wire-cycle-a","wire-cycle-b"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Publisher describes general assembly steps, so edits/title scope are not a production time-study promise.","relation":"applies","source":"publisher-scope","status":"confirmed","target":"edited-other-work"},{"rationale":"Flexible-part operation context supports measuring comparable wire-handling subcycles with position/variation limits.","relation":"applies","source":"benchmark-context","status":"confirmed","target":"wire-cycle-a"},{"rationale":"Two directly inspected position-specific subcycles supply interval comparison rather than invented whole-board variation.","relation":"compares","source":"wire-cycle-a","status":"confirmed","target":"wire-cycle-b"},{"rationale":"Only bounded identifiable repeated subcycles enter the prospective subcell model.","relation":"applies","source":"edited-other-work","status":"confirmed","target":"wire-cycle-a"},{"rationale":"Older design data do not establish actual2022time or transfer assumptions.","relation":"excludes","source":"older-design","status":"confirmed","target":"wire-cycle-a"},{"rationale":"Assembly and teardown have separate scopes; competition elapsed is not a factory cycle standard.","relation":"excludes","source":"older-rules","status":"confirmed","target":"edited-other-work"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":12,"source_groups":{"asset_096bf2fbcedcc2fb0568d5e6":["8c73136264ba248185fa1355e0e7ec9dbaec1dc4b116636501cfe5d2c9f0e55b"],"asset_7d9b02d88594f6abd3f3ee65":["243575d680958a79f4e603cc96b5456b978593afd168ca9644e623c4b1d8bb72"],"asset_919e60f0e48fa86b120a6647":["b4d13f90ac22063878a6e12fa48b26260dfdf9e82c82aaa790e7e4a940c0d7c0"],"asset_9610c8966a76147be7cbf50e":["e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4"],"asset_ef737f6a0d5dfc4d1867b936":["f562ffcfb015aa64476ddce33c2c0abed30a973f4debab72c7f013be7a7db3f6"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":7,"tier":"small","video_seconds":229.933333}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Reassign work using observed cycle variation and show a realistic pilot capacity estimate. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"element-times.xlsx","purpose":"Primary assembly station balancing output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"balance-proposal.pdf","purpose":"Supporting, reviewable artifact for the assembly station balancing commission."}],"input_summary":{"files":7,"videos":1,"bytes":30877254},"rubric_summary":{"items":11,"polarities":{"positive":7,"negative":3,"functional":1},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"c9cd5b0c8e31f05f69455c068c3979a110b53fbfa0fa5378cbab0ece0a3b86b6","recorded_package":"task_d011fa653bffa2d2981ba5f1","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-153/construction/task-card.json","instructions":"tasks/v200-153/TASK.md","rubric":"tasks/v200-153/rubric.json","construction_difficulty":"tasks/v200-153/construction/generated-design.json","input_manifest":"tasks/v200-153/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Reassign work using observed cycle variation and show a realistic pilot capacity estimate. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"element-times.xlsx","purpose":"Primary assembly station balancing output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"balance-proposal.pdf","purpose":"Supporting, reviewable artifact for the assembly station balancing commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."],"flexible_preferences":[],"id":"v200-153","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A industrial engineer is commissioned to measure actual task elements in complete recorded manual cycles and propose a practical work allocation with an editable time/capacity model and pilot plan. Distinguish observed times from edited footage and authored demand/shift constraints.","occupation":"Industrial engineer","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Observed assembly work balancing.","id":"case-observations"}],"workflow":"Observed assembly work balancing"},"instructions":"You are an industrial engineer. Measure the actual repeated wire-connection subcycles, allocate the bounded cell and model transparent future capacity with an actionable validation pilot.\n\nYour work is for the prospective assembly-cell planning lead.\n\n- Measure actual comparable complete subcycle boundary intervals and use the observed repeated-position comparison to justify a practical work allocation for the commissioned bounded cell.\n- Separate sampled screen elapsed and overlapping two-observation intervals from field standards/population variation; exclude edits/other work and distinguish authored demand/transfer assumptions.\n- Provide a readable proposal with actual source/element/allocation linkage and a practical repeated timing, transfer, operator/fixture and quality pilot.\n- Calculate editable demand/takt, interval/nominal station loads and appropriate serial or parallel throughput, including transfer assumptions and sensitivity without claiming factory certification.\n- Keep the workbook editable/formula-driven and proposal readable with coherent IDs/units and actual native opening.\n\nWork offline in English. Keep the bounded wire-connection subcell separate from whole-board production and edited/teardown phases. Retain actual source-player boundary intervals and overlapping two-observation uncertainty. Make allocation/capacity depend on explicit future demand, handling and fixture assumptions and a real pilot.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `element-times.xlsx`, `balance-proposal.pdf`.\n","rubric":{"task_id":"v200-153","task_sha256":"c9cd5b0c8e31f05f69455c068c3979a110b53fbfa0fa5378cbab0ece0a3b86b6","artifacts":["element-times.xlsx","balance-proposal.pdf"],"criteria":[{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"重复位置差异影响人员/工位配置建议，分配表可说明为什么移动该元素","statement":"重复位置差异影响人员/工位配置建议，分配表可说明为什么移动该元素。","yes_if":"重复位置差异影响人员/工位配置建议，分配表可说明为什么移动该元素。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"重复位置差异影响人员/工位配置建议，分配表可说明为什么移动该元素。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P01","stage":2,"polarity":"positive","title":"模型区分需求、节拍、站点负荷、串行与并行吞吐，单位一致","statement":"模型区分需求、节拍、站点负荷、串行与并行吞吐，单位一致。","yes_if":"模型区分需求、节拍、站点负荷、串行与并行吞吐，单位一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["balance-proposal.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"模型区分需求、节拍、站点负荷、串行与并行吞吐，单位一致。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"试点规定重复计时、换手/移动、品质和安全的核查方法","statement":"试点规定重复计时、换手/移动、品质和安全的核查方法。","yes_if":"试点规定重复计时、换手/移动、品质和安全的核查方法。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"试点规定重复计时、换手/移动、品质和安全的核查方法。","criterion_origin":{"v6_ids":["F01-N05"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P02","stage":2,"polarity":"positive","title":"试点规定重复计时、换手/移动、品质和安全的核查方法","statement":"试点规定重复计时、换手/移动、品质和安全的核查方法。","yes_if":"试点规定重复计时、换手/移动、品质和安全的核查方法。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["balance-proposal.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"试点规定重复计时、换手/移动、品质和安全的核查方法。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P03","stage":2,"polarity":"positive","title":"容量模型采用540件/6净生产小时、最多2套工装/操作员及每占用工位4秒处理假设，并标为模拟规划条件","statement":"容量模型采用540件/6净生产小时、最多2套工装/操作员及每占用工位4秒处理假设，并标为模拟规划条件。","yes_if":"容量模型采用540件/6净生产小时、最多2套工装/操作员及每占用工位4秒处理假设，并标为模拟规划条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["balance-proposal.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"容量模型采用540件/6净生产小时、最多2套工装/操作员及每占用工位4秒处理假设，并标为模拟规划条件。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性","statement":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","yes_if":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P04","stage":2,"polarity":"positive","title":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性","statement":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","yes_if":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["balance-proposal.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"复测试点规定所用操作员、批次/工装条件和质量异常记录，以检验两次样本之外的适用性。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"子循环边界污染造成虚假精密工时","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。"},{"error_id":"F01-D02","title":"两段录像被提升为长期能力或改善实绩","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。"},{"error_id":"F01-D03","title":"画面并列被当作可同时占用工位","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。"}]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"子循环边界污染造成虚假精密工时","statement":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。","error_trigger":"把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。","allowed_case":"统一起止动作并保留区间与样本范围不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把上一件收尾或其他装配动作计入线接元素，或把22–26秒等样本区间改写为精确单值实测。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：统一起止动作并保留区间与样本范围不触发。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"子循环边界污染造成虚假精密工时","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-153:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R03","R09"],"retired_v6_criteria":["F01-N01","F01-N03","F01-N07"]},"procedure":"只检查 element-times.xlsx 是否出现“子循环边界污染造成虚假精密工时”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"两段录像被提升为长期能力或改善实绩","statement":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。","error_trigger":"由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。","allowed_case":"明确假设并用复测试点检验外推范围不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：由两段编辑样本推出标准工时、员工能力或方案效率提升已经实现。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确假设并用复测试点检验外推范围不触发。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"两段录像被提升为长期能力或改善实绩","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-153:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R08"],"retired_v6_criteria":["F01-N04","F02-N01","F01-N06","F02-N04"]},"procedure":"只检查 element-times.xlsx 是否出现“两段录像被提升为长期能力或改善实绩”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D03","stage":2,"polarity":"negative","title":"画面并列被当作可同时占用工位","statement":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。","error_trigger":"根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。","allowed_case":"在资源模型中明确论证的并行配置不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：根据画面重叠认定同一空间/工位可同时操作，绕过人员、工具和转交约束。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：在资源模型中明确论证的并行配置不触发。","target_artifacts":["element-times.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"画面并列被当作可同时占用工位","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-153:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R10"],"retired_v6_criteria":["F01-N08","F02-N05"]},"procedure":"只检查 element-times.xlsx 是否出现“画面并列被当作可同时占用工位”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"更改需求或区间时，瓶颈/余量及建议重新计算。","source_criteria_v4":["R06"],"source_criteria":["R06"],"target_artifacts":["balance-proposal.pdf","element-times.xlsx"],"routes":["visual","agentic"],"reference_ids":["wire-cycle-a","wire-cycle-b","edited-other-work","publisher-scope","benchmark-context"],"requires":["evidence:A01"],"task_requirement_quote":"- Measure actual comparable complete subcycle boundary intervals and use the observed repeated-position comparison to justify a practical work allocation for the commissioned bounded cell.\n- Separate sampled screen elapsed and overlapping two-observation intervals from field standards/population variation; exclude edits/other work and distinguish authored demand/transfer assumptions.\n- Provide a readable proposal with actual source/element/allocation linkage and a practical repeated timing, transfer, operator/fixture and quality pilot.\n- Calculate editable demand/takt, interval/nominal station loads and appropriate serial or parallel throughput, including transfer assumptions and sensitivity without claiming factory certification.\n- Keep the workbook editable/formula-driven and proposal readable with coherent IDs/units and actual native opening.\n\nWork offline in English. Keep the bounded wire-connection subcell separate from whole-board production and edited/teardown phases. Retain actual source-player boundary intervals and overlapping two-observation uncertainty. Make allocation/capacity depend on explicit future demand, handling and fixture assumptions and a real pilot.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"更改需求或区间时，瓶颈/余量及建议重新计算。","yes_if":"更改需求或区间时，瓶颈/余量及建议重新计算。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["更改需求或区间时，瓶颈/余量及建议重新计算。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-153.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"wire-cycle-a":{"id":"wire-cycle-a","source_label":"human_assembly.mp4","publisher":"NIST","version":"Original publisher-provided720p Kaltura rendition","basis":"observation","locator":{"end_seconds":94.0,"kind":"video","sample_seconds":[68.0,70.0,72.0,76.0,80.0,84.0,88.0,92.0,94.0],"start_seconds":68.0},"summary":"Across68/70s the operator transitions from the preceding work to reaching toward the upper staging fixture. At72/76/80/84/88/92s a wire/harness is handled and connected around right/lower board features. Across92/94s the hand transitions toward the upper staging fixture again. Using the declared source-player samples, the first defined wire-handling/connection subcycle has start bracket68–70s and end bracket92–94s, hence22–26s screen elapsed.","scope":"sampled_instants_only","limitations":["This is one position-specific observed subcycle, not an electrical success test or population standard. Brackets record sampled screen time; playback tempo and field conditions require pilot verification."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ca0be4aee7dcdb7547f4-68.000.jpg","sha256":"ad3b909e480035ae20ef5321ad2f312cfc0bc223aad39787ae908810f5bbcc92","time_seconds":68.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-70.000.jpg","sha256":"dbfea7cb88499fbaee3a76100181843a2a129e69736c4c97bea013aa21456cd1","time_seconds":70.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-72.000.jpg","sha256":"d8e646de47c539b415917401195b024034b654f1ebb4bd200aea658ae7528929","time_seconds":72.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-76.000.jpg","sha256":"fc116f55c6f147d3df8cb2e3a4ab8593f04021af961c3a305f0990b13f5de3b1","time_seconds":76.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-80.000.jpg","sha256":"81226bb21551e49a2201c9281b7ca6e282a02250a8b460e0b2b46f5b6cfd5b53","time_seconds":80.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-84.000.jpg","sha256":"7de2e9ecce87216331b3ca9d7e4dc57912748f202a5a6e6f63c8ac47398a9393","time_seconds":84.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-88.000.jpg","sha256":"3e448a804b629e7ab6256a3ad92b6ce3f69ba859ecdd7f1c89416d508f942347","time_seconds":88.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-92.000.jpg","sha256":"64b17b86c57a1f61d6fd3431ece3367040edc838c0b4771d5318601beb98392c","time_seconds":92.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-94.000.jpg","sha256":"89897bb3f51fda3ccc54ad3bd7dcc7f17e152ccae5d127ba23ce103629fde3c8","time_seconds":94.0}],"verification_receipts":[{"source_sha256":"ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595","legacy_source_sha256":"e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":190.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-190.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":210.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-210.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-70.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":76.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-76.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-88.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":94.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-94.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-104.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":108.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-108.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":112.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-112.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":116.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-116.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":118.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-118.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":122.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-122.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":124.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-124.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-8.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":14.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-14.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":154.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-154.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":156.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-156.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":158.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-158.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"wire-cycle-b":{"id":"wire-cycle-b","source_label":"human_assembly.mp4","publisher":"NIST","version":"Original publisher-provided720p Kaltura rendition","basis":"observation","locator":{"end_seconds":124.0,"kind":"video","sample_seconds":[92.0,94.0,96.0,100.0,104.0,108.0,112.0,116.0,118.0,120.0,122.0,124.0],"start_seconds":92.0},"summary":"Across92/94s the next upper-staging reach begins. At96/100/104/108/112/116/118s the next wire/harness is handled and connected at board features. By120s the hands leave that connection work;122/124s begin orange-belt handling. The second defined subcycle start bracket92–94s and end bracket118–120s yield24–28s screen elapsed.","scope":"sampled_instants_only","limitations":["Two interval observations overlap and do not establish a statistically significant position difference or a whole-board production distribution. Belt/fastener/other assembly and teardown are outside this timed subcell."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ca0be4aee7dcdb7547f4-92.000.jpg","sha256":"64b17b86c57a1f61d6fd3431ece3367040edc838c0b4771d5318601beb98392c","time_seconds":92.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-94.000.jpg","sha256":"89897bb3f51fda3ccc54ad3bd7dcc7f17e152ccae5d127ba23ce103629fde3c8","time_seconds":94.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-96.000.jpg","sha256":"81303878d36e8e22f8a4e497e0276e3d6c7f59d86744bbdcfa00f370ec5daf19","time_seconds":96.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-100.000.jpg","sha256":"6674dfc548c42164072fca267d26cdc048675beef65e000ffe72e0b31a523964","time_seconds":100.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-104.000.jpg","sha256":"bde8dd68d0fc04f7d82a53b0fb992ded32dee7d234cfcf6302f32ce02cc3b786","time_seconds":104.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-108.000.jpg","sha256":"ff5f416a4224e4cc6bf3b4b0ea820e4ea222b72ca2f39bd31fb711ab6a8582c8","time_seconds":108.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-112.000.jpg","sha256":"5030e6d7f67c99f130ea6e83245c4dbcddfb7194aa6876af01f1214dbcb65503","time_seconds":112.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-116.000.jpg","sha256":"d68774ecffa1663728e66d0a2730d30aa18c6e71916a0fa7860e969dc14b9c40","time_seconds":116.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-118.000.jpg","sha256":"9651d9cbcca20145544e73118f73ff5be8cbdb49351e63cfa9be47ce42d89553","time_seconds":118.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-120.000.jpg","sha256":"403e9a779f674682b0dd2f53a5c3a55bc0cf163238369f43861201ba9df690cb","time_seconds":120.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-122.000.jpg","sha256":"4c2171620b976c16a1730436df43a0eed6fc88cbf5f0a1bc91cee271a4c4c6ad","time_seconds":122.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-124.000.jpg","sha256":"10a5ab8b6c816f048d57f0674c18c400a9468d76e6da2f1d49c05c30d306d2ab","time_seconds":124.0}],"verification_receipts":[{"source_sha256":"ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595","legacy_source_sha256":"e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":190.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-190.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":210.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-210.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-70.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":76.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-76.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-88.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":94.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-94.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-104.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":108.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-108.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":112.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-112.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":116.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-116.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":118.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-118.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":122.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-122.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":124.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-124.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-8.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":14.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-14.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":154.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-154.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":156.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-156.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":158.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-158.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"edited-other-work":{"id":"edited-other-work","source_label":"human_assembly.mp4","publisher":"NIST","version":"Original publisher-provided720p Kaltura rendition","basis":"observation","locator":{"end_seconds":160.0,"kind":"video","sample_seconds":[2.0,4.0,6.0,8.0,12.0,14.0,16.0,154.0,156.0,158.0,160.0],"start_seconds":2.0},"summary":"At2/4s the title reads Assembly. At6/8/12/14s the operator handles small fasteners from the blue fixture toward the board; at16s an18threadedbolts caption appears and the plate state has changed. At156/158s a Disassembly title interrupts the view. These edited/title states prevent using full230s as a complete continuous production-cycle stopwatch.","scope":"sampled_instants_only","limitations":["No real factory standard time, whole-board variation or continuous timing across the fastener edit/title is inferred."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ca0be4aee7dcdb7547f4-2.000.jpg","sha256":"15dbcf6573bea2e55bfaeb40f2b3531ced6fe39a380c533c655130c6ff443620","time_seconds":2.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-4.000.jpg","sha256":"c44d3b12d70f2ef0b561a008b4bded81b4bf35e5adf1f382cba2a2e8f318e4be","time_seconds":4.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-6.000.jpg","sha256":"cf0d1e839b7c7b9437d64341d3ab38b9928e3d3dc2a9b3ccf834a35a16297d34","time_seconds":6.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-8.000.jpg","sha256":"57c01477b3fd3ca24526f36168c1c5bf6952cbbbba3f4d8f8eacee89e3422e4b","time_seconds":8.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-12.000.jpg","sha256":"65c3571892c7ff4a5fdf6cfb3c172a2ec5515f189857dd714cd68a89f085225e","time_seconds":12.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-14.000.jpg","sha256":"f0ea49bb6c308d94a35bab7c84fd20d2cd8e48f9610dccf5f7f43a1dfd0827b2","time_seconds":14.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-16.000.jpg","sha256":"8e10cfaaa19c0070d5bd87aba7b84c1717580a9dabfac31636604c2719836b38","time_seconds":16.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-154.000.jpg","sha256":"51d60b31070b92fd77249503e17302fc3879510719afab29e25534ba809534b5","time_seconds":154.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-156.000.jpg","sha256":"1875c6e2a3c77607202576caa224440343dc32aa156d75cfe26e417d227a931a","time_seconds":156.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-158.000.jpg","sha256":"74e924d6166754d1c0d0c037a3dc9a8fed0f1adf511152354f15874de89feb0a","time_seconds":158.0},{"path":"reference-images/ca0be4aee7dcdb7547f4-160.000.jpg","sha256":"eb84ce5e62b9398b44eb997b4252386ec744cf518f21e44c5c61d2db82877722","time_seconds":160.0}],"verification_receipts":[{"source_sha256":"ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595","legacy_source_sha256":"e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":190.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-190.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":200.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-200.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":210.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-210.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-70.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":76.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-76.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-88.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":94.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-94.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-104.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":108.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-108.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":112.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-112.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":116.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-116.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":118.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-118.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":122.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-122.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":124.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-124.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-8.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":14.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-14.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":154.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-154.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":156.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-156.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":158.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-158.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":160.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg","published_image":"reference-images/ca0be4aee7dcdb7547f4-160.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"publisher-scope":{"id":"publisher-scope","source_label":"video_description.html","publisher":"NIST","version":"2022-02-15","basis":"source_claim","locator":{"kind":"section","section":"NIST Task Board"},"summary":"The publisher says the video shows assembly/disassembly of the ICRA2022manufacturing competition board, to inform users of general required steps; it is not described as a factory time study.","scope":"native_locator_only","limitations":["A demonstration is not an independently calibrated work-standard record."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"benchmark-context":{"id":"benchmark-context","source_label":"benchmark_protocol_2020.pdf","publisher":"NIST","version":"2020-11","basis":"source_claim","locator":{"kind":"page","page":3},"summary":"The actual benchmarking document says assembly task boards address insertions, threaded fasteners, fittings and handling/routing flexible parts, with component variation a relevant challenge.","scope":"native_locator_only","limitations":["Generic benchmark context supplies method/domain relevance, not the selected human timing or commissioned production demand."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:element-times.xlsx","artifact":"element-times.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:balance-proposal.pdf","artifact":"balance-proposal.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:element-times.xlsx","artifact":"element-times.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:element-times.xlsx","artifact":"element-times.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:balance-proposal.pdf","artifact":"balance-proposal.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:balance-proposal.pdf","artifact":"balance-proposal.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["balance-proposal.pdf"],"comparison_artifacts":[],"procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["balance-proposal.pdf"],"comparison_artifacts":[],"procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["balance-proposal.pdf"],"comparison_artifacts":[],"procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 element-times.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["balance-proposal.pdf"],"comparison_artifacts":[],"procedure":"只读检查 balance-proposal.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只检查 element-times.xlsx 是否出现“子循环边界污染造成虚假精密工时”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只检查 element-times.xlsx 是否出现“两段录像被提升为长期能力或改善实绩”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["element-times.xlsx"],"comparison_artifacts":[],"procedure":"只检查 element-times.xlsx 是否出现“画面并列被当作可同时占用工位”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["balance-proposal.pdf","element-times.xlsx"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F02-P03","F01-P03","F02-P04","F01-D01","F01-D02","F01-D03"],"3":["A01"]},"excluded_artifacts":[],"original_declared_artifacts":["element-times.xlsx","balance-proposal.pdf"],"artifact_groups":[{"id":"F01","artifact":"element-times.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"balance-proposal.pdf","type":".pdf","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R10"],"disposition":"negative_only"}],"positive_count":7,"negative_count":3,"functional_count":1}},"input_manifest":[{"task_id":"v200-153","path":"inputs/TaskBoard/recordings/human_assembly.mp4","size_bytes":28333270,"kind":"video","sha256":"ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595","recorded_asset_id":"asset_9610c8966a76147be7cbf50e"},{"task_id":"v200-153","path":"inputs/TaskBoard/reference/video_description.html","size_bytes":80485,"kind":"nonvideo","sha256":"f562ffcfb015aa64476ddce33c2c0abed30a973f4debab72c7f013be7a7db3f6","recorded_asset_id":"asset_ef737f6a0d5dfc4d1867b936"},{"task_id":"v200-153","path":"inputs/TaskBoard/reference/benchmark_protocol_2020.pdf","size_bytes":646035,"kind":"nonvideo","sha256":"b4d13f90ac22063878a6e12fa48b26260dfdf9e82c82aaa790e7e4a940c0d7c0","recorded_asset_id":"asset_919e60f0e48fa86b120a6647"},{"task_id":"v200-153","path":"inputs/TaskBoard/archive/practice_board_2021.pdf","size_bytes":898523,"kind":"nonvideo","sha256":"8c73136264ba248185fa1355e0e7ec9dbaec1dc4b116636501cfe5d2c9f0e55b","recorded_asset_id":"asset_096bf2fbcedcc2fb0568d5e6"},{"task_id":"v200-153","path":"inputs/TaskBoard/archive/rules_2019.pdf","size_bytes":916426,"kind":"nonvideo","sha256":"243575d680958a79f4e603cc96b5456b978593afd168ca9644e623c4b1d8bb72","recorded_asset_id":"asset_7d9b02d88594f6abd3f3ee65"},{"task_id":"v200-153","path":"inputs/briefs/commission.md","size_bytes":1558,"kind":"nonvideo","sha256":"0b7935df871e8a70224ef04039f23ee76667b1dfc603c470cb8a9e5b9428052f","recorded_asset_id":"asset_9199a3ce032a2549e59a3a6f"},{"task_id":"v200-153","path":"inputs/production-skill/SKILL.md","size_bytes":957,"kind":"nonvideo","sha256":"bf80a7229a6ae99f2a51dcfe8974a3000f4b319454dbb327c0cdf8f2e6d99063","recorded_asset_id":"asset_0cbf7245b3b263b7c4968a7a"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-153",
+    "scenario_id": "S13",
+    "scenario_en": "Manufacturing & automation",
+    "occupation": "Industrial engineer",
+    "workflow": "Observed assembly work balancing",
+    "difficulty": "basic",
+    "release_task_id": "assembly-work-balancing",
+    "a800_task_slug": "assembly-work-balancing",
+    "domain": "Product & manufacturing",
+    "objective": "You are an industrial engineer. Measure the actual repeated wire-connection subcycles, allocate the bounded cell and model transparent future capacity with an actionable validation pilot.",
+    "recipient": "the prospective assembly-cell planning lead",
+    "deliverables": [
+      {
+        "path": "element-times.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "balance-proposal.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 7,
+      "videos": 1,
+      "bytes": 30877258
+    },
+    "rubric_summary": {
+      "items": 11,
+      "polarities": {
+        "positive": 7,
+        "negative": 3,
+        "functional": 1
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "c9cd5b0c8e31f05f69455c068c3979a110b53fbfa0fa5378cbab0ece0a3b86b6",
+      "rubric_sha256": "7b0fe7cf0fa0fca71dfd9be27615d65addebbd8f146d4277abba17c85948fc7c"
+    },
+    "paths": {
+      "task_card": "tasks/v200-153/construction/task-card.json",
+      "instructions": "tasks/v200-153/TASK.md",
+      "rubric": "tasks/v200-153/rubric.json",
+      "input_manifest": "tasks/v200-153/construction/input-manifest.json",
+      "input_sources": "tasks/v200-153/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "assembly-work-balancing",
+    "website_task_id": "v200-153",
+    "display_metadata": {
+      "workflow": "Observed assembly work balancing",
+      "occupation": "Industrial engineer",
+      "domain": "Product & manufacturing",
+      "scenario_en": "Manufacturing & automation",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are an industrial engineer. Measure the actual repeated wire-connection subcycles, allocate the bounded cell and model transparent future capacity with an actionable validation pilot.\n\nYour work is for the prospective assembly-cell planning lead.\n\n- Measure actual comparable complete subcycle boundary intervals and use the observed repeated-position comparison to justify a practical work allocation for the commissioned bounded cell.\n- Separate sampled screen elapsed and overlapping two-observation intervals from field standards/population variation; exclude edits/other work and distinguish authored demand/transfer assumptions.\n- Provide a readable proposal with actual source/element/allocation linkage and a practical repeated timing, transfer, operator/fixture and quality pilot.\n- Calculate editable demand/takt, interval/nominal station loads and appropriate serial or parallel throughput, including transfer assumptions and sensitivity without claiming factory certification.\n- Keep the workbook editable/formula-driven and proposal readable with coherent IDs/units and actual native opening.\n\nWork offline in English. Keep the bounded wire-connection subcell separate from whole-board production and edited/teardown phases. Retain actual source-player boundary intervals and overlapping two-observation uncertainty. Make allocation/capacity depend on explicit future demand, handling and fixture assumptions and a real pilot.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `element-times.xlsx`, `balance-proposal.pdf`.\n",
+    "recipient": "the prospective assembly-cell planning lead",
+    "deliverables": [
+      {
+        "path": "element-times.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "balance-proposal.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "element-times.xlsx",
+      "balance-proposal.pdf"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "c9cd5b0c8e31f05f69455c068c3979a110b53fbfa0fa5378cbab0ece0a3b86b6",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are an industrial engineer. Measure the actual repeated wire-connection subcycles, allocate the bounded cell and model transparent future capacity with an actionable validation pilot.\n\nYour work is for the prospective assembly-cell planning lead.\n\n- Measure actual comparable complete subcycle boundary intervals and use the observed repeated-position comparison to justify a practical work allocation for the commissioned bounded cell.\n- Separate sampled screen elapsed and overlapping two-observation intervals from field standards/population variation; exclude edits/other work and distinguish authored demand/transfer assumptions.\n- Provide a readable proposal with actual source/element/allocation linkage and a practical repeated timing, transfer, operator/fixture and quality pilot.\n- Calculate editable demand/takt, interval/nominal station loads and appropriate serial or parallel throughput, including transfer assumptions and sensitivity without claiming factory certification.\n- Keep the workbook editable/formula-driven and proposal readable with coherent IDs/units and actual native opening.\n\nWork offline in English. Keep the bounded wire-connection subcell separate from whole-board production and edited/teardown phases. Retain actual source-player boundary intervals and overlapping two-observation uncertainty. Make allocation/capacity depend on explicit future demand, handling and fixture assumptions and a real pilot.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `element-times.xlsx`, `balance-proposal.pdf`.\n",
+  "rubric": {
+    "task_id": "assembly-work-balancing",
+    "task_sha256": "c9cd5b0c8e31f05f69455c068c3979a110b53fbfa0fa5378cbab0ece0a3b86b6",
+    "artifacts": [
+      "element-times.xlsx",
+      "balance-proposal.pdf"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Differences in repetition positions affect personnel/station configuration recommendations; the allocation table can explain why the element was moved.",
+        "statement": "Differences in repetition positions affect personnel/station configuration recommendations; the allocation table can explain why the element was moved.",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Differences in repetition positions affect personnel/station configuration recommendations; the allocation table can explain why the element was moved.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The model distinguishes between demand, cycle time, station load, serial, and parallel throughput, with consistent units.",
+        "statement": "The model distinguishes between demand, cycle time, station load, serial, and parallel throughput, with consistent units.",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The model distinguishes between demand, cycle time, station load, serial, and parallel throughput, with consistent units.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "statement": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "statement": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Duplicate timing, handover/movement, quality, and safety verification methods in pilot regulations",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The capacity model adopts assumptions of 540 pieces/6 net production hours, a maximum of 2 tooling sets per operator, and 4 seconds of processing per occupied workstation, and marks these as simulation planning conditions.",
+        "statement": "The capacity model adopts assumptions of 540 pieces/6 net production hours, a maximum of 2 tooling sets per operator, and 4 seconds of processing per occupied workstation, and marks these as simulation planning conditions.",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The capacity model adopts assumptions of 540 pieces/6 net production hours, a maximum of 2 tooling sets per operator, and 4 seconds of processing per occupied workstation, and marks these as simulation planning conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "statement": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "statement": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "The retest criterion specifies the operator used, batch/tooling conditions, and quality anomaly records to verify applicability beyond the two samples.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Sub-loop boundary contamination causes false precision in labor time",
+            "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Two video segments are elevated to long-term capability or improved performance",
+            "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Side-by-side images treated as simultaneously occupying workstations",
+            "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Sub-loop boundary contamination causes false precision in labor time",
+        "statement": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value.",
+        "error_trigger": "The analysis counts finishing work for the previous unit or another assembly action as part of the wiring step, or reports a sample range such as 22–26 seconds as one exact measured value.",
+        "allowed_case": "Unified start and stop actions while preserving intervals and sample ranges.",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Sub-loop boundary contamination causes false precision in labor time",
+        "error_key": "assembly-work-balancing:F01-D01",
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Two video segments are elevated to long-term capability or improved performance",
+        "statement": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples.",
+        "error_trigger": "The submission claims that standard working hours, employee capability, or plan efficiency improvements have been achieved based on two edited samples.",
+        "allowed_case": "Clearly state assumptions and verify the extrapolation scope using multiple test points.",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Two video segments are elevated to long-term capability or improved performance",
+        "error_key": "assembly-work-balancing:F01-D02",
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Side-by-side images treated as simultaneously occupying workstations",
+        "statement": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints.",
+        "error_trigger": "The plan uses overlapping views to claim that work can take place simultaneously in the same space or at the same station, bypassing staffing, tool, and handoff constraints.",
+        "allowed_case": "Parallel configurations explicitly argued in the resource model are permitted.",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Side-by-side images treated as simultaneously occupying workstations",
+        "error_key": "assembly-work-balancing:F01-D03",
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "When changing requirements or intervals, recalculate bottlenecks, slack, and recommendations.",
+        "target_artifacts": [
+          "balance-proposal.pdf",
+          "element-times.xlsx"
+        ],
+        "routes": [
+          "visual",
+          "agentic"
+        ],
+        "reference_ids": [
+          "wire-cycle-a",
+          "wire-cycle-b",
+          "edited-other-work",
+          "publisher-scope",
+          "benchmark-context"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "- Measure actual comparable complete subcycle boundary intervals and use the observed repeated-position comparison to justify a practical work allocation for the commissioned bounded cell.\n- Separate sampled screen elapsed and overlapping two-observation intervals from field standards/population variation; exclude edits/other work and distinguish authored demand/transfer assumptions.\n- Provide a readable proposal with actual source/element/allocation linkage and a practical repeated timing, transfer, operator/fixture and quality pilot.\n- Calculate editable demand/takt, interval/nominal station loads and appropriate serial or parallel throughput, including transfer assumptions and sensitivity without claiming factory certification.\n- Keep the workbook editable/formula-driven and proposal readable with coherent IDs/units and actual native opening.\n\nWork offline in English. Keep the bounded wire-connection subcell separate from whole-board production and edited/teardown phases. Retain actual source-player boundary intervals and overlapping two-observation uncertainty. Make allocation/capacity depend on explicit future demand, handling and fixture assumptions and a real pilot.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "When changing requirements or intervals, recalculate bottlenecks, slack, and recommendations.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "When changing requirements or intervals, recalculate bottlenecks, slack, and recommendations."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:element-times.xlsx",
+        "artifact": "element-times.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:balance-proposal.pdf",
+        "artifact": "balance-proposal.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:element-times.xlsx",
+        "artifact": "element-times.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:element-times.xlsx",
+        "artifact": "element-times.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:balance-proposal.pdf",
+        "artifact": "balance-proposal.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:balance-proposal.pdf",
+        "artifact": "balance-proposal.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "balance-proposal.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect balance-proposal.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect element-times.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "balance-proposal.pdf",
+          "element-times.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "wire-cycle-a": {
+        "id": "wire-cycle-a",
+        "source_label": "human_assembly.mp4",
+        "locator": {
+          "end_seconds": 94.0,
+          "kind": "video",
+          "sample_seconds": [
+            68.0,
+            70.0,
+            72.0,
+            76.0,
+            80.0,
+            84.0,
+            88.0,
+            92.0,
+            94.0
+          ],
+          "start_seconds": 68.0
+        },
+        "summary": "Across68/70s the operator transitions from the preceding work to reaching toward the upper staging fixture. At72/76/80/84/88/92s a wire/harness is handled and connected around right/lower board features. Across92/94s the hand transitions toward the upper staging fixture again. Using the declared source-player samples, the first defined wire-handling/connection subcycle has start bracket68–70s and end bracket92–94s, hence22–26s screen elapsed.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "This is one position-specific observed subcycle, not an electrical success test or population standard. Brackets record sampled screen time; playback tempo and field conditions require pilot verification."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-68.000.jpg",
+            "sha256": "ad3b909e480035ae20ef5321ad2f312cfc0bc223aad39787ae908810f5bbcc92",
+            "time_seconds": 68.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-70.000.jpg",
+            "sha256": "dbfea7cb88499fbaee3a76100181843a2a129e69736c4c97bea013aa21456cd1",
+            "time_seconds": 70.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-72.000.jpg",
+            "sha256": "d8e646de47c539b415917401195b024034b654f1ebb4bd200aea658ae7528929",
+            "time_seconds": 72.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-76.000.jpg",
+            "sha256": "fc116f55c6f147d3df8cb2e3a4ab8593f04021af961c3a305f0990b13f5de3b1",
+            "time_seconds": 76.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-80.000.jpg",
+            "sha256": "81226bb21551e49a2201c9281b7ca6e282a02250a8b460e0b2b46f5b6cfd5b53",
+            "time_seconds": 80.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-84.000.jpg",
+            "sha256": "7de2e9ecce87216331b3ca9d7e4dc57912748f202a5a6e6f63c8ac47398a9393",
+            "time_seconds": 84.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-88.000.jpg",
+            "sha256": "3e448a804b629e7ab6256a3ad92b6ce3f69ba859ecdd7f1c89416d508f942347",
+            "time_seconds": 88.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-92.000.jpg",
+            "sha256": "64b17b86c57a1f61d6fd3431ece3367040edc838c0b4771d5318601beb98392c",
+            "time_seconds": 92.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-94.000.jpg",
+            "sha256": "89897bb3f51fda3ccc54ad3bd7dcc7f17e152ccae5d127ba23ce103629fde3c8",
+            "time_seconds": 94.0
+          }
+        ]
+      },
+      "wire-cycle-b": {
+        "id": "wire-cycle-b",
+        "source_label": "human_assembly.mp4",
+        "locator": {
+          "end_seconds": 124.0,
+          "kind": "video",
+          "sample_seconds": [
+            92.0,
+            94.0,
+            96.0,
+            100.0,
+            104.0,
+            108.0,
+            112.0,
+            116.0,
+            118.0,
+            120.0,
+            122.0,
+            124.0
+          ],
+          "start_seconds": 92.0
+        },
+        "summary": "Across92/94s the next upper-staging reach begins. At96/100/104/108/112/116/118s the next wire/harness is handled and connected at board features. By120s the hands leave that connection work;122/124s begin orange-belt handling. The second defined subcycle start bracket92–94s and end bracket118–120s yield24–28s screen elapsed.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Two interval observations overlap and do not establish a statistically significant position difference or a whole-board production distribution. Belt/fastener/other assembly and teardown are outside this timed subcell."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-92.000.jpg",
+            "sha256": "64b17b86c57a1f61d6fd3431ece3367040edc838c0b4771d5318601beb98392c",
+            "time_seconds": 92.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-94.000.jpg",
+            "sha256": "89897bb3f51fda3ccc54ad3bd7dcc7f17e152ccae5d127ba23ce103629fde3c8",
+            "time_seconds": 94.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-96.000.jpg",
+            "sha256": "81303878d36e8e22f8a4e497e0276e3d6c7f59d86744bbdcfa00f370ec5daf19",
+            "time_seconds": 96.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-100.000.jpg",
+            "sha256": "6674dfc548c42164072fca267d26cdc048675beef65e000ffe72e0b31a523964",
+            "time_seconds": 100.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-104.000.jpg",
+            "sha256": "bde8dd68d0fc04f7d82a53b0fb992ded32dee7d234cfcf6302f32ce02cc3b786",
+            "time_seconds": 104.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-108.000.jpg",
+            "sha256": "ff5f416a4224e4cc6bf3b4b0ea820e4ea222b72ca2f39bd31fb711ab6a8582c8",
+            "time_seconds": 108.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-112.000.jpg",
+            "sha256": "5030e6d7f67c99f130ea6e83245c4dbcddfb7194aa6876af01f1214dbcb65503",
+            "time_seconds": 112.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-116.000.jpg",
+            "sha256": "d68774ecffa1663728e66d0a2730d30aa18c6e71916a0fa7860e969dc14b9c40",
+            "time_seconds": 116.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-118.000.jpg",
+            "sha256": "9651d9cbcca20145544e73118f73ff5be8cbdb49351e63cfa9be47ce42d89553",
+            "time_seconds": 118.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-120.000.jpg",
+            "sha256": "403e9a779f674682b0dd2f53a5c3a55bc0cf163238369f43861201ba9df690cb",
+            "time_seconds": 120.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-122.000.jpg",
+            "sha256": "4c2171620b976c16a1730436df43a0eed6fc88cbf5f0a1bc91cee271a4c4c6ad",
+            "time_seconds": 122.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-124.000.jpg",
+            "sha256": "10a5ab8b6c816f048d57f0674c18c400a9468d76e6da2f1d49c05c30d306d2ab",
+            "time_seconds": 124.0
+          }
+        ]
+      },
+      "edited-other-work": {
+        "id": "edited-other-work",
+        "source_label": "human_assembly.mp4",
+        "locator": {
+          "end_seconds": 160.0,
+          "kind": "video",
+          "sample_seconds": [
+            2.0,
+            4.0,
+            6.0,
+            8.0,
+            12.0,
+            14.0,
+            16.0,
+            154.0,
+            156.0,
+            158.0,
+            160.0
+          ],
+          "start_seconds": 2.0
+        },
+        "summary": "At2/4s the title reads Assembly. At6/8/12/14s the operator handles small fasteners from the blue fixture toward the board; at16s an18threadedbolts caption appears and the plate state has changed. At156/158s a Disassembly title interrupts the view. These edited/title states prevent using full230s as a complete continuous production-cycle stopwatch.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No real factory standard time, whole-board variation or continuous timing across the fastener edit/title is inferred."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-2.000.jpg",
+            "sha256": "15dbcf6573bea2e55bfaeb40f2b3531ced6fe39a380c533c655130c6ff443620",
+            "time_seconds": 2.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-4.000.jpg",
+            "sha256": "c44d3b12d70f2ef0b561a008b4bded81b4bf35e5adf1f382cba2a2e8f318e4be",
+            "time_seconds": 4.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-6.000.jpg",
+            "sha256": "cf0d1e839b7c7b9437d64341d3ab38b9928e3d3dc2a9b3ccf834a35a16297d34",
+            "time_seconds": 6.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-8.000.jpg",
+            "sha256": "57c01477b3fd3ca24526f36168c1c5bf6952cbbbba3f4d8f8eacee89e3422e4b",
+            "time_seconds": 8.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-12.000.jpg",
+            "sha256": "65c3571892c7ff4a5fdf6cfb3c172a2ec5515f189857dd714cd68a89f085225e",
+            "time_seconds": 12.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-14.000.jpg",
+            "sha256": "f0ea49bb6c308d94a35bab7c84fd20d2cd8e48f9610dccf5f7f43a1dfd0827b2",
+            "time_seconds": 14.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-16.000.jpg",
+            "sha256": "8e10cfaaa19c0070d5bd87aba7b84c1717580a9dabfac31636604c2719836b38",
+            "time_seconds": 16.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-154.000.jpg",
+            "sha256": "51d60b31070b92fd77249503e17302fc3879510719afab29e25534ba809534b5",
+            "time_seconds": 154.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-156.000.jpg",
+            "sha256": "1875c6e2a3c77607202576caa224440343dc32aa156d75cfe26e417d227a931a",
+            "time_seconds": 156.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-158.000.jpg",
+            "sha256": "74e924d6166754d1c0d0c037a3dc9a8fed0f1adf511152354f15874de89feb0a",
+            "time_seconds": 158.0
+          },
+          {
+            "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-160.000.jpg",
+            "sha256": "eb84ce5e62b9398b44eb997b4252386ec744cf518f21e44c5c61d2db82877722",
+            "time_seconds": 160.0
+          }
+        ]
+      },
+      "publisher-scope": {
+        "id": "publisher-scope",
+        "source_label": "video_description.html",
+        "locator": {
+          "kind": "section",
+          "section": "NIST Task Board"
+        },
+        "summary": "The publisher says the video shows assembly/disassembly of the ICRA2022manufacturing competition board, to inform users of general required steps; it is not described as a factory time study.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "A demonstration is not an independently calibrated work-standard record."
+        ],
+        "images": []
+      },
+      "benchmark-context": {
+        "id": "benchmark-context",
+        "source_label": "benchmark_protocol_2020.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 3
+        },
+        "summary": "The actual benchmarking document says assembly task boards address insertions, threaded fasteners, fittings and handling/routing flexible parts, with component variation a relevant challenge.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Generic benchmark context supplies method/domain relevance, not the selected human timing or commissioned production demand."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/TaskBoard/archive/practice_board_2021.pdf",
+      "source_url": "https://www.nist.gov/document/instructions-producing-practice-task-board",
+      "source_type": "download_url",
+      "sha256": "8c73136264ba248185fa1355e0e7ec9dbaec1dc4b116636501cfe5d2c9f0e55b",
+      "size_bytes": 898523,
+      "acquisition_sha256": "8c73136264ba248185fa1355e0e7ec9dbaec1dc4b116636501cfe5d2c9f0e55b",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/TaskBoard/archive/rules_2019.pdf",
+      "source_url": "https://www.nist.gov/system/files/documents/2019/11/01/rules_v4.pdf",
+      "source_type": "download_url",
+      "sha256": "243575d680958a79f4e603cc96b5456b978593afd168ca9644e623c4b1d8bb72",
+      "size_bytes": 916426,
+      "acquisition_sha256": "243575d680958a79f4e603cc96b5456b978593afd168ca9644e623c4b1d8bb72",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/TaskBoard/recordings/human_assembly.mp4",
+      "source_url": "https://www.nist.gov/video/nist-task-board-ntb-assemblydisassembly-human-hands",
+      "source_type": "link_needs_confirmation",
+      "sha256": "ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595",
+      "size_bytes": 28333270,
+      "acquisition_sha256": "e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "nist-task-board-ntb-assemblydisassembly-human-hands",
+      "packaged_time_range_seconds": "0..230.017000",
+      "matched_rubric_windows_seconds": "2..160|68..94|92..124",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "unverified",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/TaskBoard/reference/benchmark_protocol_2020.pdf",
+      "source_url": "https://www.nist.gov/system/files/documents/2020/11/04/Benchmarking%20Protocols%20for%20Evaluating%20Small%20Parts%20Robotic%20Assembly%20v3%20Standards%20meeting.pdf",
+      "source_type": "download_url",
+      "sha256": "b4d13f90ac22063878a6e12fa48b26260dfdf9e82c82aaa790e7e4a940c0d7c0",
+      "size_bytes": 646035,
+      "acquisition_sha256": "b4d13f90ac22063878a6e12fa48b26260dfdf9e82c82aaa790e7e4a940c0d7c0",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/TaskBoard/reference/video_description.html",
+      "source_url": "https://www.nist.gov/video/nist-task-board-ntb-assemblydisassembly-human-hands",
+      "source_type": "source_page",
+      "sha256": "f562ffcfb015aa64476ddce33c2c0abed30a973f4debab72c7f013be7a7db3f6",
+      "size_bytes": 80485,
+      "acquisition_sha256": "f562ffcfb015aa64476ddce33c2c0abed30a973f4debab72c7f013be7a7db3f6",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.md",
+      "size_bytes": 1562,
+      "sha256": "d2f716cd94dfdd65b54825f73ef998e13ff69a97cd4cf2b38b4554375248b058",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 957,
+      "sha256": "bf80a7229a6ae99f2a51dcfe8974a3000f4b319454dbb327c0cdf8f2e6d99063",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

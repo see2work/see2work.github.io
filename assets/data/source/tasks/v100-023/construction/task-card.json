@@ -1,75 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "yellowstone-feature-catalogue",
+  "website_task_id": "v100-023",
+  "display_metadata": {
+    "workflow": "Yellowstone video and feature catalogue reconciliation",
+    "occupation": "Geospatial data librarian",
+    "domain": "Science, environment & geography",
+    "scenario_en": "Environmental & geographic investigation",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a geospatial data librarian. Reconcile actual Yellowstone flood-impact footage with public geographic feature records into a reusable media catalogue and an offline illustrated review for an archive team.\n\nYour work is for a geospatial media archive coordinator.\n\n- Classify actual recorded impact views and reconcile their source-caption/visible-condition scope with defensible geographic feature candidates, creating a useful archive catalogue with honest review dispositions.\n- Retain original video/player and native layer/identifier trace. Separate visible observations, publisher caption identity, geometric context and version/accuracy/current-status limits.\n- Keep the secondary review aligned with actual source/player/feature references and explain relevant context, uncertainty and version distinctions.\n- Provide a genuinely self-contained offline illustrated HTML review with working status filters and actual source metadata aligned with the editable catalogue.\n- Meet the public editable/native format, practical structure, record coverage and recipient review requirements.\n\nWork offline in English. Deliver media-feature-register.xlsx with at least eight practical catalogue/review entries, including at least six distinct recorded views across four visible impact types, and a self-contained catalogue-review.html. Include at least three useful feature-context associations. Keep original player references, actual visible condition, caption versus native identity basis, source feature identifiers, version scope, review disposition and next checks usable. Distinguish supported context candidates from unresolved entries without inventing precise camera positions or damage polygons. The HTML should show actual selected source illustrations and allow reviewers to filter context-associated versus unresolved records without network access. Keep the workbook and illustrated review aligned while allowing sensible alternative layouts and metadata field names. Work offline in English. Preserve source-specific attribution and distinguish production tolerances from physical scene measurements.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `media-feature-register.xlsx`, `catalogue-review.html`.\n",
+  "recipient": "a geospatial media archive coordinator",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Classify actual visible impact conditions and distinguish supported feature identity from caption/alias-based candidate matching.",
-        "Keep the result useful offline and preserve genuinely editable structures and necessary dependencies.",
-        "Retain actual source-player,feature-ID,version and uncertainty trace without claiming unprovided physical/camera measurements."
-      ],
-      "format": "xlsx",
       "path": "media-feature-register.xlsx",
-      "purpose": "Editable catalogue of actual source views,feature candidates,identity/condition basis,source version and review disposition."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Make the catalogue useful for later reuse while keeping different event dates,current dataset scope and unresolved camera/site detail explicit.",
-        "Keep the result useful offline and preserve genuinely editable structures and necessary dependencies.",
-        "Retain actual source-player,feature-ID,version and uncertainty trace without claiming unprovided physical/camera measurements."
-      ],
-      "format": "other",
       "path": "catalogue-review.html",
-      "purpose": "Self-contained offline illustrated review with useful filters for matched versus unresolved source/feature records."
+      "format": "html",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial intent:cross-modal view/feature association,geographic identity/version scoping and editable professional production. Final estimate follows inspected geometry and source subgraph,not feature/file counts.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Classify actual visible impact conditions and distinguish supported feature identity from caption/alias-based candidate matching.",
-    "Make the catalogue useful for later reuse while keeping different event dates,current dataset scope and unresolved camera/site detail explicit."
+  "assessed_artifacts": [
+    "media-feature-register.xlsx",
+    "catalogue-review.html"
   ],
-  "flexible_preferences": [
-    "Different defensible feature associations,scoped uncertainty dispositions and professional layouts are acceptable."
-  ],
-  "id": "v100-023",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 2,
-    "max_records": 14,
-    "min_files": 8,
-    "min_images": 0,
-    "min_records": 5
-  },
-  "input_requirements": [
-    "The current collection originalNPS2022floodrecording and authentic publication/recovery/library records.",
-    "Original authoritativeNPSpublicroad/trailfeature responses and source service/schema metadata with exact request/version/SHA provenance.",
-    "Authored archive recipient conditions and a generic offline geospatial production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Prepare a reusable reconciled media/feature catalogue for an archive team,linking actual flood-impact views to genuine public geographic feature records and flagging alias,version and support gaps for review. This is an authored historical archive/GIS commission;it does not certify current access or engineering conditions.",
-  "occupation": "Geospatial data librarian",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "A geographic feature name or recovery article cannot establish the actual recorded pavement,bank,water,bridge or trail condition used in the spatial/media catalogue.",
-      "description": "Actual visible impact types,subject/framing and source-player positions from distinct recorded scenes.",
-      "id": "visible-condition-index"
-    },
-    {
-      "decision_impact": "The work must relate particular recorded conditions to appropriate geographic context rather than list every feature or map unrelated coordinates.",
-      "description": "Source-caption locality context and actual visual differences across recorded scenes for candidate feature association and uncertainty handling.",
-      "id": "source-feature-alignment"
-    }
-  ],
-  "workflow": "Yellowstone video and feature catalogue reconciliation"
+  "excluded_artifacts": [],
+  "task_sha256": "04cc95f888432719ebe59430cf7ca4ed31af6795a620eeab6424a0230de628d4",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

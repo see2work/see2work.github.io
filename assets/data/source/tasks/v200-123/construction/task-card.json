@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "product-demo-acceptance",
+  "website_task_id": "v200-123",
+  "display_metadata": {
+    "workflow": "Three-team filmed product-demonstration acceptance",
+    "occupation": "Project manager",
+    "domain": "Business & operations",
+    "scenario_en": "Business decisions & services",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a project manager. Assess the three independent project demonstrations against their own proposed feature scopes; produce an evidence-bounded delivery decision matrix and practical next acceptance milestones.\n\nYour work is for A programme lead conducting a simulated three-submission acceptance review.\n\n- For all three submissions, compare actual recorded feature paths and visible outcomes against their own proposed scope, with source-time references and qualified accept/partial/defer decisions.\n- Keep independent projects and actual documentation versions separate; identify untested runtime, security, persistence and external-service dependencies rather than treating claims as executed tests.\n- Propose prioritized next milestones with owners, dependencies, observable acceptance checks and hold/release criteria that resolve the recorded gaps.\n- Make the native milestone document consistent with the matrix decisions, scope and recording coverage; give a usable programme-level release position.\n- Deliver editable native XLSX and DOCX with traceable rows, source fields and meaningful status/text editing.\n\nWork offline in English. Three separately published projects are compared under a clearly simulated prospective commission; do not invent a common historical development/client event. Cover all three submissions and retain actual source and documentation-version boundaries. Do not execute paid services or require credentials; specify missing repeatable tests as next milestones.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `delivery-matrix.xlsx`, `next-milestones.docx`.\n",
+  "recipient": "A programme lead conducting a simulated three-submission acceptance review",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Separate demonstrably complete work from claims that still depend on untested components. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "delivery-matrix.xlsx",
-      "purpose": "Primary product demonstration acceptance output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "docx",
       "path": "next-milestones.docx",
-      "purpose": "Supporting, reviewable artifact for the product demonstration acceptance commission."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "After inspecting actual materials, estimate difficulty from the query evidence subgraph, cross-source identity/temporal dependencies, professional decisions and native production; keep workspace scale separate.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Retain three teams or suppliers, visible feature acceptance versus contracted scope, delivery matrix and next milestones.",
-    "A clearly simulated acceptance commission may compare three genuine separately published project/team demonstrations; no fabricated historic client contract or common development event. Preserve native source/release context and actual demonstrated-versus-untested dependencies."
+  "assessed_artifacts": [
+    "delivery-matrix.xlsx",
+    "next-milestones.docx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-123",
-  "input_requirements": [
-    "Acquire complete real source recordings for the specified occupational case; retain originals, actual publisher/source dates and any native project/record dependencies.",
-    "Acquire applicable native professional references and at least two distinct authentic adjacent archive records with identifiable model, workflow or version scope.",
-    "Supply necessary commissioned conditions or blank editable templates as explicitly authored materials, plus one concise generic offline production SKILL. Do not supply case observations or completed judgments in authored inputs."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A project manager must assess three teams' filmed feature demonstrations against contracted delivery scope. The recipient will use the deliverables to separate demonstrably complete work from claims that still depend on untested components.",
-  "occupation": "Project manager",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 4,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "The professional decision must depend on actual case-specific visual or temporal evidence, which the retained non-video materials cannot establish.",
-      "description": "Actual feature interactions and visible outcomes for three distinct submissions; identify what the demonstrations do and do not prove.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Three-team filmed product-demonstration acceptance"
+  "excluded_artifacts": [],
+  "task_sha256": "ecefab4e0cb11ccc1f814677cb42e114b23bad9d0eba511226838c212f2cffb9",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

@@ -1,75 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "descent-screen-graphics",
+  "website_task_id": "v100-045",
+  "display_metadata": {
+    "workflow": "Descent source-aware screen graphics",
+    "occupation": "Motion graphic designer",
+    "domain": "Media & communication",
+    "scenario_en": "Animation & spatial creation",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a motion graphic designer. Create reusable screen graphics for a descent documentary review that preserve important changing image regions and clarify distinct source/production contexts without hiding the recorded evidence.\n\nYour work is for a museum and moving-image archive production team.\n\n- Create reusable screen graphics for a descent documentary review that preserve important changing image regions and clarify distinct source/production contexts without hiding the recorded evidence. Choose useful placement and treatment changes using actual moving image regions and layout differences, with at least three genuine source extracts.\n- Retain useful source/player identity and distinguish actual images, source-camera references, planned/receipt clocks and authored production choices.\n- Keep the supporting handoff or proof aligned with actual source positions, visible conditions and delivered primary work.\n- A 1280x720 proof lasting 20-35 seconds, showing actual treatments over at least three original footage extracts with readable credit and context. Label new production graphics and source/mission boundaries clearly; preserve visible evidence and practical editability.\n- Meet named native output, editability, local dependencies and explicit media/production constraints.\n\nWork offline in English. Choose useful placement and treatment changes using actual moving image regions and layout differences, with at least three genuine source extracts. Label new production graphics and source/mission boundaries clearly; preserve visible evidence and practical editability. Retain useful original-player references and distinguish camera images, publisher explanations, planned timing and new production work.\nDelivery settings for `graphics-proof.mp4`: width: 1280; height: 720; min duration seconds: 20.0; max duration seconds: 35.0.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `screen-graphics.svg`, `graphics-proof.mp4`.\n",
+  "recipient": "a museum and moving-image archive production team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Choose useful placement and treatment changes using actual moving image regions and layout differences,with at least three genuine source extracts.",
-        "Make the named native deliverable usable by its intended recipient and retain local assets and practical revision structure.",
-        "Keep useful original-player/source identity and uncertainty trace."
-      ],
-      "format": "other",
       "path": "screen-graphics.svg",
-      "purpose": "Editable vector title/caption/phase treatments chosen using at least three distinct actual recorded view layouts."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Label new production graphics and source/mission boundaries clearly;preserve visible evidence and practical editability.",
-        "Make the named native deliverable usable by its intended recipient and retain local assets and practical revision structure.",
-        "Keep useful original-player/source identity and uncertainty trace."
-      ],
-      "format": "mp4",
       "path": "graphics-proof.mp4",
-      "purpose": "A 1280x720 proof lasting 20-35 seconds,showing actual treatments over at least three original footage extracts with readable credit and context."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand combines actual multi-view/state comparison,source-versus-planned timing alignment,professional judgment and editable production. Final difficulty must be grounded in inspected evidence and required work,not file counts,duration or unsupported synchronisation.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Choose useful placement and treatment changes using actual moving image regions and layout differences,with at least three genuine source extracts.",
-    "Label new production graphics and source/mission boundaries clearly;preserve visible evidence and practical editability."
+  "assessed_artifacts": [
+    "screen-graphics.svg",
+    "graphics-proof.mp4"
   ],
-  "flexible_preferences": [
-    "Different supported view selections,editorial arrangements,descriptions,resource choices and implementation methods are acceptable."
-  ],
-  "id": "v100-045",
-  "input_limits": {
-    "max_files": 12,
-    "max_images": 2,
-    "max_records": 10,
-    "min_files": 5,
-    "min_images": 0,
-    "min_records": 3
-  },
-  "input_requirements": [
-    "Original official descent/landing recording and its original publication/creator record.",
-    "Native mission briefing or press material supporting the relevant mission/camera context.",
-    "Two genuine adjacent mission/archive records and an authored recipient commission with a generic offline production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 540,
-  "min_width": 960,
-  "objective": "Create reusable screen graphics for a descent documentary review that preserve important changing image regions and clarify distinct source/production contexts without hiding the recorded evidence. This is an authored archive/production commission using original official mission resources.",
-  "occupation": "Motion graphic designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Mission text alone does not determine the selected visible view/geometry comparisons,usable source extracts or source-dependent production decisions.",
-      "description": "Actual recorded camera/view layouts,visible objects/actions and meaningful changes over the source-player timeline.",
-      "id": "observed-views-and-states"
-    },
-    {
-      "decision_impact": "Professional selection,description,comparison,priority or graphic placement must follow what the actual recording shows rather than a generic planned mission timeline.",
-      "description": "Actual presentation order and visual relationships across views or stages.",
-      "id": "source-order-and-comparison"
-    }
-  ],
-  "workflow": "Descent source-aware screen graphics"
+  "excluded_artifacts": [],
+  "task_sha256": "1e693eee294d37af943d262d1abbcdff452251761b995da71ca212163adacb5a",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

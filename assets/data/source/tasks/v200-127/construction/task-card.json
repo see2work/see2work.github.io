@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "dishwasher-support-response",
+  "website_task_id": "v200-127",
+  "display_metadata": {
+    "workflow": "Dishwasher interruption customer response",
+    "occupation": "Customer service representative",
+    "domain": "Business & operations",
+    "scenario_en": "Business decisions & services",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a customer service representative. Review the actual manufacturer service demonstration and conditional native references; draft a useful model-aware response and structured support ticket with explicit missing-fact and escalation gates.\n\nYour work is for a simulated appliance-support team preparing a customer reply and next-owner handoff.\n\n- Summarize the actual film symptom and distinct service stages with usable time references; separate demonstrated guidance from a diagnosed requester cause or completed repair.\n- Request the actual model/region and symptom/history facts needed to choose applicable native guidance; retain real source-version differences rather than fusing instructions.\n- Give a clear empathetic customer response with conditional accessible next steps, installation/repair-access boundaries and concrete stop/escalation conditions.\n- Keep a parseable operational ticket consistent with the response:source locators, unknown facts, conditional actions, next owner/status and unresolved checks.\n- Deliver a native editable Word response and readable structured JSON ticket with meaningful sentence/status/question editing and valid local source references.\n\nWork offline in English. This is explicit support training using a genuine manufacturer demonstration, not a private customer incident. Actual requester model/region/history and complete-cycle result are unknown; ask the facts needed for applicable guidance rather than inventing them. Keep source versions, ordinary customer operations and qualified installation/repair actions distinct.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `customer-response.docx`, `service-ticket.json`.\n",
+  "recipient": "a simulated appliance-support team preparing a customer reply and next-owner handoff",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Use the filmed symptoms to request the right missing facts and propose safe next steps. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "docx",
       "path": "customer-response.docx",
-      "purpose": "Primary customer appliance failure response output for the commissioning recipient."
+      "format": "docx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The JSON must use consistent named fields and be usable without a network service.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "json",
       "path": "service-ticket.json",
-      "purpose": "Supporting, reviewable artifact for the customer appliance failure response commission."
+      "format": "json",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "After inspecting actual materials, estimate difficulty from the query evidence subgraph, cross-source identity/temporal dependencies, professional decisions and native production; keep workspace scale separate.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Retain customer-service response DOCX and service-ticket JSON, filmed dishwasher symptoms, useful missing-fact requests and safe next steps.",
-    "Seek an authentic owner or service demonstration and matching native model manual; any response-channel or SLA conditions are identified as simulated commission, not fabricated customer history. Preserve unknown cause and unseen cycle conditions."
+  "assessed_artifacts": [
+    "customer-response.docx",
+    "service-ticket.json"
   ],
-  "flexible_preferences": [],
-  "id": "v200-127",
-  "input_requirements": [
-    "Acquire complete real source recordings for the specified occupational case; retain originals, actual publisher/source dates and any native project/record dependencies.",
-    "Acquire applicable native professional references and at least two distinct authentic adjacent archive records with identifiable model, workflow or version scope.",
-    "Supply necessary commissioned conditions or blank editable templates as explicitly authored materials, plus one concise generic offline production SKILL. Do not supply case observations or completed judgments in authored inputs."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A customer service representative must answer a dishwasher owner whose video shows an interruption mid-cycle. The recipient will use the deliverables to use the filmed symptoms to request the right missing facts and propose safe next steps.",
-  "occupation": "Customer service representative",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The professional decision must depend on actual case-specific visual or temporal evidence, which the retained non-video materials cannot establish.",
-      "description": "Actual dishwasher display/control state, visible water or operation and interruption context; avoid unsupported root cause from one symptom.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Dishwasher interruption customer response"
+  "excluded_artifacts": [],
+  "task_sha256": "fe85ea8a6345413713a1abecd5ba9535076ea18d16620f10f695ccd5a4de15a6",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

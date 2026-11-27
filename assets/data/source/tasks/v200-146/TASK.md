@@ -10,11 +10,11 @@ Your work is for Supervising pharmacist revising virtual dispensing controls.
 
 - Use actual timed virtual identity/record, label/product selection/placement, barcode, representative-question/counseling and feedback actions to choose concrete dispensing safeguards. Distinguish a simulator match/completion state from full professional verification.
 - Separate visible process, source narration/feedback, interpretation, proposed controls and unknown. Keep the case fictional; do not endorse drug dosing or invent clinical facts or a historical interruption.
-- Apply the explicitly adopted2023 PSA Version6 Standard7 dispensing/label/documentation responsibilities and keep the genuine legacy OTC/validation exercise objects in scope.
+- Apply the explicitly adopted 2023 PSA Version6 Standard7 dispensing/label/documentation responsibilities and keep the genuine legacy OTC/validation exercise objects in scope.
 - Provide a concrete revised sequence with functional owners, go/hold/escalate conditions, independent final verification and representative questions/counseling before handover; include an explicitly future interruption/restart trial and feedback/export/retry checks with blank results.
 - Keep actual XLSX rows editable and DOCX paragraphs/tables readable and reusable; validate actual opening and independent edit/save/reopen while retaining source/control consistency.
 
-Work offline in English. Official fictional teaching simulation; no patient-specific treatment, diagnosis, prescribing or dose endorsement. Necessary original narration must be checked; automatic recognition is fallible and not manual listening certification. Adopted2023 professional training method is not certification of all jurisdiction-specific law or historical compliance.
+Work offline in English. Official fictional teaching simulation; no patient-specific treatment, diagnosis, prescribing or dose endorsement. Necessary original narration must be checked; automatic recognition is fallible and not manual listening certification. Adopted 2023 professional training method is not certification of all jurisdiction-specific law or historical compliance.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `dispensing-review.xlsx`, `workflow-revision.docx`.

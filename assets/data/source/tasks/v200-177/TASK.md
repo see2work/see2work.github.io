@@ -8,7 +8,7 @@ Your work is for a simulated soil-process / monitoring scientist.
 - Deliver reusable native workbook with paired-path sampling,40-bottle budget including blanks / technical duplicates, unit / nominal-condition checks and meaningful plan-change consequences.
 - Deliver readable editable vector map with usable source / proposed / measurement scope.
 
-Work offline in English. Reported approximate1inch /5minutes /25percent are source claims, not calibrated target measurements or physical durations inferred from the movie. Preserve runoff versus percolation identity through moved jugs; colour / apparent levels are not absolute sediment mass / litres. A maximum40-bottle follow-up budget is explicitly synthetic; technical duplicates do not establish independent field treatment replication.
+Work offline in English. Reported approximately 1 inch /5minutes /25percent are source claims, not calibrated target measurements or physical durations inferred from the movie. Preserve runoff versus percolation identity through moved jugs; colour / apparent levels are not absolute sediment mass / litres. A maximum40-bottle follow-up budget is explicitly synthetic; technical duplicates do not establish independent field treatment replication.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `erosion-comparison.xlsx`, `sampling-map.svg`.

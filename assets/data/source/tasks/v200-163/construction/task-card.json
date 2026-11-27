@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "construction-readiness",
+  "website_task_id": "v200-163",
+  "display_metadata": {
+    "workflow": "Construction readiness and handoff planning",
+    "occupation": "Construction manager",
+    "domain": "Architecture & infrastructure",
+    "scenario_en": "Construction & facility assessment",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a construction manager. Produce a stage-aware, resource-feasible conditional installation/inspection handoff plan and accountable issue register for a clearly notional training work-bay package grounded in the real Arlington project evidence.\n\nYour work is for a simulated construction training and handoff-review lead.\n\n- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies; distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units, logical predecessors, limited resource assignments and correctly computed conditional feasibility within 48 hours.\n- Resolve historical temporary/draft/executed/reopening scope; preserve unverified engineering, traffic/water/heritage/permit and actual acceptance evidence as specific holds, not invented compliance.\n- Create an actionable editable issue register linked to plan tasks, with evidence, priority, owner, next verification and closure/hold criteria; keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields, actual schedule/reference calculations, meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations, quantities, engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering, permit/control and inspection evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `handoff-plan.xlsx`, `issue-register.xlsx`.\n",
+  "recipient": "a simulated construction training and handoff-review lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Sequence remaining work by observed site readiness and explicit dependencies. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "handoff-plan.xlsx",
-      "purpose": "Primary opening-week construction handoff output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "issue-register.xlsx",
-      "purpose": "Supporting, reviewable artifact for the opening-week construction handoff commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "handoff-plan.xlsx",
+    "issue-register.xlsx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-163",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A construction manager is commissioned to sequence installation and inspection handoffs from genuine dated construction walk-through evidence and real project plans/records. Deliver an editable dependency/resource handoff plan and issue register.",
-  "occupation": "Construction manager",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Construction readiness and handoff planning.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Construction readiness and handoff planning"
+  "excluded_artifacts": [],
+  "task_sha256": "346b4b3e3a2886a4a15a3495c8c497a4bb8960fff545d14b41faf761436d6531",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

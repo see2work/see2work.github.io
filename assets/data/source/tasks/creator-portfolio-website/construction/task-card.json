@@ -1,66 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "creator-portfolio-website",
+  "website_task_id": "creator-portfolio-website",
+  "display_metadata": {
+    "workflow": "Cross-project creative positioning, portfolio curation and website implementation",
+    "occupation": "Frontend and digital portfolio designer",
+    "domain": "Software & interaction",
+    "scenario_en": "Web & interaction design",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a frontend and digital portfolio designer. Prepare a private portfolio concept about Blender Studio for a simulated meeting with prospective animation collaborators. The commissioning editor wants visitors to understand what the studio can bring to a creative collaboration through the works themselves. The local archive contains six complete films, individual official credits, a studio statement and supporting reading. Compare the films before deciding which projects to feature and how to lead visitors through them. The finished site should feel like a considered creative presentation, with enough context to make the selection meaningful.\n\nYour work is for the commissioning editor preparing a private meeting with prospective animation collaborators.\n\n- Build a coherent portfolio with a defensible professional positioning, representative selection and clear browsing path. Give substantive treatment to at least three projects, using the official credits for factual context and distinguishing the studio brand from the people credited on each work.\n- Let visitors play and replay the featured films and enter relevant passages directly. Connect the visible creative choices in those passages to the project context and verified roles, with enough explanation to help a prospective collaborator understand why the work is featured.\n- Make navigation and project selection work on desktop, narrow screens and a keyboard. Keep audio under the visitor's control and use a visual language that serves the films. Deliver editable site files and all required local media and assets together inside portfolio/.\n- Write a concise design handoff locating your selection and category decisions in timestamped video passages. Separate verified facts from interpretation, explain remaining role uncertainties and a plausible alternative selection or organizing approach, and give practical local opening and maintenance instructions.\n\nUse English throughout working notes, intermediate files and deliverables. Work from the supplied local materials and keep the delivered site usable without external services, remote fonts, CDNs or online dependency installation. Identify the site as a simulated portfolio concept with no stated creator endorsement.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `portfolio/index.html`, `design-handoff.md`.\n",
+  "recipient": "the commissioning editor preparing a private meeting with prospective animation collaborators",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Open locally with working media paths and no external services; present a defensible positioning, representative selection and curated browsing path with substantive treatment of at least three projects.",
-        "Support playback, replay and relevant passage entry, connecting visible creative decisions to verified project context and roles.",
-        "Make navigation/project selection usable on desktop, narrow screens and keyboard, with controlled audio playback and a visual language serving the works."
-      ],
-      "format": "other",
       "path": "portfolio/index.html",
-      "purpose": "Editable offline portfolio site with assets inside portfolio/."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Locate cross-work selection/category decisions in video passages, distinguish verified facts from interpretation, and explain role uncertainties, plausible alternatives and local maintenance."
-      ],
-      "format": "md",
       "path": "design-handoff.md",
-      "purpose": "Supporting curation and maintenance handoff."
+      "format": "md",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Compare six projects, infer bounded creative capabilities and turn editorial decisions into a coherent product. Removing video prevents reliable temporal comparisons and source-specific presentation choices.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep one real creator/brand and six genuinely distinct finished projects, with verified roles for at least three features. A simulated commission does not establish actual creator endorsement or undisclosed credits.",
-    "Professional positioning and curation remain solver decisions; exclude a ready-made equivalent portfolio or completed target analysis."
+  "assessed_artifacts": [
+    "portfolio/index.html",
+    "design-handoff.md"
   ],
-  "flexible_preferences": [
-    "Prefer original works with useful differences and genuine credit documentation; add process recordings only when they contribute to the same projects' understanding."
-  ],
-  "id": "creator-portfolio-website",
-  "input_requirements": [
-    "Six distinct projects with one complete finished video each, showing meaningful formal or purpose differences. Up to four relevant behind-the-scenes/process recordings may supplement these same projects.",
-    "Genuine creator statements and project-credit records sufficient to support ownership and stated roles for at least three featured projects; preserve undisclosed responsibilities as unknown.",
-    "A clearly simulated audience/display commission, real curation/accessibility references and one local-web production SKILL.md.",
-    "Two real records plausibly retained in the creator's archive, such as an earlier event's submission specifications and a superseded project/platform delivery guide."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated commission about one real creator or identified creative brand, build an offline portfolio for prospective clients/collaborators. Compare complete works, choose representative projects and translate an evidence-based professional positioning into a curated, operable website.",
-  "occupation": "Frontend and digital portfolio designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-16",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 10,
-  "video_count_min": 6,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines professional positioning, representative selection and useful categories rather than copying titles or channel tags.",
-      "description": "Distinct projects reveal recurring and varying composition, editing, motion, narrative or performance choices through actual passages.",
-      "id": "cross-work-creative-positioning"
-    },
-    {
-      "decision_impact": "Determines playback, excerpt entry points and browsing context that communicate the creator's actual capabilities.",
-      "description": "Featured works develop through movement, shot transitions and temporal expression beyond cover images or descriptions.",
-      "id": "project-specific-temporal-expression"
-    }
-  ],
-  "workflow": "Cross-project creative positioning, portfolio curation and website implementation"
+  "excluded_artifacts": [],
+  "task_sha256": "a1676a71f14b4a6d3297bea881ac02682de64f1521e7530cf610d826464a3d07",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

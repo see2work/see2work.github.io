@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "equipment-fault-triage",
+  "website_task_id": "v200-155",
+  "display_metadata": {
+    "workflow": "Intermittent equipment fault triage",
+    "occupation": "Industrial machinery maintenance technician",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Manufacturing & automation",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an industrial machinery maintenance technician. This is a simulated maintenance commission for the reported modified Genmitsu/BTT Rodent/CYD pendant machine. The publisher reports intermittent motion associated with override use; the full issue diagnosis and comments are withheld. Deliver fault-tree.pdf and editable check-order.xlsx. Use actual filmed control/state sequence and genuine reported configuration/startup/job records to prioritize hypotheses and discriminating checks. The clip does not provide calibrated vibration, achieved motion or step-loss measurements.\nBuild an actual useful fault tree and ordered work checks with predicted distinguishing outcomes, evidence to record, responsible role, safe test conditions and explicit release holds. Compare communications/feedback load, runtime/job/firmware and physical machine possibilities without declaring a cause from coincidence or an older release note. Preserve configurations/logs and change one controlled variable at a time. No live machinery operation or firmware flash is required; any prospective physical tests need a qualified controlled setup and independently verified safety protection. A different justified check order is welcome; all unperformed checks remain pending.\n\nYour work is for the qualified CNC maintenance lead.\n\n- Build a source-specific intermittent-fault tree and prioritized discriminating checks that fit the recorded sequence and actual reported machine/job context without claiming a proven cause.\n- Trace actual samples/configuration/job/firmware and distinguish publisher symptom reports, visible states, commanded values, startup tests and unmeasured runtime/physical behavior.\n- Keep the actual fault tree and native check order consistent, with usable roles, preconditions, evidence records and escalation/release hold.\n- Specify controlled checks and contrasting predicted outcomes for communication/feedback, runtime/job/firmware and physical hypotheses; preserve actual safety prerequisites and all unperformed statuses.\n- Deliver locally readable PDF and editable check workbook with useful structured statuses/links and reusable decision fields.\n\nWork offline in English. Preserve source-player locators and configured-versus-verified physical boundaries. No physical reach/stop/dynamics measurement or engineering safety certification is inferred. Different supported layouts or discriminating check orders are acceptable; pending physical/user tests remain pending.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `fault-tree.pdf`, `check-order.xlsx`.\n",
+  "recipient": "the qualified CNC maintenance lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Prioritize fault hypotheses that fit the observed sequence and distinguish them from coincidences. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "fault-tree.pdf",
-      "purpose": "Primary intermittent CNC/pendant fault triage output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "check-order.xlsx",
-      "purpose": "Supporting, reviewable artifact for the intermittent CNC/pendant fault triage commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "fault-tree.pdf",
+    "check-order.xlsx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-155",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A industrial machinery maintenance technician is commissioned to diagnose a genuine recorded intermittent equipment fault against real configuration/manual/context records and prioritize discriminating checks in a fault-tree and work-order sequence.",
-  "occupation": "Industrial machinery maintenance technician",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Intermittent equipment fault triage.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Intermittent equipment fault triage"
+  "excluded_artifacts": [],
+  "task_sha256": "3554b2aff735ac3ea754b4d9cb9fbaa42a2b91051aa9579f197a1e9de8ed3209",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

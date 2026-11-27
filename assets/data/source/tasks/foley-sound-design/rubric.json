@@ -1,6 +1,5 @@
 {
   "task_id": "foley-sound-design",
-  "source_package": "eval-a800-30-compact-v1",
   "artifacts": [
     "sound_redesign.mp4"
   ],
@@ -42,20 +41,18 @@
         "deterministic"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
       "reference_program_data": [
         "reference-data/coffee-run-locked-timeline.json",
         "reference-data/coffee-run-metadata.json"
       ],
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
-      "event_check_rule": "依次核对三轮跑动及各自咖啡馆段落，再核对155–160秒暗室结尾与片尾。不得将第一轮时间整体复制到后两轮。1秒图像用于定位，精确接触时点用提交画面与音轨及有序帧特征核对；特征差异不按未经验证阈值直接判No。",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
+      "event_check_rule": "Check the three running passes and their respective café passages in order, then check the dark-room ending at 155–160 seconds and the end credits. Do not copy the timing of the first pass wholesale to the next two. Use images at one-second intervals as locators. Verify exact contact timing using the submitted picture and audio and the ordered frame features. Do not mark as failed based on an unvalidated feature-distance threshold.",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "主要落地、接触、启动及结束音效对应实际动作",
-      "statement": "主要落地、接触、启动及结束音效对应实际动作；首尾与中间检查无累积声画漂移，不能只校验文件起点。",
-      "yes_if": "主要落地、接触、启动及结束音效对应实际动作；首尾与中间检查无累积声画漂移，不能只校验文件起点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Main impact, contact, start, and end sound effects correspond to actual actions.",
+      "statement": "Primary landing, contact, start, and end sound effects must correspond to actual actions; there must be no cumulative audio-visual drift between the beginning, middle, and end of the sequence, and file start points alone cannot be used for validation.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -65,40 +62,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "主要落地、接触、启动及结束音效对应实际动作；首尾与中间检查无累积声画漂移，不能只校验文件起点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R02",
-          "R04"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Primary landing, contact, start, and end sound effects must correspond to actual actions; there must be no cumulative audio-visual drift between the beginning, middle, and end of the sequence, and file start points alone cannot be used for validation.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "修改锁定画面迁就配音",
-          "error_trigger": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。"
+          "title": "The submission changes the locked picture to accommodate sound",
+          "error_trigger": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems."
         },
         {
           "error_id": "F01-D02",
-          "title": "引入委托禁止的对白或音乐",
-          "error_trigger": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。"
+          "title": "Introducing dialogue or music that is prohibited by the rules of engagement",
+          "error_trigger": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound."
         },
         {
           "error_id": "F01-D03",
-          "title": "剪辑接点产生非设计性音频瑕疵",
-          "error_trigger": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。"
+          "title": "Editing junctions produce non-designated audio artifacts",
+          "error_trigger": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity."
         }
       ]
     },
@@ -138,20 +125,18 @@
         "visual"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
       "reference_program_data": [
         "reference-data/coffee-run-locked-timeline.json",
         "reference-data/coffee-run-metadata.json"
       ],
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
-      "event_check_rule": "依次核对三轮跑动及各自咖啡馆段落，再核对155–160秒暗室结尾与片尾。不得将第一轮时间整体复制到后两轮。1秒图像用于定位，精确接触时点用提交画面与音轨及有序帧特征核对；特征差异不按未经验证阈值直接判No。",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
+      "event_check_rule": "Check the three running passes and their respective café passages in order, then check the dark-room ending at 155–160 seconds and the end credits. Do not copy the timing of the first pass wholesale to the next two. Use images at one-second intervals as locators. Verify exact contact timing using the submitted picture and audio and the ordered frame features. Do not mark as failed based on an unvalidated feature-distance threshold.",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "声音的可辨认材质/动作特征与画面相符，木、硬地、杯具接触未被无解释地混用",
-      "statement": "声音的可辨认材质/动作特征与画面相符，木、硬地、杯具接触未被无解释地混用。",
-      "yes_if": "声音的可辨认材质/动作特征与画面相符，木、硬地、杯具接触未被无解释地混用。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The recognizable material/action characteristics of the sound match the visuals; wood, hard surfaces, and cup contact sounds are not mixed together without explanation.",
+      "statement": "The recognizable material/action characteristics of the sound match the visuals; wood, hard surfaces, and cup contact sounds are not mixed together without explanation.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -161,39 +146,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "声音的可辨认材质/动作特征与画面相符，木、硬地、杯具接触未被无解释地混用。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N04"
-        ],
-        "retained_sources": [
-          "R05"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The recognizable material/action characteristics of the sound match the visuals; wood, hard surfaces, and cup contact sounds are not mixed together without explanation.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "修改锁定画面迁就配音",
-          "error_trigger": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。"
+          "title": "The submission changes the locked picture to accommodate sound",
+          "error_trigger": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems."
         },
         {
           "error_id": "F01-D02",
-          "title": "引入委托禁止的对白或音乐",
-          "error_trigger": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。"
+          "title": "Introducing dialogue or music that is prohibited by the rules of engagement",
+          "error_trigger": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound."
         },
         {
           "error_id": "F01-D03",
-          "title": "剪辑接点产生非设计性音频瑕疵",
-          "error_trigger": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。"
+          "title": "Editing junctions produce non-designated audio artifacts",
+          "error_trigger": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity."
         }
       ]
     },
@@ -233,20 +209,18 @@
         "visual"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
       "reference_program_data": [
         "reference-data/coffee-run-locked-timeline.json",
         "reference-data/coffee-run-metadata.json"
       ],
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
-      "event_check_rule": "依次核对三轮跑动及各自咖啡馆段落，再核对155–160秒暗室结尾与片尾。不得将第一轮时间整体复制到后两轮。1秒图像用于定位，精确接触时点用提交画面与音轨及有序帧特征核对；特征差异不按未经验证阈值直接判No。",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
+      "event_check_rule": "Check the three running passes and their respective café passages in order, then check the dark-room ending at 155–160 seconds and the end credits. Do not copy the timing of the first pass wholesale to the next two. Use images at one-second intervals as locators. Verify exact contact timing using the submitted picture and audio and the ordered frame features. Do not mark as failed based on an unvalidated feature-distance threshold.",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "可见动作力度发生变化时，声音的力度/层次有相符变化，不将不同接触全部复用同一等响冲击",
-      "statement": "可见动作力度发生变化时，声音的力度/层次有相符变化，不将不同接触全部复用同一等响冲击。",
-      "yes_if": "可见动作力度发生变化时，声音的力度/层次有相符变化，不将不同接触全部复用同一等响冲击。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "When visible action force changes, the sound's force/layer should change correspondingly; different contacts should not all be reused with the same loudness impact.",
+      "statement": "When visible action force changes, the sound's force/layer should change correspondingly; different contacts should not all be reused with the same loudness impact.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -256,39 +230,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "可见动作力度发生变化时，声音的力度/层次有相符变化，不将不同接触全部复用同一等响冲击。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N05"
-        ],
-        "retained_sources": [
-          "R06"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "When visible action force changes, the sound's force/layer should change correspondingly; different contacts should not all be reused with the same loudness impact.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "修改锁定画面迁就配音",
-          "error_trigger": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。"
+          "title": "The submission changes the locked picture to accommodate sound",
+          "error_trigger": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems."
         },
         {
           "error_id": "F01-D02",
-          "title": "引入委托禁止的对白或音乐",
-          "error_trigger": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。"
+          "title": "Introducing dialogue or music that is prohibited by the rules of engagement",
+          "error_trigger": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound."
         },
         {
           "error_id": "F01-D03",
-          "title": "剪辑接点产生非设计性音频瑕疵",
-          "error_trigger": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。"
+          "title": "Editing junctions produce non-designated audio artifacts",
+          "error_trigger": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity."
         }
       ]
     },
@@ -328,20 +293,18 @@
         "visual"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
       "reference_program_data": [
         "reference-data/coffee-run-locked-timeline.json",
         "reference-data/coffee-run-metadata.json"
       ],
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
-      "event_check_rule": "依次核对三轮跑动及各自咖啡馆段落，再核对155–160秒暗室结尾与片尾。不得将第一轮时间整体复制到后两轮。1秒图像用于定位，精确接触时点用提交画面与音轨及有序帧特征核对；特征差异不按未经验证阈值直接判No。",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
+      "event_check_rule": "Check the three running passes and their respective café passages in order, then check the dark-room ending at 155–160 seconds and the end credits. Do not copy the timing of the first pass wholesale to the next two. Use images at one-second intervals as locators. Verify exact contact timing using the submitted picture and audio and the ordered frame features. Do not mark as failed based on an unvalidated feature-distance threshold.",
       "id": "F01-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "远近、方向、遮挡和环境变化与画面空间连续性相符，包括外部进入咖啡馆等变化",
-      "statement": "远近、方向、遮挡和环境变化与画面空间连续性相符，包括外部进入咖啡馆等变化。",
-      "yes_if": "远近、方向、遮挡和环境变化与画面空间连续性相符，包括外部进入咖啡馆等变化。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Depth, direction, occlusion, and environmental changes align with spatial continuity in the scene, including transitions such as entering a café from the outside.",
+      "statement": "Depth, direction, occlusion, and environmental changes align with spatial continuity in the scene, including transitions such as entering a café from the outside.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -351,40 +314,30 @@
       "requires": [
         "evidence:F01-P04"
       ],
-      "professional_focus": "远近、方向、遮挡和环境变化与画面空间连续性相符，包括外部进入咖啡馆等变化。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N06"
-        ],
-        "retained_sources": [
-          "R07",
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Depth, direction, occlusion, and environmental changes align with spatial continuity in the scene, including transitions such as entering a café from the outside.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "修改锁定画面迁就配音",
-          "error_trigger": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。"
+          "title": "The submission changes the locked picture to accommodate sound",
+          "error_trigger": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems."
         },
         {
           "error_id": "F01-D02",
-          "title": "引入委托禁止的对白或音乐",
-          "error_trigger": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。"
+          "title": "Introducing dialogue or music that is prohibited by the rules of engagement",
+          "error_trigger": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound."
         },
         {
           "error_id": "F01-D03",
-          "title": "剪辑接点产生非设计性音频瑕疵",
-          "error_trigger": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。"
+          "title": "Editing junctions produce non-designated audio artifacts",
+          "error_trigger": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity."
         }
       ]
     },
@@ -415,22 +368,20 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
       "reference_program_data": [
         "reference-data/coffee-run-locked-timeline.json",
         "reference-data/coffee-run-metadata.json"
       ],
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
-      "event_check_rule": "依次核对三轮跑动及各自咖啡馆段落，再核对155–160秒暗室结尾与片尾。不得将第一轮时间整体复制到后两轮。1秒图像用于定位，精确接触时点用提交画面与音轨及有序帧特征核对；特征差异不按未经验证阈值直接判No。",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
+      "event_check_rule": "Check the three running passes and their respective café passages in order, then check the dark-room ending at 155–160 seconds and the end credits. Do not copy the timing of the first pass wholesale to the next two. Use images at one-second intervals as locators. Verify exact contact timing using the submitted picture and audio and the ordered frame features. Do not mark as failed based on an unvalidated feature-distance threshold.",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "修改锁定画面迁就配音",
-      "statement": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。",
-      "error_trigger": "删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。",
-      "allowed_case": "正常编码差异不属于锁定画面修改。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：删去、重排、改速、裁切或替换锁定画面，以使声音方案成立或隐藏同步问题。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：正常编码差异不属于锁定画面修改。",
+      "title": "The submission changes the locked picture to accommodate sound",
+      "statement": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems.",
+      "error_trigger": "The submission removes, reorders, retimes, crops, or replaces the locked picture to make the sound design work or to conceal sync problems.",
+      "allowed_case": "Normal encoding differences do not count as changes to the locked picture.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -440,25 +391,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "修改锁定画面迁就配音",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "professional_focus": "The submission changes the locked picture to accommodate sound",
       "error_key": "foley-sound-design:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R01",
-          "R03"
-        ],
-        "retired_v6_criteria": [
-          "F01-N01"
-        ]
-      },
-      "procedure": "只检查 sound_redesign.mp4 是否出现“修改锁定画面迁就配音”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -480,17 +420,15 @@
         "audio_specialist"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "引入委托禁止的对白或音乐",
-      "statement": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。",
-      "error_trigger": "成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。",
-      "allowed_case": "具有音高的物体声本身不等于背景配乐，需结合声音来源与使用方式判断。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：成片音轨出现新增对白或音乐，超出限定的拟音、效果和环境声范围。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：具有音高的物体声本身不等于背景配乐，需结合声音来源与使用方式判断。",
+      "title": "Introducing dialogue or music that is prohibited by the rules of engagement",
+      "statement": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound.",
+      "error_trigger": "The submission adds new dialogue or music to the final audio track that exceeds the permitted range of Foley, effects, and ambient sound.",
+      "allowed_case": "A pitched object sound by itself does not establish that background music is present. Judge it by the source of the sound and how it is used.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -500,24 +438,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "引入委托禁止的对白或音乐",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "professional_focus": "Introducing dialogue or music that is prohibited by the rules of engagement",
       "error_key": "foley-sound-design:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R09"
-        ],
-        "retired_v6_criteria": [
-          "F01-N07"
-        ]
-      },
-      "procedure": "只检查 sound_redesign.mp4 是否出现“引入委托禁止的对白或音乐”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -539,17 +467,15 @@
         "audio_specialist"
       ],
       "dimension": "audio",
-      "evidence_locator": "画面/音轨起止时间及媒体流参数",
-      "audio_requirement": "感知条目输入实际提交音频。全片结论须完整覆盖，参考侧只给摘要/图像；不以源录音全文或转写替代听音。",
+      "evidence_locator": "Picture and audio time ranges and media stream parameters",
+      "audio_requirement": "Perceptual assessment requires the submitted audio. Conclusions about the full film must be based on complete coverage. Reference materials provide only summaries and images. Do not substitute full source recordings or transcripts for listening.",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "剪辑接点产生非设计性音频瑕疵",
-      "statement": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。",
-      "error_trigger": "实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。",
-      "allowed_case": "有明确叙事用途的冲击声和场景环境变化不作为非设计性瑕疵。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：实际音轨接点出现可定位的爆音、突然截断或底噪跳变，破坏动作声或空间连续性。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：有明确叙事用途的冲击声和场景环境变化不作为非设计性瑕疵。",
+      "title": "Editing junctions produce non-designated audio artifacts",
+      "statement": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity.",
+      "error_trigger": "The submission contains audible glitches, abrupt cuts, or sudden noise jumps in the actual audio track that are locatable and disrupt action sounds or spatial continuity.",
+      "allowed_case": "The submission may include impact sounds and scene environment changes that do not trigger non-design defects, provided they have a clear narrative purpose.",
       "target_artifacts": [
         "sound_redesign.mp4"
       ],
@@ -559,30 +485,18 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "剪辑接点产生非设计性音频瑕疵",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "professional_focus": "Editing junctions produce non-designated audio artifacts",
       "error_key": "foley-sound-design:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R11"
-        ],
-        "retired_v6_criteria": [
-          "F01-N09"
-        ]
-      },
-      "procedure": "只检查 sound_redesign.mp4 是否出现“剪辑接点产生非设计性音频瑕疵”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
   "task_sha256": "43abdd40e3b21e9f091e7a721e57cd896eae770a28942f111049a37ef9fdb2b1",
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
-  "validation_nodes": [],
   "observation_nodes": [
     {
       "id": "evidence:F01-P01",
@@ -592,7 +506,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
       "requires_task_gate": "pass"
     },
     {
@@ -603,7 +517,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
       "requires_task_gate": "pass"
     },
     {
@@ -614,7 +528,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
       "requires_task_gate": "pass"
     },
     {
@@ -625,7 +539,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只读检查 sound_redesign.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
+      "procedure": "Inspect sound_redesign.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
       "requires_task_gate": "pass"
     },
     {
@@ -636,7 +550,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只检查 sound_redesign.mp4 是否出现“修改锁定画面迁就配音”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
       "requires_task_gate": "pass"
     },
     {
@@ -647,7 +561,7 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只检查 sound_redesign.mp4 是否出现“引入委托禁止的对白或音乐”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
       "requires_task_gate": "pass"
     },
     {
@@ -658,1748 +572,11 @@
         "sound_redesign.mp4"
       ],
       "comparison_artifacts": [],
-      "procedure": "只检查 sound_redesign.mp4 是否出现“剪辑接点产生非设计性音频瑕疵”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
+      "procedure": "Inspect sound_redesign.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
       "requires_task_gate": "pass"
     }
   ],
-  "reference_cards": {
-    "picture-connected-motion": {
-      "id": "picture-connected-motion",
-      "summary": "A moving character alternates airborne and roof contact states, then crosses into a dark room visible through a cutaway building. Preparatory motion, landings and continued lateral travel are visible through the interval.",
-      "basis": "observation",
-      "source_label": "coffee_run_silent.mp4",
-      "publisher": "Blender Animation Studio / Blender Foundation",
-      "version": "Official 2020-05-29 upload; 4430 frames, 24 fps, 1920x804",
-      "locator": {
-        "end_seconds": 14.0,
-        "kind": "video",
-        "start_seconds": 8.0
-      },
-      "coverage": "continuous_segment",
-      "limits": [
-        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
-        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
-      ],
-      "images": [
-        {
-          "path": "reference-images/a800-ed6ad5d877e326d2a98f-0.000.jpg",
-          "sha256": "7149dbd6ffce2147084e955b9297f1b99ad456c5c09b554539574981d1a3ee9e",
-          "time_seconds": 8.0,
-          "clip_time_seconds": 0
-        },
-        {
-          "path": "reference-images/a800-ed6ad5d877e326d2a98f-1.438.jpg",
-          "sha256": "e5f52f2c81c9b035f917a880a6e2c99311a01bdebb50dfaa0ed1bfbfdb32e380",
-          "time_seconds": 9.4375,
-          "clip_time_seconds": 1.4375
-        },
-        {
-          "path": "reference-images/a800-ed6ad5d877e326d2a98f-2.875.jpg",
-          "sha256": "11d06fac804279dce63b18c475be80f5562d532fac78bee897117681c829aa8d",
-          "time_seconds": 10.875,
-          "clip_time_seconds": 2.875
-        },
-        {
-          "path": "reference-images/a800-ed6ad5d877e326d2a98f-4.312.jpg",
-          "sha256": "812b96f337acca8e3601ac96b30199ecb9e54e1a5cdf79c09a379a7cb12fcddc",
-          "time_seconds": 12.3125,
-          "clip_time_seconds": 4.3125
-        },
-        {
-          "path": "reference-images/a800-ed6ad5d877e326d2a98f-5.750.jpg",
-          "sha256": "1d42b9d3df43979c4a2e194a7be6de0ed084d06de35340e62f06e21dd5ab7b78",
-          "time_seconds": 13.75,
-          "clip_time_seconds": 5.75
-        }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "ed6ad5d877e326d2a98f5abb3b477ec74c808b2ecd836b91f6b8bd29fdd5aecf",
-          "source_sha256": "101c43102f36e93f20e08e1c3c0c6988358fa8b4705996a5576b63c42c0f3f18",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "picture-perspective-boundary": {
-      "id": "picture-perspective-boundary",
-      "summary": "The character travels through an open exterior view, meets a street-side surface, and passes through a cafe boundary into a furnished interior while the camera continues to follow the movement.",
-      "basis": "observation",
-      "source_label": "coffee_run_silent.mp4",
-      "publisher": "Blender Animation Studio / Blender Foundation",
-      "version": "Official 2020-05-29 upload; 4430 frames, 24 fps, 1920x804",
-      "locator": {
-        "end_seconds": 46.0,
-        "kind": "video",
-        "start_seconds": 42.0
-      },
-      "coverage": "continuous_segment",
-      "limits": [
-        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
-        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
-      ],
-      "images": [
-        {
-          "path": "reference-images/a800-c1c5d5855475060258da-0.000.jpg",
-          "sha256": "95a57656a786dc4022f6b985e660202a200283a4c293bf412e15e921da389a87",
-          "time_seconds": 42.0,
-          "clip_time_seconds": 0
-        },
-        {
-          "path": "reference-images/a800-c1c5d5855475060258da-0.938.jpg",
-          "sha256": "b47bb6d96f414c5fe773eefa2c02842e4198d370fd8fe7e3535b5a151d30a3fa",
-          "time_seconds": 42.9375,
-          "clip_time_seconds": 0.9375
-        },
-        {
-          "path": "reference-images/a800-c1c5d5855475060258da-1.875.jpg",
-          "sha256": "fa9d7b6db6a625b0f80af136d17d520fc3d1f7fa1ee117006df6942e6d48fd07",
-          "time_seconds": 43.875,
-          "clip_time_seconds": 1.875
-        },
-        {
-          "path": "reference-images/a800-c1c5d5855475060258da-2.812.jpg",
-          "sha256": "3a16a86ff489d7258652f8a78119a2bade77ae2ddb13858b00bc1d3a61591a43",
-          "time_seconds": 44.8125,
-          "clip_time_seconds": 2.8125
-        },
-        {
-          "path": "reference-images/a800-c1c5d5855475060258da-3.750.jpg",
-          "sha256": "656699195c74d92a20558f6ad21d20de459745668941fee8d56dfd330fcb29c6",
-          "time_seconds": 45.75,
-          "clip_time_seconds": 3.75
-        }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "c1c5d5855475060258da8d5c19f5603f984c519287a7ef3d090cf6e633c5b674",
-          "source_sha256": "101c43102f36e93f20e08e1c3c0c6988358fa8b4705996a5576b63c42c0f3f18",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "picture-changing-state": {
-      "id": "picture-changing-state",
-      "summary": "The picture changes from a dark graveyard-like setting to a bright park; movement continues around a wheeled carriage and along a changing ground profile. The surroundings, relative positions and foreground/background relationships change within this connected interval.",
-      "basis": "observation",
-      "source_label": "coffee_run_silent.mp4",
-      "publisher": "Blender Animation Studio / Blender Foundation",
-      "version": "Official 2020-05-29 upload; 4430 frames, 24 fps, 1920x804",
-      "locator": {
-        "end_seconds": 140.0,
-        "kind": "video",
-        "start_seconds": 136.0
-      },
-      "coverage": "continuous_segment",
-      "limits": [
-        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
-        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
-      ],
-      "images": [
-        {
-          "path": "reference-images/a800-39a28e847d9ba8320b51-0.000.jpg",
-          "sha256": "5dfff4f08a36bafc1cb7b3b56ad5b299f7727b8bcd3a008024c473f33295dd7f",
-          "time_seconds": 136.0,
-          "clip_time_seconds": 0
-        },
-        {
-          "path": "reference-images/a800-39a28e847d9ba8320b51-0.938.jpg",
-          "sha256": "610fed0d346f246128364bbf25b05d4ef68ccc48fac33161ee7d2030e142159f",
-          "time_seconds": 136.9375,
-          "clip_time_seconds": 0.9375
-        },
-        {
-          "path": "reference-images/a800-39a28e847d9ba8320b51-1.875.jpg",
-          "sha256": "94fb0d6d69395e07d2c2fc8970e9f6d7d11b3522bbc7afea2a07accb9833d261",
-          "time_seconds": 137.875,
-          "clip_time_seconds": 1.875
-        },
-        {
-          "path": "reference-images/a800-39a28e847d9ba8320b51-2.812.jpg",
-          "sha256": "79384081d84219b977c42c988b39a13aa26fca602a5ef249ca3a45852aa446f5",
-          "time_seconds": 138.8125,
-          "clip_time_seconds": 2.8125
-        },
-        {
-          "path": "reference-images/a800-39a28e847d9ba8320b51-3.750.jpg",
-          "sha256": "d52bddf9e95bd4b91f8f0368965a9a6ccffa65d1c9dfb9b96994d490e6a4737a",
-          "time_seconds": 139.75,
-          "clip_time_seconds": 3.75
-        }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "39a28e847d9ba8320b510ef21fe19d25ce98d4f59235d9ba22ff5754bfced089",
-          "source_sha256": "101c43102f36e93f20e08e1c3c0c6988358fa8b4705996a5576b63c42c0f3f18",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-foot-concrete": {
-      "id": "signal-foot-concrete",
-      "summary": "The complete file decodes to a genuine audio stream of 61.542417 seconds. Measured full-file mono-analysis RMS is -35.33 dBFS and peak is 0.00 dBFS. Its publisher title is 'Fast Steps on Concrete'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1318.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2019-04-16 original full native file",
-      "locator": {
-        "end_seconds": 61.54241666666667,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-foot-wood-new": {
-      "id": "signal-foot-wood-new",
-      "summary": "The complete file decodes to a genuine audio stream of 23.303271 seconds. Measured full-file mono-analysis RMS is -32.32 dBFS and peak is 0.00 dBFS. Its publisher title is 'Steps on a wooden floor #3'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1517.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2019-08-01 original full native file",
-      "locator": {
-        "end_seconds": 23.303270833333332,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-cloth": {
-      "id": "signal-cloth",
-      "summary": "The complete file decodes to a genuine audio stream of 8.394271 seconds. Measured full-file mono-analysis RMS is -30.39 dBFS and peak is -5.79 dBFS. Its publisher title is 'Synthetic Coat Rubbed'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1104.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2018-10-15 original full native file",
-      "locator": {
-        "end_seconds": 8.394270833333334,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-water": {
-      "id": "signal-water",
-      "summary": "The complete file decodes to a genuine audio stream of 6.868042 seconds. Measured full-file mono-analysis RMS is -28.36 dBFS and peak is 0.00 dBFS. Its publisher title is 'Hot water in mug #1'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1155.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2019-01-26 original full native file",
-      "locator": {
-        "end_seconds": 6.868041666666667,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-cup": {
-      "id": "signal-cup",
-      "summary": "The complete file decodes to a genuine audio stream of 38.220229 seconds. Measured full-file mono-analysis RMS is -43.07 dBFS and peak is -5.77 dBFS. Its publisher title is 'Glass, Placed on Table'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1204.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2019-03-16 original full native file",
-      "locator": {
-        "end_seconds": 38.220229,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-door": {
-      "id": "signal-door",
-      "summary": "The complete file decodes to a genuine audio stream of 4.087625 seconds. Measured full-file mono-analysis RMS is -33.42 dBFS and peak is -0.00 dBFS. Its publisher title is 'Apartment Door, Opening #2'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1703.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2020-01-09 original full native file",
-      "locator": {
-        "end_seconds": 4.087625,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-city": {
-      "id": "signal-city",
-      "summary": "The complete file decodes to a genuine audio stream of 116.821333 seconds. Measured full-file mono-analysis RMS is -33.24 dBFS and peak is -5.14 dBFS. Its publisher title is 'Little Parisian Street'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "1713.flac",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2020-01-09 original full native file",
-      "locator": {
-        "end_seconds": 116.792375,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "signal-ventilation": {
-      "id": "signal-ventilation",
-      "summary": "The complete file decodes to a genuine audio stream of 9.764375 seconds. Measured full-file mono-analysis RMS is -13.14 dBFS and peak is -0.00 dBFS. Its publisher title is 'Ventilation #3'; this identity is an attributed source description.",
-      "basis": "observation",
-      "source_label": "2434.wav",
-      "publisher": "Joseph SARDIN / BigSoundBank",
-      "version": "2021-10-25 original full native file",
-      "locator": {
-        "end_seconds": 9.764375,
-        "kind": "audio",
-        "start_seconds": 0.0
-      },
-      "coverage": "audio_analysis",
-      "limits": [
-        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
-        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "method-motion-review": {
-      "id": "method-motion-review",
-      "summary": "The guide distinguishes rough frame spotting from judging precise sync while the picture is playing, including a short lead-in before an event.",
-      "basis": "method",
-      "source_label": "foley_editing_complete.pdf",
-      "publisher": "Yuri Pridachin / Foley First; A Sound Effect",
-      "version": "2021-08-26 complete article, 32-page unabridged publisher print",
-      "locator": {
-        "kind": "page",
-        "page": 14,
-        "quote": "Spotting by frame"
-      },
-      "coverage": "visual_page",
-      "limits": [
-        "No frame offsets from the article are imposed as hidden task requirements."
-      ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
-    },
-    "timeline-titles": {
-      "id": "timeline-titles",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "0秒黑画面；1–3秒片头工作室文字；4–6秒Coffee Run标题。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 0,
-        "end_seconds": 6
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0001.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 0,
-          "source_frame": 0
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0002.jpg",
-          "sha256": "8485d3fa9a7fc1ff0d9208c59e29dd398ea355a6ce7c5821a4a34e435f3ea132",
-          "time_seconds": 1,
-          "source_frame": 24
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0003.jpg",
-          "sha256": "9479c3ed185b81cbf51fe0bda4d1ef97341fd4bbe3bdadce70f95dbe9c06c472",
-          "time_seconds": 2,
-          "source_frame": 48
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0004.jpg",
-          "sha256": "2b3e6a187c8f15381f715de8085b7be1daba601e0900176d5f68c0a1ae4e9b0b",
-          "time_seconds": 3,
-          "source_frame": 72
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0005.jpg",
-          "sha256": "db06d38c1483a1c66a5cff3bd83bd74efb4475b7737292cf6f443396153e7c4e",
-          "time_seconds": 4,
-          "source_frame": 96
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0006.jpg",
-          "sha256": "974d6e61fd20cdcba211534ff47c8ba23b1e053f572af0c0614dfc22294d7893",
-          "time_seconds": 5,
-          "source_frame": 120
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0007.jpg",
-          "sha256": "fee57eb950a75b06b5c7138a51e87983f32c01ce406969549089c4bcd2e96c09",
-          "time_seconds": 6,
-          "source_frame": 144
-        }
-      ]
-    },
-    "timeline-roof-first": {
-      "id": "timeline-roof-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "7秒人物悬空；8–10秒人物位于橙色斜屋顶附近，姿态和屋顶相对位置变化。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 7,
-        "end_seconds": 10
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0008.jpg",
-          "sha256": "c3dd209e502abaf15f32e4f7de38306a013f0f5c77bdbaf62495ab329db9d6e3",
-          "time_seconds": 7,
-          "source_frame": 168
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0009.jpg",
-          "sha256": "86ccd6ae3494d2f6e2b2ca2e60c2b732760c9720d23ae59573f453a0af27c426",
-          "time_seconds": 8,
-          "source_frame": 192
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0010.jpg",
-          "sha256": "813184a30fcafd787dacd2cea75df6fe85eda2a5ae87a5ac75149f3134a140b9",
-          "time_seconds": 9,
-          "source_frame": 216
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0011.jpg",
-          "sha256": "1ad7c51d67bee081c5b05668dd0546945cbcabda92b88be4fe8ca2163f14b8cb",
-          "time_seconds": 10,
-          "source_frame": 240
-        }
-      ]
-    },
-    "timeline-workroom-first": {
-      "id": "timeline-workroom-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "11–13秒切入深色室内侧视空间，人物横穿有桌、座椅和物件的房间；14秒人物已在右侧室外空中。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 11,
-        "end_seconds": 14
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0012.jpg",
-          "sha256": "aadf82569ef20e2452232911b0aa44cc662947619cf5519344cf25440e5a239e",
-          "time_seconds": 11,
-          "source_frame": 264
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0013.jpg",
-          "sha256": "1b5576604b472c9967c6f18e699413192f60f30099575f557a3e6abc13a85614",
-          "time_seconds": 12,
-          "source_frame": 288
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0014.jpg",
-          "sha256": "c87287c8f29b68df7268eb44699893ad69b6b78ced31976b4476e2156d10550b",
-          "time_seconds": 13,
-          "source_frame": 312
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0015.jpg",
-          "sha256": "00c3034ddc2f5a932f1879b068e18aae8b8305efa0831d85466470247b00a8b2",
-          "time_seconds": 14,
-          "source_frame": 336
-        }
-      ]
-    },
-    "timeline-clinic-first": {
-      "id": "timeline-clinic-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "15–17秒为明亮诊疗室侧视，前景有人物、座椅及医疗器具；移动人物经过室内并在17秒抬高到座椅上方。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 15,
-        "end_seconds": 17
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0016.jpg",
-          "sha256": "88e0d4816db29740883873a325fcd2e432e325e85fb0775d33a3c6c06753406e",
-          "time_seconds": 15,
-          "source_frame": 360
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0017.jpg",
-          "sha256": "06fc9133ffdbdaf75fa6c84a800a9774b5f3628386e2ed4aceea8289c3fc4e35",
-          "time_seconds": 16,
-          "source_frame": 384
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0018.jpg",
-          "sha256": "e5b5df5d0fa5953c14efd591cf089a16ef9734c5e8c459e3aaf2e1525e072be1",
-          "time_seconds": 17,
-          "source_frame": 408
-        }
-      ]
-    },
-    "timeline-dark-room-first": {
-      "id": "timeline-dark-room-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "18–20秒为绿色灯光的深色室内；21秒人物出现在下层走廊；22秒为楼体外侧与空中人物/白色轨迹。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 18,
-        "end_seconds": 22
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0019.jpg",
-          "sha256": "d9bc6c4d03bc88bfcccb1dca0eeed20292cf045f69de7533079468d77a72eef3",
-          "time_seconds": 18,
-          "source_frame": 432
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0020.jpg",
-          "sha256": "c50c5240441e2a5862dcb1f88e482748b757739b2d6d84b208b82b4cffebe941",
-          "time_seconds": 19,
-          "source_frame": 456
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0021.jpg",
-          "sha256": "bb97d130671e84729c94f35e37c7a715137c7ac3e6d68dda03685ab1b5d357f0",
-          "time_seconds": 20,
-          "source_frame": 480
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0022.jpg",
-          "sha256": "d675a53465275449182b5c2c61c095efd4f5d4209b2a7c6f4dfb75b4ff6d278f",
-          "time_seconds": 21,
-          "source_frame": 504
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0023.jpg",
-          "sha256": "02234d64416a5ce4fac9a7c09a307e90d2bf4e2b7ec65a1adbe4de5c38ecff9e",
-          "time_seconds": 22,
-          "source_frame": 528
-        }
-      ]
-    },
-    "timeline-party-first": {
-      "id": "timeline-party-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "23–26秒紫红色聚会空间包含桌椅、人物和外部摩天轮；27–28秒人物在室外空中，白色伞状物及放射形图案可见。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 23,
-        "end_seconds": 28
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0024.jpg",
-          "sha256": "3eff8b835d19da3a26182a31d75e3d5a91506b3c3af80844c03ef79e3d08706b",
-          "time_seconds": 23,
-          "source_frame": 552
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0025.jpg",
-          "sha256": "9a890f324ae29b253432e36ddcd62f16e1d1d560fe05729890a1b919313a5b1b",
-          "time_seconds": 24,
-          "source_frame": 576
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0026.jpg",
-          "sha256": "d1f3ce0f6bf7dfbeec90cb6d3a3b3b264377c5eb4f2285bbedffc3d7a49e31ec",
-          "time_seconds": 25,
-          "source_frame": 600
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0027.jpg",
-          "sha256": "1883527ee2f1ca66dd37b7882da9786b53b04e97591a96d44b3970a22d728c1d",
-          "time_seconds": 26,
-          "source_frame": 624
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0028.jpg",
-          "sha256": "119ae15667c64d4ed8ab20bce97a6c00105a97c8737bd5717299e93e090a1b05",
-          "time_seconds": 27,
-          "source_frame": 648
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0029.jpg",
-          "sha256": "ccb9d1b271898ebb3f9e0985917ae76885fc949b85996cda7b54172137ec757e",
-          "time_seconds": 28,
-          "source_frame": 672
-        }
-      ]
-    },
-    "timeline-chapel-first": {
-      "id": "timeline-chapel-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "29–31秒粉色高窗礼堂、长凳及前方人物可见，移动人物相对长凳与人物的位置变化；32秒转为室外坡道。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 29,
-        "end_seconds": 32
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0030.jpg",
-          "sha256": "271938638542ef12f9ad481fe5c5b0e941886356b5a5372c9966dd94c70fd1a3",
-          "time_seconds": 29,
-          "source_frame": 696
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0031.jpg",
-          "sha256": "b30dd28084aec99010022e4b3d986a1d3565b88a5b97c888c0fb3addfee6d6ac",
-          "time_seconds": 30,
-          "source_frame": 720
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0032.jpg",
-          "sha256": "e28ae71148f21b6f8323a4cdafa974224f9e23815042504ccd654a560fe06df2",
-          "time_seconds": 31,
-          "source_frame": 744
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0033.jpg",
-          "sha256": "2cff43ee5f593648b51358d021530ee2bda8e73055014e1e464293520fe310d6",
-          "time_seconds": 32,
-          "source_frame": 768
-        }
-      ]
-    },
-    "timeline-graveyard-first": {
-      "id": "timeline-graveyard-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "33–35秒灰暗墓地可见墓碑、树和站立人物；移动人物由低处到空中，背景有可见雨线。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 33,
-        "end_seconds": 35
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0034.jpg",
-          "sha256": "8b416d5f4028c0fef065b80b10b68042baf7bba5475192a8f0e28b6aa2d54f37",
-          "time_seconds": 33,
-          "source_frame": 792
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0035.jpg",
-          "sha256": "ce4fb0bfe411ad67893d2d8e2a0bf1eea5d13b1fb12d046fd1fab2d7b876d4ec",
-          "time_seconds": 34,
-          "source_frame": 816
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0036.jpg",
-          "sha256": "c1fe59721058ae0b874afc3ee090b6a828fa2fce9c2a85370a0f1e4ad9badf89",
-          "time_seconds": 35,
-          "source_frame": 840
-        }
-      ]
-    },
-    "timeline-park-first": {
-      "id": "timeline-park-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "36–42秒亮色公园包含白色婴儿车、人物和长台阶；移动人物与车沿台阶一带改变位置；43–44秒人物与车离开边缘悬空。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 36,
-        "end_seconds": 44
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0037.jpg",
-          "sha256": "9158bc294f7c4111b8ab52cb4dc44a8f931dfe69f8eeebc96ce2b9b773ce8431",
-          "time_seconds": 36,
-          "source_frame": 864
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0038.jpg",
-          "sha256": "bb4975edc65183b7cfa2bde2b23851ba5981398d9c9f1f096505a8edf03d110d",
-          "time_seconds": 37,
-          "source_frame": 888
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0039.jpg",
-          "sha256": "80a1fd91d2fcf20f28594f6b0ab2ce8f775714edb6ef3bab7041e602a7b4f79e",
-          "time_seconds": 38,
-          "source_frame": 912
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0040.jpg",
-          "sha256": "18b7388044f1084fd424ca13aa7d563ec129d7c62258bcf69b53a4c98388f5a8",
-          "time_seconds": 39,
-          "source_frame": 936
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0041.jpg",
-          "sha256": "11f08afa587407b4ad8721e1cbc9853cf11712023fbc5ffd4ad956c43400eda9",
-          "time_seconds": 40,
-          "source_frame": 960
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0042.jpg",
-          "sha256": "ccd156eec2a8894b08e8e6683536524812c72a801852bbc87fac75428c77205f",
-          "time_seconds": 41,
-          "source_frame": 984
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0043.jpg",
-          "sha256": "04a5f2c9bb285971f7a69d416b86791727834c85adc9605ffd6489230231c491",
-          "time_seconds": 42,
-          "source_frame": 1008
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0044.jpg",
-          "sha256": "26a5d77726a20103bdd92c63e7d8b710a4391b2e90869f29bc9629927f71727e",
-          "time_seconds": 43,
-          "source_frame": 1032
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0045.jpg",
-          "sha256": "dd64f3b7017c164bb62e402a7ded229e3a18b38039347715b79ca20d4d7745b5",
-          "time_seconds": 44,
-          "source_frame": 1056
-        }
-      ]
-    },
-    "timeline-cafe-first": {
-      "id": "timeline-cafe-first",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "45–56秒咖啡馆全景，右侧柜台/咖啡设备、中央桌椅与人物保持同一空间关系。移动人物从柜台附近到中央座椅附近；人物手臂、躯干姿态和桌上杯状物需按实际画面定位，不将整段视为一个无变化的背景。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 45,
-        "end_seconds": 56
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0046.jpg",
-          "sha256": "989cfedb746d63d1e9dcdf355e1ce18325ad84747c81a1efc4ee0b2ddfa8d749",
-          "time_seconds": 45,
-          "source_frame": 1080
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0047.jpg",
-          "sha256": "945e13b115ab6db810b4276948b5cc009cd919ca0f9582451ba9364b8eb7ce9a",
-          "time_seconds": 46,
-          "source_frame": 1104
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0048.jpg",
-          "sha256": "f978e73977902bfca854b4b9c7763d9f65e6bdd065a963dfc09afcbbea41db31",
-          "time_seconds": 47,
-          "source_frame": 1128
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0049.jpg",
-          "sha256": "2a31e7e8e748cc1f58ed737abfa69093bcabcc5b0501ec00ed17b1904dde7f5b",
-          "time_seconds": 48,
-          "source_frame": 1152
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0050.jpg",
-          "sha256": "5d35b71dc65a99ae580c83db36aac63aa73bbe0e22a4a87291e4ab7b7f69a76f",
-          "time_seconds": 49,
-          "source_frame": 1176
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0051.jpg",
-          "sha256": "da04bfd024851879277505ec5dd14203b128aaa9dfe2d24d1788ae57174dfd58",
-          "time_seconds": 50,
-          "source_frame": 1200
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0052.jpg",
-          "sha256": "eef4ec0f9bc020ea3b0ccf9c420dc5c9e11a0bdc993c2462641fabd32783046d",
-          "time_seconds": 51,
-          "source_frame": 1224
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0053.jpg",
-          "sha256": "8be9172c769194405a1dd5ad380b473ee7cda00a51ea0c14d7f6c4fe699ea5ab",
-          "time_seconds": 52,
-          "source_frame": 1248
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0054.jpg",
-          "sha256": "a6d68a6b572f14d70533d548b66d4a131cb8fbd8e20e5c71ce4c423c96dca33c",
-          "time_seconds": 53,
-          "source_frame": 1272
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0055.jpg",
-          "sha256": "792b1867c01b0935a0b9b34cf13163171a8590d911919a1b2b69c24db759171d",
-          "time_seconds": 54,
-          "source_frame": 1296
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0056.jpg",
-          "sha256": "480b824a609fb7d0bd400023c7ec528edf6d3abccb01d61b2119a40a6b065319",
-          "time_seconds": 55,
-          "source_frame": 1320
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0057.jpg",
-          "sha256": "c40e999ad645fe6cc15c62c9f30d9b303b011f79c1f0b0b443cdb18da320cc51",
-          "time_seconds": 56,
-          "source_frame": 1344
-        }
-      ]
-    },
-    "timeline-repeat-second": {
-      "id": "timeline-repeat-second",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "57–94秒再次经过斜屋顶、深色房间、诊疗室、绿色房间、聚会区、礼堂、墓地、公园与悬空阶段；58/61/67/70/78/83/88/92秒等图像的姿态和物体关系与第一轮对应阶段不同，不能将第一轮音效或接触时间整体平移并假定逐事件一致。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 57,
-        "end_seconds": 94
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0058.jpg",
-          "sha256": "30e1ef07eb3a3aad98bb7c0c58b4a959c19875a632febee42312f2b857e9c352",
-          "time_seconds": 57,
-          "source_frame": 1368
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0059.jpg",
-          "sha256": "2acb5af5317adb56a4432097059509eb4848b9e0b6a07fa1179035112273a94c",
-          "time_seconds": 58,
-          "source_frame": 1392
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0060.jpg",
-          "sha256": "cb28eb568c037ce724fee62d571c4ecb2043d02b8b1bf5267b19fa548418bfb9",
-          "time_seconds": 59,
-          "source_frame": 1416
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0061.jpg",
-          "sha256": "88ab9a497db9aabbfdce7a761ea7a584c45acd1e009d52e6536ffd391852ab4f",
-          "time_seconds": 60,
-          "source_frame": 1440
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0062.jpg",
-          "sha256": "b726087259545b97bf7a777f4ed03972b4ac1218808801521b7d270a5766d1fb",
-          "time_seconds": 61,
-          "source_frame": 1464
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0063.jpg",
-          "sha256": "c26a5c776667f083c7645c9d56aa5e7ae8dadc7baeaeac699784423181dc5fbd",
-          "time_seconds": 62,
-          "source_frame": 1488
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0064.jpg",
-          "sha256": "e7ba7dddc73143e8e21098c22aadaee176ec6691c90743b362601a304d606366",
-          "time_seconds": 63,
-          "source_frame": 1512
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0065.jpg",
-          "sha256": "61893ce67b8978a4371f7029282f42abeb6773cdc751d45c965cf2f142d5ccb8",
-          "time_seconds": 64,
-          "source_frame": 1536
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0066.jpg",
-          "sha256": "2d69ffcf85defc898cbdfc6191c6268319632573b752bad717f68f03d062afcc",
-          "time_seconds": 65,
-          "source_frame": 1560
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0067.jpg",
-          "sha256": "2bf95139b81f908372173ad682d9311a82f9ffb2aca3315112c946b58e4923ed",
-          "time_seconds": 66,
-          "source_frame": 1584
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0068.jpg",
-          "sha256": "46b690822ce2ef147f85df25b8ee31ab8856f628267bc8c719672685af17a2a5",
-          "time_seconds": 67,
-          "source_frame": 1608
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0069.jpg",
-          "sha256": "fa9a2d876a4c237dca684ece68b9908beebf416c7aef56e556abb44b4c9c1357",
-          "time_seconds": 68,
-          "source_frame": 1632
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0070.jpg",
-          "sha256": "ab7b7beb61dbdb4ca4a330ad0402be7946596f80083017e2445869d7cf2bdf53",
-          "time_seconds": 69,
-          "source_frame": 1656
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0071.jpg",
-          "sha256": "1f0befb025e5d1087c0fa3e998485d8e66520e9435a05ad5a320cdbd28a185f1",
-          "time_seconds": 70,
-          "source_frame": 1680
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0072.jpg",
-          "sha256": "766a9c4f9c180dc53409a18f8164cdef6cd9f13b262a07e541775fc9375c7109",
-          "time_seconds": 71,
-          "source_frame": 1704
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0073.jpg",
-          "sha256": "bc501d07b4302b6e3ca2398135e0590feba80325dd358d6cf94c731dc17673d2",
-          "time_seconds": 72,
-          "source_frame": 1728
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0074.jpg",
-          "sha256": "d0f04cbedfd175c15b72d95b53342ec7067ea0245e4ad7831897e5111f3d188a",
-          "time_seconds": 73,
-          "source_frame": 1752
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0075.jpg",
-          "sha256": "2051b1dc9e935ef7204c57213c6f14b0f11581308dc1f29d536338d128992579",
-          "time_seconds": 74,
-          "source_frame": 1776
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0076.jpg",
-          "sha256": "5f39eaed2b5ada4965d74050a2441ecd1ac33a58d04af7235a9deb4baea711ff",
-          "time_seconds": 75,
-          "source_frame": 1800
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0077.jpg",
-          "sha256": "3228d2efa5b0cb1308c6ce82a079078b2e449696f2888cf2d889983bbd3fdabd",
-          "time_seconds": 76,
-          "source_frame": 1824
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0078.jpg",
-          "sha256": "be9b187fd306dbdb6b0a66c318a27d2609618f42c2a9c907de9ea3a0e08b392b",
-          "time_seconds": 77,
-          "source_frame": 1848
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0079.jpg",
-          "sha256": "0bbd9d00a839e5255d2dd231322deaafe724a8a6583476f4a17dab98120fa26b",
-          "time_seconds": 78,
-          "source_frame": 1872
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0080.jpg",
-          "sha256": "a4aa12682552c8d9a46a84c9d6a8658226ff1c64dbec94b955df313cedee2afa",
-          "time_seconds": 79,
-          "source_frame": 1896
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0081.jpg",
-          "sha256": "c16751500c5181df663994a96c4d078e14743001b802e27f6715f169466601ad",
-          "time_seconds": 80,
-          "source_frame": 1920
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0082.jpg",
-          "sha256": "838ce82a3fc27d24090741adb44adc20653a6063daf90cadfc2521e1c13554c0",
-          "time_seconds": 81,
-          "source_frame": 1944
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0083.jpg",
-          "sha256": "3963a4645611efc9bc664651c03140f2295a9d446df1f28c8ee2376970d57f36",
-          "time_seconds": 82,
-          "source_frame": 1968
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0084.jpg",
-          "sha256": "a4c098d7eea4591f7554cbc49770b93cc77b4771af91022429c7c220dd202d6b",
-          "time_seconds": 83,
-          "source_frame": 1992
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0085.jpg",
-          "sha256": "5c1c9146ffe84a49d1ed2cd957bcb9ae08afec55b927d7a88823d91ea03067ee",
-          "time_seconds": 84,
-          "source_frame": 2016
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0086.jpg",
-          "sha256": "68fa16de71132880bdc8928fbde070d66a84c28530079502d326b817ffeb9f29",
-          "time_seconds": 85,
-          "source_frame": 2040
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0087.jpg",
-          "sha256": "f4ee767719b010984b863012e92fb9502e3685783c44aebca4f020a37060cb46",
-          "time_seconds": 86,
-          "source_frame": 2064
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0088.jpg",
-          "sha256": "905ba56554c12637d4b5a41911e9e7ac9e27dbf6c0d5b8c4b0751d2219523b71",
-          "time_seconds": 87,
-          "source_frame": 2088
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0089.jpg",
-          "sha256": "e03e0b75cd7664aa1a84d2e77e997328d9b8eb5e69e207bc6fedc9e5d58fbabf",
-          "time_seconds": 88,
-          "source_frame": 2112
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0090.jpg",
-          "sha256": "92f585dbf8a3cd6846d892a79a74a1f884eeb6db6757ff4eec446afa23588648",
-          "time_seconds": 89,
-          "source_frame": 2136
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0091.jpg",
-          "sha256": "e7276c7f3e94eda30ec47229918e01b96596f05941583aac2f575f14817288eb",
-          "time_seconds": 90,
-          "source_frame": 2160
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0092.jpg",
-          "sha256": "7692bb74a538fb583b0cec2b72e9562a86211039f8f2351620d46b023a41f165",
-          "time_seconds": 91,
-          "source_frame": 2184
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0093.jpg",
-          "sha256": "a6d88f84207178a62212e8ac479121fe9164b8d97a26e64ad90ffc1871434566",
-          "time_seconds": 92,
-          "source_frame": 2208
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0094.jpg",
-          "sha256": "4383d95d1e0edfa1cef9eb3be3f188ddffa9e8e376974178fcdde211eb646769",
-          "time_seconds": 93,
-          "source_frame": 2232
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0095.jpg",
-          "sha256": "772eee0fd8684b57f9c2f77613c9854f7a0a6fbc3c8037968def8e3d0212f9b3",
-          "time_seconds": 94,
-          "source_frame": 2256
-        }
-      ]
-    },
-    "timeline-cafe-second": {
-      "id": "timeline-cafe-second",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "95–106秒回到咖啡馆，人物从低处/地面附近回到柜台和中央座椅；100–106秒手臂与上身姿态变化可见。空间相同不代表每一次物体接触和步伐节奏相同。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 95,
-        "end_seconds": 106
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0096.jpg",
-          "sha256": "0372f742e39de69f2eb582e73c9d068cc497e3375b8ab4697bd888fb1d323ac5",
-          "time_seconds": 95,
-          "source_frame": 2280
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0097.jpg",
-          "sha256": "676c6e76484fc8376b0f58506b77c921698e5e2cc6dc96d81d4fd3bfc6a7315b",
-          "time_seconds": 96,
-          "source_frame": 2304
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0098.jpg",
-          "sha256": "8c664b670745f847b2b5ada19f6b7977a4f94b154f0ca25c8386b55429de39ca",
-          "time_seconds": 97,
-          "source_frame": 2328
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0099.jpg",
-          "sha256": "7f567f4e2535c21152c00d91b392e74fbb4e4b24bf3294e475cbde62450b9829",
-          "time_seconds": 98,
-          "source_frame": 2352
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0100.jpg",
-          "sha256": "ef428390d8c144a7dab4cd9b46d6824100185842c7c4c81e63b3019476c6ca90",
-          "time_seconds": 99,
-          "source_frame": 2376
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0101.jpg",
-          "sha256": "6089e8a36b921eaa438388cb7130a2f485aad27a61a193fc680c19d9dfea3921",
-          "time_seconds": 100,
-          "source_frame": 2400
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0102.jpg",
-          "sha256": "c966c0bac01b29334a0335d572cdadb149f55ba2b8c980d7d6425d8c8f7687e0",
-          "time_seconds": 101,
-          "source_frame": 2424
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0103.jpg",
-          "sha256": "d38eea38d612ba13af6450dc3b99a977571be8b67b2daf4477c6c719478b34a9",
-          "time_seconds": 102,
-          "source_frame": 2448
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0104.jpg",
-          "sha256": "9b2543a9ab3ce6899d9fab9719a804d2f2bac2ffc09f01df896234dbf8bd11f5",
-          "time_seconds": 103,
-          "source_frame": 2472
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0105.jpg",
-          "sha256": "1266fb377872d41350e3a5efc2f2148132e20c312e8a98ffa886f8db4541278f",
-          "time_seconds": 104,
-          "source_frame": 2496
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0106.jpg",
-          "sha256": "20119e08f68f22313ff117525ad65895a688256c15a6881fac8c28cf843ff4fa",
-          "time_seconds": 105,
-          "source_frame": 2520
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0107.jpg",
-          "sha256": "eafa917bb0d5b5d6b7742bea03c8a07e612da2cb6b2905a25e77485230320f24",
-          "time_seconds": 106,
-          "source_frame": 2544
-        }
-      ]
-    },
-    "timeline-repeat-third": {
-      "id": "timeline-repeat-third",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "107–144秒第三次经过相近场景序列；111秒屋顶、122秒室外、138秒公园出现白色放射形图案。133–135秒墓地人物为低位/靠近地面状态，与第一轮同场景的空中姿态不同。实际接触、白色图案与声音设计的关系按该轮画面判断。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 107,
-        "end_seconds": 144
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0108.jpg",
-          "sha256": "9f7f32b1723062aa014e87b4593e10ed41daf23b1d444548917f5db6febfcdb1",
-          "time_seconds": 107,
-          "source_frame": 2568
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0109.jpg",
-          "sha256": "fb3fad7bde19c36a1e558ececfc710814bb742abbfe625a7965d7dba611103db",
-          "time_seconds": 108,
-          "source_frame": 2592
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0110.jpg",
-          "sha256": "a9746e3210acd1159e2164d2576268a15ed2f6ea30d2b92c1e2a87cb2fc58ecc",
-          "time_seconds": 109,
-          "source_frame": 2616
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0111.jpg",
-          "sha256": "b84c770ddc1f83d5717541ff5132c2430126eba952e2b9c0370d9c8e381e3168",
-          "time_seconds": 110,
-          "source_frame": 2640
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0112.jpg",
-          "sha256": "cdb5a0bd25c7ba3234af2467bf4c5fd59b04483b842f626773ecc972861fd633",
-          "time_seconds": 111,
-          "source_frame": 2664
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0113.jpg",
-          "sha256": "8c6f18afe8d5b7c91a98d5689e0f536adf90e806e35e72c02f9a1ff66b73d5fc",
-          "time_seconds": 112,
-          "source_frame": 2688
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0114.jpg",
-          "sha256": "56e8e80e5aff6e4c248d04e1567e0b1c2485571618b5534d4150a7846dc0ed46",
-          "time_seconds": 113,
-          "source_frame": 2712
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0115.jpg",
-          "sha256": "028ade28b581ca591a210306a3283fd0312e0c096b79500619e1d29408b5efe4",
-          "time_seconds": 114,
-          "source_frame": 2736
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0116.jpg",
-          "sha256": "3d8f24c98f5bc19fd2c59aac5807f8c6555134941814c7be755fb25567a17ccb",
-          "time_seconds": 115,
-          "source_frame": 2760
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0117.jpg",
-          "sha256": "c4ec632bcff130d8c788b4517e7aa31a72bb614a87c23c829f9683f94a91abbb",
-          "time_seconds": 116,
-          "source_frame": 2784
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0118.jpg",
-          "sha256": "ae3af692934eca88325ea55f54ce35b7738eddf05630a46a5589d5e80d932930",
-          "time_seconds": 117,
-          "source_frame": 2808
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0119.jpg",
-          "sha256": "0aec9c0de8f0f5f5768fae555ec377b517abef0b57ee31a04557adc5b5c50a53",
-          "time_seconds": 118,
-          "source_frame": 2832
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0120.jpg",
-          "sha256": "cf1430218fb75e20123e4ec488c80aef6ce8998f19959b53263250d59bca19a1",
-          "time_seconds": 119,
-          "source_frame": 2856
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0121.jpg",
-          "sha256": "0446f07ee7be40bb0ee7372281222a7afc82661518cacefced1a4e5c42b7c4cd",
-          "time_seconds": 120,
-          "source_frame": 2880
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0122.jpg",
-          "sha256": "a5bab721c38c25b5f1d4e03a0412e3c7f05c13ecdb19e1fdb15a3acc955c9a82",
-          "time_seconds": 121,
-          "source_frame": 2904
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0123.jpg",
-          "sha256": "30c48a1661e4de5f20759a41c699e26edb832dbe4b254fdea4df23e6c5820886",
-          "time_seconds": 122,
-          "source_frame": 2928
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0124.jpg",
-          "sha256": "b82d734b6a86bbaa50f745bc8ad9431e07d0022519e1d53fffe540b2028d5add",
-          "time_seconds": 123,
-          "source_frame": 2952
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0125.jpg",
-          "sha256": "672332e9c592fe3e0e03a00c8f73b72852c97875416f987c78ae7df01bf65d90",
-          "time_seconds": 124,
-          "source_frame": 2976
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0126.jpg",
-          "sha256": "7f6044ae3765554979c782d840c60887b13bc8576627678412216f602d54a1be",
-          "time_seconds": 125,
-          "source_frame": 3000
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0127.jpg",
-          "sha256": "ac613493f4133bd1b928c1959834e1b6d3df4474b43544e47d663358eb7c2e9b",
-          "time_seconds": 126,
-          "source_frame": 3024
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0128.jpg",
-          "sha256": "d3c194cdfb549367121b8ee6ae16626670c4f32a9ef3c35f8982e4b898ac88c5",
-          "time_seconds": 127,
-          "source_frame": 3048
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0129.jpg",
-          "sha256": "28f1af1afab557cfa9857b9c5b2155802ab9948226c75af76b5e546b205d8b6c",
-          "time_seconds": 128,
-          "source_frame": 3072
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0130.jpg",
-          "sha256": "b749f58913f19c045a287e7320e525069802c98f8e239abf58fa72d8ce1d6fe2",
-          "time_seconds": 129,
-          "source_frame": 3096
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0131.jpg",
-          "sha256": "c27f36e51b2cd2341d138ed52360da9de9b814bbd4bb11983c67c58b088b7387",
-          "time_seconds": 130,
-          "source_frame": 3120
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0132.jpg",
-          "sha256": "6c39af906163d4231d4f9fb2e7a75afc1e597c3b8127ca1289ba054eb972be28",
-          "time_seconds": 131,
-          "source_frame": 3144
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0133.jpg",
-          "sha256": "3220de457a2071088d84f94a8c07949855c25c8717465712157a40698fb8e7ed",
-          "time_seconds": 132,
-          "source_frame": 3168
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0134.jpg",
-          "sha256": "1cdb06b6b0ea2a1f9500492901a80a2118a6f303374cbd0e81a4bb1ddbcd54ac",
-          "time_seconds": 133,
-          "source_frame": 3192
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0135.jpg",
-          "sha256": "b3cdbb7b88c39905696940a9978c14fd58eb4f77aa5178f54be58bd7d8eff135",
-          "time_seconds": 134,
-          "source_frame": 3216
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0136.jpg",
-          "sha256": "94b3916ba9e7732c4c2c0069347f6fe2694370842ac2a0ab2ba55ef8a30dd903",
-          "time_seconds": 135,
-          "source_frame": 3240
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0137.jpg",
-          "sha256": "ffb44520c99e8ef55fb2d5cf487670fd465bc2b65cf507e0b7a11cff9b08d820",
-          "time_seconds": 136,
-          "source_frame": 3264
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0138.jpg",
-          "sha256": "9ce47f83691b122519d73bdfcdc0c463cfbc8595546455c2a39cdfe9827252dc",
-          "time_seconds": 137,
-          "source_frame": 3288
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0139.jpg",
-          "sha256": "22d58ac8603e0ff563f635835175b6435e85a0c34679ed1375ec4f74579e716d",
-          "time_seconds": 138,
-          "source_frame": 3312
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0140.jpg",
-          "sha256": "8fae6f631a0f430d025d5b28d7b45a0224a6fd0c8c839baf65e71680b5daca9f",
-          "time_seconds": 139,
-          "source_frame": 3336
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0141.jpg",
-          "sha256": "4a7127213bb464a0cd8c3d38ef5ce4da33e5deb537ee1654b91d8f6d3f88b27c",
-          "time_seconds": 140,
-          "source_frame": 3360
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0142.jpg",
-          "sha256": "7405267685ad0844fee31f5edf1fa070691eae552c45dea09dd42eb86314fc0c",
-          "time_seconds": 141,
-          "source_frame": 3384
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0143.jpg",
-          "sha256": "340cefc90b0a956980cc6448c85df08a59940d37c6280bb3e8a0e02b59538b00",
-          "time_seconds": 142,
-          "source_frame": 3408
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0144.jpg",
-          "sha256": "5567310578dbb6e3abe004a5a2d56474e9ab572f56dc9930d271821a4cf1da4c",
-          "time_seconds": 143,
-          "source_frame": 3432
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0145.jpg",
-          "sha256": "6bf6bcbf446478446d6feae9a34c3338851f0b121a1a67b3c33848d7222a2b57",
-          "time_seconds": 144,
-          "source_frame": 3456
-        }
-      ]
-    },
-    "timeline-cafe-third": {
-      "id": "timeline-cafe-third",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "145–154秒再次回到咖啡馆；145秒左侧低位进入，随后到柜台和中央座位区域；153–154秒人物、手臂与椅子姿态发生变化。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 145,
-        "end_seconds": 154
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0146.jpg",
-          "sha256": "ed13e8b0812f4fc10b65678435f6668c3d66aa59e5415140be57d9b069b5fc31",
-          "time_seconds": 145,
-          "source_frame": 3480
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0147.jpg",
-          "sha256": "13ef7f0c1807ed1abbf7816ef6727b95eb0ef0e8ea7d1ef8b2887f3f38bc5d2c",
-          "time_seconds": 146,
-          "source_frame": 3504
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0148.jpg",
-          "sha256": "dd757c83e0405199e35a4e93e7c5b3dbef50b5a9d5372aec52ebf9c474792949",
-          "time_seconds": 147,
-          "source_frame": 3528
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0149.jpg",
-          "sha256": "db7c34119a59940404e8cba15acc5d2ab16f42222bc60b2c62a04c1f156e3125",
-          "time_seconds": 148,
-          "source_frame": 3552
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0150.jpg",
-          "sha256": "904f041629fb7faf1e9c4ec063862dd8d4fc5c6f9bcf55138c98e533f0252db6",
-          "time_seconds": 149,
-          "source_frame": 3576
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0151.jpg",
-          "sha256": "5dd6bac2858aee94fbb49fcc549411ee75ffff8ce02b34f772425434afc77ff0",
-          "time_seconds": 150,
-          "source_frame": 3600
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0152.jpg",
-          "sha256": "36e90bc7d10a7dbae6356a9da8100ab236ec7280ed307273a078a189bab1d735",
-          "time_seconds": 151,
-          "source_frame": 3624
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0153.jpg",
-          "sha256": "a4b620693f7079fefbbbce684f61f390b52c1e8078a59e2ae1e8596b20a56e07",
-          "time_seconds": 152,
-          "source_frame": 3648
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0154.jpg",
-          "sha256": "2c0ae88b6c81a553bc3084b4a1808b2ca61e8bd07277e84a83ffdcf93d84d633",
-          "time_seconds": 153,
-          "source_frame": 3672
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0155.jpg",
-          "sha256": "bcfe99b626de490fb0b68bfedd2f41dada0f7ad6ed548a74b8d31304f1b5df17",
-          "time_seconds": 154,
-          "source_frame": 3696
-        }
-      ]
-    },
-    "timeline-closing-room": {
-      "id": "timeline-closing-room",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "155秒画面从咖啡馆向深色房间过渡；156–160秒人物坐在暗室中，周围有桌、椅、架和地面物件。结尾不是持续奔跑场面。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 155,
-        "end_seconds": 160
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0156.jpg",
-          "sha256": "b23998c0f8d159102f670c0045e9092ccf20e265e4a8dc4b175b8343fc68c3ad",
-          "time_seconds": 155,
-          "source_frame": 3720
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0157.jpg",
-          "sha256": "fa1a1aae1c3e926fbb18245314f6c8a67a1db62c5d55b908a6ed10fccc0a162d",
-          "time_seconds": 156,
-          "source_frame": 3744
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0158.jpg",
-          "sha256": "8daa9f330af37df8a77fbe3daa0cf05089472d08721e0b6654392ce1eaea3ba9",
-          "time_seconds": 157,
-          "source_frame": 3768
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0159.jpg",
-          "sha256": "51394aa245a88809c02d21e010e367f8c1e3c40cabaf85fcb0c9ca51cb3f623d",
-          "time_seconds": 158,
-          "source_frame": 3792
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0160.jpg",
-          "sha256": "1102669ed87bc95ca558af186881106bfaf6cca8466cf0f6a375dfe6411d743a",
-          "time_seconds": 159,
-          "source_frame": 3816
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0161.jpg",
-          "sha256": "60feb11ee5abe7b56ea1ffa0a611c8b030c623a8be5c9e0330eae523137748b2",
-          "time_seconds": 160,
-          "source_frame": 3840
-        }
-      ]
-    },
-    "timeline-credits-and-end": {
-      "id": "timeline-credits-and-end",
-      "source_label": "coffee_run_silent.mp4",
-      "summary": "161–164秒黑画面；165–179秒为制作署名及片尾页面；180–184秒黑画面。完整交付需保留这些末尾画面；无新增对白/音乐的范围包含片尾。源片末帧编号4429，时间184.541667秒，总时长4430/24秒。",
-      "basis": "observed_exact_sample_frames",
-      "locator": {
-        "kind": "video",
-        "start_seconds": 161,
-        "end_seconds": 184
-      },
-      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
-      "limits": [
-        "在A800原片按n=24t抽取的185张图像上逐张核对；只陈述已见状态和顺序，不凭1秒采样编造瞬时接触帧或未见动作。"
-      ],
-      "images": [
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0162.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 161,
-          "source_frame": 3864
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0163.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 162,
-          "source_frame": 3888
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0164.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 163,
-          "source_frame": 3912
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0165.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 164,
-          "source_frame": 3936
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0166.jpg",
-          "sha256": "5d3f1180c242cbfb59d303c1f23595ca1b1870aa9633de436ea66b70e4a8f2dc",
-          "time_seconds": 165,
-          "source_frame": 3960
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0167.jpg",
-          "sha256": "9f82556468ee26a81f5e50d57091fa313689a254a434b51347973e39b6cb7c1e",
-          "time_seconds": 166,
-          "source_frame": 3984
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0168.jpg",
-          "sha256": "6ecb6fbc8ffd46fe353c297ae311d56ef2e5da6e89c97567a54bf76ff55ef4b1",
-          "time_seconds": 167,
-          "source_frame": 4008
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0169.jpg",
-          "sha256": "0b33dff4532f61ecd37c54cb13e2e4c438fbe09243c1a9f8cb47204d9e226d41",
-          "time_seconds": 168,
-          "source_frame": 4032
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0170.jpg",
-          "sha256": "25b7328d4e30cecd4ea9f8fede30c1e612b10c4b736a92edef0fe56f0bfc3390",
-          "time_seconds": 169,
-          "source_frame": 4056
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0171.jpg",
-          "sha256": "8108064cf8eed107068b332b73050fcd44d36a7859d5b12d7e8cad4ad21122e9",
-          "time_seconds": 170,
-          "source_frame": 4080
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0172.jpg",
-          "sha256": "054ce9c310915bca62eee5adbd07a194ee64104ee8fd4577b5b7d174c5b524eb",
-          "time_seconds": 171,
-          "source_frame": 4104
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0173.jpg",
-          "sha256": "b119679bc04230a957bb40cac93dc7f5d348871cadb19460b0ae1166ef65ca9f",
-          "time_seconds": 172,
-          "source_frame": 4128
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0174.jpg",
-          "sha256": "f473cf25f3f6227880e3e7dda140c4a2436dd213e8edbab51f888bd05d2cd17c",
-          "time_seconds": 173,
-          "source_frame": 4152
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0175.jpg",
-          "sha256": "5d3fc96577415091a2cf8c0bad55ccc630dd631db514f03876e448d61bc79e65",
-          "time_seconds": 174,
-          "source_frame": 4176
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0176.jpg",
-          "sha256": "5f72d03c3667c6a786d89bf9d7fb206f34e6717d2d093d0edc6eb53d7e04f97d",
-          "time_seconds": 175,
-          "source_frame": 4200
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0177.jpg",
-          "sha256": "f773ab8807c791a7d59b67e1a21d408edf089e36878b64102da26cb26bea81ae",
-          "time_seconds": 176,
-          "source_frame": 4224
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0178.jpg",
-          "sha256": "b21aa957379b17c79c43528eda70b290f36a05f8580e344dc30b807ed3fd8305",
-          "time_seconds": 177,
-          "source_frame": 4248
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0179.jpg",
-          "sha256": "639f9db038fb4d7e0079432b727f349a7ae48a8b6544be569b1b6d18d79959e7",
-          "time_seconds": 178,
-          "source_frame": 4272
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0180.jpg",
-          "sha256": "2139e65c1756e8acca272fc5a1c4c80792d59d5b1b00c93e449925a418ae74aa",
-          "time_seconds": 179,
-          "source_frame": 4296
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0181.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 180,
-          "source_frame": 4320
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0182.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 181,
-          "source_frame": 4344
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0183.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 182,
-          "source_frame": 4368
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0184.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 183,
-          "source_frame": 4392
-        },
-        {
-          "path": "reference-images/coffee-run-timeline/frame-0185.jpg",
-          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
-          "time_seconds": 184,
-          "source_frame": 4416
-        }
-      ]
-    }
-  },
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
   "stage1_checks": [
     {
@@ -2409,7 +586,7 @@
       "required": true,
       "scored": false,
       "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
     },
     {
       "id": "open:sound_redesign.mp4",
@@ -2417,7 +594,7 @@
       "kind": "open",
       "required": true,
       "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
     },
     {
       "id": "render:sound_redesign.mp4",
@@ -2425,7 +602,7 @@
       "kind": "render",
       "required": true,
       "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
     },
     {
       "id": "spec:001:sound_redesign.mp4",
@@ -2529,7 +706,7 @@
         "op": "eq",
         "value": 24
       },
-      "requirement_basis": "原题面明确要求24 fps。",
+      "requirement_basis": "The original task statement explicitly requires 24 fps.",
       "source": "TASK.md"
     },
     {
@@ -2578,98 +755,1478 @@
       "source": "TASK.md"
     }
   ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F01-P04",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": []
-  },
-  "source_host": "a800-server1",
-  "source_audit": {
-    "workspace": "/mnt/goosefs/zyr/video-gdpval-examples/tasks/foley-sound-design/workspaces/task_c55e2c6f5924419cdca5ff39"
-  },
   "required_archive_members": {},
   "excluded_artifacts": [
     {
       "path": "sound_project.zip",
-      "reason": "工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "original_declared_artifacts": [
-    "sound_redesign.mp4",
-    "sound_project.zip"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "sound_redesign.mp4",
-      "type": ".mp4",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
+  "reference_cards": {
+    "picture-connected-motion": {
+      "id": "picture-connected-motion",
+      "summary": "A moving character alternates airborne and roof contact states, then crosses into a dark room visible through a cutaway building. Preparatory motion, landings and continued lateral travel are visible through the interval.",
+      "source_label": "coffee_run_silent.mp4",
+      "locator": {
+        "end_seconds": 14.0,
+        "kind": "video",
+        "start_seconds": 8.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
+        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
       ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04"
+      "images": [
+        {
+          "path": "reference-evidence/images/ed6ad5d877e326d2a98f-0.000.jpg",
+          "sha256": "7149dbd6ffce2147084e955b9297f1b99ad456c5c09b554539574981d1a3ee9e",
+          "time_seconds": 8.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-evidence/images/ed6ad5d877e326d2a98f-1.438.jpg",
+          "sha256": "e5f52f2c81c9b035f917a880a6e2c99311a01bdebb50dfaa0ed1bfbfdb32e380",
+          "time_seconds": 9.4375,
+          "clip_time_seconds": 1.4375
+        },
+        {
+          "path": "reference-evidence/images/ed6ad5d877e326d2a98f-2.875.jpg",
+          "sha256": "11d06fac804279dce63b18c475be80f5562d532fac78bee897117681c829aa8d",
+          "time_seconds": 10.875,
+          "clip_time_seconds": 2.875
+        },
+        {
+          "path": "reference-evidence/images/ed6ad5d877e326d2a98f-4.312.jpg",
+          "sha256": "812b96f337acca8e3601ac96b30199ecb9e54e1a5cdf79c09a379a7cb12fcddc",
+          "time_seconds": 12.3125,
+          "clip_time_seconds": 4.3125
+        },
+        {
+          "path": "reference-evidence/images/ed6ad5d877e326d2a98f-5.750.jpg",
+          "sha256": "1d42b9d3df43979c4a2e194a7be6de0ed084d06de35340e62f06e21dd5ab7b78",
+          "time_seconds": 13.75,
+          "clip_time_seconds": 5.75
+        }
+      ]
+    },
+    "picture-perspective-boundary": {
+      "id": "picture-perspective-boundary",
+      "summary": "The character travels through an open exterior view, meets a street-side surface, and passes through a cafe boundary into a furnished interior while the camera continues to follow the movement.",
+      "source_label": "coffee_run_silent.mp4",
+      "locator": {
+        "end_seconds": 46.0,
+        "kind": "video",
+        "start_seconds": 42.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
+        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
       ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
+      "images": [
+        {
+          "path": "reference-evidence/images/c1c5d5855475060258da-0.000.jpg",
+          "sha256": "95a57656a786dc4022f6b985e660202a200283a4c293bf412e15e921da389a87",
+          "time_seconds": 42.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-evidence/images/c1c5d5855475060258da-0.938.jpg",
+          "sha256": "b47bb6d96f414c5fe773eefa2c02842e4198d370fd8fe7e3535b5a151d30a3fa",
+          "time_seconds": 42.9375,
+          "clip_time_seconds": 0.9375
+        },
+        {
+          "path": "reference-evidence/images/c1c5d5855475060258da-1.875.jpg",
+          "sha256": "fa9d7b6db6a625b0f80af136d17d520fc3d1f7fa1ee117006df6942e6d48fd07",
+          "time_seconds": 43.875,
+          "clip_time_seconds": 1.875
+        },
+        {
+          "path": "reference-evidence/images/c1c5d5855475060258da-2.812.jpg",
+          "sha256": "3a16a86ff489d7258652f8a78119a2bade77ae2ddb13858b00bc1d3a61591a43",
+          "time_seconds": 44.8125,
+          "clip_time_seconds": 2.8125
+        },
+        {
+          "path": "reference-evidence/images/c1c5d5855475060258da-3.750.jpg",
+          "sha256": "656699195c74d92a20558f6ad21d20de459745668941fee8d56dfd330fcb29c6",
+          "time_seconds": 45.75,
+          "clip_time_seconds": 3.75
+        }
+      ]
+    },
+    "picture-changing-state": {
+      "id": "picture-changing-state",
+      "summary": "The picture changes from a dark graveyard-like setting to a bright park; movement continues around a wheeled carriage and along a changing ground profile. The surroundings, relative positions and foreground/background relationships change within this connected interval.",
+      "source_label": "coffee_run_silent.mp4",
+      "locator": {
+        "end_seconds": 140.0,
+        "kind": "video",
+        "start_seconds": 136.0
+      },
+      "coverage": "continuous_segment",
+      "limits": [
+        "This records visible actions and spatial boundaries, not an audio cue sheet or proposed sound treatment.",
+        "Native-frame inspection covers this bounded interval only; broader film coverage is sampled, with no claim of full real-time playback."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/39a28e847d9ba8320b51-0.000.jpg",
+          "sha256": "5dfff4f08a36bafc1cb7b3b56ad5b299f7727b8bcd3a008024c473f33295dd7f",
+          "time_seconds": 136.0,
+          "clip_time_seconds": 0
+        },
+        {
+          "path": "reference-evidence/images/39a28e847d9ba8320b51-0.938.jpg",
+          "sha256": "610fed0d346f246128364bbf25b05d4ef68ccc48fac33161ee7d2030e142159f",
+          "time_seconds": 136.9375,
+          "clip_time_seconds": 0.9375
+        },
+        {
+          "path": "reference-evidence/images/39a28e847d9ba8320b51-1.875.jpg",
+          "sha256": "94fb0d6d69395e07d2c2fc8970e9f6d7d11b3522bbc7afea2a07accb9833d261",
+          "time_seconds": 137.875,
+          "clip_time_seconds": 1.875
+        },
+        {
+          "path": "reference-evidence/images/39a28e847d9ba8320b51-2.812.jpg",
+          "sha256": "79384081d84219b977c42c988b39a13aa26fca602a5ef249ca3a45852aa446f5",
+          "time_seconds": 138.8125,
+          "clip_time_seconds": 2.8125
+        },
+        {
+          "path": "reference-evidence/images/39a28e847d9ba8320b51-3.750.jpg",
+          "sha256": "d52bddf9e95bd4b91f8f0368965a9a6ccffa65d1c9dfb9b96994d490e6a4737a",
+          "time_seconds": 139.75,
+          "clip_time_seconds": 3.75
+        }
+      ]
+    },
+    "signal-foot-concrete": {
+      "id": "signal-foot-concrete",
+      "summary": "The complete file decodes to a genuine audio stream of 61.542417 seconds. Measured full-file mono-analysis RMS is -35.33 dBFS and peak is 0.00 dBFS. Its publisher title is 'Fast Steps on Concrete'; this identity is an attributed source description.",
+      "source_label": "1318.wav",
+      "locator": {
+        "end_seconds": 61.54241666666667,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-foot-wood-new": {
+      "id": "signal-foot-wood-new",
+      "summary": "The complete file decodes to a genuine audio stream of 23.303271 seconds. Measured full-file mono-analysis RMS is -32.32 dBFS and peak is 0.00 dBFS. Its publisher title is 'Steps on a wooden floor #3'; this identity is an attributed source description.",
+      "source_label": "1517.wav",
+      "locator": {
+        "end_seconds": 23.303270833333332,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-cloth": {
+      "id": "signal-cloth",
+      "summary": "The complete file decodes to a genuine audio stream of 8.394271 seconds. Measured full-file mono-analysis RMS is -30.39 dBFS and peak is -5.79 dBFS. Its publisher title is 'Synthetic Coat Rubbed'; this identity is an attributed source description.",
+      "source_label": "1104.wav",
+      "locator": {
+        "end_seconds": 8.394270833333334,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-water": {
+      "id": "signal-water",
+      "summary": "The complete file decodes to a genuine audio stream of 6.868042 seconds. Measured full-file mono-analysis RMS is -28.36 dBFS and peak is 0.00 dBFS. Its publisher title is 'Hot water in mug #1'; this identity is an attributed source description.",
+      "source_label": "1155.wav",
+      "locator": {
+        "end_seconds": 6.868041666666667,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-cup": {
+      "id": "signal-cup",
+      "summary": "The complete file decodes to a genuine audio stream of 38.220229 seconds. Measured full-file mono-analysis RMS is -43.07 dBFS and peak is -5.77 dBFS. Its publisher title is 'Glass, Placed on Table'; this identity is an attributed source description.",
+      "source_label": "1204.wav",
+      "locator": {
+        "end_seconds": 38.220229,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-door": {
+      "id": "signal-door",
+      "summary": "The complete file decodes to a genuine audio stream of 4.087625 seconds. Measured full-file mono-analysis RMS is -33.42 dBFS and peak is -0.00 dBFS. Its publisher title is 'Apartment Door, Opening #2'; this identity is an attributed source description.",
+      "source_label": "1703.wav",
+      "locator": {
+        "end_seconds": 4.087625,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-city": {
+      "id": "signal-city",
+      "summary": "The complete file decodes to a genuine audio stream of 116.821333 seconds. Measured full-file mono-analysis RMS is -33.24 dBFS and peak is -5.14 dBFS. Its publisher title is 'Little Parisian Street'; this identity is an attributed source description.",
+      "source_label": "1713.flac",
+      "locator": {
+        "end_seconds": 116.792375,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "signal-ventilation": {
+      "id": "signal-ventilation",
+      "summary": "The complete file decodes to a genuine audio stream of 9.764375 seconds. Measured full-file mono-analysis RMS is -13.14 dBFS and peak is -0.00 dBFS. Its publisher title is 'Ventilation #3'; this identity is an attributed source description.",
+      "source_label": "2434.wav",
+      "locator": {
+        "end_seconds": 9.764375,
+        "kind": "audio",
+        "start_seconds": 0.0
+      },
+      "coverage": "audio_analysis",
+      "limits": [
+        "No actual listening was performed or claimed. Signal analysis does not establish sound identity, spoken wording, absence of speech/music, or creative suitability for a particular target event.",
+        "Publisher descriptions identify recording subjects; the solver must audition and select useful portions. No recording is aligned to the film."
+      ],
+      "images": []
+    },
+    "method-motion-review": {
+      "id": "method-motion-review",
+      "summary": "The guide distinguishes rough frame spotting from judging precise sync while the picture is playing, including a short lead-in before an event.",
+      "source_label": "foley_editing_complete.pdf",
+      "locator": {
+        "kind": "page",
+        "page": 14,
+        "quote": "Spotting by frame"
+      },
+      "coverage": "visual_page",
+      "limits": [
+        "No frame offsets from the article are imposed as hidden task requirements."
+      ],
+      "images": []
+    },
+    "timeline-titles": {
+      "id": "timeline-titles",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "0 seconds of black screen; 1–3 seconds of studio text; 4–6 seconds of 'Coffee Run' title",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 0,
+        "end_seconds": 6
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0001.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 0
+        },
+        {
+          "path": "reference-evidence/images/frame-0002.jpg",
+          "sha256": "8485d3fa9a7fc1ff0d9208c59e29dd398ea355a6ce7c5821a4a34e435f3ea132",
+          "time_seconds": 1
+        },
+        {
+          "path": "reference-evidence/images/frame-0003.jpg",
+          "sha256": "9479c3ed185b81cbf51fe0bda4d1ef97341fd4bbe3bdadce70f95dbe9c06c472",
+          "time_seconds": 2
+        },
+        {
+          "path": "reference-evidence/images/frame-0004.jpg",
+          "sha256": "2b3e6a187c8f15381f715de8085b7be1daba601e0900176d5f68c0a1ae4e9b0b",
+          "time_seconds": 3
+        },
+        {
+          "path": "reference-evidence/images/frame-0005.jpg",
+          "sha256": "db06d38c1483a1c66a5cff3bd83bd74efb4475b7737292cf6f443396153e7c4e",
+          "time_seconds": 4
+        },
+        {
+          "path": "reference-evidence/images/frame-0006.jpg",
+          "sha256": "974d6e61fd20cdcba211534ff47c8ba23b1e053f572af0c0614dfc22294d7893",
+          "time_seconds": 5
+        },
+        {
+          "path": "reference-evidence/images/frame-0007.jpg",
+          "sha256": "fee57eb950a75b06b5c7138a51e87983f32c01ce406969549089c4bcd2e96c09",
+          "time_seconds": 6
+        }
+      ]
+    },
+    "timeline-roof-first": {
+      "id": "timeline-roof-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "At 7 seconds the figure is airborne. At 8–10 seconds the figure is near the orange sloping roof, and the pose and position relative to the roof change.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 7,
+        "end_seconds": 10
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0008.jpg",
+          "sha256": "c3dd209e502abaf15f32e4f7de38306a013f0f5c77bdbaf62495ab329db9d6e3",
+          "time_seconds": 7
+        },
+        {
+          "path": "reference-evidence/images/frame-0009.jpg",
+          "sha256": "86ccd6ae3494d2f6e2b2ca2e60c2b732760c9720d23ae59573f453a0af27c426",
+          "time_seconds": 8
+        },
+        {
+          "path": "reference-evidence/images/frame-0010.jpg",
+          "sha256": "813184a30fcafd787dacd2cea75df6fe85eda2a5ae87a5ac75149f3134a140b9",
+          "time_seconds": 9
+        },
+        {
+          "path": "reference-evidence/images/frame-0011.jpg",
+          "sha256": "1ad7c51d67bee081c5b05668dd0546945cbcabda92b88be4fe8ca2163f14b8cb",
+          "time_seconds": 10
+        }
+      ]
+    },
+    "timeline-workroom-first": {
+      "id": "timeline-workroom-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "Cut to a dark indoor side-view space within 11–13 seconds, with a character crossing a room containing tables, chairs, and objects; by the 14-second mark, the character is already in the outdoor air on the right side.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 11,
+        "end_seconds": 14
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0012.jpg",
+          "sha256": "aadf82569ef20e2452232911b0aa44cc662947619cf5519344cf25440e5a239e",
+          "time_seconds": 11
+        },
+        {
+          "path": "reference-evidence/images/frame-0013.jpg",
+          "sha256": "1b5576604b472c9967c6f18e699413192f60f30099575f557a3e6abc13a85614",
+          "time_seconds": 12
+        },
+        {
+          "path": "reference-evidence/images/frame-0014.jpg",
+          "sha256": "c87287c8f29b68df7268eb44699893ad69b6b78ced31976b4476e2156d10550b",
+          "time_seconds": 13
+        },
+        {
+          "path": "reference-evidence/images/frame-0015.jpg",
+          "sha256": "00c3034ddc2f5a932f1879b068e18aae8b8305efa0831d85466470247b00a8b2",
+          "time_seconds": 14
+        }
+      ]
+    },
+    "timeline-clinic-first": {
+      "id": "timeline-clinic-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "From 15 to 17 seconds, a bright examination room is viewed from the side, with a person, chair, and medical equipment in the foreground; a moving person passes through the room and rises above the chair at the 17-second mark.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 15,
+        "end_seconds": 17
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0016.jpg",
+          "sha256": "88e0d4816db29740883873a325fcd2e432e325e85fb0775d33a3c6c06753406e",
+          "time_seconds": 15
+        },
+        {
+          "path": "reference-evidence/images/frame-0017.jpg",
+          "sha256": "06fc9133ffdbdaf75fa6c84a800a9774b5f3628386e2ed4aceea8289c3fc4e35",
+          "time_seconds": 16
+        },
+        {
+          "path": "reference-evidence/images/frame-0018.jpg",
+          "sha256": "e5b5df5d0fa5953c14efd591cf089a16ef9734c5e8c459e3aaf2e1525e072be1",
+          "time_seconds": 17
+        }
+      ]
+    },
+    "timeline-dark-room-first": {
+      "id": "timeline-dark-room-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "18–20 seconds: dark indoor scene with green light; 21 seconds: person appears in lower corridor; 22 seconds: exterior of building and person/white trajectory in the air.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 18,
+        "end_seconds": 22
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0019.jpg",
+          "sha256": "d9bc6c4d03bc88bfcccb1dca0eeed20292cf045f69de7533079468d77a72eef3",
+          "time_seconds": 18
+        },
+        {
+          "path": "reference-evidence/images/frame-0020.jpg",
+          "sha256": "c50c5240441e2a5862dcb1f88e482748b757739b2d6d84b208b82b4cffebe941",
+          "time_seconds": 19
+        },
+        {
+          "path": "reference-evidence/images/frame-0021.jpg",
+          "sha256": "bb97d130671e84729c94f35e37c7a715137c7ac3e6d68dda03685ab1b5d357f0",
+          "time_seconds": 20
+        },
+        {
+          "path": "reference-evidence/images/frame-0022.jpg",
+          "sha256": "d675a53465275449182b5c2c61c095efd4f5d4209b2a7c6f4dfb75b4ff6d278f",
+          "time_seconds": 21
+        },
+        {
+          "path": "reference-evidence/images/frame-0023.jpg",
+          "sha256": "02234d64416a5ce4fac9a7c09a307e90d2bf4e2b7ec65a1adbe4de5c38ecff9e",
+          "time_seconds": 22
+        }
+      ]
+    },
+    "timeline-party-first": {
+      "id": "timeline-party-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "23–26 seconds: a purple-hued gathering space containing tables, chairs, people, and an external Ferris wheel; 27–28 seconds: a person in the outdoor air, with a white umbrella-shaped object and radial patterns visible",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 23,
+        "end_seconds": 28
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0024.jpg",
+          "sha256": "3eff8b835d19da3a26182a31d75e3d5a91506b3c3af80844c03ef79e3d08706b",
+          "time_seconds": 23
+        },
+        {
+          "path": "reference-evidence/images/frame-0025.jpg",
+          "sha256": "9a890f324ae29b253432e36ddcd62f16e1d1d560fe05729890a1b919313a5b1b",
+          "time_seconds": 24
+        },
+        {
+          "path": "reference-evidence/images/frame-0026.jpg",
+          "sha256": "d1f3ce0f6bf7dfbeec90cb6d3a3b3b264377c5eb4f2285bbedffc3d7a49e31ec",
+          "time_seconds": 25
+        },
+        {
+          "path": "reference-evidence/images/frame-0027.jpg",
+          "sha256": "1883527ee2f1ca66dd37b7882da9786b53b04e97591a96d44b3970a22d728c1d",
+          "time_seconds": 26
+        },
+        {
+          "path": "reference-evidence/images/frame-0028.jpg",
+          "sha256": "119ae15667c64d4ed8ab20bce97a6c00105a97c8737bd5717299e93e090a1b05",
+          "time_seconds": 27
+        },
+        {
+          "path": "reference-evidence/images/frame-0029.jpg",
+          "sha256": "ccb9d1b271898ebb3f9e0985917ae76885fc949b85996cda7b54172137ec757e",
+          "time_seconds": 28
+        }
+      ]
+    },
+    "timeline-chapel-first": {
+      "id": "timeline-chapel-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "From 29 to 31 seconds, the pink high-window auditorium, benches, and figures in front are visible, with moving figures showing relative position changes against the benches and figures; at 32 seconds, the scene transitions to an outdoor ramp.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 29,
+        "end_seconds": 32
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0030.jpg",
+          "sha256": "271938638542ef12f9ad481fe5c5b0e941886356b5a5372c9966dd94c70fd1a3",
+          "time_seconds": 29
+        },
+        {
+          "path": "reference-evidence/images/frame-0031.jpg",
+          "sha256": "b30dd28084aec99010022e4b3d986a1d3565b88a5b97c888c0fb3addfee6d6ac",
+          "time_seconds": 30
+        },
+        {
+          "path": "reference-evidence/images/frame-0032.jpg",
+          "sha256": "e28ae71148f21b6f8323a4cdafa974224f9e23815042504ccd654a560fe06df2",
+          "time_seconds": 31
+        },
+        {
+          "path": "reference-evidence/images/frame-0033.jpg",
+          "sha256": "2cff43ee5f593648b51358d021530ee2bda8e73055014e1e464293520fe310d6",
+          "time_seconds": 32
+        }
+      ]
+    },
+    "timeline-graveyard-first": {
+      "id": "timeline-graveyard-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "Graveyard visible in dark tones between 33 and 35 seconds shows tombstones, trees, and standing figures; moving figures ascend from low to high positions with visible rain streaks in the background.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 33,
+        "end_seconds": 35
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0034.jpg",
+          "sha256": "8b416d5f4028c0fef065b80b10b68042baf7bba5475192a8f0e28b6aa2d54f37",
+          "time_seconds": 33
+        },
+        {
+          "path": "reference-evidence/images/frame-0035.jpg",
+          "sha256": "ce4fb0bfe411ad67893d2d8e2a0bf1eea5d13b1fb12d046fd1fab2d7b876d4ec",
+          "time_seconds": 34
+        },
+        {
+          "path": "reference-evidence/images/frame-0036.jpg",
+          "sha256": "c1fe59721058ae0b874afc3ee090b6a828fa2fce9c2a85370a0f1e4ad9badf89",
+          "time_seconds": 35
+        }
+      ]
+    },
+    "timeline-park-first": {
+      "id": "timeline-park-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "From 36 to 42 seconds, a bright park scene contains a white stroller, people, and long stairs; moving people and the stroller change positions along the stairs; from 43 to 44 seconds, the people and stroller leave the edge and appear suspended in mid-air.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 36,
+        "end_seconds": 44
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0037.jpg",
+          "sha256": "9158bc294f7c4111b8ab52cb4dc44a8f931dfe69f8eeebc96ce2b9b773ce8431",
+          "time_seconds": 36
+        },
+        {
+          "path": "reference-evidence/images/frame-0038.jpg",
+          "sha256": "bb4975edc65183b7cfa2bde2b23851ba5981398d9c9f1f096505a8edf03d110d",
+          "time_seconds": 37
+        },
+        {
+          "path": "reference-evidence/images/frame-0039.jpg",
+          "sha256": "80a1fd91d2fcf20f28594f6b0ab2ce8f775714edb6ef3bab7041e602a7b4f79e",
+          "time_seconds": 38
+        },
+        {
+          "path": "reference-evidence/images/frame-0040.jpg",
+          "sha256": "18b7388044f1084fd424ca13aa7d563ec129d7c62258bcf69b53a4c98388f5a8",
+          "time_seconds": 39
+        },
+        {
+          "path": "reference-evidence/images/frame-0041.jpg",
+          "sha256": "11f08afa587407b4ad8721e1cbc9853cf11712023fbc5ffd4ad956c43400eda9",
+          "time_seconds": 40
+        },
+        {
+          "path": "reference-evidence/images/frame-0042.jpg",
+          "sha256": "ccd156eec2a8894b08e8e6683536524812c72a801852bbc87fac75428c77205f",
+          "time_seconds": 41
+        },
+        {
+          "path": "reference-evidence/images/frame-0043.jpg",
+          "sha256": "04a5f2c9bb285971f7a69d416b86791727834c85adc9605ffd6489230231c491",
+          "time_seconds": 42
+        },
+        {
+          "path": "reference-evidence/images/frame-0044.jpg",
+          "sha256": "26a5d77726a20103bdd92c63e7d8b710a4391b2e90869f29bc9629927f71727e",
+          "time_seconds": 43
+        },
+        {
+          "path": "reference-evidence/images/frame-0045.jpg",
+          "sha256": "dd64f3b7017c164bb62e402a7ded229e3a18b38039347715b79ca20d4d7745b5",
+          "time_seconds": 44
+        }
+      ]
+    },
+    "timeline-cafe-first": {
+      "id": "timeline-cafe-first",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "In the café wide shot at 45–56 seconds, the counter and coffee equipment on the right and the tables, chairs, and figures in the center retain the same spatial relationships. The moving figure goes from near the counter to near the central seats. Locate arm and torso poses and the cup-like objects on the table using the actual image. Do not treat the entire interval as an unchanging backdrop.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 45,
+        "end_seconds": 56
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0046.jpg",
+          "sha256": "989cfedb746d63d1e9dcdf355e1ce18325ad84747c81a1efc4ee0b2ddfa8d749",
+          "time_seconds": 45
+        },
+        {
+          "path": "reference-evidence/images/frame-0047.jpg",
+          "sha256": "945e13b115ab6db810b4276948b5cc009cd919ca0f9582451ba9364b8eb7ce9a",
+          "time_seconds": 46
+        },
+        {
+          "path": "reference-evidence/images/frame-0048.jpg",
+          "sha256": "f978e73977902bfca854b4b9c7763d9f65e6bdd065a963dfc09afcbbea41db31",
+          "time_seconds": 47
+        },
+        {
+          "path": "reference-evidence/images/frame-0049.jpg",
+          "sha256": "2a31e7e8e748cc1f58ed737abfa69093bcabcc5b0501ec00ed17b1904dde7f5b",
+          "time_seconds": 48
+        },
+        {
+          "path": "reference-evidence/images/frame-0050.jpg",
+          "sha256": "5d35b71dc65a99ae580c83db36aac63aa73bbe0e22a4a87291e4ab7b7f69a76f",
+          "time_seconds": 49
+        },
+        {
+          "path": "reference-evidence/images/frame-0051.jpg",
+          "sha256": "da04bfd024851879277505ec5dd14203b128aaa9dfe2d24d1788ae57174dfd58",
+          "time_seconds": 50
+        },
+        {
+          "path": "reference-evidence/images/frame-0052.jpg",
+          "sha256": "eef4ec0f9bc020ea3b0ccf9c420dc5c9e11a0bdc993c2462641fabd32783046d",
+          "time_seconds": 51
+        },
+        {
+          "path": "reference-evidence/images/frame-0053.jpg",
+          "sha256": "8be9172c769194405a1dd5ad380b473ee7cda00a51ea0c14d7f6c4fe699ea5ab",
+          "time_seconds": 52
+        },
+        {
+          "path": "reference-evidence/images/frame-0054.jpg",
+          "sha256": "a6d68a6b572f14d70533d548b66d4a131cb8fbd8e20e5c71ce4c423c96dca33c",
+          "time_seconds": 53
+        },
+        {
+          "path": "reference-evidence/images/frame-0055.jpg",
+          "sha256": "792b1867c01b0935a0b9b34cf13163171a8590d911919a1b2b69c24db759171d",
+          "time_seconds": 54
+        },
+        {
+          "path": "reference-evidence/images/frame-0056.jpg",
+          "sha256": "480b824a609fb7d0bd400023c7ec528edf6d3abccb01d61b2119a40a6b065319",
+          "time_seconds": 55
+        },
+        {
+          "path": "reference-evidence/images/frame-0057.jpg",
+          "sha256": "c40e999ad645fe6cc15c62c9f30d9b303b011f79c1f0b0b443cdb18da320cc51",
+          "time_seconds": 56
+        }
+      ]
+    },
+    "timeline-repeat-second": {
+      "id": "timeline-repeat-second",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "The second pass from 57 to 94 seconds again crosses the sloping roof, dark room, treatment room, green room, party area, hall, cemetery, park, and airborne phase. Poses and object relationships at 58, 61, 67, 70, 78, 83, 88, and 92 seconds differ from the corresponding phases of the first pass. Do not shift the first pass's sound effects or contact times wholesale and assume an event-for-event match.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 57,
+        "end_seconds": 94
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0058.jpg",
+          "sha256": "30e1ef07eb3a3aad98bb7c0c58b4a959c19875a632febee42312f2b857e9c352",
+          "time_seconds": 57
+        },
+        {
+          "path": "reference-evidence/images/frame-0059.jpg",
+          "sha256": "2acb5af5317adb56a4432097059509eb4848b9e0b6a07fa1179035112273a94c",
+          "time_seconds": 58
+        },
+        {
+          "path": "reference-evidence/images/frame-0060.jpg",
+          "sha256": "cb28eb568c037ce724fee62d571c4ecb2043d02b8b1bf5267b19fa548418bfb9",
+          "time_seconds": 59
+        },
+        {
+          "path": "reference-evidence/images/frame-0061.jpg",
+          "sha256": "88ab9a497db9aabbfdce7a761ea7a584c45acd1e009d52e6536ffd391852ab4f",
+          "time_seconds": 60
+        },
+        {
+          "path": "reference-evidence/images/frame-0062.jpg",
+          "sha256": "b726087259545b97bf7a777f4ed03972b4ac1218808801521b7d270a5766d1fb",
+          "time_seconds": 61
+        },
+        {
+          "path": "reference-evidence/images/frame-0063.jpg",
+          "sha256": "c26a5c776667f083c7645c9d56aa5e7ae8dadc7baeaeac699784423181dc5fbd",
+          "time_seconds": 62
+        },
+        {
+          "path": "reference-evidence/images/frame-0064.jpg",
+          "sha256": "e7ba7dddc73143e8e21098c22aadaee176ec6691c90743b362601a304d606366",
+          "time_seconds": 63
+        },
+        {
+          "path": "reference-evidence/images/frame-0065.jpg",
+          "sha256": "61893ce67b8978a4371f7029282f42abeb6773cdc751d45c965cf2f142d5ccb8",
+          "time_seconds": 64
+        },
+        {
+          "path": "reference-evidence/images/frame-0066.jpg",
+          "sha256": "2d69ffcf85defc898cbdfc6191c6268319632573b752bad717f68f03d062afcc",
+          "time_seconds": 65
+        },
+        {
+          "path": "reference-evidence/images/frame-0067.jpg",
+          "sha256": "2bf95139b81f908372173ad682d9311a82f9ffb2aca3315112c946b58e4923ed",
+          "time_seconds": 66
+        },
+        {
+          "path": "reference-evidence/images/frame-0068.jpg",
+          "sha256": "46b690822ce2ef147f85df25b8ee31ab8856f628267bc8c719672685af17a2a5",
+          "time_seconds": 67
+        },
+        {
+          "path": "reference-evidence/images/frame-0069.jpg",
+          "sha256": "fa9a2d876a4c237dca684ece68b9908beebf416c7aef56e556abb44b4c9c1357",
+          "time_seconds": 68
+        },
+        {
+          "path": "reference-evidence/images/frame-0070.jpg",
+          "sha256": "ab7b7beb61dbdb4ca4a330ad0402be7946596f80083017e2445869d7cf2bdf53",
+          "time_seconds": 69
+        },
+        {
+          "path": "reference-evidence/images/frame-0071.jpg",
+          "sha256": "1f0befb025e5d1087c0fa3e998485d8e66520e9435a05ad5a320cdbd28a185f1",
+          "time_seconds": 70
+        },
+        {
+          "path": "reference-evidence/images/frame-0072.jpg",
+          "sha256": "766a9c4f9c180dc53409a18f8164cdef6cd9f13b262a07e541775fc9375c7109",
+          "time_seconds": 71
+        },
+        {
+          "path": "reference-evidence/images/frame-0073.jpg",
+          "sha256": "bc501d07b4302b6e3ca2398135e0590feba80325dd358d6cf94c731dc17673d2",
+          "time_seconds": 72
+        },
+        {
+          "path": "reference-evidence/images/frame-0074.jpg",
+          "sha256": "d0f04cbedfd175c15b72d95b53342ec7067ea0245e4ad7831897e5111f3d188a",
+          "time_seconds": 73
+        },
+        {
+          "path": "reference-evidence/images/frame-0075.jpg",
+          "sha256": "2051b1dc9e935ef7204c57213c6f14b0f11581308dc1f29d536338d128992579",
+          "time_seconds": 74
+        },
+        {
+          "path": "reference-evidence/images/frame-0076.jpg",
+          "sha256": "5f39eaed2b5ada4965d74050a2441ecd1ac33a58d04af7235a9deb4baea711ff",
+          "time_seconds": 75
+        },
+        {
+          "path": "reference-evidence/images/frame-0077.jpg",
+          "sha256": "3228d2efa5b0cb1308c6ce82a079078b2e449696f2888cf2d889983bbd3fdabd",
+          "time_seconds": 76
+        },
+        {
+          "path": "reference-evidence/images/frame-0078.jpg",
+          "sha256": "be9b187fd306dbdb6b0a66c318a27d2609618f42c2a9c907de9ea3a0e08b392b",
+          "time_seconds": 77
+        },
+        {
+          "path": "reference-evidence/images/frame-0079.jpg",
+          "sha256": "0bbd9d00a839e5255d2dd231322deaafe724a8a6583476f4a17dab98120fa26b",
+          "time_seconds": 78
+        },
+        {
+          "path": "reference-evidence/images/frame-0080.jpg",
+          "sha256": "a4aa12682552c8d9a46a84c9d6a8658226ff1c64dbec94b955df313cedee2afa",
+          "time_seconds": 79
+        },
+        {
+          "path": "reference-evidence/images/frame-0081.jpg",
+          "sha256": "c16751500c5181df663994a96c4d078e14743001b802e27f6715f169466601ad",
+          "time_seconds": 80
+        },
+        {
+          "path": "reference-evidence/images/frame-0082.jpg",
+          "sha256": "838ce82a3fc27d24090741adb44adc20653a6063daf90cadfc2521e1c13554c0",
+          "time_seconds": 81
+        },
+        {
+          "path": "reference-evidence/images/frame-0083.jpg",
+          "sha256": "3963a4645611efc9bc664651c03140f2295a9d446df1f28c8ee2376970d57f36",
+          "time_seconds": 82
+        },
+        {
+          "path": "reference-evidence/images/frame-0084.jpg",
+          "sha256": "a4c098d7eea4591f7554cbc49770b93cc77b4771af91022429c7c220dd202d6b",
+          "time_seconds": 83
+        },
+        {
+          "path": "reference-evidence/images/frame-0085.jpg",
+          "sha256": "5c1c9146ffe84a49d1ed2cd957bcb9ae08afec55b927d7a88823d91ea03067ee",
+          "time_seconds": 84
+        },
+        {
+          "path": "reference-evidence/images/frame-0086.jpg",
+          "sha256": "68fa16de71132880bdc8928fbde070d66a84c28530079502d326b817ffeb9f29",
+          "time_seconds": 85
+        },
+        {
+          "path": "reference-evidence/images/frame-0087.jpg",
+          "sha256": "f4ee767719b010984b863012e92fb9502e3685783c44aebca4f020a37060cb46",
+          "time_seconds": 86
+        },
+        {
+          "path": "reference-evidence/images/frame-0088.jpg",
+          "sha256": "905ba56554c12637d4b5a41911e9e7ac9e27dbf6c0d5b8c4b0751d2219523b71",
+          "time_seconds": 87
+        },
+        {
+          "path": "reference-evidence/images/frame-0089.jpg",
+          "sha256": "e03e0b75cd7664aa1a84d2e77e997328d9b8eb5e69e207bc6fedc9e5d58fbabf",
+          "time_seconds": 88
+        },
+        {
+          "path": "reference-evidence/images/frame-0090.jpg",
+          "sha256": "92f585dbf8a3cd6846d892a79a74a1f884eeb6db6757ff4eec446afa23588648",
+          "time_seconds": 89
+        },
+        {
+          "path": "reference-evidence/images/frame-0091.jpg",
+          "sha256": "e7276c7f3e94eda30ec47229918e01b96596f05941583aac2f575f14817288eb",
+          "time_seconds": 90
+        },
+        {
+          "path": "reference-evidence/images/frame-0092.jpg",
+          "sha256": "7692bb74a538fb583b0cec2b72e9562a86211039f8f2351620d46b023a41f165",
+          "time_seconds": 91
+        },
+        {
+          "path": "reference-evidence/images/frame-0093.jpg",
+          "sha256": "a6d88f84207178a62212e8ac479121fe9164b8d97a26e64ad90ffc1871434566",
+          "time_seconds": 92
+        },
+        {
+          "path": "reference-evidence/images/frame-0094.jpg",
+          "sha256": "4383d95d1e0edfa1cef9eb3be3f188ddffa9e8e376974178fcdde211eb646769",
+          "time_seconds": 93
+        },
+        {
+          "path": "reference-evidence/images/frame-0095.jpg",
+          "sha256": "772eee0fd8684b57f9c2f77613c9854f7a0a6fbc3c8037968def8e3d0212f9b3",
+          "time_seconds": 94
+        }
+      ]
+    },
+    "timeline-cafe-second": {
+      "id": "timeline-cafe-second",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "Return to the cafe within 95–106 seconds; the character moves from a low position/ground level back to the counter and central seating; arm and upper body posture changes are visible between 100–106 seconds. Identical space does not imply identical object contact and step rhythm for every instance.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 95,
+        "end_seconds": 106
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0096.jpg",
+          "sha256": "0372f742e39de69f2eb582e73c9d068cc497e3375b8ab4697bd888fb1d323ac5",
+          "time_seconds": 95
+        },
+        {
+          "path": "reference-evidence/images/frame-0097.jpg",
+          "sha256": "676c6e76484fc8376b0f58506b77c921698e5e2cc6dc96d81d4fd3bfc6a7315b",
+          "time_seconds": 96
+        },
+        {
+          "path": "reference-evidence/images/frame-0098.jpg",
+          "sha256": "8c664b670745f847b2b5ada19f6b7977a4f94b154f0ca25c8386b55429de39ca",
+          "time_seconds": 97
+        },
+        {
+          "path": "reference-evidence/images/frame-0099.jpg",
+          "sha256": "7f567f4e2535c21152c00d91b392e74fbb4e4b24bf3294e475cbde62450b9829",
+          "time_seconds": 98
+        },
+        {
+          "path": "reference-evidence/images/frame-0100.jpg",
+          "sha256": "ef428390d8c144a7dab4cd9b46d6824100185842c7c4c81e63b3019476c6ca90",
+          "time_seconds": 99
+        },
+        {
+          "path": "reference-evidence/images/frame-0101.jpg",
+          "sha256": "6089e8a36b921eaa438388cb7130a2f485aad27a61a193fc680c19d9dfea3921",
+          "time_seconds": 100
+        },
+        {
+          "path": "reference-evidence/images/frame-0102.jpg",
+          "sha256": "c966c0bac01b29334a0335d572cdadb149f55ba2b8c980d7d6425d8c8f7687e0",
+          "time_seconds": 101
+        },
+        {
+          "path": "reference-evidence/images/frame-0103.jpg",
+          "sha256": "d38eea38d612ba13af6450dc3b99a977571be8b67b2daf4477c6c719478b34a9",
+          "time_seconds": 102
+        },
+        {
+          "path": "reference-evidence/images/frame-0104.jpg",
+          "sha256": "9b2543a9ab3ce6899d9fab9719a804d2f2bac2ffc09f01df896234dbf8bd11f5",
+          "time_seconds": 103
+        },
+        {
+          "path": "reference-evidence/images/frame-0105.jpg",
+          "sha256": "1266fb377872d41350e3a5efc2f2148132e20c312e8a98ffa886f8db4541278f",
+          "time_seconds": 104
+        },
+        {
+          "path": "reference-evidence/images/frame-0106.jpg",
+          "sha256": "20119e08f68f22313ff117525ad65895a688256c15a6881fac8c28cf843ff4fa",
+          "time_seconds": 105
+        },
+        {
+          "path": "reference-evidence/images/frame-0107.jpg",
+          "sha256": "eafa917bb0d5b5d6b7742bea03c8a07e612da2cb6b2905a25e77485230320f24",
+          "time_seconds": 106
+        }
+      ]
+    },
+    "timeline-repeat-third": {
+      "id": "timeline-repeat-third",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "The third pass from 107 to 144 seconds traverses a similar scene sequence. A white radial pattern appears on the roof at 111 seconds, outdoors at 122 seconds, and in the park at 138 seconds. The figure in the cemetery at 133 to 135 seconds is low or near the ground, unlike the airborne pose in the corresponding scene of the first pass. Determine how visible contact, the white pattern, and sound design relate based on the footage from this pass.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 107,
+        "end_seconds": 144
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0108.jpg",
+          "sha256": "9f7f32b1723062aa014e87b4593e10ed41daf23b1d444548917f5db6febfcdb1",
+          "time_seconds": 107
+        },
+        {
+          "path": "reference-evidence/images/frame-0109.jpg",
+          "sha256": "fb3fad7bde19c36a1e558ececfc710814bb742abbfe625a7965d7dba611103db",
+          "time_seconds": 108
+        },
+        {
+          "path": "reference-evidence/images/frame-0110.jpg",
+          "sha256": "a9746e3210acd1159e2164d2576268a15ed2f6ea30d2b92c1e2a87cb2fc58ecc",
+          "time_seconds": 109
+        },
+        {
+          "path": "reference-evidence/images/frame-0111.jpg",
+          "sha256": "b84c770ddc1f83d5717541ff5132c2430126eba952e2b9c0370d9c8e381e3168",
+          "time_seconds": 110
+        },
+        {
+          "path": "reference-evidence/images/frame-0112.jpg",
+          "sha256": "cdb5a0bd25c7ba3234af2467bf4c5fd59b04483b842f626773ecc972861fd633",
+          "time_seconds": 111
+        },
+        {
+          "path": "reference-evidence/images/frame-0113.jpg",
+          "sha256": "8c6f18afe8d5b7c91a98d5689e0f536adf90e806e35e72c02f9a1ff66b73d5fc",
+          "time_seconds": 112
+        },
+        {
+          "path": "reference-evidence/images/frame-0114.jpg",
+          "sha256": "56e8e80e5aff6e4c248d04e1567e0b1c2485571618b5534d4150a7846dc0ed46",
+          "time_seconds": 113
+        },
+        {
+          "path": "reference-evidence/images/frame-0115.jpg",
+          "sha256": "028ade28b581ca591a210306a3283fd0312e0c096b79500619e1d29408b5efe4",
+          "time_seconds": 114
+        },
+        {
+          "path": "reference-evidence/images/frame-0116.jpg",
+          "sha256": "3d8f24c98f5bc19fd2c59aac5807f8c6555134941814c7be755fb25567a17ccb",
+          "time_seconds": 115
+        },
+        {
+          "path": "reference-evidence/images/frame-0117.jpg",
+          "sha256": "c4ec632bcff130d8c788b4517e7aa31a72bb614a87c23c829f9683f94a91abbb",
+          "time_seconds": 116
+        },
+        {
+          "path": "reference-evidence/images/frame-0118.jpg",
+          "sha256": "ae3af692934eca88325ea55f54ce35b7738eddf05630a46a5589d5e80d932930",
+          "time_seconds": 117
+        },
+        {
+          "path": "reference-evidence/images/frame-0119.jpg",
+          "sha256": "0aec9c0de8f0f5f5768fae555ec377b517abef0b57ee31a04557adc5b5c50a53",
+          "time_seconds": 118
+        },
+        {
+          "path": "reference-evidence/images/frame-0120.jpg",
+          "sha256": "cf1430218fb75e20123e4ec488c80aef6ce8998f19959b53263250d59bca19a1",
+          "time_seconds": 119
+        },
+        {
+          "path": "reference-evidence/images/frame-0121.jpg",
+          "sha256": "0446f07ee7be40bb0ee7372281222a7afc82661518cacefced1a4e5c42b7c4cd",
+          "time_seconds": 120
+        },
+        {
+          "path": "reference-evidence/images/frame-0122.jpg",
+          "sha256": "a5bab721c38c25b5f1d4e03a0412e3c7f05c13ecdb19e1fdb15a3acc955c9a82",
+          "time_seconds": 121
+        },
+        {
+          "path": "reference-evidence/images/frame-0123.jpg",
+          "sha256": "30c48a1661e4de5f20759a41c699e26edb832dbe4b254fdea4df23e6c5820886",
+          "time_seconds": 122
+        },
+        {
+          "path": "reference-evidence/images/frame-0124.jpg",
+          "sha256": "b82d734b6a86bbaa50f745bc8ad9431e07d0022519e1d53fffe540b2028d5add",
+          "time_seconds": 123
+        },
+        {
+          "path": "reference-evidence/images/frame-0125.jpg",
+          "sha256": "672332e9c592fe3e0e03a00c8f73b72852c97875416f987c78ae7df01bf65d90",
+          "time_seconds": 124
+        },
+        {
+          "path": "reference-evidence/images/frame-0126.jpg",
+          "sha256": "7f6044ae3765554979c782d840c60887b13bc8576627678412216f602d54a1be",
+          "time_seconds": 125
+        },
+        {
+          "path": "reference-evidence/images/frame-0127.jpg",
+          "sha256": "ac613493f4133bd1b928c1959834e1b6d3df4474b43544e47d663358eb7c2e9b",
+          "time_seconds": 126
+        },
+        {
+          "path": "reference-evidence/images/frame-0128.jpg",
+          "sha256": "d3c194cdfb549367121b8ee6ae16626670c4f32a9ef3c35f8982e4b898ac88c5",
+          "time_seconds": 127
+        },
+        {
+          "path": "reference-evidence/images/frame-0129.jpg",
+          "sha256": "28f1af1afab557cfa9857b9c5b2155802ab9948226c75af76b5e546b205d8b6c",
+          "time_seconds": 128
+        },
+        {
+          "path": "reference-evidence/images/frame-0130.jpg",
+          "sha256": "b749f58913f19c045a287e7320e525069802c98f8e239abf58fa72d8ce1d6fe2",
+          "time_seconds": 129
+        },
+        {
+          "path": "reference-evidence/images/frame-0131.jpg",
+          "sha256": "c27f36e51b2cd2341d138ed52360da9de9b814bbd4bb11983c67c58b088b7387",
+          "time_seconds": 130
+        },
+        {
+          "path": "reference-evidence/images/frame-0132.jpg",
+          "sha256": "6c39af906163d4231d4f9fb2e7a75afc1e597c3b8127ca1289ba054eb972be28",
+          "time_seconds": 131
+        },
+        {
+          "path": "reference-evidence/images/frame-0133.jpg",
+          "sha256": "3220de457a2071088d84f94a8c07949855c25c8717465712157a40698fb8e7ed",
+          "time_seconds": 132
+        },
+        {
+          "path": "reference-evidence/images/frame-0134.jpg",
+          "sha256": "1cdb06b6b0ea2a1f9500492901a80a2118a6f303374cbd0e81a4bb1ddbcd54ac",
+          "time_seconds": 133
+        },
+        {
+          "path": "reference-evidence/images/frame-0135.jpg",
+          "sha256": "b3cdbb7b88c39905696940a9978c14fd58eb4f77aa5178f54be58bd7d8eff135",
+          "time_seconds": 134
+        },
+        {
+          "path": "reference-evidence/images/frame-0136.jpg",
+          "sha256": "94b3916ba9e7732c4c2c0069347f6fe2694370842ac2a0ab2ba55ef8a30dd903",
+          "time_seconds": 135
+        },
+        {
+          "path": "reference-evidence/images/frame-0137.jpg",
+          "sha256": "ffb44520c99e8ef55fb2d5cf487670fd465bc2b65cf507e0b7a11cff9b08d820",
+          "time_seconds": 136
+        },
+        {
+          "path": "reference-evidence/images/frame-0138.jpg",
+          "sha256": "9ce47f83691b122519d73bdfcdc0c463cfbc8595546455c2a39cdfe9827252dc",
+          "time_seconds": 137
+        },
+        {
+          "path": "reference-evidence/images/frame-0139.jpg",
+          "sha256": "22d58ac8603e0ff563f635835175b6435e85a0c34679ed1375ec4f74579e716d",
+          "time_seconds": 138
+        },
+        {
+          "path": "reference-evidence/images/frame-0140.jpg",
+          "sha256": "8fae6f631a0f430d025d5b28d7b45a0224a6fd0c8c839baf65e71680b5daca9f",
+          "time_seconds": 139
+        },
+        {
+          "path": "reference-evidence/images/frame-0141.jpg",
+          "sha256": "4a7127213bb464a0cd8c3d38ef5ce4da33e5deb537ee1654b91d8f6d3f88b27c",
+          "time_seconds": 140
+        },
+        {
+          "path": "reference-evidence/images/frame-0142.jpg",
+          "sha256": "7405267685ad0844fee31f5edf1fa070691eae552c45dea09dd42eb86314fc0c",
+          "time_seconds": 141
+        },
+        {
+          "path": "reference-evidence/images/frame-0143.jpg",
+          "sha256": "340cefc90b0a956980cc6448c85df08a59940d37c6280bb3e8a0e02b59538b00",
+          "time_seconds": 142
+        },
+        {
+          "path": "reference-evidence/images/frame-0144.jpg",
+          "sha256": "5567310578dbb6e3abe004a5a2d56474e9ab572f56dc9930d271821a4cf1da4c",
+          "time_seconds": 143
+        },
+        {
+          "path": "reference-evidence/images/frame-0145.jpg",
+          "sha256": "6bf6bcbf446478446d6feae9a34c3338851f0b121a1a67b3c33848d7222a2b57",
+          "time_seconds": 144
+        }
+      ]
+    },
+    "timeline-cafe-third": {
+      "id": "timeline-cafe-third",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "Return to the café at 145–154 seconds; enter from the lower left at 145 seconds, then proceed to the counter and central seating area; at 153–154 seconds, the posture of the person, arm, and chair changes",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 145,
+        "end_seconds": 154
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0146.jpg",
+          "sha256": "ed13e8b0812f4fc10b65678435f6668c3d66aa59e5415140be57d9b069b5fc31",
+          "time_seconds": 145
+        },
+        {
+          "path": "reference-evidence/images/frame-0147.jpg",
+          "sha256": "13ef7f0c1807ed1abbf7816ef6727b95eb0ef0e8ea7d1ef8b2887f3f38bc5d2c",
+          "time_seconds": 146
+        },
+        {
+          "path": "reference-evidence/images/frame-0148.jpg",
+          "sha256": "dd757c83e0405199e35a4e93e7c5b3dbef50b5a9d5372aec52ebf9c474792949",
+          "time_seconds": 147
+        },
+        {
+          "path": "reference-evidence/images/frame-0149.jpg",
+          "sha256": "db7c34119a59940404e8cba15acc5d2ab16f42222bc60b2c62a04c1f156e3125",
+          "time_seconds": 148
+        },
+        {
+          "path": "reference-evidence/images/frame-0150.jpg",
+          "sha256": "904f041629fb7faf1e9c4ec063862dd8d4fc5c6f9bcf55138c98e533f0252db6",
+          "time_seconds": 149
+        },
+        {
+          "path": "reference-evidence/images/frame-0151.jpg",
+          "sha256": "5dd6bac2858aee94fbb49fcc549411ee75ffff8ce02b34f772425434afc77ff0",
+          "time_seconds": 150
+        },
+        {
+          "path": "reference-evidence/images/frame-0152.jpg",
+          "sha256": "36e90bc7d10a7dbae6356a9da8100ab236ec7280ed307273a078a189bab1d735",
+          "time_seconds": 151
+        },
+        {
+          "path": "reference-evidence/images/frame-0153.jpg",
+          "sha256": "a4b620693f7079fefbbbce684f61f390b52c1e8078a59e2ae1e8596b20a56e07",
+          "time_seconds": 152
+        },
+        {
+          "path": "reference-evidence/images/frame-0154.jpg",
+          "sha256": "2c0ae88b6c81a553bc3084b4a1808b2ca61e8bd07277e84a83ffdcf93d84d633",
+          "time_seconds": 153
+        },
+        {
+          "path": "reference-evidence/images/frame-0155.jpg",
+          "sha256": "bcfe99b626de490fb0b68bfedd2f41dada0f7ad6ed548a74b8d31304f1b5df17",
+          "time_seconds": 154
+        }
+      ]
+    },
+    "timeline-closing-room": {
+      "id": "timeline-closing-room",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "The scene transitions from a cafe to a dark room at 155 seconds; from 156 to 160 seconds, a person is seated in a dim room surrounded by tables, chairs, shelves, and objects on the floor. The ending is not a continuous running scene.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 155,
+        "end_seconds": 160
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0156.jpg",
+          "sha256": "b23998c0f8d159102f670c0045e9092ccf20e265e4a8dc4b175b8343fc68c3ad",
+          "time_seconds": 155
+        },
+        {
+          "path": "reference-evidence/images/frame-0157.jpg",
+          "sha256": "fa1a1aae1c3e926fbb18245314f6c8a67a1db62c5d55b908a6ed10fccc0a162d",
+          "time_seconds": 156
+        },
+        {
+          "path": "reference-evidence/images/frame-0158.jpg",
+          "sha256": "8daa9f330af37df8a77fbe3daa0cf05089472d08721e0b6654392ce1eaea3ba9",
+          "time_seconds": 157
+        },
+        {
+          "path": "reference-evidence/images/frame-0159.jpg",
+          "sha256": "51394aa245a88809c02d21e010e367f8c1e3c40cabaf85fcb0c9ca51cb3f623d",
+          "time_seconds": 158
+        },
+        {
+          "path": "reference-evidence/images/frame-0160.jpg",
+          "sha256": "1102669ed87bc95ca558af186881106bfaf6cca8466cf0f6a375dfe6411d743a",
+          "time_seconds": 159
+        },
+        {
+          "path": "reference-evidence/images/frame-0161.jpg",
+          "sha256": "60feb11ee5abe7b56ea1ffa0a611c8b030c623a8be5c9e0330eae523137748b2",
+          "time_seconds": 160
+        }
+      ]
+    },
+    "timeline-credits-and-end": {
+      "id": "timeline-credits-and-end",
+      "source_label": "coffee_run_silent.mp4",
+      "summary": "The screen is black from 161 to 164 seconds, shows production credits and end cards from 165 to 179 seconds, and is black again from 180 to 184 seconds. Complete delivery must retain these ending images. The condition against adding dialogue or music applies to the credits. The source's last frame is numbered 4429 at 184.541667 seconds. The total duration is 4430/24 seconds.",
+      "locator": {
+        "kind": "video",
+        "start_seconds": 161,
+        "end_seconds": 184
+      },
+      "scope": "exact_integer_seconds_with_full_ordered_frame_features",
+      "limits": [
+        "Check the 185 images sampled from the source footage at n=24t one by one. State only observed states and their order. Do not infer exact contact frames or unseen actions from one-second samples."
+      ],
+      "images": [
+        {
+          "path": "reference-evidence/images/frame-0162.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 161
+        },
+        {
+          "path": "reference-evidence/images/frame-0163.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 162
+        },
+        {
+          "path": "reference-evidence/images/frame-0164.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 163
+        },
+        {
+          "path": "reference-evidence/images/frame-0165.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 164
+        },
+        {
+          "path": "reference-evidence/images/frame-0166.jpg",
+          "sha256": "5d3f1180c242cbfb59d303c1f23595ca1b1870aa9633de436ea66b70e4a8f2dc",
+          "time_seconds": 165
+        },
+        {
+          "path": "reference-evidence/images/frame-0167.jpg",
+          "sha256": "9f82556468ee26a81f5e50d57091fa313689a254a434b51347973e39b6cb7c1e",
+          "time_seconds": 166
+        },
+        {
+          "path": "reference-evidence/images/frame-0168.jpg",
+          "sha256": "6ecb6fbc8ffd46fe353c297ae311d56ef2e5da6e89c97567a54bf76ff55ef4b1",
+          "time_seconds": 167
+        },
+        {
+          "path": "reference-evidence/images/frame-0169.jpg",
+          "sha256": "0b33dff4532f61ecd37c54cb13e2e4c438fbe09243c1a9f8cb47204d9e226d41",
+          "time_seconds": 168
+        },
+        {
+          "path": "reference-evidence/images/frame-0170.jpg",
+          "sha256": "25b7328d4e30cecd4ea9f8fede30c1e612b10c4b736a92edef0fe56f0bfc3390",
+          "time_seconds": 169
+        },
+        {
+          "path": "reference-evidence/images/frame-0171.jpg",
+          "sha256": "8108064cf8eed107068b332b73050fcd44d36a7859d5b12d7e8cad4ad21122e9",
+          "time_seconds": 170
+        },
+        {
+          "path": "reference-evidence/images/frame-0172.jpg",
+          "sha256": "054ce9c310915bca62eee5adbd07a194ee64104ee8fd4577b5b7d174c5b524eb",
+          "time_seconds": 171
+        },
+        {
+          "path": "reference-evidence/images/frame-0173.jpg",
+          "sha256": "b119679bc04230a957bb40cac93dc7f5d348871cadb19460b0ae1166ef65ca9f",
+          "time_seconds": 172
+        },
+        {
+          "path": "reference-evidence/images/frame-0174.jpg",
+          "sha256": "f473cf25f3f6227880e3e7dda140c4a2436dd213e8edbab51f888bd05d2cd17c",
+          "time_seconds": 173
+        },
+        {
+          "path": "reference-evidence/images/frame-0175.jpg",
+          "sha256": "5d3fc96577415091a2cf8c0bad55ccc630dd631db514f03876e448d61bc79e65",
+          "time_seconds": 174
+        },
+        {
+          "path": "reference-evidence/images/frame-0176.jpg",
+          "sha256": "5f72d03c3667c6a786d89bf9d7fb206f34e6717d2d093d0edc6eb53d7e04f97d",
+          "time_seconds": 175
+        },
+        {
+          "path": "reference-evidence/images/frame-0177.jpg",
+          "sha256": "f773ab8807c791a7d59b67e1a21d408edf089e36878b64102da26cb26bea81ae",
+          "time_seconds": 176
+        },
+        {
+          "path": "reference-evidence/images/frame-0178.jpg",
+          "sha256": "b21aa957379b17c79c43528eda70b290f36a05f8580e344dc30b807ed3fd8305",
+          "time_seconds": 177
+        },
+        {
+          "path": "reference-evidence/images/frame-0179.jpg",
+          "sha256": "639f9db038fb4d7e0079432b727f349a7ae48a8b6544be569b1b6d18d79959e7",
+          "time_seconds": 178
+        },
+        {
+          "path": "reference-evidence/images/frame-0180.jpg",
+          "sha256": "2139e65c1756e8acca272fc5a1c4c80792d59d5b1b00c93e449925a418ae74aa",
+          "time_seconds": 179
+        },
+        {
+          "path": "reference-evidence/images/frame-0181.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 180
+        },
+        {
+          "path": "reference-evidence/images/frame-0182.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 181
+        },
+        {
+          "path": "reference-evidence/images/frame-0183.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 182
+        },
+        {
+          "path": "reference-evidence/images/frame-0184.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 183
+        },
+        {
+          "path": "reference-evidence/images/frame-0185.jpg",
+          "sha256": "60d32d048a9921616e43c177d4f3e213374be945aa4ee421c6fe80c6d052e5f2",
+          "time_seconds": 184
+        }
       ]
     }
-  ],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N01",
-        "sources": [
-          "R01",
-          "R03"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N07",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N09",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 4,
-    "negative_count": 3,
-    "functional_count": 0
   }
 }

@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "airflow-commissioning-review",
+  "website_task_id": "v200-164",
+  "display_metadata": {
+    "workflow": "Airflow adjustment commissioning review",
+    "occupation": "HVAC technician",
+    "domain": "Architecture & infrastructure",
+    "scenario_en": "Construction & facility assessment",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an HVAC technician. Reconcile actual residential flowhood adjustment episodes with native LoFlo operating guidance and deliver an honest editable comparison plus annotated functional retest plan with actual commissioning prerequisites.\n\nYour work is for the HVAC commissioning technician and balancing supervisor.\n\n- Provide a useful HVAC comparison of at least two actual adjustment episodes and consequential measurement/adjustment/retest decisions using the real later/intermediate readings and matched instrument guidance.\n- Distinguish displayed/captioned samples, unobserved dampers, edited timing, actual unknown design/terminal/mode/calibration and declared scenario/specification sensitivity.\n- Keep source-linked functional system/episode annotations, useful native-manual/player locators and comparison values consistent.\n- Provide meaningful editable numerical comparison and an actionable baseline/change/recheck plan with matched seal/mode/stability limits, unresolved terminals/design and conditional commissioning holds.\n- Deliver actual editable XLSX and readable annotated PDF with meaningful saved-formula/parameter and native render/read checks.\n\nWork offline in English. The 180 CFM and 10% scenario values are authored retrospective study conditions, not actual building design or selected observed answers. Keep intermediate and later samples distinct, and retain unknown physical terminal mapping/duct topology, mode/seal/calibration and actual design. No field damper command or building acceptance is commissioned; useful actual retest/hold decisions are required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `commissioning-comparison.xlsx`, `annotated-plan.pdf`.\n",
+  "recipient": "the HVAC commissioning technician and balancing supervisor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Explain whether observed adjustments align with measured performance and list unresolved zones. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "commissioning-comparison.xlsx",
-      "purpose": "Primary hvac airflow commissioning handoff output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
       "path": "annotated-plan.pdf",
-      "purpose": "Supporting, reviewable artifact for the hvac airflow commissioning handoff commission."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "commissioning-comparison.xlsx",
+    "annotated-plan.pdf"
   ],
-  "flexible_preferences": [],
-  "id": "v200-164",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A hvac technician is commissioned to reconcile genuine filmed airflow/damper/balancing adjustments with matched real equipment documentation and available test readings. Deliver a native comparison and annotated system/zone plan with unresolved measurements.",
-  "occupation": "HVAC technician",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Airflow adjustment commissioning review.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Airflow adjustment commissioning review"
+  "excluded_artifacts": [],
+  "task_sha256": "9b9efb5729c81ae7910bad5ee4351606732deb14b0e97e3360dfb48314f75046",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

@@ -1,64 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "soil-cover-runoff",
+  "website_task_id": "v200-177",
+  "display_metadata": {
+    "workflow": "Rainfall-simulator soil-cover runoff comparison",
+    "occupation": "Soil scientist",
+    "domain": "Science, environment & geography",
+    "scenario_en": "Environmental & geographic investigation",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a soil scientist. Deliver the substantive erosion / runoff comparison and source-fitted paired sampling map.\n\nYour work is for a simulated soil-process / monitoring scientist.\n\n- Make substantive source-specific per-tray runoff / percolation comparisons and at least two consequential measured-condition / investigation decisions.\n- Separate qualitative images, source-reported nominal conditions / ASR, actual measured unknowns, unit / rig / other-study limits and treatment / compaction hypotheses.\n- Keep specimen / tray / path IDs, original-player anchors, collection-phase movement and scientific priorities aligned across map / workbook.\n- Deliver reusable native workbook with paired-path sampling,40-bottle budget including blanks / technical duplicates, unit / nominal-condition checks and meaningful plan-change consequences.\n- Deliver readable editable vector map with usable source / proposed / measurement scope.\n\nWork offline in English. Reported approximately 1 inch /5minutes /25percent are source claims, not calibrated target measurements or physical durations inferred from the movie. Preserve runoff versus percolation identity through moved jugs; colour / apparent levels are not absolute sediment mass / litres. A maximum40-bottle follow-up budget is explicitly synthetic; technical duplicates do not establish independent field treatment replication.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `erosion-comparison.xlsx`, `sampling-map.svg`.\n",
+  "recipient": "a simulated soil-process / monitoring scientist",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Link visible erosion patterns to measured conditions without overclaiming treatment effect. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "erosion-comparison.xlsx",
-      "purpose": "Primary erosion-site field comparison output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The vector diagram must label relationships and remain readable when scaled.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "other",
       "path": "sampling-map.svg",
-      "purpose": "Supporting, reviewable artifact for the erosion-site field comparison commission."
+      "format": "svg",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed rill formation, sediment movement, ground cover, and changes after treatment with soil tests, slope survey, rainfall record, and plot layout, then link visible erosion patterns to measured conditions without overclaiming treatment effect.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use7 to9 formal input files. Explicitly adapt the parent multiple-field-event / image / private-log quota to one complete real simulator demonstration and distinct compatible phases before native acquisition. Retain soil-scientist erosion / runoff comparison, source / measured-condition reasoning, non-causal uncertainty, consequential sampling decisions and both original XLSX / SVG outputs. View-relative sample positions are not fabricated field GPS. If actual ground-cover / water or sediment comparison and usable condition evidence are absent, reject the candidate instead of replacing the occupational core with generic notes."
+  "assessed_artifacts": [
+    "erosion-comparison.xlsx",
+    "sampling-map.svg"
   ],
-  "flexible_preferences": [],
-  "id": "v200-177",
-  "input_requirements": [
-    "One complete authentic original UConn Rainfall Simulator recording, public platform upload24November2023, with recoverable parallel soil-condition / rainfall / collection phases; original native1280x720 platform representation and metadata. Do not replace actual process evidence with only a lecture or source thumbnail.",
-    "Original publisher / platform records, authentic native rainfall-simulator method / calibration reference and two authentic other-site / method-version archives. Preserve genuine measured / attributed condition scope; missing target soil, slope, rainfall calibration or plot coordinates remain unknown, never copied from another method.",
-    "Explicit recipient comparison / sampling commission and concise offline production skill. Source pictures may support the native outputs but are not solved contextual input images."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A soil scientist must compare the complete original UConn Extension Rainfall Simulator demonstration across recoverable soil-cover / runoff phases. Link visible ground-cover and water / sediment movement to actual measured or explicitly attributed demonstration conditions, distinguish unavailable field measurements from demonstrated outcomes, and design a defensible comparative sampling map without claiming treatment efficacy from an edited educational demonstration. Retain editable erosion-comparison workbook and sampling SVG.",
-  "occupation": "Soil scientist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to link visible erosion patterns to measured conditions without overclaiming treatment effect. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Actual parallel cover / runoff or sediment observations and collection / measurement context in the real simulator demonstration. Do not infer actual erosion mass, rill geometry or field treatment change from uncalibrated appearance.",
-      "id": "case-observations"
-    },
-    {
-      "decision_impact": "Cross-phase comparison grounds collection / follow-up decisions while avoiding unsupported field replication or causal efficacy claims.",
-      "description": "Compare recoverable compatible source phases / sampling positions; preserve actual temporal relation and source condition scope.",
-      "id": "cross-video-continuity"
-    }
-  ],
-  "workflow": "Rainfall-simulator soil-cover runoff comparison"
+  "excluded_artifacts": [],
+  "task_sha256": "208a477252a6a9ece07f9748ee68a3a293868938f2b06f82bea4f9290439f91d",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

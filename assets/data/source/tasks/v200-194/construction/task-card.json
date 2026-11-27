@@ -1,73 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "warehouse-case-flow",
+  "website_task_id": "v200-194",
+  "display_metadata": {
+    "workflow": "Warehouse case-flow station pilot",
+    "occupation": "Logistics specialist",
+    "domain": "Business & operations",
+    "scenario_en": "Logistics & transport scheduling",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\nYour work is for a simulated warehouse logistics improvement lead.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `warehouse-flow.svg`, `station-proposal.xlsx`, `pilot-plan.docx`.\n",
+  "recipient": "a simulated warehouse logistics improvement lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Remove avoidable handling while maintaining traceability and safe access. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The vector diagram must label relationships and remain readable when scaled.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "other",
       "path": "warehouse-flow.svg",
-      "purpose": "Primary warehouse flow and station redesign output for the commissioning recipient."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "station-proposal.xlsx",
-      "purpose": "Supporting, reviewable artifact for the warehouse flow and station redesign commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "docx",
       "path": "pilot-plan.docx",
-      "purpose": "Supporting, reviewable artifact for the warehouse flow and station redesign commission."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed queue formation, repeated handling, path crossing, and delay at each work station with warehouse plan, order volumes, shift roster, and safety aisle rules, then remove avoidable handling while maintaining traceability and safe access.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use 6 to 10 formal input files. Public complete demonstration sequences explicitly replace the unavailable full-shift multi-camera and 15–20-file quotas; preserve actual observed transfer / handling / path analysis, native station pilot arithmetic, traceability and safe access. Do not present demonstrations as measured shift throughput or infer hidden congestion."
+  "assessed_artifacts": [
+    "warehouse-flow.svg",
+    "station-proposal.xlsx",
+    "pilot-plan.docx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-194",
-  "input_requirements": [
-    "One to three complete authentic externally published warehouse-system / workcell demonstrations with original project identity and recoverable source-player positions.",
-    "Original source / equipment context, two authentic adjacent project / system records, explicitly simulated pilot order / roster / aisle constraints and one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A logistics specialist must map real receiving / transfer / case-picking / outbound handoffs from complete public warehouse-cell demonstration footage and design a limited station-layout / handling pilot. Preserve cargo / SKU traceability and safe access, distinguish observed path / handling evidence from manufacturer throughput claims and unmeasured full-shift congestion, and deliver an editable flow map, station proposal and pilot plan.",
-  "occupation": "Logistics specialist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to remove avoidable handling while maintaining traceability and safe access. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Actual case / pallet transfer, workcell access, repeat handling / staged waiting and path relationships in complete authentic demonstrations.",
-      "id": "case-observations"
-    },
-    {
-      "decision_impact": "Comparison across video files tests whether the judgment remains valid beyond a single excerpt.",
-      "description": "A second task-video view or interval must show a compatible angle, earlier or later phase, or response from the same case, with its time relationship recoverable.",
-      "id": "cross-video-continuity"
-    }
-  ],
-  "workflow": "Warehouse case-flow station pilot"
+  "excluded_artifacts": [],
+  "task_sha256": "8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

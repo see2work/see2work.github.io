@@ -8,11 +8,11 @@ Your work is for Early-years special-education lead and classroom staff implemen
 
 - Use both independent actual routines to make usable cue/sequence/arrival/wait/change/recovery supports, with at least three concrete teaching decisions tied to actual board/chart/floor/adult-child context and speech. Keep scene identity and edited schedule variations clear.
 - Separate recorded action, teacher source explanation, dated method and proposed individual support. No diagnosis/IEP/preference/causal behavior/mastery/latency or measured prompt-fading outcome is invented; preserve choice/help/access.
-- Apply actual dated2008 visual transition/check/finished background conditionally, distinguishing a recognized cue from an untested symbol. Correctly scope real2022 quiet-space and separate voice objects; no punitive isolation or default communication prescription.
+- Apply actual dated 2008 visual transition/check/finished background conditionally, distinguishing a recognized cue from an untested symbol. Correctly scope real2022 quiet-space and separate voice objects; no punitive isolation or default communication prescription.
 - Provide existing-role preparation, precise presentation/arrival/wait actions and consistent prompt/recovery sequence, a short staff rehearsal and three future opportunities with observable checks and conditional fading/continue/reteach/pause-review rules. Future results/input/approval blank.
 - Produce readable usable printable PDF cue panels and editable consistent DOCX. Actually read/render/inspect all PDF pages and read/edit/save/reopen DOCX separately.
 
-Work offline in English. Two independent public teaching examples, not a linked individual history or a diagnostic/performance assessment. Actual original English PCM automatically analyzed; native transcripts used privately, not manually certified audio or exact ASR word timing. Dated2008 background and real separate teaching objects are not individualized prescriptions; future trial/input/approval unperformed.
+Work offline in English. Two independent public teaching examples, not a linked individual history or a diagnostic/performance assessment. Use the original English audio. No verified transcript or exact word timings are supplied. Dated 2008 background and real separate teaching objects are not individualized prescriptions; future trial/input/approval unperformed.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `transition-cards.pdf`, `staff-guide.docx`.

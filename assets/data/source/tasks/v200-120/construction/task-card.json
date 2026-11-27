@@ -1,60 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "gameplay-level-revision",
+  "website_task_id": "v200-120",
+  "display_metadata": {
+    "workflow": "Gameplay level revision",
+    "occupation": "Game level designer",
+    "domain": "Software & interaction",
+    "scenario_en": "Games & interactive narrative",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a game level designer. Revise and verify the actual native second-level rolling challenge from genuine gameplay and project rules, with an editable runnable source ZIP and inspectable source-aware change map.\n\nYour work is for the native puzzle-game level design lead.\n\n- Deliver a useful actual native intermediateLevel2 geometry/cue/pacing revision that responds to filmed adjacent-level context and preserves original rolling challenge.\n- Separate source demonstration, native revisions/compatibility fixes, authored pacing target, actual verification and unperformed player validation.\n- Provide readable editable change map showing actual source/revised geometry, route/cue decisions and source-player rationale.\n- Verify actual native solvability/route, supported moves, upright target, fall/restart and pause behavior; preserve meaningful future playtest questions.\n- Deliver editable runnable C++maps/assets/build guidance and readable editableSVG with actual local compile/render/reopen checks.\n\nWork offline in English. Optimal challenge target of 8 to 14 moves is prospective and authored, not observed player difficulty. Preserve original rules, neighboring levels, assets/license and meaningful failed-move/retry behavior. No live external service or actual new player study is required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `level-revision.zip`, `playtest-map.svg`.\n",
+  "recipient": "the native puzzle-game level design lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Change geometry and cues around observed player behavior while preserving challenge. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The archive must include editable source files and brief instructions for opening or running them offline.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "other",
       "path": "level-revision.zip",
-      "purpose": "Primary playtest route redesign output for the commissioning recipient."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The vector diagram must label relationships and remain readable when scaled.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "other",
       "path": "playtest-map.svg",
-      "purpose": "Supporting, reviewable artifact for the playtest route redesign commission."
+      "format": "svg",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "playtest-map.svg"
   ],
-  "flexible_preferences": [],
-  "id": "v200-120",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A game level designer is commissioned to revise an actual playable open project level or encounter from genuine published gameplay, preserving meaningful challenge while changing geometry/cues/pacing around supported observed behavior. Deliver editable runnable level source and an inspectable change map.",
-  "occupation": "Game level designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Gameplay level revision.",
-      "id": "case-observations"
+      "path": "level-revision.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Gameplay level revision"
+  "task_sha256": "33d163b7535c05b8ac7418764848a78e15e1c774761dc49bc30a7e28899f5648",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

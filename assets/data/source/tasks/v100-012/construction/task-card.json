@@ -1,75 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "charge-look-proof",
+  "website_task_id": "v100-012",
+  "display_metadata": {
+    "workflow": "Charge selective look proof",
+    "occupation": "Colorist",
+    "domain": "Media & communication",
+    "scenario_en": "Film & storytelling",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a colorist. Prepare a selective display-referred look proof for three contrasting Charge shots. Make actual shot-specific readability/emphasis decisions while preserving the film palette and supply a native editable handoff.\n\nYour work is for a post-production look-review lead.\n\n- Choose and apply shot-specific adjustments from actual exposure, subject separation and intentional palette differences. Retain meaningful scene-color relationships and avoid one unconditional neutralizing transform across all selected images.\n- In the primary result, retain usable original source/player context and label consequential observations, attributed context and authored choices/unknowns. Keep original-source identity, scope and applicable source credits clear.\n- In the editable handoff, retain usable original source/player and output references plus material support boundaries. Separate authored parameters/estimates from original production facts and keep other-film library records appropriately scoped.\n- Keep the actual grading/timeline operations editable with local original media, parameters and source/output alignment; the handoff must permit meaningful revision rather than provide only a flattened final movie.\n- Deliver a clear playable three-shot before/after comparison within the public media constraints, with legible labels and preserved source geometry.\n\nWork offline in English. Deliver a 12–30 second, 1280 × 720 look-review.mp4 with labeled before/after views for three actual contrasting shots, plus look-project.zip. Preserve source aspect and useful highlights/subject relationships. Keep actual adjustment parameters and original source/output ranges editable, with local selected source media and opening/revision notes. This is a look-review proof from encoded source, not an original cameraRAWororiginal-studio-grade reconstruction. A silent caption-first comparison is acceptable. Work offline in English, preserve source aspect and credits, and identify new authored changes/estimates without claiming original production data.\nDelivery settings for `look-review.mp4`: width: 1280; height: 720; min duration seconds: 12.0; max duration seconds: 30.0.\nDelivery settings for `look-project.zip`: required members: ['README.md'].\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `look-review.mp4`, `look-project.zip`.\n",
+  "recipient": "a post-production look-review lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Make shot-specific decisions from visible exposure, subject separation and intentional color relationships rather than applying one unconditional neutralizing look.",
-        "Keep the recipient result usable offline and retain native editable structures/dependencies where commissioned.",
-        "Retain original source/time context, adjustment/staging assumptions and material support limits."
-      ],
-      "format": "mp4",
       "path": "look-review.mp4",
-      "purpose": "A concise labeled before/after look review for three contrasting actual shots with preserved picture geometry."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Use the supplied encoded source honestly; do not invent camera RAW, scene-linear primaries, unseen measurements or original production grades.",
-        "Keep the recipient result usable offline and retain native editable structures/dependencies where commissioned.",
-        "Retain original source/time context, adjustment/staging assumptions and material support limits."
-      ],
-      "format": "other",
       "path": "look-project.zip",
-      "purpose": "Editable native timeline or grading project with local selected media, actual adjustment parameters and source/output references."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "difficulty_rationale": "Initial intent: actual shot analysis, temporal/visual tradeoffs and native professional production. Final difficulty follows the inspected evidence subgraph and commissioned scope, not file counts or video length.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Make shot-specific decisions from visible exposure, subject separation and intentional color relationships rather than applying one unconditional neutralizing look.",
-    "Use the supplied encoded source honestly; do not invent camera RAW, scene-linear primaries, unseen measurements or original production grades."
+  "assessed_artifacts": [
+    "look-review.mp4"
   ],
-  "flexible_preferences": [
-    "Different supported intervals, aesthetics and production routes are acceptable when the recipient needs and source scope are met."
-  ],
-  "id": "v100-012",
-  "input_limits": {
-    "max_files": 9,
-    "max_images": 1,
-    "max_records": 7,
-    "min_files": 6,
-    "min_images": 0,
-    "min_records": 4
-  },
-  "input_requirements": [
-    "The original full publishedChargeanimatedfilmwithrecoverablesourceidentity,dateandcredits.",
-    "Originalfilmpublication/licensingrecordsandtwogenuineadjacentopen-filmarchiverecordswhoseprojectapplicabilitycanbechecked.",
-    "AnexplicitlyauthoredrecipientcommissionandgenericterminalproductionSKILLforthenativedeliverable."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Prepare a short display-referred look proof for selected contrasting film shots, improving the requested viewing emphasis while preserving the source storytelling palette. Supply a native editable handoff that another colorist can inspect and revise. This is an explicitly authored post-production review commission using a published fictional animated film, not a real factory incident record.",
-  "occupation": "Colorist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "A plot synopsis or production press record cannot determine a feasible tracking interval, selective look, cut, scope estimate or proxy pose.",
-      "description": "Actual visible character/prop relationships, lighting, motion, surface geometry, occlusion and/or pose silhouettes must determine the chosen production work.",
-      "id": "shot-properties"
-    },
-    {
-      "decision_impact": "Single unrelated stills cannot establish motion/occlusion, contrast between shots or whether a proposed story beat belongs before the resolution.",
-      "description": "The film must provide inspectable changes across source intervals and story/action context for a meaningful production choice.",
-      "id": "temporal-context"
+      "path": "look-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Charge selective look proof"
+  "task_sha256": "419f2dae1a2657209fe52bbc7e24c7f5d85219a2f8d6c369ca0a6bc9eff4e10a",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

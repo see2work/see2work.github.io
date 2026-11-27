@@ -1,68 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "brompton-folding-graphic",
+  "website_task_id": "v200-108",
+  "display_metadata": {
+    "workflow": "Brompton folding commuter graphic",
+    "occupation": "Graphic designer",
+    "domain": "Media & communication",
+    "scenario_en": "Journalism & visual communication",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a graphic designer. Create the commissioned commuter folding poster, editable SVG master and web proof from the actual local demonstration.\n\nYour work is for a cycle retailer commuter-information designer.\n\n- Produce a usable illustrated folding poster with 8 to10 source-grounded steps whose pictured states and arrows follow the actual demonstration.\n- Preserve useful original-player trace and distinguish observed states from product/source claims and model uncertainty.\n- Keep SVG source states, part labels and source locators consistent with the poster.\n- Deliver an editable vector master plus a legible 1600-pixel-wide web proof consistent with the print design.\n- Export a valid A3 portrait readable print PDF with the stated native production outputs.\n\nWork offline in English. Use an A3 portrait print design and 8 to10 illustrated steps. Retain source-specific order and a compact source/model note. The source is a product demonstration with edited instructional inserts; no universal model certification or promised folding speed.\nDelivery settings for `web-graphic.png`: width: 1600.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `folding-guide.pdf`, `parts-annotations.svg`, `web-graphic.png`.\n",
+  "recipient": "a cycle retailer commuter-information designer",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Make each pictured step correspond to observed mechanism states and avoid ambiguous arrows. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "folding-guide.pdf",
-      "purpose": "Primary folding bicycle instructional graphic output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The vector diagram must label relationships and remain readable when scaled.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "other",
       "path": "parts-annotations.svg",
-      "purpose": "Supporting, reviewable artifact for the folding bicycle instructional graphic commission."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The image must preserve sufficient resolution and legible detail at the requested placement size.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "other",
       "path": "web-graphic.png",
-      "purpose": "Supporting, reviewable artifact for the folding bicycle instructional graphic commission."
+      "format": "png",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed latch order, hand positions, wheel movement, and clearance problems at each step with product parts list, model-specific manual, brand rules, and print dimensions, then make each pictured step correspond to observed mechanism states and avoid ambiguous arrows.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use 6 to 9 formal input files. Simulated working conditions do not establish case facts. All proposed actions absent from the footage must be labeled for testing."
+  "assessed_artifacts": [
+    "folding-guide.pdf",
+    "parts-annotations.svg",
+    "web-graphic.png"
   ],
-  "flexible_preferences": [],
-  "id": "v200-108",
-  "input_requirements": [
-    "One complete externally sourced recording with native audio and original publisher/version provenance.",
-    "The native publisher/product record, two authentic adjacent project/model archive records, a simulated recipient commission and one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 360,
-  "min_width": 640,
-  "objective": "A graphic designer must build a print-ready commuter folding guide from Brompton Australia’s actual folding demonstration. Use observed mechanism states and clear directional arrows, preserving model uncertainty and the difference between a demonstration and a complete safety manual. Deliver PDF, editable vector annotations and a web image.",
-  "occupation": "Graphic designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to make each pictured step correspond to observed mechanism states and avoid ambiguous arrows. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Continuous hand positions, latch/hinge changes, wheel movement and final folded configuration in the actual demonstration.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Brompton folding commuter graphic"
+  "excluded_artifacts": [],
+  "task_sha256": "0bc1d056bdacfa8e5d08d8d02f52bcda0a72e40d47e9d9ded500af0190a48c91",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

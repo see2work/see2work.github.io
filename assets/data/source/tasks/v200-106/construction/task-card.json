@@ -1,68 +1,45 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "caminandes-foley",
+  "website_task_id": "v200-106",
+  "display_metadata": {
+    "workflow": "Caminandes chase Foley replacement",
+    "occupation": "Sound engineer",
+    "domain": "Media & communication",
+    "scenario_en": "Sound design",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a sound engineer. Deliver the original picture-synchronized replacement Foley pass, editable stem project and cue workbook.\n\nYour work is for a simulated animation sound supervisor.\n\n- Create an original replacement pass supporting actual visible action, dry-ground / body contact, electric events, quiet holds and spatial / shot-scale continuity.\n- Separate source action and existing finished soundtrack from new stylized sound proposals, candidate labels and actual auditory-review limits.\n- Keep cue workbook, source/output seconds, perspective and stem events aligned.\n- Deliver real separate 48 kHz stereo stems, editable event / rendering source and clear offline reuse instructions.\n- Deliver fully decodable 22-second MP4, real stereo audio and editable cue workbook.\n\nWork offline in English. Use source 48.000–70.000 seconds for a 22-second replacement audio pass; original picture / sound remain supplied as input. Inherited chase labels are not source facts; use actual visible case action. Original recorded, synthesized or hybrid sound is acceptable; disclose auditory-review limits.\nDelivery settings for `sound-designed-film.mp4`: width: 1280; height: 720; min duration seconds: 21.9; max duration seconds: 22.2.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `sound-designed-film.mp4`, `foley-stems.zip`, `cue-sheet.xlsx`.\n",
+  "recipient": "a simulated animation sound supervisor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Use sound to support visible action and spatial continuity without implying events the picture does not show. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The video must play offline with synchronized sound where relevant and make the selected sequence intelligible.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "mp4",
       "path": "sound-designed-film.mp4",
-      "purpose": "Primary night-chase foley and sound design output for the commissioning recipient."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The archive must include editable source files and brief instructions for opening or running them offline.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "other",
       "path": "foley-stems.zip",
-      "purpose": "Supporting, reviewable artifact for the night-chase foley and sound design commission."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "cue-sheet.xlsx",
-      "purpose": "Supporting, reviewable artifact for the night-chase foley and sound design commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed footfalls, clothing movement, surface changes, impact points, and shifts in the filmed environment with picture license record, location notes, available foley materials, and sound delivery settings, then use sound to support visible action and spatial continuity without implying events the picture does not show.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use 6 to 9 formal input files. Simulated working conditions do not establish case facts. All proposed actions absent from the footage must be labeled for testing."
+  "assessed_artifacts": [
+    "sound-designed-film.mp4",
+    "cue-sheet.xlsx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-106",
-  "input_requirements": [
-    "One complete externally sourced recording with native audio and original publisher/version provenance.",
-    "The native publisher/product record, two authentic adjacent project/model archive records, a simulated recipient commission and one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A sound designer must create original synchronized Foley and environmental stems for a simulated replacement sound pass on the action passage in Caminandes Gran Dillama. Match visible footfalls, contact, clothing/body motion and environmental perspective; supply an offline film mix, editable stem project and cue workbook.",
-  "occupation": "Sound engineer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 100,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "The visual sequence is necessary to use sound to support visible action and spatial continuity without implying events the picture does not show. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Chase and contact actions, visible ground surfaces, character motion and changes of shot scale across the actual animation.",
-      "id": "case-observations"
+      "path": "foley-stems.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Caminandes chase Foley replacement"
+  "task_sha256": "9e542eb6c44ea52212ed20764cb430d713a1b254eca5ef6c5c6a69ffed37fa33",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

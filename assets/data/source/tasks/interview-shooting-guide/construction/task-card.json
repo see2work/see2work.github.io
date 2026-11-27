@@ -1,70 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "interview-shooting-guide",
+  "website_task_id": "interview-shooting-guide",
+  "display_metadata": {
+    "workflow": "Illustrated device workflow and field-reference authoring",
+    "occupation": "Technical writer",
+    "domain": "Education & coaching",
+    "scenario_en": "Skills training & guidance",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a technical writer for a simulated content team. Create an offline help site and field reference that let a novice colleague set up and run one indoor, fixed-camera landscape interview with an Osmo Pocket 3 and DJI Mic 2, ending when the recorded take has been checked in playback. Use the supplied operating demonstrations and equipment library, covering the interface generation shown in the footage.\n\nThe available kit is an activated Pocket 3, one Mic 2 transmitter with clip magnet, a charged battery handle and a handle with a 1/4-inch thread, an Osmo Mini Tripod, a blank Kingston Canvas Go!Plus 128 GB UHS-I U3 microSD card, a USB-C PD charger and cable, and compatible digital USB-C headphones. A stable table and normal indoor lighting are available. The interview has one seated speaker and an operator behind the camera. Activation and firmware maintenance have already been handled. File transfer and editing are outside this commission.\n\nYour work is for Training editor of a simulated small content team.\n\n- Join the filmed setup, audio link, menu, framing, recording and playback states into a coherent novice shooting path with prerequisites, actions and observable results. Extract and annotate useful device or screen frames yourself, with local source filenames and times.\n- Provide stage navigation, a resettable checklist and supported checks when an expected state is absent. Reconcile interface and connection differences and distinguish filmed behavior from manual advice.\n- Keep the editable HTML site's assets inside guide/, with local navigation and readable desktop and mobile layouts.\n- Condense preparation, recording and wrap-up checks into a two-page A4 duplex reference with legible key illustrations, consistent terms and links to detailed guide stages.\n\nUse English for notes, intermediate work and deliverables. Work offline within the supplied workspace, using the local materials and installed tools.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `guide/index.html`, `interview-quick-reference.pdf`.\n",
+  "recipient": "Training editor of a simulated small content team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Provide a coherent shooting path with prerequisites, actions and observable results, illustrated by solver-extracted annotated video frames and source/time references.",
-        "Include stage navigation, a resettable guided checklist and supported checks when an expected state is absent; reconcile interface differences and distinguish filmed behavior from manual advice.",
-        "Keep local assets and navigation functional and the guide readable at desktop/mobile widths."
-      ],
-      "format": "other",
       "path": "guide/index.html",
-      "purpose": "Editable offline help site with assets inside guide/."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Condense essential preparation, recording and wrap-up checks with legible key illustrations, consistent terminology and links back to detailed guide stages."
-      ],
-      "format": "pdf",
       "path": "interview-quick-reference.pdf",
-      "purpose": "A4 duplex field reference."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Join function-oriented demonstrations into an executable procedure, reconcile states and produce learning/field formats. Removing video loses actual interface imagery and the evidence needed to validate segment transitions.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use activated Osmo Pocket 3 and DJI Mic 2 for one indoor interview, ending at playback confirmation. Deliver the guide and field reference in English."
+  "assessed_artifacts": [
+    "guide/index.html",
+    "interview-quick-reference.pdf"
   ],
-  "flexible_preferences": [
-    "Prefer continuous demonstrations from a compatible interface generation, with complementary videos for distinct setup, shooting and confirmation stages."
-  ],
-  "id": "j09-f1",
-  "input_requirements": [
-    "Complementary Pocket 3/Mic 2 demonstrations covering setup, pairing, menus, framing, recording, audio checks and playback; compatible devices and interfaces.",
-    "A novice-user commission for an indoor fixed-camera landscape interview, specifying available activated equipment, storage and supports.",
-    "Complete compatible DJI manuals and any necessary firmware record, a procedural-writing reference and one illustrated-web/print production SKILL.md.",
-    "Two real camera-archive distractors, such as Pocket 2 and first-generation DJI Mic manuals."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 1080,
-  "min_width": 1920,
-  "objective": "For a simulated content team, create an English offline Pocket 3/Mic 2 interview-shooting guide and A4 field reference. Reconstruct a complete procedure from filmed operations, using extracted and annotated device/screen states.",
-  "occupation": "Technical writer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-31",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 7,
-  "video_count_min": 5,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines actual action locations, sequence and completion cues.",
-      "description": "Continuous installation/pairing actions show physical relationships and before/after indicators or screens.",
-      "id": "physical-setup-and-audio-link"
-    },
-    {
-      "decision_impact": "Determines which visual state pairs explain where to act and what changes.",
-      "description": "Touch targets, menu layers, controls and framing changes are legible enough for annotated source illustrations.",
-      "id": "screen-navigation-and-framing"
-    },
-    {
-      "decision_impact": "Exposes prerequisites at cross-video joins; manuals cannot supply the filmed feedback or required source-derived illustrations.",
-      "description": "Recording, audio checking and playback retain identifiable segment entry/exit states.",
-      "id": "recording-state-and-workflow-closure"
-    }
-  ],
-  "workflow": "Illustrated device workflow and field-reference authoring"
+  "excluded_artifacts": [],
+  "task_sha256": "0754bd17a8306d69aadbe58c4feef51418cfc54d08ac0988ab25766cc6ce1820",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

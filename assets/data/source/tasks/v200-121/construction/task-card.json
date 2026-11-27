@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "floor-cleaner-use-research",
+  "website_task_id": "v200-121",
+  "display_metadata": {
+    "workflow": "Floor-cleaner multi-household use research",
+    "occupation": "Market researcher and marketing specialist",
+    "domain": "Business & operations",
+    "scenario_en": "Business decisions & services",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a market researcher and marketing specialist. Turn three separate real S5-family household creator recordings into bounded editable qualitative use coding and an actionable campaign/message research brief grounded in actual behavior, attributed experiences and genuine manufacturer scope.\n\nYour work is for a simulated household-product marketing research lead.\n\n- Code actual setup, use and aftercare evidence across all three separate creator cases, with original-player locators, basis and model/session scope; separate sampled activity from attributed opinion.\n- Identify supported repeated needs/friction using explicit case-level versus episode denominators; explain disagreement and opportunity limits rather than claiming representative prevalence or measured efficacy.\n- Compare actual case evidence with genuine campaign and bounded care instructions; resolve region/variant and other-model applicability, creator workaround, and staged-versus-natural behavior limits.\n- Provide prioritized practical message/content recommendations with evidence, proposed wording, tradeoffs, owner, and future validation design; do not claim unrun campaign lift.\n- Deliver valid editable XLSX/DOCX with case/basis/status fields, traceable local references and a summary whose actual native formulas reflect meaningful coding edits.\n\nWork offline in English. Work with the three supplied actual creator cases; keep case/episode counts, variant, dates, and opportunities distinct. Public creator recordings are not recruited or representative respondents; staged demonstrations and self-reports need explicit qualification. Compare retained current campaign copy prospectively; do not invent exposure history, causal efficacy, or achieved marketing lift.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `behavior-coding.xlsx`, `marketing-recommendations.docx`.\n",
+  "recipient": "a simulated household-product marketing research lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Identify repeated needs and friction from observed use rather than from campaign copy. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "behavior-coding.xlsx",
-      "purpose": "Primary household product use research output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "docx",
       "path": "marketing-recommendations.docx",
-      "purpose": "Supporting, reviewable artifact for the household product use research commission."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "After inspecting actual materials, estimate difficulty from the query evidence subgraph, cross-source identity/temporal dependencies, professional decisions and native production; keep workspace scale separate.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Retain floor-cleaner campaign-versus-use research across at least three distinct actual household sessions, editable behavior coding and marketing recommendations.",
-    "Different households are explicitly separate cases of the same identifiable product or bounded family; no invented demographic, outcome or shared experimental condition. Use actual campaign claims and original operation/use records."
+  "assessed_artifacts": [
+    "behavior-coding.xlsx",
+    "marketing-recommendations.docx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-121",
-  "input_requirements": [
-    "Acquire complete real source recordings for the specified occupational case; retain originals, actual publisher/source dates and any native project/record dependencies.",
-    "Acquire applicable native professional references and at least two distinct authentic adjacent archive records with identifiable model, workflow or version scope.",
-    "Supply necessary commissioned conditions or blank editable templates as explicitly authored materials, plus one concise generic offline production SKILL. Do not supply case observations or completed judgments in authored inputs."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A market researcher must compare a floor-cleaner campaign promise with recorded use across several households. The recipient will use the deliverables to identify repeated needs and friction from observed use rather than from campaign copy.",
-  "occupation": "Market researcher and marketing specialist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "The professional decision must depend on actual case-specific visual or temporal evidence, which the retained non-video materials cannot establish.",
-      "description": "Visible setup, maneuvers, interruptions and workarounds across real household use; claim scope and source timing must be recoverable.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Floor-cleaner multi-household use research"
+  "excluded_artifacts": [],
+  "task_sha256": "38dc902578889750f2cc0b57b75d4e521f2ced38d9a669782bf2ea7960d4768d",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

@@ -1,4 +1,4 @@
-import { loadLeaderboard } from "./lib/data.js";
+import { loadLeaderboard } from "./lib/data.js?release=final-20261127";
 import { readState, writeState, shareLink } from "./lib/state.js";
 const esc = (s) =>
   String(s ?? "").replace(

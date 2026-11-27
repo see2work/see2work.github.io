@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "desk-assembly-drawings",
+  "website_task_id": "v200-157",
+  "display_metadata": {
+    "workflow": "Quick-detach desk assembly drawing revision",
+    "occupation": "Mechanical drafter",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Product & mechanism design",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a mechanical drafter. Revise the genuine desk assembly drawing set against actual operation, native cutting geometry and source build instructions, with explicit revision and measurement holds.\n\nYour work is for the prototype workshop drawing office.\n\n- Make a practical vector assembly drawing set consistent with verified recorded configuration, native source geometry and actual published fastener/build instructions.\n- Retain source/player/object trace and distinguish published nominal geometry, actual recorded configuration, authored corrections and unresolved field dimensions.\n- Keep change rows linked to actual source observations/objects and aligned with the delivered drawing corrections.\n- Deliver readable scalable vector drawing sheets with clear views, labels, units and practical revision/measurement holds.\n- Provide an editable change register with useful part/action/rationale, status and owner/next-check details consistent with the primary drawing.\n\nWork offline in English. Preserve the original cutting-layout reference and distinguish corrections from source manufacturing geometry. Show useful assembly/part relationships, source-supported nominal dimensions, source locators and explicit unresolved-dimension holds. The workshop must be able to distinguish the actual recorded baseline from supported optional variants and authored corrections.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `revised-drawings.pdf`, `change-register.xlsx`.\n",
+  "recipient": "the prototype workshop drawing office",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Make drawings match the actual verified assembly without copying a temporary workaround. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "revised-drawings.pdf",
-      "purpose": "Primary assembly drawing correction output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "change-register.xlsx",
-      "purpose": "Supporting, reviewable artifact for the assembly drawing correction commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "revised-drawings.pdf",
+    "change-register.xlsx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-157",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A mechanical drafter is commissioned to revise native assembly drawings for the genuine quick-detach desk from operation footage and native cutting/part records, distinguishing verified assembly from temporary prototype details. Deliver a readable drawing set and change register with useful dimensions and revision scope.",
-  "occupation": "Mechanical drafter",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Quick-detach desk assembly drawing revision.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Quick-detach desk assembly drawing revision"
+  "excluded_artifacts": [],
+  "task_sha256": "778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

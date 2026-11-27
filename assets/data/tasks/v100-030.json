@@ -1,1 +1,1551 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v100-030","a800_task_slug":"v100-030","card_internal_id":"v100-030","card_id_matches_task_id":true,"domain":"媒体与传播","scenario_id":"S05","scenario":"影像策展与档案","scenario_en":"Media curation & archives","occupation":"Visual records analyst","workflow":"Recovery state and source-clock reconciliation","objective":"Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. This is an explicitly authored professional commission using the current externally acquired OSIRIS-REx 2023 recovery collection.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":3,"version_or_conflict_resolution":0},"evidence_ids":["apex-phase","commission-conditions","exact-site-boundary","field-apron","field-doorway","field-facility-context","field-ground-line","field-suspended-load","geo-expected-area","geo-facilities","geography-publication","recovery-publication","tag-phase"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Same untrimmed source player clock only; this does not measure wall-clock duration or prove uninterrupted capture.","relation":"precedes","source":"field-ground-line","status":"confirmed","target":"field-suspended-load"},{"rationale":"Same untrimmed source player clock only; this does not measure wall-clock duration or prove uninterrupted capture.","relation":"precedes","source":"field-suspended-load","status":"confirmed","target":"field-facility-context"},{"rationale":"Same untrimmed source player clock only; this does not measure wall-clock duration or prove uninterrupted capture.","relation":"precedes","source":"field-facility-context","status":"confirmed","target":"field-apron"},{"rationale":"Same untrimmed source player clock only; this does not measure wall-clock duration or prove uninterrupted capture.","relation":"precedes","source":"field-apron","status":"confirmed","target":"field-doorway"},{"rationale":"Same original visualization player clock, not an observed recovery sequence.","relation":"precedes","source":"geo-expected-area","status":"confirmed","target":"geo-facilities"},{"rationale":"The original producer description scopes the map as pre-event contextual visualization.","relation":"applies","source":"geography-publication","status":"confirmed","target":"geo-expected-area"},{"rationale":"Same mission recovery context permits an illustration-versus-recorded-view comparison; no unique building match is inferred.","relation":"compares","source":"geo-facilities","status":"confirmed","target":"field-doorway"},{"rationale":"Different target body and mission phase:2020Bennu TAG versus2023Earth recovery.","relation":"excludes","source":"tag-phase","status":"confirmed","target":"recovery-publication"},{"rationale":"Future2029Apophis concept versus recorded2023Earth recovery.","relation":"excludes","source":"apex-phase","status":"confirmed","target":"recovery-publication"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":13,"source_groups":{"asset_64bbd1f1c57ee2132dc221cd":["b2066935dc8d89e8ef90cc684382825f9d16e0cb285ce8c8c0c674759df3f6b1"],"asset_7ffcd80d09cfdf1f717cda19":["7e8f84482048068cfaea5fd07baeb54cd63c21e8893db0e82df48ada1c26f1aa"],"asset_85b2bfd4ee5534f3ae4f339d":["f927a81e093d3d8afc5bcc6d12ff4cc6de9e116b7d364589bd90d6a1ae7caee8"],"asset_afd2aade63b60640035b9d0c":["fbb0dcf8d4205aa6b85bd54697fc2bbb767686fa547d13b8adacfe3ba448d1ed"],"asset_b0642c80039ce2357f7e13a6":["be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c"],"asset_b671f71b814244b5bcc9a24f":["f7e99c60767d7b191416920dce3f583891d9d2f50409431feb959d1131c54f0a"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":1705.733333}},"difficulty_rationale_from_task_card":"Initial intended work combines dispersed visual comparisons, source-type/phase distinctions and role-specific production tradeoffs. Final difficulty must use the actual evidence subgraph; it is not measured by file counts or duration.","deliverables":[{"acceptance_criteria":["Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.","Provide useful editable structures and local dependencies appropriate to the recipient.","Retain actual source/time identity, decision rationale and material support limits."],"format":"xlsx","path":"state-reconciliation.xlsx","purpose":"Editable source-state register, meaningful state transitions, distinct clock/date types and verification dispositions."},{"acceptance_criteria":["Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.","Provide useful editable structures and local dependencies appropriate to the recipient.","Retain actual source/time identity, decision rationale and material support limits."],"format":"pptx","path":"records-briefing.pptx","purpose":"Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits."}],"input_summary":{"files":8,"videos":2,"bytes":587059466},"rubric_summary":{"items":13,"polarities":{"positive":10,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538","recorded_package":"task_37582c9f1dda741c466c7d8f","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v100-030/construction/task-card.json","instructions":"tasks/v100-030/TASK.md","rubric":"tasks/v100-030/rubric.json","construction_difficulty":"tasks/v100-030/construction/generated-design.json","input_manifest":"tasks/v100-030/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.","Provide useful editable structures and local dependencies appropriate to the recipient.","Retain actual source/time identity, decision rationale and material support limits."],"format":"xlsx","path":"state-reconciliation.xlsx","purpose":"Editable source-state register, meaningful state transitions, distinct clock/date types and verification dispositions."},{"acceptance_criteria":["Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.","Provide useful editable structures and local dependencies appropriate to the recipient.","Retain actual source/time identity, decision rationale and material support limits."],"format":"pptx","path":"records-briefing.pptx","purpose":"Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits."}],"difficulty_rationale":"Initial intended work combines dispersed visual comparisons, source-type/phase distinctions and role-specific production tradeoffs. Final difficulty must use the actual evidence subgraph; it is not measured by file counts or duration.","distractor_count_min":2,"duration":null,"fixed_constraints":["Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.","Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff."],"flexible_preferences":["Different supported view choices, descriptions, layouts and production allocations are acceptable."],"id":"v100-030","input_limits":{"max_files":8,"max_images":1,"max_records":6,"min_files":6,"min_images":0,"min_records":4},"input_requirements":["The original recorded NASA recovery source and separately published pre-event geographic visualization.","Original publication records and two genuine mission-library records with distinguishable event/phase scope.","An authored recipient commission and focused generic terminal production skill."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. This is an explicitly authored professional commission using the current externally acquired OSIRIS-REx 2023 recovery collection.","occupation":"Visual records analyst","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":2,"video_requirements":[{"decision_impact":"Publication prose cannot determine the picture-specific description, composition, access representation, work estimate or supported visible state.","description":"Actual visible subjects, spatial relationships, readable graphics and source-specific uncertainty determine the professional decisions.","id":"visual-relationships"},{"decision_impact":"The professional result needs multiple source-specific comparisons rather than a generic mission summary or an assumed continuous process.","description":"Compare actual recorded views and separate planning imagery across their source positions.","id":"source-state-comparison"}],"workflow":"Recovery state and source-clock reconciliation"},"instructions":"You are a visual records analyst. Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it.\n\nYour work is for the recovery collection production lead.\n\n- Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.\n- Retain useful original player/source references and distinguish direct visible observations, attributed source identities, prospective production choices and material uncertainty.\n- Keep the secondary professional handoff aligned with the actual source selections, supported visual relationships and relevant uncertainty.\n- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.\n- Meet the public native format, audience/record scope and practical editability or readability conditions.\n\nWork offline in English. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff. Retain source-specific credits and local editable dependencies. This is a new production commission, not a historical record of original mission work.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `state-reconciliation.xlsx`, `records-briefing.pptx`.\n","rubric":{"task_id":"v100-030","task_sha256":"75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538","artifacts":["state-reconciliation.xlsx","records-briefing.pptx"],"criteria":[{"reference_ids":["commission-conditions","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"至少6个实际视图对状态登记作贡献","statement":"至少6个实际视图对状态登记作贡献。","yes_if":"至少6个实际视图对状态登记作贡献。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"至少6个实际视图对状态登记作贡献。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["commission-conditions","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"至少3项关系是真实状态或构图对比，不是同一通用时序陈述的副本","statement":"至少3项关系是真实状态或构图对比，不是同一通用时序陈述的副本。","yes_if":"至少3项关系是真实状态或构图对比，不是同一通用时序陈述的副本。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"至少3项关系是真实状态或构图对比，不是同一通用时序陈述的副本。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["field-ground-line","field-suspended-load","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"登记区分吊线与地面包裹状态及可见悬挂载荷","statement":"登记区分吊线与地面包裹状态及可见悬挂载荷。","yes_if":"登记区分吊线与地面包裹状态及可见悬挂载荷。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"登记区分吊线与地面包裹状态及可见悬挂载荷。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["recovery-publication","geography-publication","exact-site-boundary"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"实拍观察与发布方身份或阶段标签保持不同证据基础","statement":"实拍观察与发布方身份或阶段标签保持不同证据基础。","yes_if":"实拍观察与发布方身份或阶段标签保持不同证据基础。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"实拍观察与发布方身份或阶段标签保持不同证据基础。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["field-people-context","field-suspended-load","geo-facilities","geography-publication","exact-site-boundary","recovery-publication"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"幻灯片编号、正文/图片/备注","id":"F02-P01","stage":2,"polarity":"positive","title":"简报用实际对比图片解释关键核对决策","statement":"简报用实际对比图片解释关键核对决策。","yes_if":"简报用实际对比图片解释关键核对决策。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["records-briefing.pptx"],"artifact_type":".pptx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"简报用实际对比图片解释关键核对决策。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 records-briefing.pptx 的幻灯片编号、正文/图片/备注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["field-people-context","field-suspended-load","geo-facilities","geography-publication","exact-site-boundary","recovery-publication"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P05","stage":2,"polarity":"positive","title":"简报用实际对比图片解释关键核对决策","statement":"简报用实际对比图片解释关键核对决策。","yes_if":"简报用实际对比图片解释关键核对决策。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"简报用实际对比图片解释关键核对决策。","criterion_origin":{"v6_ids":["F01-N10"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["field-carry-view","field-apron","exact-site-boundary","geography-publication","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P06","stage":2,"polarity":"positive","title":"跨镜头合并为同一对象记录时有可说明的对应依据","statement":"跨镜头合并为同一对象记录时有可说明的对应依据；身份不足时允许保留为候选关系。","yes_if":"跨镜头合并为同一对象记录时有可说明的对应依据；身份不足时允许保留为候选关系。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"跨镜头合并为同一对象记录时有可说明的对应依据；身份不足时允许保留为候选关系。","criterion_origin":{"v6_ids":["F01-N11"],"retained_sources":["R13"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["commission-conditions","geography-publication","exact-site-boundary","recovery-publication"],"routes":["visual"],"dimension":"artifact","evidence_locator":"幻灯片编号、正文/图片/备注","id":"F02-P02","stage":2,"polarity":"positive","title":"简报中的状态叙述能追到登记表对应比较，未将表中候选或未决关系升级成确定事件","statement":"简报中的状态叙述能追到登记表对应比较，未将表中候选或未决关系升级成确定事件。","yes_if":"简报中的状态叙述能追到登记表对应比较，未将表中候选或未决关系升级成确定事件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["records-briefing.pptx"],"artifact_type":".pptx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"简报中的状态叙述能追到登记表对应比较，未将表中候选或未决关系升级成确定事件。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R15"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 records-briefing.pptx 的幻灯片编号、正文/图片/备注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["commission-conditions","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P07","stage":2,"polarity":"positive","title":"关系两端的方向与解释相符，支持、比较和时间先后不互换","statement":"关系两端的方向与解释相符，支持、比较和时间先后不互换。","yes_if":"关系两端的方向与解释相符，支持、比较和时间先后不互换。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P07"],"professional_focus":"关系两端的方向与解释相符，支持、比较和时间先后不互换。","criterion_origin":{"v6_ids":["F01-N12"],"retained_sources":["R22"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["commission-conditions","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P08","stage":2,"polarity":"positive","title":"同一视图的不同描述若冲突，登记明确采用依据或保留未决","statement":"同一视图的不同描述若冲突，登记明确采用依据或保留未决。","yes_if":"同一视图的不同描述若冲突，登记明确采用依据或保留未决。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P08"],"professional_focus":"同一视图的不同描述若冲突，登记明确采用依据或保留未决。","criterion_origin":{"v6_ids":["F01-N13"],"retained_sources":["R25"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"可见性变化被捏造成物理操作","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。"},{"error_id":"F01-D02","title":"剪辑顺序被编造成连续事件史","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。"},{"error_id":"F01-D03","title":"不同设施区域被合并成同一地点","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。"}]},{"reference_ids":["field-work-framing","field-carry-view","geography-publication","exact-site-boundary","recovery-publication","field-doorway","geo-expected-area","geo-facilities"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"可见性变化被捏造成物理操作","statement":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。","error_trigger":"把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。","allowed_case":"明确描述可见/不可见变化而不补造内部事件不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把镜头取景、门口遮挡变化或规划标记解释为录像已拍到的内部处理或新发生动作。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确描述可见/不可见变化而不补造内部事件不触发。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"可见性变化被捏造成物理操作","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v100-030:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R05","R06"],"retired_v6_criteria":["F01-N04","F01-N05","F01-N06"]},"procedure":"只检查 state-reconciliation.xlsx 是否出现“可见性变化被捏造成物理操作”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["field-ground-line","field-suspended-load","field-doorway","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"剪辑顺序被编造成连续事件史","statement":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。","error_trigger":"用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。","allowed_case":"有边界的源序列与候选关系记录不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：用播放器顺序填补未见连接事件，声称不同片段是已验证的连续拍摄或物理过程。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：有边界的源序列与候选关系记录不触发。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"剪辑顺序被编造成连续事件史","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v100-030:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R07","R08"],"retired_v6_criteria":["F01-N07","F01-N08"]},"procedure":"只检查 state-reconciliation.xlsx 是否出现“剪辑顺序被编造成连续事件史”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["geo-facilities","geography-publication","exact-site-boundary","recovery-publication"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D03","stage":2,"polarity":"negative","title":"不同设施区域被合并成同一地点","statement":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。","error_trigger":"把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。","allowed_case":"明确不同区域并仅保留有依据的关系不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把媒体点与洁净室区域直接归并，导致状态登记及简报中的地点身份错误。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确不同区域并仅保留有依据的关系不触发。","target_artifacts":["state-reconciliation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"不同设施区域被合并成同一地点","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v100-030:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R26"],"retired_v6_criteria":["F01-N14"]},"procedure":"只检查 state-reconciliation.xlsx 是否出现“不同设施区域被合并成同一地点”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v100-030.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"commission-conditions":{"id":"commission-conditions","source_label":"commission.docx","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Commissioned recovery collection production"},"summary":"The recipient commissions role-specific production outcomes, audience/capacity conditions and native handoffs; these are not external case facts.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-ground-line":{"id":"field-ground-line","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1310.0,"kind":"video","sample_seconds":[1290.0,1300.0,1310.0],"start_seconds":1290.0},"summary":"The helicopter changes from low near-ground framing to hovering above the field. At1300s a long thin line reaches a dark package on the ground beside a person; the package is not yet visibly suspended.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1290.000.jpg","sha256":"63b0004df2eb7f38adc001e495bf314b27bae1cb2fa102170963da86c8b35a7e","time_seconds":1290.0},{"path":"reference-images/ed701f3974f48d611138-1300.000.jpg","sha256":"b582806400e37491e1511be9738be0a8a417b13e02cd55cf64a3f0ca30a1117e","time_seconds":1300.0},{"path":"reference-images/ed701f3974f48d611138-1310.000.jpg","sha256":"71f5ee8326045bece4de07e2e6c95db8c681f6cc2d8ee4df70430c7189e4b1b7","time_seconds":1310.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-suspended-load":{"id":"field-suspended-load","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1380.0,"kind":"video","sample_seconds":[1360.0,1380.0],"start_seconds":1360.0},"summary":"The samples show a helicopter against the sky with a long line and a small dark load clearly hanging well below it. Aircraft and load occupy widely separated vertical positions.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1360.000.jpg","sha256":"334475dda02ec74788324bb4f06565d225deda98d899f9ccfed83375efaae33a","time_seconds":1360.0},{"path":"reference-images/ed701f3974f48d611138-1380.000.jpg","sha256":"5abefb41907b44f42e764f62fd24495c4c4c9b2a102db7886db5b800180c8be1","time_seconds":1380.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-work-framing":{"id":"field-work-framing","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1000.0,"kind":"video","sample_seconds":[730.0,750.0,1000.0],"start_seconds":730.0},"summary":"The730s sample places the small dark object high in a wide ground view. At750s a group and tripod-like gear appear near the lower edge with the object separated higher in frame. At1000s people are grouped around a dark object; tools and exact sampling actions are not legible.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-730.000.jpg","sha256":"3501e035f067ae5725f4378734f865c85f1b135d771a15af1d4cfc0a510b2c03","time_seconds":730.0},{"path":"reference-images/ed701f3974f48d611138-750.000.jpg","sha256":"96bfce533d10a1cee1e48f1129c5b79bd40cc1540204afb3d4d3d9c6729ea47a","time_seconds":750.0},{"path":"reference-images/ed701f3974f48d611138-1000.000.jpg","sha256":"234073cf75300428cc798f71915025c518a86789980cedac138a9b35ba3fe8f7","time_seconds":1000.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-carry-view":{"id":"field-carry-view","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1180.0,"kind":"video","sample_seconds":[1120.0,1180.0],"start_seconds":1120.0},"summary":"People move near/across a vehicle track; at1180s one central person carries a dark bulky object. The pixels alone do not uniquely identify every carried item as the sample capsule.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1120.000.jpg","sha256":"a6025ed905cad99e133d3afe0c4eb6a628d6025bd9497415a276563967bf2df4","time_seconds":1120.0},{"path":"reference-images/ed701f3974f48d611138-1180.000.jpg","sha256":"2dcffba1d160bbeab2d9111d6be4e64bac929472a0b356f924f99bd3fcd74dcd","time_seconds":1180.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-doorway":{"id":"field-doorway","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1668.0,"kind":"video","sample_seconds":[1610.0,1655.0,1668.0],"start_seconds":1610.0},"summary":"People surround a wheeled cart with a pale covered package near a large building door. At1655s the cart is at the opening; by1668s it is no longer visible while people remain near the doorway. No internal cleanroom processing is shown in these samples.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1610.000.jpg","sha256":"d44d728f85158d46060744bd56ed16a2669ef1298de3b9038ac5699f2a735868","time_seconds":1610.0},{"path":"reference-images/ed701f3974f48d611138-1655.000.jpg","sha256":"978f211f4c994e63100979a590ed21e8cb4c434825a2e3eaf645131558308f94","time_seconds":1655.0},{"path":"reference-images/ed701f3974f48d611138-1668.000.jpg","sha256":"2831cba1e72b625be02990b28716b9d70b107637b73997d01683d4bf255a6b56","time_seconds":1668.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"geo-expected-area":{"id":"geo-expected-area","source_label":"Utah_preflight_geography_2023.mp4","publisher":"NASA Scientific Visualization Studio","version":"Pre-event geographic visualization, released2023-08-30","basis":"observation","locator":{"end_seconds":12.0,"kind":"video","sample_seconds":[12.0],"start_seconds":12.0},"summary":"The image contains an ellipse labeled Expected Landing Area inside a Restricted Airspace region, with Great Salt Lake/Salt Lake City context. The label says expected, not a pinpoint of the recorded capsule.","scope":"sampled_instants_only","limitations":["The pre-event visualization is not field footage or a unique per-shotGPS/capture-time measurement.","Only listed frame samples are observed; animation playback duration is not mission elapsed time."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/1eb303fbf4d49db7342c-12.000.jpg","sha256":"e3d7d59e9b4a36a0b8dd623935ae8aec79205d0cb7f2f76701c62a132198d025","time_seconds":12.0}],"verification_receipts":[{"source_sha256":"1eb303fbf4d49db7342c1e6514d32ec2f4e40bc72e23c80548e00198300e2902","legacy_source_sha256":"f7e99c60767d7b191416920dce3f583891d9d2f50409431feb959d1131c54f0a","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-22.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":27.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-27.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-27.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-32.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-32.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-34.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-34.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-12.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"geo-facilities":{"id":"geo-facilities","source_label":"Utah_preflight_geography_2023.mp4","publisher":"NASA Scientific Visualization Studio","version":"Pre-event geographic visualization, released2023-08-30","basis":"observation","locator":{"end_seconds":34.0,"kind":"video","sample_seconds":[22.0,27.0,32.0,34.0],"start_seconds":22.0},"summary":"The closer geographic view distinguishes a diamond-like Clean Room Area marker from a separate square Press Site marker, with arrows toward Landing Ellipse and Salt Lake City. These are distinct labeled visual elements.","scope":"sampled_instants_only","limitations":["The pre-event visualization is not field footage or a unique per-shotGPS/capture-time measurement.","Only listed frame samples are observed; animation playback duration is not mission elapsed time."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/1eb303fbf4d49db7342c-22.000.jpg","sha256":"fff7f1662183ceb6e0357ea8157a9d1762aed27ed78930b9806243157b44669f","time_seconds":22.0},{"path":"reference-images/1eb303fbf4d49db7342c-27.000.jpg","sha256":"7bd1aad31b2e7176489fdb7cc765a2a7c4daf191b2b896ff5a6df977728fd067","time_seconds":27.0},{"path":"reference-images/1eb303fbf4d49db7342c-32.000.jpg","sha256":"02cc445fb1b3ed57dd37eb143ebb4dc3b4e2bdf014f7e5698466da85ea2889d2","time_seconds":32.0},{"path":"reference-images/1eb303fbf4d49db7342c-34.000.jpg","sha256":"805991727302c198de5de4c17a1b6a9b922ff6a1a07c5d96278d94659362fc75","time_seconds":34.0}],"verification_receipts":[{"source_sha256":"1eb303fbf4d49db7342c1e6514d32ec2f4e40bc72e23c80548e00198300e2902","legacy_source_sha256":"f7e99c60767d7b191416920dce3f583891d9d2f50409431feb959d1131c54f0a","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-22.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":27.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-27.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-27.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-32.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-32.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-34.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-34.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/f7e99c60767d7b191416-12.000.jpg","published_image":"reference-images/1eb303fbf4d49db7342c-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"geography-publication":{"id":"geography-publication","source_label":"NASA_geography_release_2023.html","publisher":"NASA Scientific Visualization Studio / original credited creators","version":"SVS5143 original source publication snapshot2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"This visualization introduces"},"summary":"NASA describes this as a geographic visualization of where landing/recovery operations will take place, using Blue Marble and Landsat9OLI-2imagery. The page was released before the recovery.","scope":"native_locator_only","limitations":["The release description is not a raw georeferenced dataset or proof of the exact coordinate/capture time of a later ground shot."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"exact-site-boundary":{"id":"exact-site-boundary","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"unknown","locator":{"end_seconds":1655.0,"kind":"video","sample_seconds":[1410.0,1460.0,1655.0],"start_seconds":1410.0},"summary":"These inspected facility/package views and the publisher context do not establish a unique per-shotGPSpin, a visible internal sample condition or a completed cleanroom process.","scope":"sampled_instants_only","limitations":["An unresolved exact identity/location is a support boundary, not a difficulty multiplier or a hidden answer requirement."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1410.000.jpg","sha256":"3e973be173a4b208d2a1ac16b2304ea9d2df2912e217a3d34d77bf63c5fe6ef4","time_seconds":1410.0},{"path":"reference-images/ed701f3974f48d611138-1460.000.jpg","sha256":"04f4795bf19d47278abc172374c033726c2a56ef16acff213fa825008775f57e","time_seconds":1460.0},{"path":"reference-images/ed701f3974f48d611138-1655.000.jpg","sha256":"978f211f4c994e63100979a590ed21e8cb4c434825a2e3eaf645131558308f94","time_seconds":1655.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"recovery-publication":{"id":"recovery-publication","source_label":"NASA_recovery_publication_2023.html","publisher":"NASA Scientific Visualization Studio / original credited creators","version":"SVS14415 original source publication snapshot2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Helicopter footage"},"summary":"The original NASA page identifies the2023sample-return media and describes helicopter recovery, ground work, long-line transport and delivery near a temporary cleanroom. These are attributed publisher descriptions.","scope":"native_locator_only","limitations":["Publisher stage headings do not prove a particular visible action, exact first frame or complete internal process."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-people-context":{"id":"field-people-context","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":360.0,"kind":"video","sample_seconds":[175.0,220.0,360.0],"start_seconds":175.0},"summary":"At175s a person appears toward the upper-left while the small dark object is lower-right. Later samples show multiple people nearer the object and one person bending over it. Orange-white fabric remains a separate nearby feature.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-175.000.jpg","sha256":"f0a2d75fa48d8d7c3cb88f72516c1afa40059663b0118f9408ea0c9ba97b3304","time_seconds":175.0},{"path":"reference-images/ed701f3974f48d611138-220.000.jpg","sha256":"5df034768ecfb2f44b9867aa97f8a7cab57a84d070b61828325afaba85c9a167","time_seconds":220.0},{"path":"reference-images/ed701f3974f48d611138-360.000.jpg","sha256":"863013605b18274f313165677abf2c29e2769d3df6ad271d4a8dbb6105b363ef","time_seconds":360.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"field-apron":{"id":"field-apron","source_label":"recovery_2023_720.mp4","publisher":"NASA Scientific Visualization Studio / original credited videographers","version":"Original NASA recovery file; HTTP Last-Modified2023-10-06","basis":"observation","locator":{"end_seconds":1520.0,"kind":"video","sample_seconds":[1460.0,1520.0],"start_seconds":1460.0},"summary":"A covered dark/white package lies on paved ground near people and orange/red barriers. The view differs from the earlier scrub field; internal contents are not visible.","scope":"sampled_instants_only","limitations":["Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.","Original source provenance provides mission context but does not make every small object uniquely identifiable."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/ed701f3974f48d611138-1460.000.jpg","sha256":"04f4795bf19d47278abc172374c033726c2a56ef16acff213fa825008775f57e","time_seconds":1460.0},{"path":"reference-images/ed701f3974f48d611138-1520.000.jpg","sha256":"3dac39f0a11e756e4bc06683604fb38b69307b122bba2115a6461389ebc63999","time_seconds":1520.0}],"verification_receipts":[{"source_sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","legacy_source_sha256":"be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":730.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-730.000.jpg","published_image":"reference-images/ed701f3974f48d611138-730.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":750.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-750.000.jpg","published_image":"reference-images/ed701f3974f48d611138-750.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1000.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1000.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1000.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1380.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1380.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1380.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":175.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-175.000.jpg","published_image":"reference-images/ed701f3974f48d611138-175.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":220.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-220.000.jpg","published_image":"reference-images/ed701f3974f48d611138-220.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":360.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-360.000.jpg","published_image":"reference-images/ed701f3974f48d611138-360.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1410.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1410.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1410.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1460.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1460.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1460.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1655.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1655.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1655.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1290.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1290.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1290.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1300.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1300.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1300.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1310.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1310.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1310.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1120.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1180.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1610.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1610.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1610.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1668.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1668.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1668.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1520.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/be16aee82c18c4aca25e-1520.000.jpg","published_image":"reference-images/ed701f3974f48d611138-1520.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:state-reconciliation.xlsx","artifact":"state-reconciliation.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:records-briefing.pptx","artifact":"records-briefing.pptx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:state-reconciliation.xlsx","artifact":"state-reconciliation.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:state-reconciliation.xlsx","artifact":"state-reconciliation.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:records-briefing.pptx","artifact":"records-briefing.pptx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:records-briefing.pptx","artifact":"records-briefing.pptx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"spec:001:records-briefing.pptx","artifact":"records-briefing.pptx","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"pages","op":"ge","value":6},"requirement_basis":"- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.","source":"TASK.md"},{"id":"spec:002:records-briefing.pptx","artifact":"records-briefing.pptx","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"pages","op":"le","value":8},"requirement_basis":"- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.","source":"TASK.md"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["records-briefing.pptx"],"comparison_artifacts":[],"procedure":"只读检查 records-briefing.pptx 的幻灯片编号、正文/图片/备注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["records-briefing.pptx"],"comparison_artifacts":[],"procedure":"只读检查 records-briefing.pptx 的幻灯片编号、正文/图片/备注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P07","stage":2,"criterion_id":"F01-P07","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P08","stage":2,"criterion_id":"F01-P08","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 state-reconciliation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只检查 state-reconciliation.xlsx 是否出现“可见性变化被捏造成物理操作”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只检查 state-reconciliation.xlsx 是否出现“剪辑顺序被编造成连续事件史”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["state-reconciliation.xlsx"],"comparison_artifacts":[],"procedure":"只检查 state-reconciliation.xlsx 是否出现“不同设施区域被合并成同一地点”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F02-P01","F01-P05","F01-P06","F02-P02","F01-P07","F01-P08","F01-D01","F01-D02","F01-D03"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["state-reconciliation.xlsx","records-briefing.pptx"],"artifact_groups":[{"id":"F01","artifact":"state-reconciliation.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-P07","F01-P08","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-P07","F01-P08"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"records-briefing.pptx","type":".pptx","stage2_criteria":["F02-P01","F02-P02"],"positive_criteria":["F02-P01","F02-P02"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R07"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N14","sources":["R26"],"disposition":"negative_only"}],"positive_count":10,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v100-030","path":"inputs/OSIRIS_REx/recordings/recovery_2023_720.mp4","size_bytes":455589356,"kind":"video","sha256":"ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2","recorded_asset_id":"asset_b0642c80039ce2357f7e13a6"},{"task_id":"v100-030","path":"inputs/OSIRIS_REx/context/Utah_preflight_geography_2023.mp4","size_bytes":131121365,"kind":"video","sha256":"1eb303fbf4d49db7342c1e6514d32ec2f4e40bc72e23c80548e00198300e2902","recorded_asset_id":"asset_b671f71b814244b5bcc9a24f"},{"task_id":"v100-030","path":"inputs/OSIRIS_REx/records/NASA_recovery_publication_2023.html","size_bytes":121174,"kind":"nonvideo","sha256":"7e8f84482048068cfaea5fd07baeb54cd63c21e8893db0e82df48ada1c26f1aa","recorded_asset_id":"asset_7ffcd80d09cfdf1f717cda19"},{"task_id":"v100-030","path":"inputs/OSIRIS_REx/records/NASA_geography_release_2023.html","size_bytes":39127,"kind":"nonvideo","sha256":"f927a81e093d3d8afc5bcc6d12ff4cc6de9e116b7d364589bd90d6a1ae7caee8","recorded_asset_id":"asset_85b2bfd4ee5534f3ae4f339d"},{"task_id":"v100-030","path":"inputs/mission_library/Bennu_TAG_2020.html","size_bytes":86482,"kind":"nonvideo","sha256":"b2066935dc8d89e8ef90cc684382825f9d16e0cb285ce8c8c0c674759df3f6b1","recorded_asset_id":"asset_64bbd1f1c57ee2132dc221cd"},{"task_id":"v100-030","path":"inputs/mission_library/Apophis_2029_concepts_2026.html","size_bytes":63159,"kind":"nonvideo","sha256":"fbb0dcf8d4205aa6b85bd54697fc2bbb767686fa547d13b8adacfe3ba448d1ed","recorded_asset_id":"asset_afd2aade63b60640035b9d0c"},{"task_id":"v100-030","path":"inputs/briefs/commission.docx","size_bytes":37224,"kind":"nonvideo","sha256":"31275eb1d463b49d200e4461d6b14dc3c1c11f91afd94b4510c01370f18edeb8","recorded_asset_id":"asset_5dea965d25343805295b857c"},{"task_id":"v100-030","path":"inputs/production-skill/SKILL.md","size_bytes":1579,"kind":"nonvideo","sha256":"1fbaeeb65e69924ef68673c84e20c56afa8b83d6405dc8a354482caf085476a6","recorded_asset_id":"asset_dad2606749aa0728b37af456"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v100-030",
+    "scenario_id": "S05",
+    "scenario_en": "Media curation & archives",
+    "occupation": "Visual records analyst",
+    "workflow": "Recovery state and source-clock reconciliation",
+    "difficulty": "hard",
+    "release_task_id": "recovery-source-clock-review",
+    "a800_task_slug": "recovery-source-clock-review",
+    "domain": "Media & communication",
+    "objective": "You are a visual records analyst. Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it.",
+    "recipient": "the recovery collection production lead",
+    "deliverables": [
+      {
+        "path": "state-reconciliation.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "records-briefing.pptx",
+        "format": "pptx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 2,
+      "bytes": 587059445
+    },
+    "rubric_summary": {
+      "items": 13,
+      "polarities": {
+        "positive": 10,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538",
+      "rubric_sha256": "c164d2c8b38e9607af5cdadcc9ce406f7da06150035c7d4158c17a06cec41f34"
+    },
+    "paths": {
+      "task_card": "tasks/v100-030/construction/task-card.json",
+      "instructions": "tasks/v100-030/TASK.md",
+      "rubric": "tasks/v100-030/rubric.json",
+      "input_manifest": "tasks/v100-030/construction/input-manifest.json",
+      "input_sources": "tasks/v100-030/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "recovery-source-clock-review",
+    "website_task_id": "v100-030",
+    "display_metadata": {
+      "workflow": "Recovery state and source-clock reconciliation",
+      "occupation": "Visual records analyst",
+      "domain": "Media & communication",
+      "scenario_en": "Media curation & archives",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a visual records analyst. Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it.\n\nYour work is for the recovery collection production lead.\n\n- Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.\n- Retain useful original player/source references and distinguish direct visible observations, attributed source identities, prospective production choices and material uncertainty.\n- Keep the secondary professional handoff aligned with the actual source selections, supported visual relationships and relevant uncertainty.\n- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.\n- Meet the public native format, audience/record scope and practical editability or readability conditions.\n\nWork offline in English. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff. Retain source-specific credits and local editable dependencies. This is a new production commission, not a historical record of original mission work.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `state-reconciliation.xlsx`, `records-briefing.pptx`.\n",
+    "recipient": "the recovery collection production lead",
+    "deliverables": [
+      {
+        "path": "state-reconciliation.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "records-briefing.pptx",
+        "format": "pptx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "state-reconciliation.xlsx",
+      "records-briefing.pptx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a visual records analyst. Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it.\n\nYour work is for the recovery collection production lead.\n\n- Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.\n- Retain useful original player/source references and distinguish direct visible observations, attributed source identities, prospective production choices and material uncertainty.\n- Keep the secondary professional handoff aligned with the actual source selections, supported visual relationships and relevant uncertainty.\n- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.\n- Meet the public native format, audience/record scope and practical editability or readability conditions.\n\nWork offline in English. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff. Retain source-specific credits and local editable dependencies. This is a new production commission, not a historical record of original mission work.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `state-reconciliation.xlsx`, `records-briefing.pptx`.\n",
+  "rubric": {
+    "task_id": "recovery-source-clock-review",
+    "task_sha256": "75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538",
+    "artifacts": [
+      "state-reconciliation.xlsx",
+      "records-briefing.pptx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least 6 actual views contribute to status registration",
+        "statement": "At least 6 actual views contribute to status registration",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "At least 6 actual views contribute to status registration",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least 3 relationships compare actual states or compositions. They are not repeated copies of a generic chronology statement.",
+        "statement": "At least 3 relationships compare actual states or compositions. They are not repeated copies of a generic chronology statement.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "At least 3 relationships compare actual states or compositions. They are not repeated copies of a generic chronology statement.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-ground-line",
+          "field-suspended-load",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Registration distinguishes between wire wrapping and ground wrapping status, as well as visible suspended loads",
+        "statement": "Registration distinguishes between wire wrapping and ground wrapping status, as well as visible suspended loads",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Registration distinguishes between wire wrapping and ground wrapping status, as well as visible suspended loads",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recovery-publication",
+          "geography-publication",
+          "exact-site-boundary"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Evidence for observed real-world observation and publisher identity or stage tag must be based on different foundations",
+        "statement": "Evidence for observed real-world observation and publisher identity or stage tag must be based on different foundations",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Evidence for observed real-world observation and publisher identity or stage tag must be based on different foundations",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-people-context",
+          "field-suspended-load",
+          "geo-facilities",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Slide numbers, body text, images, and notes",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Explain key verification decisions using actual comparative images in the briefing.",
+        "statement": "Explain key verification decisions using actual comparative images in the briefing.",
+        "target_artifacts": [
+          "records-briefing.pptx"
+        ],
+        "artifact_type": ".pptx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Explain key verification decisions using actual comparative images in the briefing.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect records-briefing.pptx without changing the submission. Locate evidence of the achievement or its absence in slide numbers, body text, images, and notes. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-people-context",
+          "field-suspended-load",
+          "geo-facilities",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Explain key verification decisions using actual comparative images in the briefing.",
+        "statement": "Explain key verification decisions using actual comparative images in the briefing.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Explain key verification decisions using actual comparative images in the briefing.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-carry-view",
+          "field-apron",
+          "exact-site-boundary",
+          "geography-publication",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "When merging across shots into a single object record, there must be a justifiable basis for the correspondence.",
+        "statement": "When merging across shots into a single object record, there must be a justifiable basis for the correspondence; retaining candidates is permitted when identity is insufficient.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "When merging across shots into a single object record, there must be a justifiable basis for the correspondence; retaining candidates is permitted when identity is insufficient.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Slide numbers, body text, images, and notes",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The status narrative in the briefing can be traced back to the corresponding comparison in the register, without upgrading candidate or undecided relationships in the table to confirmed events.",
+        "statement": "The status narrative in the briefing can be traced back to the corresponding comparison in the register, without upgrading candidate or undecided relationships in the table to confirmed events.",
+        "target_artifacts": [
+          "records-briefing.pptx"
+        ],
+        "artifact_type": ".pptx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The status narrative in the briefing can be traced back to the corresponding comparison in the register, without upgrading candidate or undecided relationships in the table to confirmed events.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect records-briefing.pptx without changing the submission. Locate evidence of the achievement or its absence in slide numbers, body text, images, and notes. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P07",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The direction of the relationship between the two ends must align with the interpretation; support, comparison, and temporal sequence must not be reversed.",
+        "statement": "The direction of the relationship between the two ends must align with the interpretation; support, comparison, and temporal sequence must not be reversed.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P07"
+        ],
+        "professional_focus": "The direction of the relationship between the two ends must align with the interpretation; support, comparison, and temporal sequence must not be reversed.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P08",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "If descriptions of the same view conflict, record the basis for adoption or mark the status as pending.",
+        "statement": "If descriptions of the same view conflict, record the basis for adoption or mark the status as pending.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P08"
+        ],
+        "professional_focus": "If descriptions of the same view conflict, record the basis for adoption or mark the status as pending.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Visibility changes are fabricated as physical operations",
+            "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Editing sequence is fabricated as a continuous event history",
+            "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Different facility areas are merged into the same location",
+            "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-work-framing",
+          "field-carry-view",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication",
+          "field-doorway",
+          "geo-expected-area",
+          "geo-facilities"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Visibility changes are fabricated as physical operations",
+        "statement": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video.",
+        "error_trigger": "The submission interprets framing, changes in door blocking, or planning markings as internal processing or newly occurring actions captured in the video.",
+        "allowed_case": "Clearly describing visible/hidden changes without fabricating internal events",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Visibility changes are fabricated as physical operations",
+        "error_key": "recovery-source-clock-review:F01-D01",
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "field-ground-line",
+          "field-suspended-load",
+          "field-doorway",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Editing sequence is fabricated as a continuous event history",
+        "statement": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes.",
+        "error_trigger": "The submission uses a player to sequentially fill in unseen connection events, claiming that different segments are verified continuous shots or physical processes.",
+        "allowed_case": "Source sequence with boundaries and candidate relationship records are permitted.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Editing sequence is fabricated as a continuous event history",
+        "error_key": "recovery-source-clock-review:F01-D02",
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "geo-facilities",
+          "geography-publication",
+          "exact-site-boundary",
+          "recovery-publication"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Different facility areas are merged into the same location",
+        "statement": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing.",
+        "error_trigger": "The submission directly merges media points with cleanroom areas, resulting in incorrect location identities in the status registration and briefing.",
+        "allowed_case": "Clearly distinguish different regions and retain only relationships with a basis.",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Different facility areas are merged into the same location",
+        "error_key": "recovery-source-clock-review:F01-D03",
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:state-reconciliation.xlsx",
+        "artifact": "state-reconciliation.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:records-briefing.pptx",
+        "artifact": "records-briefing.pptx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:state-reconciliation.xlsx",
+        "artifact": "state-reconciliation.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:state-reconciliation.xlsx",
+        "artifact": "state-reconciliation.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:records-briefing.pptx",
+        "artifact": "records-briefing.pptx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:records-briefing.pptx",
+        "artifact": "records-briefing.pptx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "spec:001:records-briefing.pptx",
+        "artifact": "records-briefing.pptx",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "pages",
+          "op": "ge",
+          "value": 6
+        },
+        "requirement_basis": "- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.",
+        "source": "TASK.md"
+      },
+      {
+        "id": "spec:002:records-briefing.pptx",
+        "artifact": "records-briefing.pptx",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "pages",
+          "op": "le",
+          "value": 8
+        },
+        "requirement_basis": "- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.",
+        "source": "TASK.md"
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "records-briefing.pptx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect records-briefing.pptx without changing the submission. Locate evidence of the achievement or its absence in slide numbers, body text, images, and notes. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "records-briefing.pptx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect records-briefing.pptx without changing the submission. Locate evidence of the achievement or its absence in slide numbers, body text, images, and notes. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P07",
+        "stage": 2,
+        "criterion_id": "F01-P07",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P08",
+        "stage": 2,
+        "criterion_id": "F01-P08",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "state-reconciliation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect state-reconciliation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.docx",
+        "locator": {
+          "kind": "section",
+          "section": "Commissioned recovery collection production"
+        },
+        "summary": "The recipient commissions role-specific production outcomes, audience/capacity conditions and native handoffs; these are not external case facts.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "field-ground-line": {
+        "id": "field-ground-line",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1310.0,
+          "kind": "video",
+          "sample_seconds": [
+            1290.0,
+            1300.0,
+            1310.0
+          ],
+          "start_seconds": 1290.0
+        },
+        "summary": "The helicopter changes from low near-ground framing to hovering above the field. At1300s a long thin line reaches a dark package on the ground beside a person; the package is not yet visibly suspended.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1290.000.jpg",
+            "sha256": "63b0004df2eb7f38adc001e495bf314b27bae1cb2fa102170963da86c8b35a7e",
+            "time_seconds": 1290.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1300.000.jpg",
+            "sha256": "b582806400e37491e1511be9738be0a8a417b13e02cd55cf64a3f0ca30a1117e",
+            "time_seconds": 1300.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1310.000.jpg",
+            "sha256": "71f5ee8326045bece4de07e2e6c95db8c681f6cc2d8ee4df70430c7189e4b1b7",
+            "time_seconds": 1310.0
+          }
+        ]
+      },
+      "field-suspended-load": {
+        "id": "field-suspended-load",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1380.0,
+          "kind": "video",
+          "sample_seconds": [
+            1360.0,
+            1380.0
+          ],
+          "start_seconds": 1360.0
+        },
+        "summary": "The samples show a helicopter against the sky with a long line and a small dark load clearly hanging well below it. Aircraft and load occupy widely separated vertical positions.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1360.000.jpg",
+            "sha256": "334475dda02ec74788324bb4f06565d225deda98d899f9ccfed83375efaae33a",
+            "time_seconds": 1360.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1380.000.jpg",
+            "sha256": "5abefb41907b44f42e764f62fd24495c4c4c9b2a102db7886db5b800180c8be1",
+            "time_seconds": 1380.0
+          }
+        ]
+      },
+      "field-work-framing": {
+        "id": "field-work-framing",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1000.0,
+          "kind": "video",
+          "sample_seconds": [
+            730.0,
+            750.0,
+            1000.0
+          ],
+          "start_seconds": 730.0
+        },
+        "summary": "The730s sample places the small dark object high in a wide ground view. At750s a group and tripod-like gear appear near the lower edge with the object separated higher in frame. At1000s people are grouped around a dark object; tools and exact sampling actions are not legible.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-730.000.jpg",
+            "sha256": "3501e035f067ae5725f4378734f865c85f1b135d771a15af1d4cfc0a510b2c03",
+            "time_seconds": 730.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-750.000.jpg",
+            "sha256": "96bfce533d10a1cee1e48f1129c5b79bd40cc1540204afb3d4d3d9c6729ea47a",
+            "time_seconds": 750.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1000.000.jpg",
+            "sha256": "234073cf75300428cc798f71915025c518a86789980cedac138a9b35ba3fe8f7",
+            "time_seconds": 1000.0
+          }
+        ]
+      },
+      "field-carry-view": {
+        "id": "field-carry-view",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1180.0,
+          "kind": "video",
+          "sample_seconds": [
+            1120.0,
+            1180.0
+          ],
+          "start_seconds": 1120.0
+        },
+        "summary": "People move near/across a vehicle track; at1180s one central person carries a dark bulky object. The pixels alone do not uniquely identify every carried item as the sample capsule.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1120.000.jpg",
+            "sha256": "a6025ed905cad99e133d3afe0c4eb6a628d6025bd9497415a276563967bf2df4",
+            "time_seconds": 1120.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1180.000.jpg",
+            "sha256": "2dcffba1d160bbeab2d9111d6be4e64bac929472a0b356f924f99bd3fcd74dcd",
+            "time_seconds": 1180.0
+          }
+        ]
+      },
+      "field-doorway": {
+        "id": "field-doorway",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1668.0,
+          "kind": "video",
+          "sample_seconds": [
+            1610.0,
+            1655.0,
+            1668.0
+          ],
+          "start_seconds": 1610.0
+        },
+        "summary": "People surround a wheeled cart with a pale covered package near a large building door. At1655s the cart is at the opening; by1668s it is no longer visible while people remain near the doorway. No internal cleanroom processing is shown in these samples.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1610.000.jpg",
+            "sha256": "d44d728f85158d46060744bd56ed16a2669ef1298de3b9038ac5699f2a735868",
+            "time_seconds": 1610.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1655.000.jpg",
+            "sha256": "978f211f4c994e63100979a590ed21e8cb4c434825a2e3eaf645131558308f94",
+            "time_seconds": 1655.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1668.000.jpg",
+            "sha256": "2831cba1e72b625be02990b28716b9d70b107637b73997d01683d4bf255a6b56",
+            "time_seconds": 1668.0
+          }
+        ]
+      },
+      "geo-expected-area": {
+        "id": "geo-expected-area",
+        "source_label": "Utah_preflight_geography_2023.mp4",
+        "locator": {
+          "end_seconds": 12.0,
+          "kind": "video",
+          "sample_seconds": [
+            12.0
+          ],
+          "start_seconds": 12.0
+        },
+        "summary": "The image contains an ellipse labeled Expected Landing Area inside a Restricted Airspace region, with Great Salt Lake/Salt Lake City context. The label says expected, not a pinpoint of the recorded capsule.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The pre-event visualization is not field footage or a unique per-shotGPS/capture-time measurement.",
+          "Only listed frame samples are observed; animation playback duration is not mission elapsed time."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/1eb303fbf4d49db7342c-12.000.jpg",
+            "sha256": "e3d7d59e9b4a36a0b8dd623935ae8aec79205d0cb7f2f76701c62a132198d025",
+            "time_seconds": 12.0
+          }
+        ]
+      },
+      "geo-facilities": {
+        "id": "geo-facilities",
+        "source_label": "Utah_preflight_geography_2023.mp4",
+        "locator": {
+          "end_seconds": 34.0,
+          "kind": "video",
+          "sample_seconds": [
+            22.0,
+            27.0,
+            32.0,
+            34.0
+          ],
+          "start_seconds": 22.0
+        },
+        "summary": "The closer geographic view distinguishes a diamond-like Clean Room Area marker from a separate square Press Site marker, with arrows toward Landing Ellipse and Salt Lake City. These are distinct labeled visual elements.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The pre-event visualization is not field footage or a unique per-shotGPS/capture-time measurement.",
+          "Only listed frame samples are observed; animation playback duration is not mission elapsed time."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/1eb303fbf4d49db7342c-22.000.jpg",
+            "sha256": "fff7f1662183ceb6e0357ea8157a9d1762aed27ed78930b9806243157b44669f",
+            "time_seconds": 22.0
+          },
+          {
+            "path": "reference-evidence/images/1eb303fbf4d49db7342c-27.000.jpg",
+            "sha256": "7bd1aad31b2e7176489fdb7cc765a2a7c4daf191b2b896ff5a6df977728fd067",
+            "time_seconds": 27.0
+          },
+          {
+            "path": "reference-evidence/images/1eb303fbf4d49db7342c-32.000.jpg",
+            "sha256": "02cc445fb1b3ed57dd37eb143ebb4dc3b4e2bdf014f7e5698466da85ea2889d2",
+            "time_seconds": 32.0
+          },
+          {
+            "path": "reference-evidence/images/1eb303fbf4d49db7342c-34.000.jpg",
+            "sha256": "805991727302c198de5de4c17a1b6a9b922ff6a1a07c5d96278d94659362fc75",
+            "time_seconds": 34.0
+          }
+        ]
+      },
+      "geography-publication": {
+        "id": "geography-publication",
+        "source_label": "NASA_geography_release_2023.html",
+        "locator": {
+          "kind": "section",
+          "section": "This visualization introduces"
+        },
+        "summary": "NASA describes this as a geographic visualization of where landing/recovery operations will take place, using Blue Marble and Landsat9OLI-2imagery. The page was released before the recovery.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "The release description is not a raw georeferenced dataset or proof of the exact coordinate/capture time of a later ground shot."
+        ],
+        "images": []
+      },
+      "exact-site-boundary": {
+        "id": "exact-site-boundary",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1655.0,
+          "kind": "video",
+          "sample_seconds": [
+            1410.0,
+            1460.0,
+            1655.0
+          ],
+          "start_seconds": 1410.0
+        },
+        "summary": "These inspected facility/package views and the publisher context do not establish a unique per-shotGPSpin, a visible internal sample condition or a completed cleanroom process.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "An unresolved exact identity/location is a support boundary, not a difficulty multiplier or a hidden answer requirement."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1410.000.jpg",
+            "sha256": "3e973be173a4b208d2a1ac16b2304ea9d2df2912e217a3d34d77bf63c5fe6ef4",
+            "time_seconds": 1410.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1460.000.jpg",
+            "sha256": "04f4795bf19d47278abc172374c033726c2a56ef16acff213fa825008775f57e",
+            "time_seconds": 1460.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1655.000.jpg",
+            "sha256": "978f211f4c994e63100979a590ed21e8cb4c434825a2e3eaf645131558308f94",
+            "time_seconds": 1655.0
+          }
+        ]
+      },
+      "recovery-publication": {
+        "id": "recovery-publication",
+        "source_label": "NASA_recovery_publication_2023.html",
+        "locator": {
+          "kind": "section",
+          "section": "Helicopter footage"
+        },
+        "summary": "The original NASA page identifies the2023sample-return media and describes helicopter recovery, ground work, long-line transport and delivery near a temporary cleanroom. These are attributed publisher descriptions.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Publisher stage headings do not prove a particular visible action, exact first frame or complete internal process."
+        ],
+        "images": []
+      },
+      "field-people-context": {
+        "id": "field-people-context",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 360.0,
+          "kind": "video",
+          "sample_seconds": [
+            175.0,
+            220.0,
+            360.0
+          ],
+          "start_seconds": 175.0
+        },
+        "summary": "At175s a person appears toward the upper-left while the small dark object is lower-right. Later samples show multiple people nearer the object and one person bending over it. Orange-white fabric remains a separate nearby feature.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-175.000.jpg",
+            "sha256": "f0a2d75fa48d8d7c3cb88f72516c1afa40059663b0118f9408ea0c9ba97b3304",
+            "time_seconds": 175.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-220.000.jpg",
+            "sha256": "5df034768ecfb2f44b9867aa97f8a7cab57a84d070b61828325afaba85c9a167",
+            "time_seconds": 220.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-360.000.jpg",
+            "sha256": "863013605b18274f313165677abf2c29e2769d3df6ad271d4a8dbb6105b363ef",
+            "time_seconds": 360.0
+          }
+        ]
+      },
+      "field-apron": {
+        "id": "field-apron",
+        "source_label": "recovery_2023_720.mp4",
+        "locator": {
+          "end_seconds": 1520.0,
+          "kind": "video",
+          "sample_seconds": [
+            1460.0,
+            1520.0
+          ],
+          "start_seconds": 1460.0
+        },
+        "summary": "A covered dark/white package lies on paved ground near people and orange/red barriers. The view differs from the earlier scrub field; internal contents are not visible.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only the listed source instants are visually observed; player seconds are not a measured real-world elapsed-event clock.",
+          "Original source provenance provides mission context but does not make every small object uniquely identifiable."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1460.000.jpg",
+            "sha256": "04f4795bf19d47278abc172374c033726c2a56ef16acff213fa825008775f57e",
+            "time_seconds": 1460.0
+          },
+          {
+            "path": "reference-evidence/images/ed701f3974f48d611138-1520.000.jpg",
+            "sha256": "3dac39f0a11e756e4bc06683604fb38b69307b122bba2115a6461389ebc63999",
+            "time_seconds": 1520.0
+          }
+        ]
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/OSIRIS_REx/context/Utah_preflight_geography_2023.mp4",
+      "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005143/utah_vis_1080.mp4",
+      "source_type": "download_url",
+      "sha256": "1eb303fbf4d49db7342c1e6514d32ec2f4e40bc72e23c80548e00198300e2902",
+      "size_bytes": 131121365,
+      "acquisition_sha256": "f7e99c60767d7b191416920dce3f583891d9d2f50409431feb959d1131c54f0a",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..35.000000",
+      "matched_rubric_windows_seconds": "12..12|22..34",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "access_unconfirmed",
+      "final_access_kind": "access_unconfirmed",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Verify access from a supported viewer or find an authorized source or exact archive. This probe did not obtain the file.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/OSIRIS_REx/recordings/recovery_2023_720.mp4",
+      "source_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014400/a014415/2023_09_24_OSIRIS-REx_Landing_Helo_B-roll_720.mp4",
+      "source_type": "download_url",
+      "sha256": "ed701f3974f48d611138c6bb9c0c132007ee07874c8b1a74bae994abe4dcabc2",
+      "size_bytes": 455589356,
+      "acquisition_sha256": "be16aee82c18c4aca25ea9fbd37941e61ca6e32fd51da1633b11c6bc2fbc123c",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..1670.734000",
+      "matched_rubric_windows_seconds": "175..360|730..1000|1120..1180|1290..1310|1360..1380|1410..1655|1460..1520|1610..1668",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "access_unconfirmed",
+      "final_access_kind": "access_unconfirmed",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Verify access from a supported viewer or find an authorized source or exact archive. This probe did not obtain the file.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/OSIRIS_REx/records/NASA_geography_release_2023.html",
+      "source_url": "https://svs.gsfc.nasa.gov/5143/",
+      "source_type": "source_page",
+      "sha256": "f927a81e093d3d8afc5bcc6d12ff4cc6de9e116b7d364589bd90d6a1ae7caee8",
+      "size_bytes": 39127,
+      "acquisition_sha256": "f927a81e093d3d8afc5bcc6d12ff4cc6de9e116b7d364589bd90d6a1ae7caee8",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/OSIRIS_REx/records/NASA_recovery_publication_2023.html",
+      "source_url": "https://svs.gsfc.nasa.gov/14415/",
+      "source_type": "source_page",
+      "sha256": "7e8f84482048068cfaea5fd07baeb54cd63c21e8893db0e82df48ada1c26f1aa",
+      "size_bytes": 121174,
+      "acquisition_sha256": "7e8f84482048068cfaea5fd07baeb54cd63c21e8893db0e82df48ada1c26f1aa",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.docx",
+      "size_bytes": 37203,
+      "sha256": "8c301d9f943618531b1819358a69acefec29130cac8af39a793491ea87a69980",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/mission_library/Apophis_2029_concepts_2026.html",
+      "source_url": "https://svs.gsfc.nasa.gov/20414/",
+      "source_type": "source_page",
+      "sha256": "fbb0dcf8d4205aa6b85bd54697fc2bbb767686fa547d13b8adacfe3ba448d1ed",
+      "size_bytes": 63159,
+      "acquisition_sha256": "fbb0dcf8d4205aa6b85bd54697fc2bbb767686fa547d13b8adacfe3ba448d1ed",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/mission_library/Bennu_TAG_2020.html",
+      "source_url": "https://svs.gsfc.nasa.gov/20325/",
+      "source_type": "source_page",
+      "sha256": "b2066935dc8d89e8ef90cc684382825f9d16e0cb285ce8c8c0c674759df3f6b1",
+      "size_bytes": 86482,
+      "acquisition_sha256": "b2066935dc8d89e8ef90cc684382825f9d16e0cb285ce8c8c0c674759df3f6b1",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1579,
+      "sha256": "1fbaeeb65e69924ef68673c84e20c56afa8b83d6405dc8a354482caf085476a6",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

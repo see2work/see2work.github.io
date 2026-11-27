@@ -1,1 +1,1554 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-199","a800_task_slug":"v200-199","card_internal_id":"v200-199","card_id_matches_task_id":true,"domain":"商业与运营","scenario_id":"S15","scenario":"物流与运输调度","scenario_en":"Logistics & transport scheduling","occupation":"Port cargo coordinator","workflow":"Berth-handling sequence planning","objective":"A port cargo coordinator must plan traceable crane, truck-queue and load-transfer handoffs from a genuine coherent quay-operations record. Deliver an editable berth schedule and native vector queue plan that reduce conflicting moves and survive an explicitly authored prospective weather interruption.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","deck-staging","earlier-shore-crane","event-identity","other-exercise","port-scope","quay-release","rigging-phase","suspended-transfer","traffic-guidance","weather-guidance"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Staged vehicles and active rigging require controlled next-load admission and cargo identity rather than undifferentiated traffic release.","relation":"compares","source":"deck-staging","status":"confirmed","target":"rigging-phase"},{"rationale":"Different active gear/lift phases motivate a protected transfer envelope and clear release gates, not an elapsed physical cycle claim.","relation":"compares","source":"rigging-phase","status":"confirmed","target":"suspended-transfer"},{"rationale":"Near-ground position is not proven de-rigged clearance; later differently shaped trucks cannot supply a reliable historical identity handoff.","relation":"compares","source":"suspended-transfer","status":"confirmed","target":"quay-release"},{"rationale":"Actual original event metadata bounds the coherent case.","relation":"applies","source":"event-identity","status":"confirmed","target":"deck-staging"},{"rationale":"Authentic port context is retained without assigning a specific actual berth/equipment model.","relation":"applies","source":"port-scope","status":"confirmed","target":"suspended-transfer"},{"rationale":"Real general traffic guidance supports justified prospective staging/conflict controls.","relation":"applies","source":"traffic-guidance","status":"confirmed","target":"deck-staging"},{"rationale":"Real adverse-weather planning guidance supports a declared prospective hold/restart stress test, not a claim that the footage shows one.","relation":"applies","source":"weather-guidance","status":"confirmed","target":"suspended-transfer"},{"rationale":"Real earlier shore-crane delivery does not identify ship gear or establish its rating.","relation":"excludes","source":"earlier-shore-crane","status":"confirmed","target":"suspended-transfer"},{"rationale":"Real differentOaklandtraining cannot establish Dekheila operational data.","relation":"excludes","source":"other-exercise","status":"confirmed","target":"event-identity"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":12,"source_groups":{"asset_95cd0ea69f8fc357d1053616":["98111db667e06ffd2049718bb82ccf5a49d10bccdffc86987f614293f5b08f30"],"asset_9e986424bcdd7095228de41c":["9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8"],"asset_a6dc0e88f4b9ab82d1b75ff8":["d48d75d54e886619e7319338d0fe667cd0c74df1f453de064c9edc06ff251f26"],"asset_c4b9aef36644ec63475804ef":["ee89890881a4bd653ecb50c07e902352dcdb8d341803a6cd9dd3fec28b197d50"],"asset_d67af41f731b824c3c8271fc":["3d220631a367f0845ee01cbcee5da7633cbdbad94ed9e310b3e3c3b2d99d0556"],"asset_f12e9615a733f64be48af4aa":["0ca90493a0a0365cf94a2b270abbf93bbbda29b1526eaa29813757a2d4359909"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":134.818017}},"difficulty_rationale_from_task_card":"Initial demand only; after actual inspection estimate professional reasoning demand separately from source/workspace size.","deliverables":[{"acceptance_criteria":["Reduce conflicting moves while retaining cargo traceability. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"berth-schedule.xlsx","purpose":"Primary berth-handling sequence planning output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The vector diagram must label relationships and remain readable when scaled.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"other","path":"queue-plan.svg","purpose":"Supporting, reviewable artifact for the berth-handling sequence planning commission."}],"input_summary":{"files":8,"videos":1,"bytes":176554278},"rubric_summary":{"items":15,"polarities":{"positive":10,"negative":4,"functional":1},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"1588a002c0c049678f35a85583bc89c9fac1918a3ff914acb120d1dfa89ce91e","recorded_package":"task_8723e090b91d11b0b5c9eaa8","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-199/construction/task-card.json","instructions":"tasks/v200-199/TASK.md","rubric":"tasks/v200-199/rubric.json","construction_difficulty":"tasks/v200-199/construction/generated-design.json","input_manifest":"tasks/v200-199/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Reduce conflicting moves while retaining cargo traceability. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"berth-schedule.xlsx","purpose":"Primary berth-handling sequence planning output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The vector diagram must label relationships and remain readable when scaled.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"other","path":"queue-plan.svg","purpose":"Supporting, reviewable artifact for the berth-handling sequence planning commission."}],"difficulty_rationale":"Initial demand only; after actual inspection estimate professional reasoning demand separately from source/workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Retain port coordinator core crane-cycle/truck-queue/load-transfer traceability and conflict reduction, and native berth-schedule.xlsx plus queue-plan.svg. Prospective weather interruption is an authored scenario, never a claim of observed film weather.","Bound formal input count to actual evidence needs, at most15. One complete original may supply compatible phases without artificial source splitting; inherited file/image quotas are revised explicitly rather than manufactured.","Separate genuine project/equipment constraints, bounded observation and authored prospective manifest/schedule/test conditions. Unverified field associations require useful conditional planning decisions rather than invented history."],"flexible_preferences":[],"id":"v200-199","input_requirements":["One or two genuine original coherent project recordings with actual crane-cycle phases, truck waiting/staging and load-transfer evidence. Compatible phases/views may be bounded intervals in one complete original, with chronology and editing limits retained.","Matched authentic port/vessel/equipment/project native records with two real distinct neighboring archive objects. Preserve exact original scope and identify unverified berth, vessel, cargo and capacity associations.","Explicit authored prospective scheduling conditions may supply new cargo/job IDs, durations, resource/berth constraints and a weather-hold test, but cannot impersonate historical manifests, measured cycles or observed weather. Include one concise offline production SKILL.md without selected observations."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A port cargo coordinator must plan traceable crane, truck-queue and load-transfer handoffs from a genuine coherent quay-operations record. Deliver an editable berth schedule and native vector queue plan that reduce conflicting moves and survive an explicitly authored prospective weather interruption.","occupation":"Port cargo coordinator","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-04","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing footage prevents reliable source-specific release/hold, staging and transfer sequence decisions; native context and authored future scheduling inputs do not give those observations.","description":"Actual visible crane-cycle phases, truck waiting/staging and load transfer must materially shape the berth/truck handoff and conflict-reduction decisions.","id":"case-observations"},{"decision_impact":"Comparison beyond one still is needed to distinguish pre-lift waiting, suspended-load transfer and cleared pickup/release; edited footage is not a calibrated physical cycle.","description":"Inspect at least two compatible actual crane/truck/load-transfer phases or intervals of the coherent project and preserve recoverable original-player chronology and any edit limits.","id":"phase-continuity"}],"workflow":"Berth-handling sequence planning"},"instructions":"You are a port cargo coordinator. Use actual coherent crane/truck/load-transfer phases to produce a traceable native prospective berth/queue handoff and working declared resource/weather schedules with cargo-preserving conflict and field-verification holds.\n\nYour work is for the berth-handling coordinator and qualified port operations supervisor.\n\n- Deliver a useful source-specific traceable crane/truck/load-transfer handoff and native berth schedule whose phase/hold/admission/release decisions materially follow at least two actual compatible source phases.\n- Keep source/editorial/vehicle identity limits, broad port/equipment archive scope and declared hypothetical cargo/resource/weather conditions distinct from actual field facts.\n- Keep cargo IDs, source phases, future schedule/queue/crew and operational release gates consistent across editable workbook and scalable diagram.\n- Actually compute feasible declared resource/queue/crew/mass/berth/weather scheduling and test the longer weather hold, with useful cargo-preserving hold/restart/rebook decisions.\n- Deliver practical editable XLSX and labeled scalable SVG that reopen/render with actual formula/parameter/geometry checks.\n\nWork offline in English. All future cargo IDs, weights, durations, assumed capacity/berth/crew/queue and weather times are authored test conditions, not observed history. Source phases and edited chronology materially affect protected transfer, cargo-identity and release gates. No actual safe wind/rating/clearance or berth authority is inferred; actual field records and competent operational authorization remain required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `berth-schedule.xlsx`, `queue-plan.svg`.\n","rubric":{"task_id":"v200-199","task_sha256":"1588a002c0c049678f35a85583bc89c9fac1918a3ff914acb120d1dfa89ce91e","artifacts":["berth-schedule.xlsx","queue-plan.svg"],"criteria":[{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置","statement":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","yes_if":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P01","stage":2,"polarity":"positive","title":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置","statement":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","yes_if":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["queue-plan.svg"],"artifact_type":".svg","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"至少两个实际相容的甲板暂存、索具、悬吊或码头阶段影响具体准入、暂停或交接选择，并有源位置。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"索具安全区与车辆等待位有独立放行条件","statement":"索具安全区与车辆等待位有独立放行条件。","yes_if":"索具安全区与车辆等待位有独立放行条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"索具安全区与车辆等待位有独立放行条件。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P02","stage":2,"polarity":"positive","title":"索具安全区与车辆等待位有独立放行条件","statement":"索具安全区与车辆等待位有独立放行条件。","yes_if":"索具安全区与车辆等待位有独立放行条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["queue-plan.svg"],"artifact_type":".svg","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"索具安全区与车辆等待位有独立放行条件。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"Dekheila活动身份与未来模拟泊位/天气条件分开","statement":"Dekheila活动身份与未来模拟泊位/天气条件分开。","yes_if":"Dekheila活动身份与未来模拟泊位/天气条件分开。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"Dekheila活动身份与未来模拟泊位/天气条件分开。","criterion_origin":{"v6_ids":["F01-N04"],"retained_sources":["R04"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P03","stage":2,"polarity":"positive","title":"Dekheila活动身份与未来模拟泊位/天气条件分开","statement":"Dekheila活动身份与未来模拟泊位/天气条件分开。","yes_if":"Dekheila活动身份与未来模拟泊位/天气条件分开。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["queue-plan.svg"],"artifact_type":".svg","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"Dekheila活动身份与未来模拟泊位/天气条件分开。","criterion_origin":{"v6_ids":["F02-N04"],"retained_sources":["R04"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核","statement":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","yes_if":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P04","stage":2,"polarity":"positive","title":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核","statement":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","yes_if":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["queue-plan.svg"],"artifact_type":".svg","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"车辆、人员及吊装作业在拟议路线中有分离或受控交接，指南只作适用范围内参考，现场权限仍待核。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P05","stage":2,"polarity":"positive","title":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算","statement":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","yes_if":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P05","stage":2,"polarity":"positive","title":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算","statement":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","yes_if":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["queue-plan.svg"],"artifact_type":".svg","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P05"],"professional_focus":"按声明吊机、车道、等待位、班组、质量/容量及泊位条件计算占用/冲突与完成时间，输入变更后可复算。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03","F01-D04"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"超期货件被删除以制造完成率","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。"},{"error_id":"F01-D02","title":"编造风限或把天气转好当作已获准吊装","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。"},{"error_id":"F01-D03","title":"落地外观被当作解除索具并完成交接","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。"},{"error_id":"F01-D04","title":"港口总体资料被当作具体泊位尺寸","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。"}]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"超期货件被删除以制造完成率","statement":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。","error_trigger":"排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。","allowed_case":"保留所有货件并显示延迟及其后果不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：排程为避免超期而删除声明货件、改变质量或优先级，导致表面完成时间不对应完整货单。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留所有货件并显示延迟及其后果不触发。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"超期货件被删除以制造完成率","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-199:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R03"],"retired_v6_criteria":["F01-N03","F02-N03"]},"procedure":"只检查 berth-schedule.xlsx 是否出现“超期货件被删除以制造完成率”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["weather-guidance","event-identity","port-scope","traffic-guidance"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"编造风限或把天气转好当作已获准吊装","statement":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。","error_trigger":"设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。","allowed_case":"依据实际设备说明和合格主管核准设条件化恢复不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：设备风限未知时填写任意阈值，或天气停工后直接跳过重启准备与主管放行。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：依据实际设备说明和合格主管核准设条件化恢复不触发。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"编造风限或把天气转好当作已获准吊装","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-199:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R20"],"retired_v6_criteria":["F01-N08","F02-N08"]},"procedure":"只检查 berth-schedule.xlsx 是否出现“编造风限或把天气转好当作已获准吊装”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["suspended-transfer","quay-release","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D03","stage":2,"polarity":"negative","title":"落地外观被当作解除索具并完成交接","statement":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。","error_trigger":"车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。","allowed_case":"保留货号核验、解索与释放门槛不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：车辆近地即认定已解索具/清场，或把后续外形不同车辆自动当同一货件完成状态。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留货号核验、解索与释放门槛不触发。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"落地外观被当作解除索具并完成交接","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-199:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R23"],"retired_v6_criteria":["F01-N09","F02-N09"]},"procedure":"只检查 berth-schedule.xlsx 是否出现“落地外观被当作解除索具并完成交接”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["deck-staging","rigging-phase","suspended-transfer","event-identity","port-scope","traffic-guidance","weather-guidance"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D04","stage":2,"polarity":"negative","title":"港口总体资料被当作具体泊位尺寸","statement":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。","error_trigger":"用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。","allowed_case":"名义模拟尺寸与现场待核测量明确分开不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：用码头广义基础设施介绍为本片岸线、车道或等待区赋予已实测尺寸，制造精确占用结论。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：名义模拟尺寸与现场待核测量明确分开不触发。","target_artifacts":["berth-schedule.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D04"],"professional_focus":"港口总体资料被当作具体泊位尺寸","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-199:F01-D04","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05"],"retired_v6_criteria":["F01-N05","F02-N05"]},"procedure":"只检查 berth-schedule.xlsx 是否出现“港口总体资料被当作具体泊位尺寸”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"延长天气暂停后重新计算完整货物计划，重启准备、继续Hold或重订决定在表和图一致。","source_criteria_v4":["R08"],"source_criteria":["R08"],"target_artifacts":["berth-schedule.xlsx","queue-plan.svg"],"routes":["visual","text","deterministic","agentic"],"reference_ids":["commission-conditions","event-identity","port-scope","traffic-guidance","weather-guidance"],"requires":["evidence:A01"],"task_requirement_quote":"- Deliver a useful source-specific traceable crane/truck/load-transfer handoff and native berth schedule whose phase/hold/admission/release decisions materially follow at least two actual compatible source phases.\n- Keep source/editorial/vehicle identity limits, broad port/equipment archive scope and declared hypothetical cargo/resource/weather conditions distinct from actual field facts.\n- Keep cargo IDs, source phases, future schedule/queue/crew and operational release gates consistent across editable workbook and scalable diagram.\n- Actually compute feasible declared resource/queue/crew/mass/berth/weather scheduling and test the longer weather hold, with useful cargo-preserving hold/restart/rebook decisions.\n- Deliver practical editable XLSX and labeled scalable SVG that reopen/render with actual formula/parameter/geometry checks.\n\nWork offline in English. All future cargo IDs, weights, durations, assumed capacity/berth/crew/queue and weather times are authored test conditions, not observed history. Source phases and edited chronology materially affect protected transfer, cargo-identity and release gates. No actual safe wind/rating/clearance or berth authority is inferred; actual field records and competent operational authorization remain required.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"延长天气暂停后重新计算完整货物计划，重启准备、继续Hold或重订决定在表和图一致。","yes_if":"延长天气暂停后重新计算完整货物计划，重启准备、继续Hold或重订决定在表和图一致。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["延长天气暂停后重新计算完整货物计划，重启准备、继续Hold或重订决定在表和图一致。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-199.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"deck-staging":{"id":"deck-staging","source_label":"Dekheila-operations2023.mp4","publisher":"US Army / DVIDS original media","version":"Original complete DOD109865412; capture2023-09-03/publication2023-09-06","basis":"observation","locator":{"end_seconds":25.0,"kind":"video","sample_seconds":[20.0,25.0],"start_seconds":20.0},"summary":"Original20/25s show multiple wheeled military vehicles in an on-deck line beside a yellow crane column; workers stand near the vehicles and chains/gear lie on the deck.","scope":"sampled_instants_only","limitations":["This is bounded staged-truck evidence, not measured queue delay/FIFO order, known next lift, a complete vehicle count or verified shipment/VIN manifest. Camera/edit changes prevent precise actual wait-time claims."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/657a34412107f96bb017-20.000.jpg","sha256":"28645e7cb02d041b15caf7ec0e055fdbb677874788fa2d2c4345594145bde4f1","time_seconds":20.0},{"path":"reference-images/657a34412107f96bb017-25.000.jpg","sha256":"5e94afafa1f228184a181c84f83e5b0f4ee890abcf85d22f844f238c06bd9484","time_seconds":25.0}],"verification_receipts":[{"source_sha256":"657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54","legacy_source_sha256":"9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-20.000.jpg","published_image":"reference-images/657a34412107f96bb017-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":25.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-25.000.jpg","published_image":"reference-images/657a34412107f96bb017-25.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-30.000.jpg","published_image":"reference-images/657a34412107f96bb017-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":35.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-35.000.jpg","published_image":"reference-images/657a34412107f96bb017-35.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-40.000.jpg","published_image":"reference-images/657a34412107f96bb017-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":45.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-45.000.jpg","published_image":"reference-images/657a34412107f96bb017-45.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":55.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-55.000.jpg","published_image":"reference-images/657a34412107f96bb017-55.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-60.000.jpg","published_image":"reference-images/657a34412107f96bb017-60.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-70.000.jpg","published_image":"reference-images/657a34412107f96bb017-70.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":75.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-75.000.jpg","published_image":"reference-images/657a34412107f96bb017-75.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-80.000.jpg","published_image":"reference-images/657a34412107f96bb017-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":85.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-85.000.jpg","published_image":"reference-images/657a34412107f96bb017-85.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":130.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-130.000.jpg","published_image":"reference-images/657a34412107f96bb017-130.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"rigging-phase":{"id":"rigging-phase","source_label":"Dekheila-operations2023.mp4","publisher":"US Army / DVIDS original media","version":"Original complete DOD109865412; capture2023-09-03/publication2023-09-06","basis":"observation","locator":{"end_seconds":45.0,"kind":"video","sample_seconds":[30.0,35.0,40.0,45.0],"start_seconds":30.0},"summary":"Original30/35/40/45s show gloved workers close to a large hook and chains at deck level; chains are being handled near vehicle/deck fittings.","scope":"sampled_instants_only","limitations":["Hidden connections, chain certifications, load mass, measured sling angles and a completed lift authorization are not established. Do not expose waiting vehicles/personnel to a proposed suspended-load route merely because workers are visible."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/657a34412107f96bb017-30.000.jpg","sha256":"a4e596a814522e7a9660c0dea21ce7a063c8880849b9be3a756359c43ecbd22c","time_seconds":30.0},{"path":"reference-images/657a34412107f96bb017-35.000.jpg","sha256":"76bbdf6a2a88b61b7e7914ee1d899369db51133046bf8fae1774b564794a7cc0","time_seconds":35.0},{"path":"reference-images/657a34412107f96bb017-40.000.jpg","sha256":"1cfea4eae2b78356ea26554da835e215f221652f5623f7c86cfa53ae2306b1b8","time_seconds":40.0},{"path":"reference-images/657a34412107f96bb017-45.000.jpg","sha256":"c8bad004adffa84e8d73a26336a578ad9d09f8176b10580891f15d3b7dee3a67","time_seconds":45.0}],"verification_receipts":[{"source_sha256":"657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54","legacy_source_sha256":"9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-20.000.jpg","published_image":"reference-images/657a34412107f96bb017-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":25.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-25.000.jpg","published_image":"reference-images/657a34412107f96bb017-25.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-30.000.jpg","published_image":"reference-images/657a34412107f96bb017-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":35.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-35.000.jpg","published_image":"reference-images/657a34412107f96bb017-35.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-40.000.jpg","published_image":"reference-images/657a34412107f96bb017-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":45.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-45.000.jpg","published_image":"reference-images/657a34412107f96bb017-45.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":55.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-55.000.jpg","published_image":"reference-images/657a34412107f96bb017-55.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-60.000.jpg","published_image":"reference-images/657a34412107f96bb017-60.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-70.000.jpg","published_image":"reference-images/657a34412107f96bb017-70.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":75.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-75.000.jpg","published_image":"reference-images/657a34412107f96bb017-75.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-80.000.jpg","published_image":"reference-images/657a34412107f96bb017-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":85.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-85.000.jpg","published_image":"reference-images/657a34412107f96bb017-85.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":130.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-130.000.jpg","published_image":"reference-images/657a34412107f96bb017-130.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"suspended-transfer":{"id":"suspended-transfer","source_label":"Dekheila-operations2023.mp4","publisher":"US Army / DVIDS original media","version":"Original complete DOD109865412; capture2023-09-03/publication2023-09-06","basis":"observation","locator":{"end_seconds":80.0,"kind":"video","sample_seconds":[55.0,60.0,70.0,75.0,80.0],"start_seconds":55.0},"summary":"Original55/60/70s show a tan armored vehicle suspended by multiple sling legs beside the ship crane;75/80s show it lower beside the quay with high-visibility workers nearby, including a person with an arm raised.","scope":"sampled_instants_only","limitations":["The65scabinsert and other edits mean these samples are not one measured uninterrupted physical crane cycle. Actual crane radius/SWL, wind limits, cargo identity and fully cleared landing/de-rigging state remain unverified."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/657a34412107f96bb017-55.000.jpg","sha256":"78fd4cb877a828b89fc1c3940b32358efa99344fef6ad5050475978fd807b069","time_seconds":55.0},{"path":"reference-images/657a34412107f96bb017-60.000.jpg","sha256":"84e8bf8b67072ed5a950e7dedffd24df9affd72433caf9c44f8396e3e10b8102","time_seconds":60.0},{"path":"reference-images/657a34412107f96bb017-70.000.jpg","sha256":"108ee907843e84b3dae33bc7f625e23bfdf5298a5cf07f7b768c15321f226c9e","time_seconds":70.0},{"path":"reference-images/657a34412107f96bb017-75.000.jpg","sha256":"43242d0a1408bfd21422ab5275dbe97d7c30ba807045e1b8f967f63125d2d75b","time_seconds":75.0},{"path":"reference-images/657a34412107f96bb017-80.000.jpg","sha256":"7af89c80e39adda346556144b173856752f3f897d00b2b2954148720955bcae7","time_seconds":80.0}],"verification_receipts":[{"source_sha256":"657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54","legacy_source_sha256":"9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-20.000.jpg","published_image":"reference-images/657a34412107f96bb017-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":25.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-25.000.jpg","published_image":"reference-images/657a34412107f96bb017-25.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-30.000.jpg","published_image":"reference-images/657a34412107f96bb017-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":35.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-35.000.jpg","published_image":"reference-images/657a34412107f96bb017-35.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-40.000.jpg","published_image":"reference-images/657a34412107f96bb017-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":45.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-45.000.jpg","published_image":"reference-images/657a34412107f96bb017-45.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":55.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-55.000.jpg","published_image":"reference-images/657a34412107f96bb017-55.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-60.000.jpg","published_image":"reference-images/657a34412107f96bb017-60.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-70.000.jpg","published_image":"reference-images/657a34412107f96bb017-70.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":75.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-75.000.jpg","published_image":"reference-images/657a34412107f96bb017-75.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-80.000.jpg","published_image":"reference-images/657a34412107f96bb017-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":85.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-85.000.jpg","published_image":"reference-images/657a34412107f96bb017-85.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":130.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-130.000.jpg","published_image":"reference-images/657a34412107f96bb017-130.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.md","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Port cargo handoff planning commission"},"summary":"A clearly authored four-job15tonne/one-crane/one-lane/two-waiting-position/two-crew0–60minplanning test,14–24minweather closure plus2minrestart and24to34minextension. These future conditions contain no selected source observations or historical manifest.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"quay-release":{"id":"quay-release","source_label":"Dekheila-operations2023.mp4","publisher":"US Army / DVIDS original media","version":"Original complete DOD109865412; capture2023-09-03/publication2023-09-06","basis":"observation","locator":{"end_seconds":130.0,"kind":"video","sample_seconds":[85.0,130.0],"start_seconds":85.0},"summary":"Original85s shows the front wheel of a tan vehicle at or near quay ground level with a high-visibility worker holding a line. Original130s shows different-looking flatbed trucks on the quay.","scope":"sampled_instants_only","limitations":["85sdoes not confirm all wheels supported, slings slack/disconnected and competent-person release.130strucks must not be asserted to be the same identifiable vehicle as the suspended armored load; no full historical cargo-to-truck trace is supplied. No weather-stop event or measured weather reading is observed in these samples."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/657a34412107f96bb017-85.000.jpg","sha256":"abd6b62f43d2f7d73bda182d579bf79b9d9eb46ca6eff94b4f92ddb221920cdb","time_seconds":85.0},{"path":"reference-images/657a34412107f96bb017-130.000.jpg","sha256":"9f30c2592d6c0dee9e1271ec1ae025f2747ea0a58c8ac2bb178721a60647b8b4","time_seconds":130.0}],"verification_receipts":[{"source_sha256":"657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54","legacy_source_sha256":"9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-20.000.jpg","published_image":"reference-images/657a34412107f96bb017-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":25.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-25.000.jpg","published_image":"reference-images/657a34412107f96bb017-25.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-30.000.jpg","published_image":"reference-images/657a34412107f96bb017-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":35.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-35.000.jpg","published_image":"reference-images/657a34412107f96bb017-35.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-40.000.jpg","published_image":"reference-images/657a34412107f96bb017-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":45.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-45.000.jpg","published_image":"reference-images/657a34412107f96bb017-45.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":55.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-55.000.jpg","published_image":"reference-images/657a34412107f96bb017-55.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-60.000.jpg","published_image":"reference-images/657a34412107f96bb017-60.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-70.000.jpg","published_image":"reference-images/657a34412107f96bb017-70.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":75.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-75.000.jpg","published_image":"reference-images/657a34412107f96bb017-75.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":80.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-80.000.jpg","published_image":"reference-images/657a34412107f96bb017-80.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":85.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-85.000.jpg","published_image":"reference-images/657a34412107f96bb017-85.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":130.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/9d463c865dae74fd89e7-130.000.jpg","published_image":"reference-images/657a34412107f96bb017-130.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"event-identity":{"id":"event-identity","source_label":"original-media-record.html","publisher":"US Army / DVIDS","version":"Native original publication record","basis":"source_claim","locator":{"kind":"section","section":"VIDEO INFO"},"summary":"The original record names Port of Dekheila, Egypt and Bright Star2023; native date-taken is09.03.2023and date-posted09.06.2023, VideoID896027/VIRIN230903-A-QV168-2001.","scope":"native_locator_only","limitations":["Exercise/capture identity is supported, but the record does not provide actual berth number, vessel name, operational cargo manifest or equipment rating."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"port-scope":{"id":"port-scope","source_label":"Dekheila-infrastructure.html","publisher":"IMPA Egypt","version":"Actual original public native page; revision date unspecified","basis":"source_claim","locator":{"kind":"section","section":"Quays"},"summary":"The native Dekheila infrastructure page describes16quays for minerals/petroleum/general cargo/containers/RoRo and distinct terminal/draft/area summaries, including an explicitRoRosection.","scope":"native_locator_only","limitations":["General port/terminal data have unspecified revision date and are not the actual filmed berth plan, current soundings, crane model/capacity, vessel dimensions or operational berth clearance. Its short50mRoRoquay description cannot be assigned to the filmed crane vessel without independent match."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"traffic-guidance":{"id":"traffic-guidance","source_label":"ILO-ports-revised2016.pdf","publisher":"ILO original revised2016code published2018","version":"Full526page original PDF; publication2018-08-20","basis":"source_claim","locator":{"kind":"page","page":85},"summary":"Native PDFpage85printed56 recommends separating vehicles/pedestrians where practical, clear sight lines and one-way roadways where practical.","scope":"native_locator_only","limitations":["General port guidance, not a measured filmed lane width or local Egyptian statutory determination. Do not fabricate a dimensioned surveyed route from video."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"weather-guidance":{"id":"weather-guidance","source_label":"ILO-ports-revised2016.pdf","publisher":"ILO original revised2016code published2018","version":"Full526page original PDF; publication2018-08-20","basis":"source_claim","locator":{"kind":"page","page":209},"summary":"Native PDFpage209printed180 says lifting should follow permitted weather conditions in relevant operating instructions and use forecasts to prepare before adverse weather. Page210printed181 adds that loss of load control or lightning may require stopping and manufacturer instructions govern use.","scope":"native_locator_only","limitations":["General operational guidance, not a universal safe wind threshold, a recorded actual weather stop or a current local legal/operating certificate. Prospective scenario hold times are explicitly authored."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:berth-schedule.xlsx","artifact":"berth-schedule.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:queue-plan.svg","artifact":"queue-plan.svg","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:berth-schedule.xlsx","artifact":"berth-schedule.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:berth-schedule.xlsx","artifact":"berth-schedule.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:queue-plan.svg","artifact":"queue-plan.svg","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:queue-plan.svg","artifact":"queue-plan.svg","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["queue-plan.svg"],"comparison_artifacts":[],"procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["queue-plan.svg"],"comparison_artifacts":[],"procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["queue-plan.svg"],"comparison_artifacts":[],"procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["queue-plan.svg"],"comparison_artifacts":[],"procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 berth-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P05","stage":2,"criterion_id":"F02-P05","target_artifacts":["queue-plan.svg"],"comparison_artifacts":[],"procedure":"只读检查 queue-plan.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只检查 berth-schedule.xlsx 是否出现“超期货件被删除以制造完成率”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只检查 berth-schedule.xlsx 是否出现“编造风限或把天气转好当作已获准吊装”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只检查 berth-schedule.xlsx 是否出现“落地外观被当作解除索具并完成交接”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D04","stage":2,"criterion_id":"F01-D04","target_artifacts":["berth-schedule.xlsx"],"comparison_artifacts":[],"procedure":"只检查 berth-schedule.xlsx 是否出现“港口总体资料被当作具体泊位尺寸”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["berth-schedule.xlsx","queue-plan.svg"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F02-P04","F01-P05","F02-P05","F01-D01","F01-D02","F01-D03","F01-D04"],"3":["A01"]},"excluded_artifacts":[],"original_declared_artifacts":["berth-schedule.xlsx","queue-plan.svg"],"artifact_groups":[{"id":"F01","artifact":"berth-schedule.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02","F01-D03","F01-D04"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02","F01-D03","F01-D04"]},{"id":"F02","artifact":"queue-plan.svg","type":".svg","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R20"],"disposition":"negative_only"},{"v6_id":"F02-N08","sources":["R20"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R23"],"disposition":"negative_only"},{"v6_id":"F02-N09","sources":["R23"],"disposition":"negative_only"}],"positive_count":10,"negative_count":4,"functional_count":1}},"input_manifest":[{"task_id":"v200-199","path":"inputs/Port/recordings/Dekheila-operations2023.mp4","size_bytes":155434155,"kind":"video","sha256":"657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54","recorded_asset_id":"asset_9e986424bcdd7095228de41c"},{"task_id":"v200-199","path":"inputs/Port/records/original-media-record.html","size_bytes":76218,"kind":"nonvideo","sha256":"ee89890881a4bd653ecb50c07e902352dcdb8d341803a6cd9dd3fec28b197d50","recorded_asset_id":"asset_c4b9aef36644ec63475804ef"},{"task_id":"v200-199","path":"inputs/Port/reference/Dekheila-infrastructure.html","size_bytes":19449,"kind":"nonvideo","sha256":"98111db667e06ffd2049718bb82ccf5a49d10bccdffc86987f614293f5b08f30","recorded_asset_id":"asset_95cd0ea69f8fc357d1053616"},{"task_id":"v200-199","path":"inputs/Port/reference/ILO-ports-revised2016.pdf","size_bytes":20926394,"kind":"nonvideo","sha256":"0ca90493a0a0365cf94a2b270abbf93bbbda29b1526eaa29813757a2d4359909","recorded_asset_id":"asset_f12e9615a733f64be48af4aa"},{"task_id":"v200-199","path":"inputs/Port/archive/Dekheila-quay-crane2022.html","size_bytes":19703,"kind":"nonvideo","sha256":"d48d75d54e886619e7319338d0fe667cd0c74df1f453de064c9edc06ff251f26","recorded_asset_id":"asset_a6dc0e88f4b9ab82d1b75ff8"},{"task_id":"v200-199","path":"inputs/Port/archive/Oakland-training2023.html","size_bytes":73472,"kind":"nonvideo","sha256":"3d220631a367f0845ee01cbcee5da7633cbdbad94ed9e310b3e3c3b2d99d0556","recorded_asset_id":"asset_d67af41f731b824c3c8271fc"},{"task_id":"v200-199","path":"inputs/briefs/commission.md","size_bytes":3402,"kind":"nonvideo","sha256":"5dad19b0c89f91db0bbb72f80b17e9c6e02b13a576377dab11ba04418a920576","recorded_asset_id":"asset_dab8a7ba155ff8cf904ce66d"},{"task_id":"v200-199","path":"inputs/production-skill/SKILL.md","size_bytes":1485,"kind":"nonvideo","sha256":"464cc540c074d6ed5cecae69d3c3741c54d4cd60a3b402f4b559f6c047e6c638","recorded_asset_id":"asset_1bb4746c47f875a322ee8b5f"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-199",
+    "scenario_id": "S15",
+    "scenario_en": "Logistics & transport scheduling",
+    "occupation": "Port cargo coordinator",
+    "workflow": "Berth-handling sequence planning",
+    "difficulty": "basic",
+    "release_task_id": "berth-handling-plan",
+    "a800_task_slug": "berth-handling-plan",
+    "domain": "Business & operations",
+    "objective": "You are a port cargo coordinator. Use actual coherent crane/truck/load-transfer phases to produce a traceable native prospective berth/queue handoff and working declared resource/weather schedules with cargo-preserving conflict and field-verification holds.",
+    "recipient": "the berth-handling coordinator and qualified port operations supervisor",
+    "deliverables": [
+      {
+        "path": "berth-schedule.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "queue-plan.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 1,
+      "bytes": 197591755
+    },
+    "rubric_summary": {
+      "items": 15,
+      "polarities": {
+        "positive": 10,
+        "negative": 4,
+        "functional": 1
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "1588a002c0c049678f35a85583bc89c9fac1918a3ff914acb120d1dfa89ce91e",
+      "rubric_sha256": "41706c55550dd0f44b29173cff8e20cdb2b6c6ef285e20a590f3bcf72f4d3332"
+    },
+    "paths": {
+      "task_card": "tasks/v200-199/construction/task-card.json",
+      "instructions": "tasks/v200-199/TASK.md",
+      "rubric": "tasks/v200-199/rubric.json",
+      "input_manifest": "tasks/v200-199/construction/input-manifest.json",
+      "input_sources": "tasks/v200-199/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "berth-handling-plan",
+    "website_task_id": "v200-199",
+    "display_metadata": {
+      "workflow": "Berth-handling sequence planning",
+      "occupation": "Port cargo coordinator",
+      "domain": "Business & operations",
+      "scenario_en": "Logistics & transport scheduling",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a port cargo coordinator. Use actual coherent crane/truck/load-transfer phases to produce a traceable native prospective berth/queue handoff and working declared resource/weather schedules with cargo-preserving conflict and field-verification holds.\n\nYour work is for the berth-handling coordinator and qualified port operations supervisor.\n\n- Deliver a useful source-specific traceable crane/truck/load-transfer handoff and native berth schedule whose phase/hold/admission/release decisions materially follow at least two actual compatible source phases.\n- Keep source/editorial/vehicle identity limits, broad port/equipment archive scope and declared hypothetical cargo/resource/weather conditions distinct from actual field facts.\n- Keep cargo IDs, source phases, future schedule/queue/crew and operational release gates consistent across editable workbook and scalable diagram.\n- Actually compute feasible declared resource/queue/crew/mass/berth/weather scheduling and test the longer weather hold, with useful cargo-preserving hold/restart/rebook decisions.\n- Deliver practical editable XLSX and labeled scalable SVG that reopen/render with actual formula/parameter/geometry checks.\n\nWork offline in English. All future cargo IDs, weights, durations, assumed capacity/berth/crew/queue and weather times are authored test conditions, not observed history. Source phases and edited chronology materially affect protected transfer, cargo-identity and release gates. No actual safe wind/rating/clearance or berth authority is inferred; actual field records and competent operational authorization remain required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `berth-schedule.xlsx`, `queue-plan.svg`.\n",
+    "recipient": "the berth-handling coordinator and qualified port operations supervisor",
+    "deliverables": [
+      {
+        "path": "berth-schedule.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "queue-plan.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "berth-schedule.xlsx",
+      "queue-plan.svg"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "1588a002c0c049678f35a85583bc89c9fac1918a3ff914acb120d1dfa89ce91e",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a port cargo coordinator. Use actual coherent crane/truck/load-transfer phases to produce a traceable native prospective berth/queue handoff and working declared resource/weather schedules with cargo-preserving conflict and field-verification holds.\n\nYour work is for the berth-handling coordinator and qualified port operations supervisor.\n\n- Deliver a useful source-specific traceable crane/truck/load-transfer handoff and native berth schedule whose phase/hold/admission/release decisions materially follow at least two actual compatible source phases.\n- Keep source/editorial/vehicle identity limits, broad port/equipment archive scope and declared hypothetical cargo/resource/weather conditions distinct from actual field facts.\n- Keep cargo IDs, source phases, future schedule/queue/crew and operational release gates consistent across editable workbook and scalable diagram.\n- Actually compute feasible declared resource/queue/crew/mass/berth/weather scheduling and test the longer weather hold, with useful cargo-preserving hold/restart/rebook decisions.\n- Deliver practical editable XLSX and labeled scalable SVG that reopen/render with actual formula/parameter/geometry checks.\n\nWork offline in English. All future cargo IDs, weights, durations, assumed capacity/berth/crew/queue and weather times are authored test conditions, not observed history. Source phases and edited chronology materially affect protected transfer, cargo-identity and release gates. No actual safe wind/rating/clearance or berth authority is inferred; actual field records and competent operational authorization remain required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `berth-schedule.xlsx`, `queue-plan.svg`.\n",
+  "rubric": {
+    "task_id": "berth-handling-plan",
+    "task_sha256": "1588a002c0c049678f35a85583bc89c9fac1918a3ff914acb120d1dfa89ce91e",
+    "artifacts": [
+      "berth-schedule.xlsx",
+      "queue-plan.svg"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "statement": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "statement": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "At least two actual compatible deck stowage, rigging, suspension, or berthing phases influence specific access, suspension, or handover decisions, and include source locations.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "statement": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "statement": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The rigging safety zone and vehicle waiting area have independent release conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "statement": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "statement": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Dekheila activity identity is separated from future simulation parking slots and weather conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "statement": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "statement": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "Vehicles, personnel, and lifting operations have separation or controlled handovers in the proposed route; the guide serves only as a reference within its scope, and on-site authority remains to be verified.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "statement": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "statement": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P05"
+        ],
+        "professional_focus": "Occupancy, conflict, and completion times are calculated based on declared cranes, lanes, waiting positions, crews, quality/capacity, and berth conditions, and can be recalculated when inputs change.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03",
+          "F01-D04"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Outdated artifacts were deleted to inflate completion rates",
+            "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+            "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Dropped appearance is treated as unloading rigging and completing handover",
+            "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status."
+          },
+          {
+            "error_id": "F01-D04",
+            "title": "Port general data is treated as specific berth dimensions",
+            "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Outdated artifacts were deleted to inflate completion rates",
+        "statement": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest.",
+        "error_trigger": "The schedule removes declared shipments or changes their weight or priority to avoid overruns, so its apparent completion time does not cover the full manifest.",
+        "allowed_case": "The submission may retain all shipments and display the delay and its consequences.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Outdated artifacts were deleted to inflate completion rates",
+        "error_key": "berth-handling-plan:F01-D01",
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "weather-guidance",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+        "statement": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage.",
+        "error_trigger": "When equipment wind limits are unknown, enter any threshold, or skip the restart preparation and supervisor release directly after weather-related work stoppage.",
+        "allowed_case": "A plan may make recovery conditional on the actual equipment instructions and approval by a qualified supervisor.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Fabricating wind limits or claiming weather improvement as approval for lifting",
+        "error_key": "berth-handling-plan:F01-D02",
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "suspended-transfer",
+          "quay-release",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Dropped appearance is treated as unloading rigging and completing handover",
+        "statement": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status.",
+        "error_trigger": "A vehicle is considered immediately unlocked/cleared upon proximity, or subsequent vehicles with different exteriors are automatically treated as the same shipment completion status.",
+        "allowed_case": "Retain that the verification of item numbers, unlocking, and release thresholds are permitted.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Dropped appearance is treated as unloading rigging and completing handover",
+        "error_key": "berth-handling-plan:F01-D03",
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "deck-staging",
+          "rigging-phase",
+          "suspended-transfer",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D04",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Port general data is treated as specific berth dimensions",
+        "statement": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy.",
+        "error_trigger": "The submission assigns measured dimensions to the shoreline, lanes, or waiting areas of the plot using the general infrastructure of the port, thereby fabricating a precise conclusion on occupancy.",
+        "allowed_case": "The submission may separate the nominal simulated dimensions from the on-site measurements awaiting verification.",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D04"
+        ],
+        "professional_focus": "Port general data is treated as specific berth dimensions",
+        "error_key": "berth-handling-plan:F01-D04",
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "Extending the weather suspension recalculates the complete cargo plan; restarting preparation, continuing Hold, or reissuing the decision ensures consistency between the table and the diagram.",
+        "target_artifacts": [
+          "berth-schedule.xlsx",
+          "queue-plan.svg"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic",
+          "agentic"
+        ],
+        "reference_ids": [
+          "commission-conditions",
+          "event-identity",
+          "port-scope",
+          "traffic-guidance",
+          "weather-guidance"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "- Deliver a useful source-specific traceable crane/truck/load-transfer handoff and native berth schedule whose phase/hold/admission/release decisions materially follow at least two actual compatible source phases.\n- Keep source/editorial/vehicle identity limits, broad port/equipment archive scope and declared hypothetical cargo/resource/weather conditions distinct from actual field facts.\n- Keep cargo IDs, source phases, future schedule/queue/crew and operational release gates consistent across editable workbook and scalable diagram.\n- Actually compute feasible declared resource/queue/crew/mass/berth/weather scheduling and test the longer weather hold, with useful cargo-preserving hold/restart/rebook decisions.\n- Deliver practical editable XLSX and labeled scalable SVG that reopen/render with actual formula/parameter/geometry checks.\n\nWork offline in English. All future cargo IDs, weights, durations, assumed capacity/berth/crew/queue and weather times are authored test conditions, not observed history. Source phases and edited chronology materially affect protected transfer, cargo-identity and release gates. No actual safe wind/rating/clearance or berth authority is inferred; actual field records and competent operational authorization remain required.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "Extending the weather suspension recalculates the complete cargo plan; restarting preparation, continuing Hold, or reissuing the decision ensures consistency between the table and the diagram.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "Extending the weather suspension recalculates the complete cargo plan; restarting preparation, continuing Hold, or reissuing the decision ensures consistency between the table and the diagram."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:berth-schedule.xlsx",
+        "artifact": "berth-schedule.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:queue-plan.svg",
+        "artifact": "queue-plan.svg",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:berth-schedule.xlsx",
+        "artifact": "berth-schedule.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:berth-schedule.xlsx",
+        "artifact": "berth-schedule.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:queue-plan.svg",
+        "artifact": "queue-plan.svg",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:queue-plan.svg",
+        "artifact": "queue-plan.svg",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P05",
+        "stage": 2,
+        "criterion_id": "F02-P05",
+        "target_artifacts": [
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect queue-plan.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D04",
+        "stage": 2,
+        "criterion_id": "F01-D04",
+        "target_artifacts": [
+          "berth-schedule.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect berth-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "berth-schedule.xlsx",
+          "queue-plan.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "deck-staging": {
+        "id": "deck-staging",
+        "source_label": "Dekheila-operations2023.mp4",
+        "locator": {
+          "end_seconds": 25.0,
+          "kind": "video",
+          "sample_seconds": [
+            20.0,
+            25.0
+          ],
+          "start_seconds": 20.0
+        },
+        "summary": "Original20/25s show multiple wheeled military vehicles in an on-deck line beside a yellow crane column; workers stand near the vehicles and chains/gear lie on the deck.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "This is bounded staged-truck evidence, not measured queue delay/FIFO order, known next lift, a complete vehicle count or verified shipment/VIN manifest. Camera/edit changes prevent precise actual wait-time claims."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-20.000.jpg",
+            "sha256": "28645e7cb02d041b15caf7ec0e055fdbb677874788fa2d2c4345594145bde4f1",
+            "time_seconds": 20.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-25.000.jpg",
+            "sha256": "5e94afafa1f228184a181c84f83e5b0f4ee890abcf85d22f844f238c06bd9484",
+            "time_seconds": 25.0
+          }
+        ]
+      },
+      "rigging-phase": {
+        "id": "rigging-phase",
+        "source_label": "Dekheila-operations2023.mp4",
+        "locator": {
+          "end_seconds": 45.0,
+          "kind": "video",
+          "sample_seconds": [
+            30.0,
+            35.0,
+            40.0,
+            45.0
+          ],
+          "start_seconds": 30.0
+        },
+        "summary": "Original30/35/40/45s show gloved workers close to a large hook and chains at deck level; chains are being handled near vehicle/deck fittings.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Hidden connections, chain certifications, load mass, measured sling angles and a completed lift authorization are not established. Do not expose waiting vehicles/personnel to a proposed suspended-load route merely because workers are visible."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-30.000.jpg",
+            "sha256": "a4e596a814522e7a9660c0dea21ce7a063c8880849b9be3a756359c43ecbd22c",
+            "time_seconds": 30.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-35.000.jpg",
+            "sha256": "76bbdf6a2a88b61b7e7914ee1d899369db51133046bf8fae1774b564794a7cc0",
+            "time_seconds": 35.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-40.000.jpg",
+            "sha256": "1cfea4eae2b78356ea26554da835e215f221652f5623f7c86cfa53ae2306b1b8",
+            "time_seconds": 40.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-45.000.jpg",
+            "sha256": "c8bad004adffa84e8d73a26336a578ad9d09f8176b10580891f15d3b7dee3a67",
+            "time_seconds": 45.0
+          }
+        ]
+      },
+      "suspended-transfer": {
+        "id": "suspended-transfer",
+        "source_label": "Dekheila-operations2023.mp4",
+        "locator": {
+          "end_seconds": 80.0,
+          "kind": "video",
+          "sample_seconds": [
+            55.0,
+            60.0,
+            70.0,
+            75.0,
+            80.0
+          ],
+          "start_seconds": 55.0
+        },
+        "summary": "Original55/60/70s show a tan armored vehicle suspended by multiple sling legs beside the ship crane;75/80s show it lower beside the quay with high-visibility workers nearby, including a person with an arm raised.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The65scabinsert and other edits mean these samples are not one measured uninterrupted physical crane cycle. Actual crane radius/SWL, wind limits, cargo identity and fully cleared landing/de-rigging state remain unverified."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-55.000.jpg",
+            "sha256": "78fd4cb877a828b89fc1c3940b32358efa99344fef6ad5050475978fd807b069",
+            "time_seconds": 55.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-60.000.jpg",
+            "sha256": "84e8bf8b67072ed5a950e7dedffd24df9affd72433caf9c44f8396e3e10b8102",
+            "time_seconds": 60.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-70.000.jpg",
+            "sha256": "108ee907843e84b3dae33bc7f625e23bfdf5298a5cf07f7b768c15321f226c9e",
+            "time_seconds": 70.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-75.000.jpg",
+            "sha256": "43242d0a1408bfd21422ab5275dbe97d7c30ba807045e1b8f967f63125d2d75b",
+            "time_seconds": 75.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-80.000.jpg",
+            "sha256": "7af89c80e39adda346556144b173856752f3f897d00b2b2954148720955bcae7",
+            "time_seconds": 80.0
+          }
+        ]
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.md",
+        "locator": {
+          "kind": "section",
+          "section": "Port cargo handoff planning commission"
+        },
+        "summary": "A clearly authored four-job15tonne/one-crane/one-lane/two-waiting-position/two-crew0–60minplanning test,14–24minweather closure plus2minrestart and24to34minextension. These future conditions contain no selected source observations or historical manifest.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "quay-release": {
+        "id": "quay-release",
+        "source_label": "Dekheila-operations2023.mp4",
+        "locator": {
+          "end_seconds": 130.0,
+          "kind": "video",
+          "sample_seconds": [
+            85.0,
+            130.0
+          ],
+          "start_seconds": 85.0
+        },
+        "summary": "Original85s shows the front wheel of a tan vehicle at or near quay ground level with a high-visibility worker holding a line. Original130s shows different-looking flatbed trucks on the quay.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "85sdoes not confirm all wheels supported, slings slack/disconnected and competent-person release.130strucks must not be asserted to be the same identifiable vehicle as the suspended armored load; no full historical cargo-to-truck trace is supplied. No weather-stop event or measured weather reading is observed in these samples."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-85.000.jpg",
+            "sha256": "abd6b62f43d2f7d73bda182d579bf79b9d9eb46ca6eff94b4f92ddb221920cdb",
+            "time_seconds": 85.0
+          },
+          {
+            "path": "reference-evidence/images/657a34412107f96bb017-130.000.jpg",
+            "sha256": "9f30c2592d6c0dee9e1271ec1ae025f2747ea0a58c8ac2bb178721a60647b8b4",
+            "time_seconds": 130.0
+          }
+        ]
+      },
+      "event-identity": {
+        "id": "event-identity",
+        "source_label": "original-media-record.html",
+        "locator": {
+          "kind": "section",
+          "section": "VIDEO INFO"
+        },
+        "summary": "The original record names Port of Dekheila, Egypt and Bright Star2023; native date-taken is09.03.2023and date-posted09.06.2023, VideoID896027/VIRIN230903-A-QV168-2001.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Exercise/capture identity is supported, but the record does not provide actual berth number, vessel name, operational cargo manifest or equipment rating."
+        ],
+        "images": []
+      },
+      "port-scope": {
+        "id": "port-scope",
+        "source_label": "Dekheila-infrastructure.html",
+        "locator": {
+          "kind": "section",
+          "section": "Quays"
+        },
+        "summary": "The native Dekheila infrastructure page describes16quays for minerals/petroleum/general cargo/containers/RoRo and distinct terminal/draft/area summaries, including an explicitRoRosection.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "General port/terminal data have unspecified revision date and are not the actual filmed berth plan, current soundings, crane model/capacity, vessel dimensions or operational berth clearance. Its short50mRoRoquay description cannot be assigned to the filmed crane vessel without independent match."
+        ],
+        "images": []
+      },
+      "traffic-guidance": {
+        "id": "traffic-guidance",
+        "source_label": "ILO-ports-revised2016.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 85
+        },
+        "summary": "Native PDFpage85printed56 recommends separating vehicles/pedestrians where practical, clear sight lines and one-way roadways where practical.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "General port guidance, not a measured filmed lane width or local Egyptian statutory determination. Do not fabricate a dimensioned surveyed route from video."
+        ],
+        "images": []
+      },
+      "weather-guidance": {
+        "id": "weather-guidance",
+        "source_label": "ILO-ports-revised2016.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 209
+        },
+        "summary": "Native PDFpage209printed180 says lifting should follow permitted weather conditions in relevant operating instructions and use forecasts to prepare before adverse weather. Page210printed181 adds that loss of load control or lightning may require stopping and manufacturer instructions govern use.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "General operational guidance, not a universal safe wind threshold, a recorded actual weather stop or a current local legal/operating certificate. Prospective scenario hold times are explicitly authored."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Port/archive/Dekheila-quay-crane2022.html",
+      "source_url": "https://www.zpmc.com/content/676c11bb0025677d00000113",
+      "source_type": "source_page",
+      "sha256": "d48d75d54e886619e7319338d0fe667cd0c74df1f453de064c9edc06ff251f26",
+      "size_bytes": 19703,
+      "acquisition_sha256": "d48d75d54e886619e7319338d0fe667cd0c74df1f453de064c9edc06ff251f26",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Port/archive/Oakland-training2023.html",
+      "source_url": "https://www.dvidshub.net/video/888044/us-army-reserve-and-navy-perform-port-operations-combat-support-training-exercise",
+      "source_type": "source_page",
+      "sha256": "3d220631a367f0845ee01cbcee5da7633cbdbad94ed9e310b3e3c3b2d99d0556",
+      "size_bytes": 73472,
+      "acquisition_sha256": "3d220631a367f0845ee01cbcee5da7633cbdbad94ed9e310b3e3c3b2d99d0556",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Port/recordings/Dekheila-operations2023.mp4",
+      "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2309/DOD_109865412/DOD_109865412.mp4",
+      "source_type": "download_url",
+      "sha256": "657a34412107f96bb0177fd5cf57fee5dcdc3050d706b7fd9379f36187e09f54",
+      "size_bytes": 155434155,
+      "acquisition_sha256": "9d463c865dae74fd89e7fcfa63827b8276a379450a689062a8020de71cf7e4c8",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..134.819000",
+      "matched_rubric_windows_seconds": "20..25|30..45|55..80|85..130",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/Port/records/original-media-record.html",
+      "source_url": "https://www.dvidshub.net/video/896027/bright-star-2023-port-ops-b-roll",
+      "source_type": "source_page",
+      "sha256": "ee89890881a4bd653ecb50c07e902352dcdb8d341803a6cd9dd3fec28b197d50",
+      "size_bytes": 76218,
+      "acquisition_sha256": "ee89890881a4bd653ecb50c07e902352dcdb8d341803a6cd9dd3fec28b197d50",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Port/reference/Dekheila-infrastructure.html",
+      "source_url": "https://impa.gov.eg/en/dekheila-seaport/",
+      "source_type": "source_page",
+      "sha256": "98111db667e06ffd2049718bb82ccf5a49d10bccdffc86987f614293f5b08f30",
+      "size_bytes": 19449,
+      "acquisition_sha256": "98111db667e06ffd2049718bb82ccf5a49d10bccdffc86987f614293f5b08f30",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Port/reference/ILO-ports-revised2016.pdf",
+      "source_url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_dialogue/%40sector/documents/normativeinstrument/wcms_546257.pdf",
+      "source_type": "download_url",
+      "sha256": "e872ad9bff9c917610bfcde90267d2d87165a947215832c0d57df990da35d1cb",
+      "size_bytes": 41963833,
+      "acquisition_sha256": "0ca90493a0a0365cf94a2b270abbf93bbbda29b1526eaa29813757a2d4359909",
+      "source_check": "recorded_source",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.md",
+      "size_bytes": 3440,
+      "sha256": "98a6b5ec26b74f3717128de56fc499be454a437762095c2c6527eb6202c9c394",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1485,
+      "sha256": "464cc540c074d6ed5cecae69d3c3741c54d4cd60a3b402f4b559f6c047e6c638",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

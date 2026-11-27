@@ -1,99 +1,52 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "us-midterms-data-story",
+  "website_task_id": "us-midterms-data-story",
+  "display_metadata": {
+    "workflow": "Election-result reconciliation, geographic comparison and interactive/animated news production",
+    "occupation": "Data journalist and news cartographer",
+    "domain": "Media & communication",
+    "scenario_en": "Journalism & visual communication",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a data journalist and news cartographer on a general-interest newsroom's graphics desk. In this simulated commission, the elections editor needs an offline publication package explaining the 2026 U.S. congressional midterms for readers who want to understand both the national result and the geography behind it. Build a national overview of the two chambers from the supplied results feed, a state view of the Senate races, and a closer North Carolina county comparison with that state's 2020 U.S. Senate election. The package will go to the news editor, graphics desk and video producer for publication review.\n\nUse a shared publication cutoff of November 9, 2026 at 11:05 UTC. The supplied files are frozen snapshots available by that cutoff; their own update times differ. Retain those differences when reconciling sources. Use the North Carolina election office's precinct returns for the county analysis and the national publisher's feed for the overview. Identify the national feed's winner flags as that publisher's reported calls, and treat the 2026 vote counts as provisional. A media call and a certified result are separate statuses. Explain the reporting universe and any source disagreement that affects the story. Do not project later counts backward into an earlier broadcast.\n\nThe local archive includes election returns from several dates, national candidate and control records, and Census county boundaries. Select the records that fit the commission and document the historical comparison in the products. Compare the 2020 and 2026 Senate returns at county level rather than treating precinct labels as stable geographic units. Keep the county and state identifiers, race keys, boundary vintage, denominators and derived measures inspectable. Preserve distinctions among unreported, uncontested and inapplicable values wherever they arise. The accompanying `inputs/production-skill/SKILL.md` gives practical steps for the mapping, web and video work.\n\nReview the six target reporting recordings before choosing excerpts. They include North Carolina coverage and interviews or reporting from the wider election. Use the recordings' visible reporting conditions, on-screen geography and surrounding exchanges to decide what each excerpt can support. Give North Carolina footage its own geographic context and identify other-state or national material clearly. The separate recording about the 2024 Senate map is a visual storytelling reference. Use it to inform explanatory timing and map transitions while developing your own treatment of the 2026 evidence. The story and video should use authentic source footage to connect the data to people, places and the evolving reporting sequence, with accurate captions and attribution.\n\nYour work is for the elections editor, graphics desk and video producer of a general-interest newsroom.\n\n- Build `story/index.html` with a clear national congressional explanation, a Senate state/race view and a North Carolina county comparison. Connect local maps, charts and contextual audiovisual excerpts to coherent selections and status filters.\n- Use the November 9, 2026 11:05 UTC cutoff consistently. Attribute each source, retain its actual update time and distinguish provisional counts, publisher calls and certification; explain consequential source or comparison limits in the published products.\n- Deliver `election-results.gpkg` with reusable national Senate and North Carolina county geography, stable race/geographic keys, source/status information and inspectable comparison measures. Distinguish unreported, uncontested and inapplicable values where relevant.\n- Compare the 2020 and 2026 North Carolina U.S. Senate returns at county level, with clear denominators and documented temporal/geographic choices that agree across the spatial data, map and publication products.\n- Deliver `election-maps.qgz` with relative links to the delivered GeoPackage, editable layers, classifications, labels, legends and publication layouts. Use appropriate projections and make reporting coverage and uncertainty visible.\n- Create `election-map.svg` as an editable one-page news map and comparison graphic with a clear reader question, readable geography, legends, annotations and source information.\n- Select authentic excerpts from the target recordings for the story and map-led video, preserving their surrounding meaning, visible place, speaker and reporting date. Clearly identify North Carolina, other-state and national contexts; adapt the separate reference's timing and transitions to your own 2026 treatment.\n- Export `election-explainer.mp4` as a 45 to 60 second map-led explainer with synchronized maps, authentic footage, English captions and narration. Keep its numbers, classifications and certainty consistent with the other four products.\n\nUse English for working notes, intermediate work and deliverables. Work offline with the supplied materials and local tools. The five commissioned outputs are the story, GeoPackage, QGIS project, SVG and finished video. Keep processing scripts, temporary exports and editing work in your working area. The graphics desk must be able to reopen the spatial data and map, and the editor must be able to review the publication products without online assets.\nDelivery settings for `election-explainer.mp4`: min duration seconds: 45.0; max duration seconds: 60.0.\nDelivery settings for `election-map.svg`: editable text required: True.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `story/index.html`, `election-results.gpkg`, `election-maps.qgz`, `election-map.svg`, `election-explainer.mp4`.\n",
+  "recipient": "the elections editor, graphics desk and video producer of a general-interest newsroom",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Present a clear editorial explanation and let readers inspect regions or races, the historical comparison and reporting status through coherent selections and filters.",
-        "Show the reporting universe, cutoff, source attribution and consequential limits of comparison; keep narrative, map, counts and audiovisual excerpts consistent."
-      ],
-      "format": "other",
       "path": "story/index.html",
-      "purpose": "Interactive election-news story with local maps, charts and contextual excerpts."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Use stable geographic and race identifiers, appropriate coordinate information and understandable fields; retain source/update status and distinguish unreported, uncontested and inapplicable values.",
-        "Keep temporal/geographic join decisions and derived measures inspectable through dataset fields and metadata, with totals agreeing with the published products."
-      ],
-      "format": "other",
       "path": "election-results.gpkg",
-      "purpose": "Reusable spatial dataset linking the reported measures, electoral units and geographic boundaries."
+      "format": "gpkg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Open with local relative data links and retain editable layers, classification, labels, legends and publication layouts for the selected comparisons.",
-        "Use suitable projections and visual encodings, making reporting coverage and meaningful uncertainty visible rather than depicting missing data as an electoral result."
-      ],
-      "format": "other",
       "path": "election-maps.qgz",
-      "purpose": "Working cartographic product for the graphics desk, using the delivered spatial dataset."
+      "format": "qgz",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Answer a clear reader question through readable geography, comparison graphics, legends and annotations, matching the dataset, map project and story at the same cutoff."
-      ],
-      "format": "other",
       "path": "election-map.svg",
-      "purpose": "Editable one-page news map and comparison graphic for publication."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Explain the consequential pattern through synchronized maps, contextual excerpts, captions and narration, retaining the real dates and places of source footage.",
-        "Maintain consistent numbers, classifications and certainty across the video, story and maps; distinguish reported counts, media calls and certified results where applicable."
-      ],
-      "format": "mp4",
       "path": "election-explainer.mp4",
-      "purpose": "Forty-five to sixty-second map-led news video combining data animation and authentic source footage."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Reconcile asynchronous results and footage, define comparable electoral units and baselines, and coordinate geographic joins, map design, interaction and timed reporting. Removing video prevents reliable contextual excerpt selection and the commissioned place-specific audiovisual narrative.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Cover the 2026 congressional midterms with an explicit publication cutoff on or before 2026-11-09 and a reporting universe supported by genuine released data. State the geographic and historical scope rather than implying unsupported completeness.",
-    "Retain the QGIS map and spatial dataset as cartographic products. No separate data-processing notebook/program or native video-editing project is commissioned."
+  "assessed_artifacts": [
+    "story/index.html",
+    "election-results.gpkg",
+    "election-maps.qgz",
+    "election-map.svg",
+    "election-explainer.mp4"
   ],
-  "flexible_preferences": [
-    "Prefer a national chamber overview with a consistently mapped Senate or bounded House comparison, selected after checking data availability and boundary comparability."
-  ],
-  "id": "us-midterms-data-story",
-  "input_limits": {
-    "max_files": 18,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 17,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Seven videos: six complementary public statements, interviews or field/results reports spanning relevant places and reporting times, plus one election-map storytelling reference about another election. Include contextual footage that permits examination of selected excerpts and visible reporting conditions.",
-    "Ten to eleven non-video files covering genuinely released result data, a comparable historical baseline, relevant geographic boundaries, race/seat identifiers, source status and applicable election/cartographic references.",
-    "The non-video total includes two distinct election-desk archive items with identifiable dates or geographic scope and one concise mapping/web/video production SKILL.md."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 480,
-  "min_width": 854,
-  "objective": "For a general-interest newsroom, produce a data-led explanation of the 2026 United States congressional midterms. Reconcile released results and public statements at a common cutoff, compare a documented historical baseline, and deliver an interactive story, reusable spatial data, a working map, a publication graphic and a short map-led video.",
-  "occupation": "Data journalist and news cartographer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-09",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 7,
-  "video_count_min": 7,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines whether an excerpt represents an expectation, a contemporaneous update or a later assessment and how it relates to the selected data cutoff.",
-      "description": "Different recordings retain update times, speaker context, on-screen geography and the surrounding exchange or sequence behind candidate excerpts.",
-      "id": "reporting-time-and-statement-context"
-    },
-    {
-      "decision_impact": "Determines contextual shot selection, geographic labels and synchronized map/video sequences; a results spreadsheet cannot supply these production decisions.",
-      "description": "Target footage supplies actual places, speakers and reporting sequences, while the separate reference demonstrates map-to-footage transitions and explanatory timing.",
-      "id": "geographic-visual-narrative"
-    }
-  ],
-  "workflow": "Election-result reconciliation, geographic comparison and interactive/animated news production"
+  "excluded_artifacts": [],
+  "task_sha256": "af2d85106dd281225a3267eb9384d6cf4abe76de7bd6c884103a2fc7b7d62afc",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

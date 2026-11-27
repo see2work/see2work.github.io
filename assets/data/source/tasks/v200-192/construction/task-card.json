@@ -1,73 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "kitchen-service-balancing",
+  "website_task_id": "v200-192",
+  "display_metadata": {
+    "workflow": "Garrison kitchen prep-to-service balancing",
+    "occupation": "Chef and head cook",
+    "domain": "Business & operations",
+    "scenario_en": "Events & on-site operations",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a chef and head cook. Deliver the source-informed chef-led service flow, checked station-role workbook and illustrated pre-service / pilot plan.\n\nYour work is for a simulated head-chef / food-service improvement lead.\n\n- Make at least two consequential source-fitted preparation / finishing / pass role decisions that reduce delay without moving the bottleneck or erasing quality / readiness gates.\n- Separate actual source, edited phases, recipient assumptions, food-control reference and unmeasured capacity / temperature / dish identity.\n- Keep workbook roles, source anchors and arrival / batch / WIP / pipeline consequences aligned with vector station decisions.\n- Deliver native workbook calculations plus concrete pre-service / portion / temperature / hygiene / hold / stop and rollback prep plan.\n- Deliver editable readable SVG and illustrated PDF.\n\nWork offline in English. All business quantities / capacities are explicitly synthetic recipient conditions, not measured source performance. Three-stage service starts only with approved safe-ready components at0; it never replaces actual cooking / cooling or quality / food-safety gates. Do not treat B-roll order, foreground dial or another facility’s quantities as target process measurements.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `service-flow.svg`, `station-roles.xlsx`, `prep-plan.pdf`.\n",
+  "recipient": "a simulated head-chef / food-service improvement lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Reduce delay without shifting bottlenecks or compromising dish quality. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The vector diagram must label relationships and remain readable when scaled.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "other",
       "path": "service-flow.svg",
-      "purpose": "Primary peak kitchen service redesign output for the commissioning recipient."
+      "format": "svg",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "station-roles.xlsx",
-      "purpose": "Supporting, reviewable artifact for the peak kitchen service redesign commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
       "path": "prep-plan.pdf",
-      "purpose": "Supporting, reviewable artifact for the peak kitchen service redesign commission."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed order arrival, station queues, finishing bottlenecks, and handoff to servers with order timestamps, menu, staffing, equipment limits, and food-safety procedure, then reduce delay without shifting bottlenecks or compromising dish quality.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use 7 to 10 formal inputs. This explicitly replaces the parent multi-camera full-shift / image / private-order quota with one complete public B-roll and an explicitly synthetic recipient peak-demand scenario before native acquisition. Retain prep / finishing / handoff evidence, at least two consequential station changes, order / staff / equipment / downstream arithmetic, quality / safety / access gates and all three original native outputs. Cuts / samples cannot establish a sustained measured queue, actual dish identity, historical order timestamps or observed bottleneck duration."
+  "assessed_artifacts": [
+    "service-flow.svg",
+    "station-roles.xlsx",
+    "prep-plan.pdf"
   ],
-  "flexible_preferences": [],
-  "id": "v200-192",
-  "input_requirements": [
-    "One complete authentic original Ghost Bistro 10 January 2024 kitchen / service recording, with recoverable prep, finishing and service-handoff phases. Preserve native original bytes and source publication / capture dates. Reject the candidate if these core process relationships are absent or illegible.",
-    "Original publisher metadata / native report, applicable original food-safety reference, two authentic different-facility / service-event archives, explicit synthetic recipient arrivals / menu / staff / equipment / cutoff workbook, a commission and one concise offline production skill. Context must not contain a solved station plan or be mislabeled private historical service records."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A chef and head cook must redesign preparation, finishing and meal handoff using the complete original 2024 Ghost Bistro public kitchen B-roll and an explicitly simulated service-order / staffing scenario. Make source-specific station and timing decisions, test downstream capacity and work-in-process rather than claiming a measured peak-service rate from edited footage, and preserve approved food-quality / food-safety gates. Deliver the original native service-flow SVG, station-role workbook and illustrated prep-plan PDF.",
-  "occupation": "Chef and head cook",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to reduce delay without shifting bottlenecks or compromising dish quality. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Legible preparation, finishing / portioning and handoff / service relationships that constrain a concrete chef-led recipient service redesign.",
-      "id": "case-observations"
-    },
-    {
-      "decision_impact": "Cross-phase inspection tests station / handoff fit without inferring observed full-shift rates from a montage.",
-      "description": "Compare recoverable compatible prep / service intervals in the complete source; distinguish edited phases from a synchronized full-shift record.",
-      "id": "cross-video-continuity"
-    }
-  ],
-  "workflow": "Garrison kitchen prep-to-service balancing"
+  "excluded_artifacts": [],
+  "task_sha256": "71f4014c5250aaa333b8c357872392b6999a5d735e7f19262c25b0b8f243ff40",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

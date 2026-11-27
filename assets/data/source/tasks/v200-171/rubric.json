@@ -1,6 +1,6 @@
 {
-  "task_id": "v200-171",
-  "task_sha256": "155cc9fb129d9870d336752042611608ce382dd460db3b848f79924fa29203f7",
+  "task_id": "potomac-discharge-review",
+  "task_sha256": "70a4e5a19c18d1a66d938fcca655ccd7e40fc413cb536644166565c1057ca9d5",
   "artifacts": [
     "outfall-evidence-map.svg",
     "investigation-plan.docx"
@@ -19,14 +19,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "证据图区分湿路、扰动岸坡、临时旁通管和桥下水体，将未验证的连接或流向明确标为假设",
-      "statement": "证据图区分湿路、扰动岸坡、临时旁通管和桥下水体，将未验证的连接或流向明确标为假设。",
-      "yes_if": "证据图区分湿路、扰动岸坡、临时旁通管和桥下水体，将未验证的连接或流向明确标为假设。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The evidence diagram distinguishes between wet roads, disturbed slopes, temporary bypass pipes, and water under bridges, and clearly marks unverified connections or flow directions as hypothetical.",
+      "statement": "The evidence diagram distinguishes between wet roads, disturbed slopes, temporary bypass pipes, and water under bridges, and clearly marks unverified connections or flow directions as hypothetical.",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -36,39 +34,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "证据图区分湿路、扰动岸坡、临时旁通管和桥下水体，将未验证的连接或流向明确标为假设。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The evidence diagram distinguishes between wet roads, disturbed slopes, temporary bypass pipes, and water under bridges, and clearly marks unverified connections or flow directions as hypothetical.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -85,14 +74,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "至少两项采点、流向验证、重采或归因决定各有来源依据，并说明能区分相关假设的检查",
-      "statement": "至少两项采点、流向验证、重采或归因决定各有来源依据，并说明能区分相关假设的检查。",
-      "yes_if": "至少两项采点、流向验证、重采或归因决定各有来源依据，并说明能区分相关假设的检查。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Having at least two sources of evidence for sampling points, flow verification, re-sampling, or attribution decisions, and explaining how these sources help distinguish between relevant hypotheses.",
+      "statement": "Having at least two sources of evidence for sampling points, flow verification, re-sampling, or attribution decisions, and explaining how these sources help distinguish between relevant hypotheses.",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -102,39 +89,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "至少两项采点、流向验证、重采或归因决定各有来源依据，并说明能区分相关假设的检查。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R02"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Having at least two sources of evidence for sampling points, flow verification, re-sampling, or attribution decisions, and explaining how these sources help distinguish between relevant hypotheses.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -151,14 +129,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "图上采点、样次、流向假设与现场可达路径相互对应",
-      "statement": "图上采点、样次、流向假设与现场可达路径相互对应。",
-      "yes_if": "图上采点、样次、流向假设与现场可达路径相互对应。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Sampling points, sample frequency, flow assumptions, and on-site accessible paths correspond to each other",
+      "statement": "Sampling points, sample frequency, flow assumptions, and on-site accessible paths correspond to each other",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -168,39 +144,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "图上采点、样次、流向假设与现场可达路径相互对应。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Sampling points, sample frequency, flow assumptions, and on-site accessible paths correspond to each other",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -217,14 +184,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "采样计划含空白/重复、保存、链条记录、实验室项目和现场安全责任",
-      "statement": "采样计划含空白/重复、保存、链条记录、实验室项目和现场安全责任。",
-      "yes_if": "采样计划含空白/重复、保存、链条记录、实验室项目和现场安全责任。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The sampling plan includes blanks/repeats, preservation, chain of custody, laboratory projects, and field safety responsibilities.",
+      "statement": "The sampling plan includes blanks/repeats, preservation, chain of custody, laboratory projects, and field safety responsibilities.",
       "target_artifacts": [
         "investigation-plan.docx"
       ],
@@ -234,39 +199,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "采样计划含空白/重复、保存、链条记录、实验室项目和现场安全责任。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The sampling plan includes blanks/repeats, preservation, chain of custody, laboratory projects, and field safety responsibilities.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -283,14 +239,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "结果不支持原假设时有改变采点、停查或升级的判定规则",
-      "statement": "结果不支持原假设时有改变采点、停查或升级的判定规则。",
-      "yes_if": "结果不支持原假设时有改变采点、停查或升级的判定规则。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "When results do not support the original hypothesis, adjust the rules for sampling points, stop inspection, or apply escalation.",
+      "statement": "When results do not support the original hypothesis, adjust the rules for sampling points, stop inspection, or apply escalation.",
       "target_artifacts": [
         "investigation-plan.docx"
       ],
@@ -300,39 +254,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "结果不支持原假设时有改变采点、停查或升级的判定规则。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "When results do not support the original hypothesis, adjust the rules for sampling points, stop inspection, or apply escalation.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -351,14 +296,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "3名人员、3至4站、2轮、24瓶标为假设资源条件",
-      "statement": "3名人员、3至4站、2轮、24瓶标为假设资源条件；编辑站点或采样参数后重新核对瓶数、人员/轮次负担及动员可行性。",
-      "yes_if": "3名人员、3至4站、2轮、24瓶标为假设资源条件；编辑站点或采样参数后重新核对瓶数、人员/轮次负担及动员可行性。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "3 personnel, 3 to 4 stations, 2 rounds, 24 bottles marked as hypothetical resource conditions",
+      "statement": "3 personnel, 3 to 4 stations, 2 rounds, and 24 bottles are marked as hypothetical resource conditions; after editing stations or sampling parameters, re-verify bottle counts, personnel/round workload, and mobilization feasibility",
       "target_artifacts": [
         "investigation-plan.docx"
       ],
@@ -368,39 +311,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "3名人员、3至4站、2轮、24瓶标为假设资源条件；编辑站点或采样参数后重新核对瓶数、人员/轮次负担及动员可行性。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N04"
-        ],
-        "retained_sources": [
-          "R09"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "3 personnel, 3 to 4 stations, 2 rounds, and 24 bottles are marked as hypothetical resource conditions; after editing stations or sampling parameters, re-verify bottle counts, personnel/round workload, and mobilization feasibility",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -417,14 +351,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "检测结果若与目视浑浊不一致，保留复测/方法检查",
-      "statement": "检测结果若与目视浑浊不一致，保留复测/方法检查。",
-      "yes_if": "检测结果若与目视浑浊不一致，保留复测/方法检查。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "If the detection result is inconsistent with visual turbidity, retain the retest or method check.",
+      "statement": "If the detection result is inconsistent with visual turbidity, retain the retest or method check.",
       "target_artifacts": [
         "investigation-plan.docx"
       ],
@@ -434,39 +366,30 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "检测结果若与目视浑浊不一致，保留复测/方法检查。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N06"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "If the detection result is inconsistent with visual turbidity, retain the retest or method check.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "施工画面或异地监测被用来确认污染归因",
-          "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。"
+          "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+          "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates."
         },
         {
           "error_id": "F01-D02",
-          "title": "检出限或缺值被零填充",
-          "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。"
+          "title": "Detection limit or missing value filled with zero",
+          "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons."
         },
         {
           "error_id": "F01-D03",
-          "title": "未确认上下游关系被用于采样定位",
-          "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。"
+          "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+          "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed."
         }
       ]
     },
@@ -483,16 +406,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "施工画面或异地监测被用来确认污染归因",
-      "statement": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。",
-      "error_trigger": "由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。",
-      "allowed_case": "将连接和归因明确作为待验证假设不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：由湿路面/浑浊画面确定浓度、流向、排放许可，或用不同地点日期基准的区域站点直接建立定量因果。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：将连接和归因明确作为待验证假设不触发。",
+      "title": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+      "statement": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates.",
+      "error_trigger": "The submission determines concentration, flow, and discharge permit based on wet road surfaces or murky imagery, or establishes a direct quantitative causal relationship between different locations and dates.",
+      "allowed_case": "The submission may treat connections and attribution as hypotheses to be verified.",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -502,28 +423,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "施工画面或异地监测被用来确认污染归因",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-171:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R04",
-          "R05",
-          "R10"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F01-N05",
-          "F01-N07"
-        ]
-      },
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“施工画面或异地监测被用来确认污染归因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Construction scenes or remote monitoring are used to confirm the attribution of pollution.",
+      "error_key": "potomac-discharge-review:F01-D01",
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -539,16 +446,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "检出限或缺值被零填充",
-      "statement": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。",
-      "error_trigger": "区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。",
-      "allowed_case": "保留限定符与数值状态的记录不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：区域监测中的小于检出界限或空值被改成0，消去原始单位、时间或限定符并改变比较。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留限定符与数值状态的记录不触发。",
+      "title": "Detection limit or missing value filled with zero",
+      "statement": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons.",
+      "error_trigger": "In regional monitoring, values below the detection limit or nulls are changed to 0, and original units, time, or qualifiers are removed, which alters comparisons.",
+      "allowed_case": "The submission may retain records with qualifiers and numeric states.",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -558,25 +463,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "检出限或缺值被零填充",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-171:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R06"
-        ],
-        "retired_v6_criteria": [
-          "F01-N06",
-          "F02-N01"
-        ]
-      },
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“检出限或缺值被零填充”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Detection limit or missing value filled with zero",
+      "error_key": "potomac-discharge-review:F01-D02",
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -592,16 +486,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "未确认上下游关系被用于采样定位",
-      "statement": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。",
-      "error_trigger": "样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。",
-      "allowed_case": "标为候选并安排流向/定位核查不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：样瓶和站点记录把尚未验证的上下游身份填写为事实，造成采样比较不具备所声称方向关系。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：标为候选并安排流向/定位核查不触发。",
+      "title": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+      "statement": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed.",
+      "error_trigger": "The submission fills in upstream and downstream identities as facts in the sample bottle and site records for identities that have not yet been verified, causing the sampling comparison to lack the directional relationship claimed.",
+      "allowed_case": "Marking as candidate and arranging flow/position verification is permitted.",
       "target_artifacts": [
         "outfall-evidence-map.svg"
       ],
@@ -611,44 +503,189 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "未确认上下游关系被用于采样定位",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-171:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R11"
-        ],
-        "retired_v6_criteria": [
-          "F01-N08",
-          "F02-N05"
-        ]
-      },
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“未确认上下游关系被用于采样定位”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Unconfirmed upstream-downstream relationships are used for sampling localization",
+      "error_key": "potomac-discharge-review:F01-D03",
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-171.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:outfall-evidence-map.svg",
+      "artifact": "outfall-evidence-map.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:investigation-plan.docx",
+      "artifact": "investigation-plan.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:outfall-evidence-map.svg",
+      "artifact": "outfall-evidence-map.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:outfall-evidence-map.svg",
+      "artifact": "outfall-evidence-map.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:investigation-plan.docx",
+      "artifact": "investigation-plan.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:investigation-plan.docx",
+      "artifact": "investigation-plan.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "investigation-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "investigation-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "investigation-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "investigation-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect investigation-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "outfall-evidence-map.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect outfall-evidence-map.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "potomac-01": {
       "id": "potomac-01",
       "source_label": "Potomac_Response_20260222.mp4",
-      "publisher": "DVIDS / original credited author",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "observation",
       "locator": {
         "end_seconds": 0.05,
         "kind": "video",
@@ -662,101 +699,17 @@
       "limitations": [
         "No active outfall discharge, velocity / level series, film-shot GNSS / global route connectivity, pollutant source, rainfall gauge or synchronized sample collection is established."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/caee91a3940ff73e8f60-0.000.jpg",
+          "path": "reference-evidence/images/caee91a3940ff73e8f60-0.000.jpg",
           "sha256": "a20e7a317e0e46eb98044741c4631122c4081a78a34cdb73b59be2308dd4a04d",
           "time_seconds": 0.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "caee91a3940ff73e8f605694bf164c7f1873455f54ee5e1bdf5fec8dd73f72ca",
-          "legacy_source_sha256": "8d74aee05cc017f78025c676c73b8c056a03aec9cb0059ca1dbc23a4a9cbceb1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-0.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-0.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-20.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-45.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-70.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-70.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-80.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 110.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-110.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-110.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-120.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-150.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-170.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-170.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-220.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-220.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "potomac-02": {
       "id": "potomac-02",
       "source_label": "Potomac_Response_20260222.mp4",
-      "publisher": "DVIDS / original credited author",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "observation",
       "locator": {
         "end_seconds": 20.05,
         "kind": "video",
@@ -770,101 +723,17 @@
       "limitations": [
         "No active outfall discharge, velocity / level series, film-shot GNSS / global route connectivity, pollutant source, rainfall gauge or synchronized sample collection is established."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/caee91a3940ff73e8f60-20.000.jpg",
+          "path": "reference-evidence/images/caee91a3940ff73e8f60-20.000.jpg",
           "sha256": "c5fcc8d857cbfb33dadf9f54e959d3b24f5c809320aa744e168d29358ff32bbd",
           "time_seconds": 20.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "caee91a3940ff73e8f605694bf164c7f1873455f54ee5e1bdf5fec8dd73f72ca",
-          "legacy_source_sha256": "8d74aee05cc017f78025c676c73b8c056a03aec9cb0059ca1dbc23a4a9cbceb1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-0.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-0.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-20.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-45.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-70.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-70.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-80.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 110.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-110.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-110.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-120.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-150.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-170.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-170.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-220.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-220.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "potomac-03": {
       "id": "potomac-03",
       "source_label": "Potomac_Response_20260222.mp4",
-      "publisher": "DVIDS / original credited author",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "observation",
       "locator": {
         "end_seconds": 45.05,
         "kind": "video",
@@ -878,101 +747,17 @@
       "limitations": [
         "No active outfall discharge, velocity / level series, film-shot GNSS / global route connectivity, pollutant source, rainfall gauge or synchronized sample collection is established."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/caee91a3940ff73e8f60-45.000.jpg",
+          "path": "reference-evidence/images/caee91a3940ff73e8f60-45.000.jpg",
           "sha256": "a4c490ef970abbebb5a5028c135555d36fd26692db60f948ff81a4519b22d4df",
           "time_seconds": 45.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "caee91a3940ff73e8f605694bf164c7f1873455f54ee5e1bdf5fec8dd73f72ca",
-          "legacy_source_sha256": "8d74aee05cc017f78025c676c73b8c056a03aec9cb0059ca1dbc23a4a9cbceb1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-0.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-0.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-20.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-45.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-70.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-70.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-80.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 110.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-110.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-110.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-120.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-150.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-170.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-170.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/8d74aee05cc017f78025-220.000.jpg",
-              "published_image": "reference-images/caee91a3940ff73e8f60-220.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "record-scope": {
       "id": "record-scope",
       "source_label": "DVIDS_original_record.html",
-      "publisher": "DVIDS / original credited author",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "The U.S. Army Corps"
@@ -982,16 +767,11 @@
       "limitations": [
         "No target film-water labresult / exact sample-clock timezone / flow / pathway certification is supplied."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "samples-scope": {
       "id": "samples-scope",
       "source_label": "DOEE_Regional_Ecoli_Samples.csv",
-      "publisher": "DC DOEE / DC GIS, regional providers",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "DC Water,DCW02"
@@ -1001,16 +781,11 @@
       "limitations": [
         "No target film-water labresult / exact sample-clock timezone / flow / pathway certification is supplied."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "dc13-scope": {
       "id": "dc13-scope",
       "source_label": "DC_Water_Response_20260213.html",
-      "publisher": "DC Water",
-      "version": "Original native retained bytes / acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "No overflow events"
@@ -1020,305 +795,7 @@
       "limitations": [
         "No target film-water labresult / exact sample-clock timezone / flow / pathway certification is supplied."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:outfall-evidence-map.svg",
-      "artifact": "outfall-evidence-map.svg",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:investigation-plan.docx",
-      "artifact": "investigation-plan.docx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:outfall-evidence-map.svg",
-      "artifact": "outfall-evidence-map.svg",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:outfall-evidence-map.svg",
-      "artifact": "outfall-evidence-map.svg",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:investigation-plan.docx",
-      "artifact": "investigation-plan.docx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:investigation-plan.docx",
-      "artifact": "investigation-plan.docx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 outfall-evidence-map.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "investigation-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "investigation-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "investigation-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "investigation-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 investigation-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“施工画面或异地监测被用来确认污染归因”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“检出限或缺值被零填充”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D03",
-      "stage": 2,
-      "criterion_id": "F01-D03",
-      "target_artifacts": [
-        "outfall-evidence-map.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 outfall-evidence-map.svg 是否出现“未确认上下游关系被用于采样定位”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F02-P01",
-      "F02-P02",
-      "F02-P03",
-      "F02-P04",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "outfall-evidence-map.svg",
-    "investigation-plan.docx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "outfall-evidence-map.svg",
-      "type": ".svg",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "investigation-plan.docx",
-      "type": ".docx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N06",
-        "sources": [
-          "R06"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N01",
-        "sources": [
-          "R06"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N07",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N05",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 7,
-    "negative_count": 3,
-    "functional_count": 0
   }
 }

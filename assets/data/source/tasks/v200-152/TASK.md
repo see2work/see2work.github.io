@@ -8,7 +8,7 @@ Your work is for the machine electrical engineering and operator-training team.
 - Implement and actually verify stage/feedback inhibitions, meaningful held-part stop/fault handling and explicit reset/manual restart without automatic job resumption.
 - Deliver readable editable offlineHTML/SVG/DOCX that actually execute/parse/render with no application network calls.
 
-Work offline in English. All feedback inputs and logical guards are proposed/simulated; no real device/network command or physical safety certification. KeepAug16physicalvideo andAug20native reference version boundaries explicit. Reset must not automatically resume a job; preserve meaningful held-part/manual-recovery handling.
+Work offline in English. All feedback inputs and logical guards are proposed/simulated; no real device/network command or physical safety certification. Keep the August 16 physical video and the August 20 native reference version boundaries explicit. Reset must not automatically resume a job; preserve meaningful held-part/manual-recovery handling.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `panel-prototype.html`, `state-diagram.svg`, `demo-script.docx`.

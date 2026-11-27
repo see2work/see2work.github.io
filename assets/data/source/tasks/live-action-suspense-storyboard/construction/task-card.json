@@ -1,101 +1,57 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "live-action-suspense-storyboard",
+  "website_task_id": "live-action-suspense-storyboard",
+  "display_metadata": {
+    "workflow": "Screenplay interpretation, location-based blocking, suspense staging and shooting handoff",
+    "occupation": "Live-action storyboard artist and director of photography",
+    "domain": "Media & communication",
+    "scenario_en": "Film & storytelling",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a live-action storyboard artist and director of photography preparing a suspense sequence for a director's review. In this simulated development commission, make a new adaptation of the photograph-discovery passage in Jordan Peele's Get Out for Villa Savoye in Poissy. The director needs to judge the reveal, then pass a coordinated plan to camera and assistant-director staff.\n\nUse the complete screenplay at `inputs/scripts/get-out-2017.pdf`. The commissioned passage is on printed pages 71-72 (PDF pages 72-73), beginning with \"Her closet creaks open\" and ending with \"Chris walks out the door, leaving Rose.\" Preserve its narrative causality, essential actions, dialogue and photographic revelation. Aim for roughly two to three minutes if the performance supports it; choose the duration that lets the actions and suspense work.\n\nChoose and identify a first-floor room and doorway/circulation arrangement using the published plan at `inputs/location/villa-savoye-plan-sections.jpg` and both location recordings. The longer Fourth Wall visit and the separate CMN aerial/interior film show the same real building on different visits. Use them together to establish sight lines, obstructions, actor routes and camera access. The plan is a published architectural reference with original Italian room labels and bilingual drawing titles, rather than a current measured survey. Distinguish its printed dimensions from approximate placements in your diagrams.\n\nFor planning, assume permission for a temporary shoot with removable furniture and dressing, a Blackmagic Pocket Cinema Camera 6K Pro, a tripod and handheld operation. Propose compatible lenses and any additional equipment clearly. Keep the building's architecture and place the script's closet/shelf, desk and other dressing as freestanding pieces where needed. Flag any placement, clearance or arrangement that requires on-site confirmation in the shooting plan. The supplied camera manual covers several models; use the 6K Pro information for your proposed package.\n\nStudy the Netflix Marriage Story excerpt as a separate example of two actors' attention, movement and reaction timing. The Criterion featurette with John Bailey uses Notorious to show how a different scene directs attention toward a small prop. These recordings come from other productions and locations. Use their methods to inform your own sequence. The two prop photographs are physical form references: a red shoebox photographed by Ales Nesetril and an IKEA FISKBO frame. Draw the screenplay's plot-specific photograph contents with clear character placeholders or labels. The archive also contains complete published scripts for development reference.\n\nDeliver these five files under `outputs/`:\n\n- `suspense-storyboard.pdf`: a readable director's board for the complete passage, using original drawn or staged panels. Give each shot a stable ID, framing, action, camera movement and estimated duration. Make the audience's and each character's access to the photographs legible, with coherent eyelines, screen direction and prop continuity.\n- `storyboard-project.zip`: editable panel artwork, the native project/timeline and all local dependencies. Include brief local instructions so a recipient can change a panel or duration and reproduce the animatic offline.\n- `suspense-animatic.mp4`: a 1920 x 1080, 24 fps editorial preview of the complete board with readable shot IDs and purposeful timing. Use temporary speech or effects where needed to assess the action. Let the images carry the reveal. Match shot order and durations to the board, project and shooting plan.\n- `shot-and-shooting-plan.csv`: a camera/AD handoff linking each shot to its screenplay beat, setup, action, duration, camera/lens requirements and prop continuity. Keep editorial order visible while grouping a practical shooting order. Cite the location and equipment basis where it affects feasibility, and identify assumptions needing confirmation.\n- `blocking-layout.svg`: editable diagrams for the key setups against the documented geometry. Use labeled character, camera and prop placeholders, movement paths, camera direction and continuity axes linked to shot IDs. Show how sight lines and occlusions support the reveal, and label approximate diagram placements.\n\n\n\nYour work is for Director, cinematographer and assistant director of a simulated short sequence adaptation.\n\n- Adapt the specified Get Out photograph-discovery passage through the bedroom exit, preserving narrative causality, essential actions, dialogue and photographic revelation.\n- Use both moving location recordings and the published plan to stage coherent sight lines, actor routes, eyelines, screen direction and prop continuity; diagram the key setups.\n- Develop purposeful performance and reveal timing using the genuine two-actor performance example and separate suspense method reference, then communicate it through original panels and a timed animatic.\n- Keep shot IDs, editorial order and durations consistent across the board, animatic, editable project and shooting plan, and separate shooting order from editorial order.\n- Ground the proposed camera and shooting setup in the 6K Pro documentation and actual location access, identifying any extra equipment and on-site confirmation needs.\n- Deliver the five requested usable files, including editable artwork and a native offline timeline with dependencies that can be revised and reproduced.\n\nWork in English, including notes, intermediate files and final deliverables. Use the supplied files and installed tools offline, keep work inside this task workspace, and put only the five final deliverables in outputs/.\nDelivery settings for `suspense-animatic.mp4`: width: 1920; height: 1080.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `suspense-storyboard.pdf`, `storyboard-project.zip`, `suspense-animatic.mp4`, `shot-and-shooting-plan.csv`, `blocking-layout.svg`.\n",
+  "recipient": "Director, cinematographer and assistant director of a simulated short sequence adaptation",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Use original drawn or staged panels with consistent shot IDs, framing, character actions, camera movement and estimated durations; cover the selected script passage's essential actions and reveals.",
-        "Make the audience's and each character's access to the clue legible across cuts, with coherent eyelines, screen direction and prop continuity in the surveyed location."
-      ],
-      "format": "pdf",
       "path": "suspense-storyboard.pdf",
-      "purpose": "Director's review board for the complete commissioned sequence."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Include editable panel artwork, the native project/timeline and local dependencies so the recipient can revise a panel or shot duration and reproduce the animatic offline."
-      ],
-      "format": "other",
       "path": "storyboard-project.zip",
-      "purpose": "Editable board and animatic source project for production revisions."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Play the complete storyboard sequence with purposeful timing, readable shot IDs and necessary temporary audio; make the suspense and reveal work through images rather than explanatory narration.",
-        "Keep timing and shot order consistent with the editable project, review board and shooting plan."
-      ],
-      "format": "mp4",
       "path": "suspense-animatic.mp4",
-      "purpose": "Timed editorial preview of the proposed shoot."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Link each shot to its script beat, setup, action, intended duration, camera requirements and prop continuity; group a practical shooting order while preserving editorial order.",
-        "Ground camera and space requirements in the supplied location/equipment evidence and identify any proposed arrangement requiring on-site confirmation."
-      ],
-      "format": "csv",
       "path": "shot-and-shooting-plan.csv",
-      "purpose": "Camera and assistant-director handoff for scheduling setups."
+      "format": "csv",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Show key setups against the documented location geometry, with labeled placeholders, movement paths, camera direction and continuity axes linked to shot IDs.",
-        "Demonstrate how important sight lines and occlusions support the reveal; distinguish documented dimensions from approximate diagram placement."
-      ],
-      "format": "other",
       "path": "blocking-layout.svg",
-      "purpose": "Editable placement and movement diagrams using character, camera and prop placeholders."
+      "format": "svg",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Translate an existing script into a different documented shooting space, reconcile access and occlusion across moving surveys, and coordinate performance, clue timing, camera placement and edit continuity across five linked production outputs.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Preserve the selected screenplay passage's narrative causality, essential character actions and reveal; the shot design is a new adaptation for the supplied real location.",
-    "Acquire genuine screenplay, survey, image and technical materials with traceable sources. Do not manufacture a screenplay, survey recording, site dimensions or production record to fill an evidence gap.",
-    "The source scene's finished shot sequence, storyboard or animatic must not be supplied as a ready-made solution. Use a different scene for the cinematic method reference."
+  "assessed_artifacts": [
+    "suspense-storyboard.pdf",
+    "suspense-animatic.mp4",
+    "shot-and-shooting-plan.csv",
+    "blocking-layout.svg"
   ],
-  "flexible_preferences": [
-    "Prefer a self-contained sequence of roughly two to three minutes with a small cast, a consequential prop and a clear information imbalance between the audience and a character.",
-    "Choose an editable project format supported by available offline tools; simple character placeholders are suitable when they preserve action and spatial clarity."
-  ],
-  "id": "live-action-suspense-storyboard",
-  "input_limits": {
-    "max_files": 12,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 12,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Four authentic recordings: two complementary surveys of the same location and its approaches, one relevant performance or blocking demonstration, and one cinematic suspense reference from a film, television episode or independently published video. Preserve the different roles and settings of these recordings.",
-    "Eight non-video files in total: the complete published screenplay containing the commissioned passage, a verifiable plan of the surveyed location, two genuine prop reference images, an applicable camera/equipment reference, two distinct real production-archive documents and one concise storyboard-and-animatic production SKILL.md. Preserve original source formats and identifiable versions.",
-    "Match the location plan to the survey footage. Identify props and performance examples as references when they do not belong to the screenplay's original production; they support a new adaptation rather than establishing a fictitious shoot or inventory."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 480,
-  "min_width": 854,
-  "objective": "For a director preparing a short suspense sequence, adapt a selected passage from an authentic published screenplay to a documented real location. Deliver an original, shootable storyboard and timed animatic that control when the audience and characters discover the central clue, supported by a coordinated shooting plan and blocking diagrams.",
-  "occupation": "Live-action storyboard artist and director of photography",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-07",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 4,
-  "video_count_min": 4,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines feasible framing, blocking, screen direction and camera movement; the script and a floor plan alone cannot establish actual visibility or access.",
-      "description": "Connected surveys reveal entrances, sight lines, occlusions, available camera positions and movement through the target location.",
-      "id": "location-and-camera-access"
-    },
-    {
-      "decision_impact": "Informs the original sequence's action beats, clue visibility and edit rhythm while leaving its shot design to the solver.",
-      "description": "A substantive performance example and a connected suspense reference expose action duration, motivated attention shifts, reaction timing and delayed visual disclosure.",
-      "id": "performance-and-suspense-timing"
+      "path": "storyboard-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Screenplay interpretation, location-based blocking, suspense staging and shooting handoff"
+  "task_sha256": "8003956c1aaf51c1e6c9c41819843fc56c140d7407549d46fda98364968c0b74",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

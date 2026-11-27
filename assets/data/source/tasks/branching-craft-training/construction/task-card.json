@@ -1,58 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "branching-craft-training",
+  "website_task_id": "branching-craft-training",
+  "display_metadata": {
+    "workflow": "Process observation, diagnostic branching and practical course production",
+    "occupation": "Instructional designer",
+    "domain": "Education & coaching",
+    "scenario_en": "Skills training & guidance",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an instructional designer. Create a branching course in free-pour latte art for learners preparing for their next supervised practical session. This is a simulated commission. The learner prerequisites and session conditions are in `inputs/course-design/training-brief.html`. Use the demonstration archive at `inputs/demonstrations/` and the native coffee-training and scenario-design references.\n\nYour work is for the vocational coffee-training team.\n\n- Implement viewing, decision pauses, choices, explanatory feedback, remediation and retry across preparation, pouring and results, using complementary evidence from all five recordings. Choices must change routes or the diagnostic feedback; the result should function as one course.\n- Require inspection of the current process state. Explain feedback through visible cues, action consequences and applicable methods, including plausible alternatives and uncertainty about unmeasured conditions or causal differences.\n- Delay revealing narration and outcomes until the appropriate decision stage while preserving enough preceding process context. Make replay, retry and reset work, and keep the learner experience interactive.\n- Provide `course/teacher-guide.html` with node IDs, learning goals, source intervals, cues, option consequences, remedial routes and reference locators. Include repeatable branch/retry/reset checks and editing instructions matching the delivered logic. Keep unrevealed answers outside the learner flow.\n\nPlan the learner route for a 40-minute observation session, using the heart as the entry-level capability and other basic patterns where they provide useful contrasts. Keep the complete source recordings available for process context and instructor review. Keep equipment, milk, cup and method differences interpretable. Distinguish measured values, visible states and instructor claims; a superficially similar result does not establish the same fault. Use English for notes, comments and deliverables. Keep editable logic, local media and runtime dependencies inside the course folder so a fresh copy works in a modern desktop browser without internet, an account or package installation. Include startup instructions if an installed local server is needed.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `course/index.html`.\n",
+  "recipient": "the vocational coffee-training team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Implement viewing, decision pauses, choices, explanatory feedback, remediation and retry. Decisions across preparation, operation and results use complementary recordings; choices change routes or diagnostic feedback.",
-        "Require learners to inspect the current process state. Feedback connects visible cues, action consequences and applicable methods, explains plausible alternatives, and preserves uncertainty about unmeasured conditions and causal differences.",
-        "Delay revealing narration/outcomes until the appropriate stage, preserving process context. Replay, retry and reset must work; static lesson pages alone are insufficient.",
-        "Provide course/teacher-guide.html with node IDs, learning goals, source intervals, cues, option consequences, remedial routes and reference locators. Include repeatable branch/retry/reset checks and editing instructions matching the delivered logic; keep unrevealed answers outside the learner flow."
-      ],
-      "format": "other",
       "path": "course/index.html",
-      "purpose": "Complete offline course with editable logic, local media and a separate instructor guide in course/."
-    }
-  ],
-  "difficulty_rationale": "Align process states, actions and outcomes across demonstrations, distinguish conditional variants from errors, and implement diagnostic choices and remediation. References cannot supply the course's observation-dependent decisions.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "One craft objective, five task videos, one to two supporting-material groups and one complete course delivery. Equipment or recipe differences must be interpretable; missing process evidence cannot be replaced by authored demonstrations or prewritten answers.",
-    "Treat measured values, visible states and instructor claims distinctly; a superficially similar result does not establish the same fault."
-  ],
-  "flexible_preferences": [
-    "Prefer extended demonstrations with repeated attempts and outcomes. Another craft is acceptable if observable state, timing and contrasting results support substantive diagnostic practice."
-  ],
-  "id": "branching-craft-training",
-  "input_requirements": [
-    "Five complete demonstrations sharing one craft objective, including sound practice and instructive errors or variants. Each adds a meaningful state, condition or result, preserving preparation through outcome.",
-    "A simulated brief defining prerequisites, target capability, scope and session time; native process/quality guidance, equipment or recipe parameters and complete instructional-design references on diagnosis and remediation.",
-    "One interactive-course-production SKILL.md and at least two distinct real archive distractors, such as another equipment manual and a different-material recipe, retaining applicability information."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a vocational training team, turn demonstrations of one craft, such as latte art, into an offline branching course. Learners judge the next action from visible state, then receive evidence-based feedback and remediation. Deliver a runnable course with an instructor guide.",
-  "occupation": "Instructional designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-24",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines observation-dependent decision points and when feedback can reveal the outcome.",
-      "description": "Continuous preparation, handling and finishing expose state changes, action angles, speed and timing, separately from the narrator's claims.",
-      "id": "process-state-and-timing"
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "decision_impact": "Supports conditional diagnosis and remediation without treating every variant as wrong or inferring a unique cause from appearance.",
-      "description": "Comparable demonstrations connect different actions to visible results while preserving equipment, material and method differences.",
-      "id": "contrasting-actions-and-outcomes"
+      "path": "course/teacher-guide.html",
+      "format": "html",
+      "assessment": "Assessed"
     }
   ],
-  "workflow": "Process observation, diagnostic branching and practical course production"
+  "assessed_artifacts": [
+    "course/index.html",
+    "course/teacher-guide.html"
+  ],
+  "excluded_artifacts": [],
+  "task_sha256": "6b1218407b7313d807e91b920a93df0c858ac0a63f8a5f7b2555abdc3ffb8341",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

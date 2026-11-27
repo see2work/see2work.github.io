@@ -1,66 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "assembly-line-balancing",
+  "website_task_id": "assembly-line-balancing",
+  "display_metadata": {
+    "workflow": "Cycle observation, station balancing and pilot capacity planning",
+    "occupation": "Industrial engineer",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Manufacturing & automation",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an industrial engineer advising a manufacturing training team. Prepare a trial plan for a four-person pen assembly cell. The supplied recordings come from a classroom exercise with multipart black/silver pens. Use them to establish what the work involves and how long observable activities take, then recommend an allocation for the simulated production pilot described in inputs/pen-cell/pilot-conditions.html. The production lead needs a recalculable workbook and an editable layout before deciding how to run the pilot.\n\nThe three recordings in inputs/pen-cell/ show related runs with changing operator arrangements and camera views. Establish which observations can be compared, and keep any preparation, reset, interruption or uncertain handling visible in your analysis. The complete analytical references are in inputs/methods/; the pen archive retains its original product identifiers and versions. Determine which material applies to the observed process. The pilot demand, staffing, resources and acceptance conditions are future planning conditions, not records of achieved performance.\n\nYour work is for the manufacturing training team's production lead.\n\n- Build the observation record in timing-and-capacity.xlsx from the three recordings. Code activities, stations and source intervals, separating work, waiting and exceptions. Define cycle boundaries and inclusion rules, compare the observed conditions, and explain the limits of the sample and any occluded or ambiguous handling.\n- Use editable formulas to compare a documented baseline with a proposed allocation under the pilot conditions. Show task/resource assignments, station loads, cycle time and capacity, preserve observed assembly dependencies and shared-resource limits, and test sensitivity to cycle variation. Label time bases and assumptions so estimated output cannot be mistaken for a demonstrated result.\n- Include load/balance charts and a pilot sheet with implementation order, responsible roles, quality boundaries, observable checks and unresolved assumptions. Explain tradeoffs and possible bottleneck transfer using the same station/process IDs as the layout.\n- Create station-layout.svg with editable baseline and proposed arrangements. Show station tasks, operators, equipment, material flow, handoffs and necessary buffers, using workbook-matching IDs. Make changed assignments and shared-resource dependencies clear.\n- Use sourced dimensions and units where available; otherwise label the layout schematic. Make the proposed arrangement and intermediate handoffs support the workbook allocation and pilot sequence, with any unresolved fit or movement assumptions identified.\n\nWork in English throughout, including notes, intermediate work and final files. Use the supplied workspace offline with installed tools; keep intermediate files inside it and final deliverables under outputs/. Base measurements on visible source intervals and sourced process constraints. No validated performance rating, standard-time allowance policy or historical quality/yield data is supplied. Keep capacity claims scoped to the observed training-cell process and stated pilot assumptions. A fastest cycle alone does not establish sustainable capacity, and no minimum improvement is required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `timing-and-capacity.xlsx`, `station-layout.svg`.\n",
+  "recipient": "the manufacturing training team's production lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Code observed cycles' activities, stations and source intervals, distinguishing work, waiting and exceptions. State inclusion rules, comparability and sample limits; keep summaries traceable.",
-        "Use editable formulas to compare baseline and proposed assignments, station loads, cycle time and capacity. Preserve precedence and resource constraints; identify time bases, assumptions and sensitivity to cycle variation without presenting estimates as realized output.",
-        "Include load/balance charts, task/resource assignments and a pilot sheet specifying implementation order, responsible roles, quality boundaries, observable checks and unresolved assumptions. Explain tradeoffs and bottleneck transfer using the layout's station/process IDs."
-      ],
-      "format": "xlsx",
       "path": "timing-and-capacity.xlsx",
-      "purpose": "Timing, load, capacity and pilot workbook for engineering review."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Show stations, task assignments, operators, equipment, material flow, handoffs and necessary buffers with workbook-matching IDs; make changes and shared-resource dependencies inspectable.",
-        "Use sourced dimensions and units where available; otherwise label the arrangement schematic. The proposed layout and intermediate handoffs must support the workbook's feasible allocation and pilot sequence."
-      ],
-      "format": "other",
       "path": "station-layout.svg",
-      "purpose": "Editable baseline and proposed station arrangements for the production lead."
+      "format": "svg",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Integrate repeated cycles and station interactions, separate variability from structural waiting, and reallocate work under precedence, staffing and quality constraints. Without video, documents cannot establish actual action timing or handoff dependencies.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "One assembly process, two to three supporting-material groups and two delivery items; groups do not define exported-file counts.",
-    "Use observed timings and sourced process constraints. Standard-time adjustments require a valid basis; missing measurements or quality history cannot be invented. No minimum improvement is prescribed."
+  "assessed_artifacts": [
+    "timing-and-capacity.xlsx",
+    "station-layout.svg"
   ],
-  "flexible_preferences": [
-    "Prefer substantial continuous production with repeated cycles and meaningful balancing options; scope capacity claims to the observed process and conditions."
-  ],
-  "id": "assembly-line-balancing",
-  "input_requirements": [
-    "Three continuous recordings of one assembly process, showing repeated cycles, handoffs, waiting and visible rework. Establish synchronization or comparable product/configuration conditions across recordings.",
-    "Native process/product specifications, resource constraints and matched order/quality records where needed; complete time-study and balancing references distinguishing observed time, standard time and demand takt. The commission identifies simulated future demand and pilot resources.",
-    "One spreadsheet-and-vector-production SKILL.md, plus at least two distinct real archive distractors, such as another product revision and a different equipment configuration, retaining identifiers and dates."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a manufacturing team, rebalance one assembly process within staffing, equipment and quality limits. Deliver a recalculable capacity workbook and editable station layout for a production pilot.",
-  "occupation": "Industrial engineer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-24",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines coding, representative ranges and exception treatment; a fastest cycle cannot establish sustainable capacity.",
-      "description": "Repeated cycles expose variation in work, waiting, transport and exceptions, with checkable cycle boundaries and comparable conditions.",
-      "id": "cycle-variation-and-waiting"
-    },
-    {
-      "decision_impact": "Determines feasible task reallocations and whether an apparent improvement transfers the bottleneck.",
-      "description": "Handoffs, shared equipment and operator movements reveal dependencies between stations.",
-      "id": "precedence-and-station-interaction"
-    }
-  ],
-  "workflow": "Cycle observation, station balancing and pilot capacity planning"
+  "excluded_artifacts": [],
+  "task_sha256": "0b9757aba9db566ac1746824882159a80b8ef949a47c6df6425f9f2085927ff3",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

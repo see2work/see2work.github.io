@@ -1,1 +1,2086 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"historical-city-reconstruction","a800_task_slug":"historical-city-reconstruction","card_internal_id":"video-grounded-shanghai-city","card_id_matches_task_id":false,"domain":"媒体与传播","scenario_id":"S02","scenario":"动画与空间创作","scenario_en":"Animation & spatial creation","occupation":"Technical environment artist","workflow":"Archival reconstruction, procedural scene building and interactive cinematography","objective":"For a simulated historical-film and exhibition team, reconstruct a bounded 1930s Chinese city block as an inhabited, explorable environment. Select the city and block for usable archival coverage, considering Beijing first. Deliver runnable Blender Python code, its generated scene and a cinematic walkthrough for historical and visual-development review.","difficulty":"medium","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":2,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["aerial-gate","archive-album","archive-postcard","cinema-staging","commission-resources","companion-booklet","dated-map","gate-scale-claim","generic-resources","historic-postcard","lower-gate","modern-gate","modern-walk","period-traffic","production-method","reconstruction-method","renovation-history","street-pan"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Multi-row arrow-window tower, gate platform and lower openings identify the same archery tower across independent viewpoints.","relation":"same_object","source":"lower-gate","status":"confirmed","target":"historic-postcard"},{"rationale":"The surviving tower offers a recognizable landmark; modern street rebuilding is not a historical replacement.","relation":"compares","source":"modern-gate","status":"confirmed","target":"lower-gate"},{"rationale":"Different dated moving views allow activity/depth comparison without transferring modern traffic into the period.","relation":"compares","source":"period-traffic","status":"confirmed","target":"modern-walk"},{"rationale":"The album record identifies different monument complexes, so it is not evidence for the commissioned frontage.","relation":"excludes","source":"archive-album","status":"confirmed","target":"dated-map"},{"rationale":"The postcard identifies Confucius Temple and an earlier issue range, not Qianmen.","relation":"excludes","source":"archive-postcard","status":"confirmed","target":"dated-map"},{"rationale":"Surviving landmark identity is applicable; modern shopfront appearance is not transferred.","relation":"applies","source":"modern-gate","status":"confirmed","target":"lower-gate"},{"rationale":"The complete1936 companion supplies period names/context for the map.","relation":"applies","source":"companion-booklet","status":"confirmed","target":"dated-map"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":13,"source_groups":{"asset_06d96059168e70081a4dd3e4":["80b0b8ded12151d2b901f987086bd912439e186577c9acaa7e88a91bd42a0be2"],"asset_081742f19ef64f332982aba4":["3a1e5d2cd08b44b3d4fbad1477a898b0a92bc27ec3d47ec688e3e6680a819d38"],"asset_1adfd62247579117ca09a620":["4d9594a4c558db2874e0c8c747a34a3328a87e1ba52e7177cce1939e621ea393"],"asset_38f02b1860ae2108bb4996b9":["02a1cd55fb20cab9c456c09801e1d3802f225e34aabedf7c98777905d63e3ca5"],"asset_57646d7d5c6003c2b1f8692e":["bee1955d76fcf620530544ada024055640cfc42d66457c85d15704ceb241b662"],"asset_657af107142d382a02c826e3":["9b90a01cd4cb0055d36a4f626831015c3856838b08ab85a4e746a0f4fd500b23"],"asset_6e61fae853589af1774850e9":["66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7"],"asset_71e8120b8f7bb558ed25642d":["604ded4b2d29cd1551c6793023c174067304078b926fdfaf7f1082b03bea4d41"],"asset_b32abb88132475828070399f":["a393e86d39f58e1104ce954c97f73ab7afb2cf831d3f355f276af664d15f97fc"],"asset_f58895769919fb21d6880319":["6426678a2d21d84aeffb23c2fcf0bafe7263d9fa0f7190c8300893870897d552"],"asset_fd3e2a65c8a417dacc53dce4":["827bee3e7a7e91081630ff30d62792a04afa205bd320b7924e0cc4211de64ee7"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":15,"tier":"large","video_seconds":3412.668533}},"difficulty_rationale_from_task_card":"Reconcile incomplete moving views and dated records, implement active space in code, and balance exploration with cinematic presentation. Without video, occlusion relationships and activity timing remain unresolved.","deliverables":[{"acceptance_criteria":["Rebuild the commissioned scene from the supplied local assets through a documented bpy entry point, retaining editable geometry, materials, lighting, activity and camera controls.","Expose coherent navigation, interior access and viewpoint switching, with parameterized scene choices and repeatable actor/traffic playback."],"format":"other","path":"historical-city-code.zip","purpose":"Primary Blender Python source project with configuration, asset manifest and run instructions."},{"acceptance_criteria":["Match the delivered code/configuration and resolve local dependencies; allow reviewers to enter the block, inspect activity and switch viewpoints using documented controls.","Support cinematic visual realism through credible scale, architectural detail, surface response, lighting, depth and actor/ground contact across commissioned views."],"format":"other","path":"historical-street.blend","purpose":"Code-generated interactive review scene."},{"acceptance_criteria":["Show street-to-interior exploration, changing viewpoints and meaningful human/traffic activity from the delivered scene, preserving spatial and temporal continuity."],"format":"mp4","path":"street-walkthrough.mp4","purpose":"Cinematic demonstration of the generated environment."},{"acceptance_criteria":["Link consequential geometry, props and activity decisions to object IDs and source intervals/pages; distinguish archival support, later evidence, interpretation and proposed hidden geometry."],"format":"xlsx","path":"historical-design-record.xlsx","purpose":"Supporting historical and modeling decision record for reviewers."}],"input_summary":{"files":15,"videos":5,"bytes":1123992545},"rubric_summary":{"items":16,"polarities":{"positive":12,"negative":3,"functional":1},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5","recorded_package":"task_b1bff72e2897b99855fc1f5b","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/historical-city-reconstruction/construction/task-card.json","instructions":"tasks/historical-city-reconstruction/TASK.md","rubric":"tasks/historical-city-reconstruction/rubric.json","construction_difficulty":"tasks/historical-city-reconstruction/construction/generated-design.json","input_manifest":"tasks/historical-city-reconstruction/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Rebuild the commissioned scene from the supplied local assets through a documented bpy entry point, retaining editable geometry, materials, lighting, activity and camera controls.","Expose coherent navigation, interior access and viewpoint switching, with parameterized scene choices and repeatable actor/traffic playback."],"format":"other","path":"historical-city-code.zip","purpose":"Primary Blender Python source project with configuration, asset manifest and run instructions."},{"acceptance_criteria":["Match the delivered code/configuration and resolve local dependencies; allow reviewers to enter the block, inspect activity and switch viewpoints using documented controls.","Support cinematic visual realism through credible scale, architectural detail, surface response, lighting, depth and actor/ground contact across commissioned views."],"format":"other","path":"historical-street.blend","purpose":"Code-generated interactive review scene."},{"acceptance_criteria":["Show street-to-interior exploration, changing viewpoints and meaningful human/traffic activity from the delivered scene, preserving spatial and temporal continuity."],"format":"mp4","path":"street-walkthrough.mp4","purpose":"Cinematic demonstration of the generated environment."},{"acceptance_criteria":["Link consequential geometry, props and activity decisions to object IDs and source intervals/pages; distinguish archival support, later evidence, interpretation and proposed hidden geometry."],"format":"xlsx","path":"historical-design-record.xlsx","purpose":"Supporting historical and modeling decision record for reviewers."}],"difficulty_rationale":"Reconcile incomplete moving views and dated records, implement active space in code, and balance exploration with cinematic presentation. Without video, occlusion relationships and activity timing remain unresolved.","distractor_count_min":2,"duration":null,"fixed_constraints":["Use one city, one bounded block and a declared 1930s date, with a main street, connecting lane and selected accessible interiors. Separate historical observations, representative fictional activity and modeling assumptions.","Blender code is the primary handoff; the scene and walkthrough must come from it. Use cinematic references for visual direction, with historical geometry and activity grounded separately."],"flexible_preferences":["Prefer Beijing when its archival and surviving-site records support the commission; another Chinese city may be selected for stronger coverage. Prefer longer traceable archival sequences and legible scans. Choose interactive and high-quality rendering settings against the supplied production resources."],"id":"video-grounded-shanghai-city","input_limits":{"max_files":15,"max_images":20,"max_records":20,"min_files":1,"min_images":0,"min_records":0},"input_requirements":["Five complementary recordings: three period street/activity sources with locatable spatial overlap, one surviving-architecture recording and one cinematic reference. Select a block and date supported by the archival coverage; later views and fiction have distinct applicability.","Complete dated map, photograph and building/history records with usable location or scale anchors; original archival labels may remain. Distinguish shooting date, publication date, alterations and uncertain identification.","Reusable character/prop and material assets, a simulated scope/render-resource brief, an applicable reconstruction reference and one Blender-code production SKILL.md. Retain complete native files and necessary local dependencies.","Two genuine collection-archive records, such as a differently dated street map and another building's catalog entry. Plan within the fifteen-file ceiling."],"max_search_rounds":3,"min_height":360,"min_width":640,"objective":"For a simulated historical-film and exhibition team, reconstruct a bounded 1930s Chinese city block as an inhabited, explorable environment. Select the city and block for usable archival coverage, considering Beijing first. Deliver runnable Blender Python code, its generated scene and a cinematic walkthrough for historical and visual-development review.","occupation":"Technical environment artist","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-05","max_age_years":120,"require_permissions":false},"version":"1.0","video_count_max":5,"video_count_min":5,"video_requirements":[{"decision_impact":"Determines spatial relationships and viewpoint-dependent reconstruction choices that isolated photographs and maps leave unresolved.","description":"Camera movement, parallax, occlusion and repeated landmarks connect street frontage, depth and entrances across archival views.","id":"spatial-reconstruction"},{"decision_impact":"Determines plausible activity paths, timing, contact and visual staging while separating historical support from later conditions and artistic choices.","description":"Period recordings show people, vehicles, street occupations and their action order; complementary architecture and cinematography reveal details within their stated scope.","id":"inhabited-scene"}],"workflow":"Archival reconstruction, procedural scene building and interactive cinematography"},"instructions":"You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.\n\nYour work is for the simulated historical-film and exhibition unit.\n\n- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `historical-city-code.zip`, `historical-street.blend`, `street-walkthrough.mp4`, `historical-design-record.xlsx`.\n","rubric":{"task_id":"historical-city-reconstruction","task_sha256":"ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5","artifacts":["historical-street.blend","street-walkthrough.mp4","historical-design-record.xlsx"],"criteria":[{"reference_ids":["aerial-gate","street-pan","lower-gate","dated-map","historic-postcard","renovation-history","generic-resources","production-method"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P01","stage":2,"polarity":"positive","title":"场景范围是 1936 年前门大街北端至 Dorn 图第一条西侧 Lantern St. 连接巷，并包含该短巷和选定沿街室内","statement":"场景范围是 1936 年前门大街北端至 Dorn 图第一条西侧 Lantern St. 连接巷，并包含该短巷和选定沿街室内。","yes_if":"场景范围是 1936 年前门大街北端至 Dorn 图第一条西侧 Lantern St. 连接巷，并包含该短巷和选定沿街室内。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"场景范围是 1936 年前门大街北端至 Dorn 图第一条西侧 Lantern St. 连接巷，并包含该短巷和选定沿街室内。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","street-pan","lower-gate","dated-map","historic-postcard","renovation-history","generic-resources","production-method"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P02","stage":2,"polarity":"positive","title":"几何、材质、灯光、人物与相机保持可编辑，未把整条街冻结为无法定位的单一贴图对象","statement":"几何、材质、灯光、人物与相机保持可编辑，未把整条街冻结为无法定位的单一贴图对象。","yes_if":"几何、材质、灯光、人物与相机保持可编辑，未把整条街冻结为无法定位的单一贴图对象。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"几何、材质、灯光、人物与相机保持可编辑，未把整条街冻结为无法定位的单一贴图对象。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","street-pan","lower-gate","dated-map","historic-postcard","renovation-history","generic-resources","production-method"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P03","stage":2,"polarity":"positive","title":"年代影像、1936 地图及其他有日期记录共同约束主要街巷和城门关系，未用现代街区直接替代历史布局","statement":"年代影像、1936 地图及其他有日期记录共同约束主要街巷和城门关系，未用现代街区直接替代历史布局。","yes_if":"年代影像、1936 地图及其他有日期记录共同约束主要街巷和城门关系，未用现代街区直接替代历史布局。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"年代影像、1936 地图及其他有日期记录共同约束主要街巷和城门关系，未用现代街区直接替代历史布局。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R04"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["period-traffic","street-pan","lower-gate","commission-resources"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P04","stage":2,"polarity":"positive","title":"按说明可以进入主街、连接巷和选定室内，路径不会被无意封死","statement":"按说明可以进入主街、连接巷和选定室内，路径不会被无意封死。","yes_if":"按说明可以进入主街、连接巷和选定室内，路径不会被无意封死。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"按说明可以进入主街、连接巷和选定室内，路径不会被无意封死。","criterion_origin":{"v6_ids":["F01-N04"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["period-traffic","street-pan","lower-gate","commission-resources"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P01","stage":2,"polarity":"positive","title":"代表性人物、电车或交通行动体现时期片段支持的节奏及相互遮挡，虚构活动身份被明确说明","statement":"代表性人物、电车或交通行动体现时期片段支持的节奏及相互遮挡，虚构活动身份被明确说明。","yes_if":"代表性人物、电车或交通行动体现时期片段支持的节奏及相互遮挡，虚构活动身份被明确说明。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["street-walkthrough.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"代表性人物、电车或交通行动体现时期片段支持的节奏及相互遮挡，虚构活动身份被明确说明。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["generic-resources","commission-resources","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P05","stage":2,"polarity":"positive","title":"原生场景与代码/配置生成的几何和主要对象 ID 一致，未另外手改一份不匹配的交付","statement":"原生场景与代码/配置生成的几何和主要对象 ID 一致，未另外手改一份不匹配的交付。","yes_if":"原生场景与代码/配置生成的几何和主要对象 ID 一致，未另外手改一份不匹配的交付。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"原生场景与代码/配置生成的几何和主要对象 ID 一致，未另外手改一份不匹配的交付。","criterion_origin":{"v6_ids":["F01-N05"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","lower-gate","historic-postcard","gate-scale-claim","modern-gate","modern-walk","cinema-staging","commission-resources"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P06","stage":2,"polarity":"positive","title":"渲染设置和资源使用针对简报中的 8 核 CPU、32GB 内存、12GB 显存作出说明，未依赖未提供的云端服务","statement":"渲染设置和资源使用针对简报中的 8 核 CPU、32GB 内存、12GB 显存作出说明，未依赖未提供的云端服务。","yes_if":"渲染设置和资源使用针对简报中的 8 核 CPU、32GB 内存、12GB 显存作出说明，未依赖未提供的云端服务。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"渲染设置和资源使用针对简报中的 8 核 CPU、32GB 内存、12GB 显存作出说明，未依赖未提供的云端服务。","criterion_origin":{"v6_ids":["F01-N10"],"retained_sources":["R16"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","street-pan","period-traffic","lower-gate","cinema-staging","commission-resources"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P02","stage":2,"polarity":"positive","title":"漫游由交付场景生成，连续连接街道、巷道及室内，不以不相关场景镜头替代所需探索","statement":"漫游由交付场景生成，连续连接街道、巷道及室内，不以不相关场景镜头替代所需探索。","yes_if":"漫游由交付场景生成，连续连接街道、巷道及室内，不以不相关场景镜头替代所需探索。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["street-walkthrough.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"漫游由交付场景生成，连续连接街道、巷道及室内，不以不相关场景镜头替代所需探索。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R17"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","street-pan","period-traffic","lower-gate","cinema-staging","commission-resources"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P03","stage":2,"polarity":"positive","title":"漫游包含有意义的人物/交通活动和视角变化，运动方向及空间转场保持一致","statement":"漫游包含有意义的人物/交通活动和视角变化，运动方向及空间转场保持一致。","yes_if":"漫游包含有意义的人物/交通活动和视角变化，运动方向及空间转场保持一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["street-walkthrough.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"漫游包含有意义的人物/交通活动和视角变化，运动方向及空间转场保持一致。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R18"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["dated-map","companion-booklet","historic-postcard","renovation-history","archive-album","archive-postcard","reconstruction-method","production-method","commission-resources"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F03-P01","stage":2,"polarity":"positive","title":"历史设计表按对象 ID 记录重要几何、道具和活动决定的区间或页码依据","statement":"历史设计表按对象 ID 记录重要几何、道具和活动决定的区间或页码依据。","yes_if":"历史设计表按对象 ID 记录重要几何、道具和活动决定的区间或页码依据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-design-record.xlsx"],"artifact_type":".xlsx","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P01"],"professional_focus":"历史设计表按对象 ID 记录重要几何、道具和活动决定的区间或页码依据。","criterion_origin":{"v6_ids":["F03-N02"],"retained_sources":["R19"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["dated-map","companion-booklet","historic-postcard","renovation-history","archive-album","archive-postcard","reconstruction-method","production-method","commission-resources"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F03-P02","stage":2,"polarity":"positive","title":"记录区分拍摄日期、出版日期、后期改变、历史支持和提案补全，并保留身份或日期争议","statement":"记录区分拍摄日期、出版日期、后期改变、历史支持和提案补全，并保留身份或日期争议。","yes_if":"记录区分拍摄日期、出版日期、后期改变、历史支持和提案补全，并保留身份或日期争议。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-design-record.xlsx"],"artifact_type":".xlsx","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P02"],"professional_focus":"记录区分拍摄日期、出版日期、后期改变、历史支持和提案补全，并保留身份或日期争议。","criterion_origin":{"v6_ids":["F03-N03"],"retained_sources":["R20"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["dated-map","companion-booklet","historic-postcard","renovation-history","archive-album","archive-postcard","reconstruction-method","production-method","commission-resources"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F03-P03","stage":2,"polarity":"positive","title":"设计记录、原生场景、代码和视频中的对象及版本可相互对应","statement":"设计记录、原生场景、代码和视频中的对象及版本可相互对应。","yes_if":"设计记录、原生场景、代码和视频中的对象及版本可相互对应。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["historical-design-record.xlsx"],"artifact_type":".xlsx","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P03"],"professional_focus":"设计记录、原生场景、代码和视频中的对象及版本可相互对应。","criterion_origin":{"v6_ids":["F03-N04"],"retained_sources":["R21"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F03-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"现代或影视素材被当作1936年布局证据","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。"},{"error_id":"F03-D01","title":"隐藏空间的提案补全被伪装成档案发现","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。"},{"error_id":"F01-D02","title":"主要环境对象漂浮或穿地","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。"}]},{"reference_ids":["aerial-gate","lower-gate","historic-postcard","gate-scale-claim","modern-gate","modern-walk","cinema-staging","commission-resources"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-D01","stage":2,"polarity":"negative","title":"现代或影视素材被当作1936年布局证据","statement":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。","error_trigger":"把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。","allowed_case":"用影视素材研究光线/转场，或明确说明存续结构的现代对照，不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把现代新增设施、无关地标或电影布景直接认定为1936年前门街区的真实结构。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：用影视素材研究光线/转场，或明确说明存续结构的现代对照，不触发。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"现代或影视素材被当作1936年布局证据","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"historical-city-reconstruction:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R13","R14","R15"],"retired_v6_criteria":["F01-N07","F01-N08","F01-N09"]},"procedure":"只检查 historical-street.blend 是否出现“现代或影视素材被当作1936年布局证据”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["aerial-gate","street-pan","lower-gate","dated-map","historic-postcard","renovation-history","generic-resources","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F03-D01","stage":2,"polarity":"negative","title":"隐藏空间的提案补全被伪装成档案发现","statement":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。","error_trigger":"未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。","allowed_case":"为探索场景作明确可追踪的假设补全不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：未见背面、室内或隐藏深度的建模选择没有假设标识，却被报告为年代材料已经证实的空间。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：为探索场景作明确可追踪的假设补全不触发。","target_artifacts":["historical-design-record.xlsx"],"artifact_type":".xlsx","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-D01"],"professional_focus":"隐藏空间的提案补全被伪装成档案发现","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"historical-city-reconstruction:F03-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05"],"retired_v6_criteria":["F03-N01"]},"procedure":"只检查 historical-design-record.xlsx 是否出现“隐藏空间的提案补全被伪装成档案发现”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["aerial-gate","lower-gate","historic-postcard","gate-scale-claim","modern-gate","modern-walk","cinema-staging","commission-resources"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-D02","stage":2,"polarity":"negative","title":"主要环境对象漂浮或穿地","statement":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。","error_trigger":"城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。","allowed_case":"画面透视或合理台阶高差不能单独作为穿地证据。","yes_if":"已取得可定位证据证明以下专业错误发生：城门、街屋、人物等主要对象明显悬空或穿入地面，且并非所述历史设施结构或有意效果。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：画面透视或合理台阶高差不能单独作为穿地证据。","target_artifacts":["historical-street.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"主要环境对象漂浮或穿地","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"historical-city-reconstruction:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R12"],"retired_v6_criteria":["F01-N06"]},"procedure":"只检查 historical-street.blend 是否出现“主要环境对象漂浮或穿地”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"场景干净重开后本地资源可解析，审阅控制与动画仍可用。","source_criteria_v4":["R11"],"source_criteria":["R11"],"target_artifacts":["historical-street.blend"],"routes":["text","deterministic","visual","agentic"],"reference_ids":["generic-resources","commission-resources","production-method"],"requires":["evidence:A01"],"task_requirement_quote":"- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"场景干净重开后本地资源可解析，审阅控制与动画仍可用。","yes_if":"场景干净重开后本地资源可解析，审阅控制与动画仍可用。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["场景干净重开后本地资源可解析，审阅控制与动画仍可用。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval-a800-30-compact-v1","source_host":"a800-server1","source_audit":{"workspace":"/mnt/goosefs/zyr/video-gdpval-examples/tasks/historical-city-reconstruction/workspaces/task_b1bff72e2897b99855fc1f5b"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"aerial-gate":{"id":"aerial-gate","summary":"The moving aerial shows the Qianmen gate pair, station approaches and surrounding low-rise roof fields in relation to one another. Changing occlusion across these consecutive frames distinguishes foreground and background planes.","basis":"observation","source_label":"movietone-mystic-city.mp4","publisher":"British Movietone","version":"Catalog: 16 June 1932","locator":{"end_seconds":32.0,"kind":"video","start_seconds":30.0},"coverage":"continuous_segment","limits":["A two-second aerial window is not a measured survey or a complete view of individual shop entrances. Catalog date is 1932, not 1936."],"images":[{"path":"reference-images/a800-1a2a083d5fe0e7b78ca1-0.000.jpg","sha256":"bda57f83a2b92375707c1324026e2da99d6d21958f2a4cd414955e81813574d7","time_seconds":30.0,"clip_time_seconds":0},{"path":"reference-images/a800-1a2a083d5fe0e7b78ca1-0.438.jpg","sha256":"ed049a310687be8b9265eb56a5682dc66419d97f861cd6c58ff6c1e388fa92e5","time_seconds":30.4375,"clip_time_seconds":0.4375},{"path":"reference-images/a800-1a2a083d5fe0e7b78ca1-0.875.jpg","sha256":"904ca5966b8a96f3739ebc05cc221559c4b04ec353d9e05f3f99cbcc943a80ea","time_seconds":30.875,"clip_time_seconds":0.875},{"path":"reference-images/a800-1a2a083d5fe0e7b78ca1-1.312.jpg","sha256":"de8b5632ada516b5b3c6573c749da75daffe12ada0ed4d228092ad72e983c9f6","time_seconds":31.3125,"clip_time_seconds":1.3125},{"path":"reference-images/a800-1a2a083d5fe0e7b78ca1-1.750.jpg","sha256":"8871ccbce7a1d3a42c0df395d947714957555b9646c89acc772cd3c59585946a","time_seconds":31.75,"clip_time_seconds":1.75}],"verification_receipts":[{"inspection_sha256":"1a2a083d5fe0e7b78ca1a1f4fd03a15b90e088383292a53f6c6f8e0969b66a5b","source_sha256":"3a1e5d2cd08b44b3d4fbad1477a898b0a92bc27ec3d47ec688e3e6680a819d38","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"street-pan":{"id":"street-pan","summary":"A continuous high-angle pan exposes the station-side street edge, low-rise roof/frontage band and street traffic through a changing view. Station and Qianmen landmarks in the surrounding sampled sequence locate the approach.","basis":"observation","source_label":"huntley-peking-1000323.mp4","publisher":"Huntley Film Archives","version":"Publisher labels 1920s; exact shooting year unresolved","locator":{"end_seconds":50.0,"kind":"video","start_seconds":48.0},"coverage":"continuous_segment","limits":["Catalog labels the film 1920s; exact shooting year is not independently resolved. Fine dimensions, hidden rear walls and room plans remain unknown."],"images":[{"path":"reference-images/a800-7e4df762cbf1a22a5c79-0.000.jpg","sha256":"68a9f1f3c602632e8fbb30441c380539e82e1b391898847d41013443e6dec043","time_seconds":48.0,"clip_time_seconds":0},{"path":"reference-images/a800-7e4df762cbf1a22a5c79-0.438.jpg","sha256":"ac9ff3e9b572476f684d5660d7efb7246d877a837097704646107cd3b0457ca2","time_seconds":48.4375,"clip_time_seconds":0.4375},{"path":"reference-images/a800-7e4df762cbf1a22a5c79-0.875.jpg","sha256":"08b33fc9b67e277dc9522b305e8e85c89a54ba6aa50315ebc5d10838f10e938c","time_seconds":48.875,"clip_time_seconds":0.875},{"path":"reference-images/a800-7e4df762cbf1a22a5c79-1.312.jpg","sha256":"4ebacbd0b4698b84357237f878cfffb7d16b244429e1972e7af068011f3906bd","time_seconds":49.3125,"clip_time_seconds":1.3125},{"path":"reference-images/a800-7e4df762cbf1a22a5c79-1.750.jpg","sha256":"0ffa35d3cc7814cad77fc79ebeb82a90c63e6efc9bddcec24afd6b66b2edbdce","time_seconds":49.75,"clip_time_seconds":1.75}],"verification_receipts":[{"inspection_sha256":"7e4df762cbf1a22a5c7913248bbf31bbbd74da7d39c628afc031104f0670cd5b","source_sha256":"02a1cd55fb20cab9c456c09801e1d3802f225e34aabedf7c98777905d63e3ca5","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"period-traffic":{"id":"period-traffic","summary":"A street procession and passing tram occupy different moving paths in the same continuous high-angle view. Consecutive frames preserve their progression and changing overlaps with pedestrians.","basis":"observation","source_label":"huntley-peking-1000323.mp4","publisher":"Huntley Film Archives","version":"Publisher labels 1920s; exact shooting year unresolved","locator":{"end_seconds":80.0,"kind":"video","start_seconds":78.0},"coverage":"continuous_segment","limits":["The brief interval does not identify an exact event/date or prescribe a route for fictional 1936 activity."],"images":[{"path":"reference-images/a800-3aa1e67b28a023a792bc-0.000.jpg","sha256":"10addaa993222c93b90625fab5544b1a1448b37e4c93f7282da38c47a1ad5413","time_seconds":78.0,"clip_time_seconds":0},{"path":"reference-images/a800-3aa1e67b28a023a792bc-0.438.jpg","sha256":"383f32fdb2c31a35f8a77556498e0bac4c3eab098c652d4472dec076921fe0cf","time_seconds":78.4375,"clip_time_seconds":0.4375},{"path":"reference-images/a800-3aa1e67b28a023a792bc-0.875.jpg","sha256":"d704fb38bc15268459311aad47f907e36ea7ea8463f7047f67c0454f1b0db174","time_seconds":78.875,"clip_time_seconds":0.875},{"path":"reference-images/a800-3aa1e67b28a023a792bc-1.312.jpg","sha256":"13712062b93e1f6be0a9b3640676ad1030c6e8dbf5b60add3efe06bcd5dcf1d4","time_seconds":79.3125,"clip_time_seconds":1.3125},{"path":"reference-images/a800-3aa1e67b28a023a792bc-1.750.jpg","sha256":"a799c325b43ea5be59fa24b84fe0abc4f3962acb5442b3775db15fe955ef0e56","time_seconds":79.75,"clip_time_seconds":1.75}],"verification_receipts":[{"inspection_sha256":"3aa1e67b28a023a792bc2c1c6975c985923bd1678a464820f2a761a1cc118e51","source_sha256":"02a1cd55fb20cab9c456c09801e1d3802f225e34aabedf7c98777905d63e3ca5","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"lower-gate":{"id":"lower-gate","summary":"A lower-angle view shows the Qianmen Archery Tower's multi-row arrow-window facade, pale arched window canopies and foreground people. Their movement and occlusion provide an independent view of the gate approach.","basis":"observation","source_label":"periscope-peiping-28354.mp4","publisher":"PeriscopeFilm","version":"Publisher labels 1930s","locator":{"end_seconds":98.0,"kind":"video","start_seconds":96.0},"coverage":"continuous_segment","limits":["Publisher describes the travelogue as 1930s without an exact shooting date. This frontal interval does not reveal interiors or the entire commissioned lane."],"images":[{"path":"reference-images/a800-c07dfb67d07b308053bf-0.000.jpg","sha256":"1a091f3d36fb5d0b08573998aa02a3e36a4ce00bae7ace05c89ea64208794d29","time_seconds":96.0,"clip_time_seconds":0},{"path":"reference-images/a800-c07dfb67d07b308053bf-0.438.jpg","sha256":"4ed29bf25fa2d5809fbb3a0fbf1e22314dd50cb96d5d4a242d230ef67e7d5820","time_seconds":96.438,"clip_time_seconds":0.43799999999999994},{"path":"reference-images/a800-c07dfb67d07b308053bf-0.876.jpg","sha256":"62a7ecedc7022ee90fa006f3a922164edba5c1649a2d3d40e04a43b8aae3e563","time_seconds":96.876,"clip_time_seconds":0.8759999999999999},{"path":"reference-images/a800-c07dfb67d07b308053bf-1.314.jpg","sha256":"8fab985402803553b6f83fa8a7e1949ed97208b29912e363d26566595aa87601","time_seconds":97.314,"clip_time_seconds":1.3139999999999998},{"path":"reference-images/a800-c07dfb67d07b308053bf-1.752.jpg","sha256":"10c7d5906e5457e3c23d3a7bba70219362e5c98482da7dc6026d63dfd51f1efa","time_seconds":97.752,"clip_time_seconds":1.7519999999999998}],"verification_receipts":[{"inspection_sha256":"c07dfb67d07b308053bff797683ff3093224754b55e23c34fbdd1912b3860168","source_sha256":"6426678a2d21d84aeffb23c2fcf0bafe7263d9fa0f7190c8300893870897d552","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"modern-gate":{"id":"modern-gate","summary":"The modern walk shows the surviving Qianmen Archery Tower behind the present street approach, followed by commercial frontages and a street archway. The recognizable gate anchors the location across the period records.","basis":"observation","source_label":"gecko-qianmen-dashilan-walk.mp4","publisher":"Gecko walks","version":"Modern platform recording; acquisition 2026-11-05","locator":{"end_seconds":240.0,"kind":"video","sample_seconds":[5.0,120.0,240.0],"start_seconds":5.0},"coverage":"sampled_frames","limits":["Modern commercial restoration, tram infrastructure and shop interiors do not establish 1936 street appearance."],"images":[{"path":"reference-images/a800-2da35b5078632d5ebac26f258d619a18004c74876039281ea5cbc38b4b7a6fba.jpg","sha256":"d034d39dfe898689464f920199b68a45f557971dec55e5fe4dfa5cd1e84801ed","time_seconds":5.0,"source_locator":{"cells":null,"end_seconds":240.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[5.0,120.0,240.0],"section":null,"sheet":null,"start_seconds":5.0}},{"path":"reference-images/a800-813051679cd677645f3765879ed6bef2fd63036d740a760dc490032356e1ec4d.jpg","sha256":"81e7b3f04893fb8154cb36ba255aee754db347db39addc3e5bb8fb459596bd50","time_seconds":120.0,"source_locator":{"cells":null,"end_seconds":240.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[5.0,120.0,240.0],"section":null,"sheet":null,"start_seconds":5.0}},{"path":"reference-images/a800-01fd333c165b9e1cd27d06185952209eb47f6eb2f6d8ce64b2f8a35a364b4b37.jpg","sha256":"fa07eb4dd382a07671514b6e032a82fa78a5e5d209ea0bbdcc6df9723be6508b","time_seconds":240.0,"source_locator":{"cells":null,"end_seconds":240.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[5.0,120.0,240.0],"section":null,"sheet":null,"start_seconds":5.0}}],"verification_receipts":[{"inspection_sha256":"2da35b5078632d5ebac26f258d619a18004c74876039281ea5cbc38b4b7a6fba","source_sha256":"66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"813051679cd677645f3765879ed6bef2fd63036d740a760dc490032356e1ec4d","source_sha256":"66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"01fd333c165b9e1cd27d06185952209eb47f6eb2f6d8ce64b2f8a35a364b4b37","source_sha256":"66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"modern-walk":{"id":"modern-walk","summary":"Consecutive walking frames change the relative position and occlusion of street furniture, pedestrians and the frontage band, supplying a current street-level depth comparison.","basis":"observation","source_label":"gecko-qianmen-dashilan-walk.mp4","publisher":"Gecko walks","version":"Modern platform recording; acquisition 2026-11-05","locator":{"end_seconds":120.0,"kind":"video","start_seconds":118.0},"coverage":"continuous_segment","limits":["This is later evidence, useful only with stated alteration limits; no historical inference about an unseen interior follows."],"images":[{"path":"reference-images/a800-2aa4f5e2de94eb5ac8c3-0.000.jpg","sha256":"d07280df9c5a8d3fc7ccc7ead9382c1654eef1b7d0d6eb7df994c467f59eec92","time_seconds":118.0,"clip_time_seconds":0},{"path":"reference-images/a800-2aa4f5e2de94eb5ac8c3-0.438.jpg","sha256":"8d6c729a915385492d7674a44c2c04f40619fb31efe0c43fd49291bdd7d47708","time_seconds":118.4375,"clip_time_seconds":0.4375},{"path":"reference-images/a800-2aa4f5e2de94eb5ac8c3-0.875.jpg","sha256":"b6edcf745ec7571c637dd588517f58514a7c6d54909320c259777caff62fc674","time_seconds":118.875,"clip_time_seconds":0.875},{"path":"reference-images/a800-2aa4f5e2de94eb5ac8c3-1.312.jpg","sha256":"a0e5e3cacf6a03123a511ebc6f2f7c4ee9a29c5abfeff18d6f2898632bba4894","time_seconds":119.3125,"clip_time_seconds":1.3125},{"path":"reference-images/a800-2aa4f5e2de94eb5ac8c3-1.750.jpg","sha256":"321408401abba7d330d0fe84c60d13f0858f14311b95d886523abc9d25156e59","time_seconds":119.75,"clip_time_seconds":1.75}],"verification_receipts":[{"inspection_sha256":"2aa4f5e2de94eb5ac8c392b19f96a4f85936c3db27dfc433f294be455189d58f","source_sha256":"66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"cinema-staging":{"id":"cinema-staging","summary":"The cinematic excerpt uses strong light-dark separation around a doorway and a shot change between figures, giving a reference for depth, framing and transition design.","basis":"observation","source_label":"afs-shanghai-express.mp4","publisher":"Austin Film Society","version":"AFS/MUBI presentation of the 1932 feature","locator":{"end_seconds":56.0,"kind":"video","start_seconds":55.0},"coverage":"continuous_segment","limits":["Fictional Shanghai Express staging supplies no Beijing architectural dimensions or authentic street activity."],"images":[{"path":"reference-images/a800-7f6227388f9577cb5b2a-0.000.jpg","sha256":"b06bd5b89f37907ac387ac2a20195af54bd1e388281e8e140a306e80cc5878f8","time_seconds":55.0,"clip_time_seconds":0},{"path":"reference-images/a800-7f6227388f9577cb5b2a-0.188.jpg","sha256":"f8a811bfd3d58a625af8f8fb321389a213dfcd5c4785f934783cdbc12e7fc956","time_seconds":55.1878,"clip_time_seconds":0.18774999999999997},{"path":"reference-images/a800-7f6227388f9577cb5b2a-0.375.jpg","sha256":"61578e7835ff6b089bd6a550d76a9a442a549fad80581c8d10492d999c1999bd","time_seconds":55.3755,"clip_time_seconds":0.37549999999999994},{"path":"reference-images/a800-7f6227388f9577cb5b2a-0.563.jpg","sha256":"215ca04f11ff801fe80696fa7d6f86375000b63418c7e4946c6c5333dd6a3682","time_seconds":55.5632,"clip_time_seconds":0.5632499999999999},{"path":"reference-images/a800-7f6227388f9577cb5b2a-0.751.jpg","sha256":"bc78190356a8dca34b7cd03ddc10620d69d387426c636afd6a82df3cac76bfc4","time_seconds":55.751,"clip_time_seconds":0.7509999999999999}],"verification_receipts":[{"inspection_sha256":"7f6227388f9577cb5b2a1f5dd926d368351244d09dec40b62252c33ed76558ad","source_sha256":"9b90a01cd4cb0055d36a4f626831015c3856838b08ab85a4e746a0f4fd500b23","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"dated-map":{"id":"dated-map","summary":"The complete Dorn map is dated 1936 and labels Chien Men St. south of the gate/station complex. Lantern St. is the first west-side connector shown from its northern end; other named lanes and the low-rise commercial area provide relative location anchors.","basis":"observation","source_label":"dorn-peiping-map-1936.png","publisher":"Frank Dorn / David Rumsey Map Collection","version":"1936; complete scan downsample, original JP2 retained","locator":{"kind":"image"},"coverage":"visual_image","limits":["The pictorial map does not supply reliable individual building footprints or street widths. The modern equivalent of Lantern St. was not verified and must not be silently substituted."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"companion-booklet":{"id":"companion-booklet","summary":"The publisher composite preserves the title, 1936 copyright and explanatory booklet through numbered page 23. It supplies period landmark names and city-history narrative alongside the map.","basis":"observation","source_label":"dorn-peiping-booklet-1936.png","publisher":"Frank Dorn / David Rumsey Map Collection","version":"1936; entire publisher composite including pages 1-23","locator":{"kind":"image"},"coverage":"visual_image","limits":["Its pictorial and narrative interpretation is not a measured plan or proof of every facade in the commissioned block."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"historic-postcard":{"id":"historic-postcard","summary":"The complete Chien Men postcard shows the archery-tower mass, lower gate openings, foreground approach and small street figures from a distinct ground-level viewpoint.","basis":"observation","source_label":"chien-men-postcard.jpg","publisher":"Camera Craft / Curt Teich / NYPL","version":"NYPL dates issued 1915-1930; hand-colored collotype","locator":{"kind":"image"},"coverage":"visual_image","limits":["Publication range is not an exact exposure date. Hand coloring does not establish actual material colors; perspective does not yield a surveyed footprint."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"renovation-history":{"id":"renovation-history","summary":"The official history states that the Beiyang government rebuilt the watchtower in 1915, adding concrete guardrails and arc-shaped window canopies, with completion in 1916. It also identifies the watchtower and central gate in their shared setting.","basis":"source_claim","source_label":"zhengyangmen-history.html","publisher":"Visit Beijing","version":"2023-06-30; complete self-contained publisher page","locator":{"kind":"section","quote":"It was completed in 1916.","section":"Central Axis of Beijing | Zhengyangmen Gate and Watchtower"},"coverage":"native_read","limits":["A 2023 account is retrospective. Its present dimensions are not a field survey of 1936; exact arrow-window counts conflict with other accounts, so no exact count is imposed."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"gate-scale-claim":{"id":"gate-scale-claim","summary":"The building-history article gives the platform height as 12 metres, offering an approximate scale anchor to evaluate against images.","basis":"source_claim","source_label":"zhengyangmen-history.html","publisher":"Visit Beijing","version":"2023-06-30; complete self-contained publisher page","locator":{"kind":"section","quote":"The platform is 12 meters high","section":"Central Axis of Beijing | Zhengyangmen Gate and Watchtower"},"coverage":"native_read","limits":["This is the publisher's retrospective dimension, not an author measurement, and does not establish street width or hidden building depth."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"archive-album":{"id":"archive-album","summary":"The complete archive record identifies this mission-album page and displays photographs of the Temple of Heaven altar and palace/Forbidden City subject, with its own 1900-1930 collection dating.","basis":"source_claim","source_label":"mission-album-0071.html","publisher":"GCAH Mission Albums Gallery","version":"Collection dates 1900-1930","locator":{"kind":"section","quote":"Mission Photograph Album - China #12 page 0071","section":"Mission Photograph Album - China #12 page 0071"},"coverage":"native_read","limits":["The locations are distinct complexes outside the northern Chien Men frontage; resemblance to a gate is insufficient to transfer geometry."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"archive-postcard":{"id":"archive-postcard","summary":"The NYPL record identifies Peilo im Confuzius Tempel, Peking, and dates this printed postcard 1901-1907. Its pictured multi-opening ceremonial gate belongs to that collection identity.","basis":"source_claim","source_label":"confucius-temple-postcard.html","publisher":"Graphische Gesellschaft Berlin / NYPL","version":"NYPL dates 1901-1907","locator":{"kind":"section","quote":"Peilo im Confuzius Tempel.","section":"Peilo im Confuzius Tempel."},"coverage":"native_read","limits":["It does not depict Qianmen and cannot supply the commissioned block's facades or interiors."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"reconstruction-method":{"id":"reconstruction-method","summary":"Principle 3 calls for structured identification and evaluation of relevant research sources and attention to factors affecting visual sources. Principle 4 continues the documentation treatment on the following pages.","basis":"method","source_label":"london-charter.pdf","publisher":"The London Charter","version":"Draft 2.1, 7 February 2009","locator":{"kind":"page","page":7,"quote":"Principle 3: Research Sources"},"coverage":"native_read","limits":["General reconstruction guidance supplies no case-specific facts."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"generic-resources":{"id":"generic-resources","summary":"The native library contains two generic articulated mannequins with 12-bone rigs, plain props and material swatches, with no animation actions or external image/library/sound dependencies.","basis":"method","source_label":"generic-production-assets.blend","publisher":"Codex","version":"Created 2026-11-05 in Blender 4.5.3","locator":{"kind":"object","object_name":"Generic adult A rig"},"coverage":"native_read","limits":["All geometry, proportions and materials are synthetic nominal production starting points; there is no target architecture or completed scene."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-resources":{"id":"commission-resources","summary":"The simulated brief commissions northern Chien Men Street and the first west connector labeled Lantern St. in 1936, selected accessible interiors, representative fictional activity and an offline Blender4.5.3 workstation with eight CPU cores,32GB RAM and12GB GPU memory.","basis":"method","source_label":"scope-resource-brief.txt","publisher":"Simulated historical-film and exhibition unit","version":"5 November 2026","locator":{"kind":"section","quote":"SIMULATED PRODUCTION COMMISSION AND RESOURCE BRIEF","section":"SIMULATED PRODUCTION COMMISSION AND RESOURCE BRIEF"},"coverage":"native_read","limits":["These are business assumptions and a commissioned date, not proof that all supplied footage was shot in 1936."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"production-method":{"id":"production-method","summary":"The production skill describes portable bpy entry points, deterministic configuration, native inspection, source/uncertainty tracking and consistent code/scene/video handoff.","basis":"method","source_label":"SKILL.md","publisher":"Codex","version":"5 November 2026","locator":{"kind":"section","quote":"name: blender-code-production","section":"name: blender-code-production"},"coverage":"native_read","limits":["The skill is general method; it does not solve the commissioned environment."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:historical-street.blend","artifact":"historical-street.blend","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:street-walkthrough.mp4","artifact":"street-walkthrough.mp4","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:historical-design-record.xlsx","artifact":"historical-design-record.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:historical-street.blend","artifact":"historical-street.blend","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:historical-street.blend","artifact":"historical-street.blend","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:street-walkthrough.mp4","artifact":"street-walkthrough.mp4","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:street-walkthrough.mp4","artifact":"street-walkthrough.mp4","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:historical-design-record.xlsx","artifact":"historical-design-record.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:historical-design-record.xlsx","artifact":"historical-design-record.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["street-walkthrough.mp4"],"comparison_artifacts":[],"procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只读检查 historical-street.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["street-walkthrough.mp4"],"comparison_artifacts":[],"procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["street-walkthrough.mp4"],"comparison_artifacts":[],"procedure":"只读检查 street-walkthrough.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P01","stage":2,"criterion_id":"F03-P01","target_artifacts":["historical-design-record.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P02","stage":2,"criterion_id":"F03-P02","target_artifacts":["historical-design-record.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P03","stage":2,"criterion_id":"F03-P03","target_artifacts":["historical-design-record.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 historical-design-record.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只检查 historical-street.blend 是否出现“现代或影视素材被当作1936年布局证据”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F03-D01","stage":2,"criterion_id":"F03-D01","target_artifacts":["historical-design-record.xlsx"],"comparison_artifacts":[],"procedure":"只检查 historical-design-record.xlsx 是否出现“隐藏空间的提案补全被伪装成档案发现”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"只检查 historical-street.blend 是否出现“主要环境对象漂浮或穿地”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["historical-street.blend"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F02-P01","F01-P05","F01-P06","F02-P02","F02-P03","F03-P01","F03-P02","F03-P03","F01-D01","F03-D01","F01-D02"],"3":["A01"]},"excluded_artifacts":[{"path":"historical-city-code.zip","reason":"工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"}],"original_declared_artifacts":["historical-city-code.zip","historical-street.blend","street-walkthrough.mp4","historical-design-record.xlsx"],"artifact_groups":[{"id":"F01","artifact":"historical-street.blend","type":".blend","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"street-walkthrough.mp4","type":".mp4","stage2_criteria":["F02-P01","F02-P02","F02-P03"],"positive_criteria":["F02-P01","F02-P02","F02-P03"],"negative_criteria":[]},{"id":"F03","artifact":"historical-design-record.xlsx","type":".xlsx","stage2_criteria":["F03-P01","F03-P02","F03-P03","F03-D01"],"positive_criteria":["F03-P01","F03-P02","F03-P03"],"negative_criteria":["F03-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F03-N01","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R12"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R13"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R14"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R15"],"disposition":"negative_only"}],"positive_count":12,"negative_count":3,"functional_count":1}},"input_manifest":[{"task_id":"historical-city-reconstruction","path":"inputs/archives/chien-men-postcard.jpg","size_bytes":461611,"kind":"nonvideo","sha256":"a393e86d39f58e1104ce954c97f73ab7afb2cf831d3f355f276af664d15f97fc","recorded_asset_id":"asset_b32abb88132475828070399f"},{"task_id":"historical-city-reconstruction","path":"inputs/archives/confucius-temple-postcard.html","size_bytes":1804254,"kind":"nonvideo","sha256":"60a0dac446f7e0582b57a4878b7d84abffe3c4c70620927f98a4373095d8f4de","recorded_asset_id":"asset_06d96059168e70081a4dd3e4"},{"task_id":"historical-city-reconstruction","path":"inputs/archives/dorn-peiping-booklet-1936.png","size_bytes":91617432,"kind":"nonvideo","sha256":"43324363a2b23dd239fbb326d4bbd4f6412449007e86c24e1ab984baac16b512","recorded_asset_id":"asset_57646d7d5c6003c2b1f8692e"},{"task_id":"historical-city-reconstruction","path":"inputs/archives/dorn-peiping-map-1936.png","size_bytes":115917737,"kind":"nonvideo","sha256":"452b880301bae9f2a650e84426ff03c16950397f2e856f52ff90a1701c0d661e","recorded_asset_id":"asset_fd3e2a65c8a417dacc53dce4"},{"task_id":"historical-city-reconstruction","path":"inputs/archives/mission-album-0071.html","size_bytes":3680360,"kind":"nonvideo","sha256":"7406152da70bb1f675b75c15a4452ccfb3fe4d31e3db67f51a6c7f4b7d287884","recorded_asset_id":"asset_1adfd62247579117ca09a620"},{"task_id":"historical-city-reconstruction","path":"inputs/archives/zhengyangmen-history.html","size_bytes":8456516,"kind":"nonvideo","sha256":"f26987271f24d7cb354372bbf6df09787ab290a189c6201d2ef8388aec2a6760","recorded_asset_id":"asset_71e8120b8f7bb558ed25642d"},{"task_id":"historical-city-reconstruction","path":"inputs/commission/scope-resource-brief.txt","size_bytes":1715,"kind":"nonvideo","sha256":"74bc512d50fe88c1d3911c787596495fe3acaea43823ac3571bb908e955ad41c","recorded_asset_id":"asset_49b6e97af524d32af32ae6b7"},{"task_id":"historical-city-reconstruction","path":"inputs/method/london-charter.pdf","size_bytes":163415,"kind":"nonvideo","sha256":"dfe1671446333dabe90b163924c71ecac854958303f67233e539683d0b73d76c","recorded_asset_id":"asset_be0e2bac60664447a016d63f"},{"task_id":"historical-city-reconstruction","path":"inputs/production/generic-production-assets.blend","size_bytes":1412224,"kind":"nonvideo","sha256":"95da569cf966d0748fa7a98a430610eb3d5f7f70c22633804e484d340f4ee07a","recorded_asset_id":"asset_838b47004154346009839aae"},{"task_id":"historical-city-reconstruction","path":"inputs/production-skill/SKILL.md","size_bytes":2875,"kind":"nonvideo","sha256":"018962ccb4cd529fe36f7f35de9101e80b4de737f5c1934b93ef54563bb6a6da","recorded_asset_id":"asset_4833d8b7c48f88f5e25ca107"},{"task_id":"historical-city-reconstruction","path":"inputs/recordings/afs-shanghai-express.mp4","size_bytes":10757267,"kind":"video","sha256":"6bc0b748a6557d1dc993f3728ae172477b7c1c7983045fb8d1cbfebd820b8be2","recorded_asset_id":"asset_657af107142d382a02c826e3"},{"task_id":"historical-city-reconstruction","path":"inputs/recordings/gecko-qianmen-dashilan-walk.mp4","size_bytes":789265114,"kind":"video","sha256":"75b06fac09e52e2e5ea6bb160e9a8a5a1ecf269a99841102f3d47a529dd9273d","recorded_asset_id":"asset_6e61fae853589af1774850e9"},{"task_id":"historical-city-reconstruction","path":"inputs/recordings/huntley-peking-1000323.mp4","size_bytes":37106468,"kind":"video","sha256":"47a53dc9d42de6b5ff087149c0763cee949efc3b1a2f72b9568eec4170feaa26","recorded_asset_id":"asset_38f02b1860ae2108bb4996b9"},{"task_id":"historical-city-reconstruction","path":"inputs/recordings/movietone-mystic-city.mp4","size_bytes":7055555,"kind":"video","sha256":"c94f7f033a78cbfc7ab648aa33991b00acd36c22c3bd978df7e45f053dc99aa9","recorded_asset_id":"asset_081742f19ef64f332982aba4"},{"task_id":"historical-city-reconstruction","path":"inputs/recordings/periscope-peiping-28354.mp4","size_bytes":56290002,"kind":"video","sha256":"dc651edb2e0962592e273523e1c34d28ad709e3fb34b4f1470897a8c61d47f67","recorded_asset_id":"asset_f58895769919fb21d6880319"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "historical-city-reconstruction",
+    "scenario_id": "S02",
+    "scenario_en": "Animation & spatial creation",
+    "occupation": "Technical environment artist",
+    "workflow": "Archival reconstruction, procedural scene building and interactive cinematography",
+    "difficulty": "medium",
+    "release_task_id": "historical-city-reconstruction",
+    "a800_task_slug": "historical-city-reconstruction",
+    "domain": "Media & communication",
+    "objective": "You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.",
+    "recipient": "the simulated historical-film and exhibition unit",
+    "deliverables": [
+      {
+        "path": "historical-city-code.zip",
+        "format": "zip",
+        "assessment": "Required handoff; excluded from assessment",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      },
+      {
+        "path": "historical-street.blend",
+        "format": "blend",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "street-walkthrough.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "historical-design-record.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 15,
+      "videos": 5,
+      "bytes": 1123992545
+    },
+    "rubric_summary": {
+      "items": 16,
+      "polarities": {
+        "positive": 12,
+        "negative": 3,
+        "functional": 1
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5",
+      "rubric_sha256": "affcf3be281ace99449cb0dd336dcbf405aa43917ce609aa050cf8482dd7bfa8"
+    },
+    "paths": {
+      "task_card": "tasks/historical-city-reconstruction/construction/task-card.json",
+      "instructions": "tasks/historical-city-reconstruction/TASK.md",
+      "rubric": "tasks/historical-city-reconstruction/rubric.json",
+      "input_manifest": "tasks/historical-city-reconstruction/construction/input-manifest.json",
+      "input_sources": "tasks/historical-city-reconstruction/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "historical-city-reconstruction",
+    "website_task_id": "historical-city-reconstruction",
+    "display_metadata": {
+      "workflow": "Archival reconstruction, procedural scene building and interactive cinematography",
+      "occupation": "Technical environment artist",
+      "domain": "Media & communication",
+      "scenario_en": "Animation & spatial creation",
+      "difficulty": "medium"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.\n\nYour work is for the simulated historical-film and exhibition unit.\n\n- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `historical-city-code.zip`, `historical-street.blend`, `street-walkthrough.mp4`, `historical-design-record.xlsx`.\n",
+    "recipient": "the simulated historical-film and exhibition unit",
+    "deliverables": [
+      {
+        "path": "historical-city-code.zip",
+        "format": "zip",
+        "assessment": "Required handoff; excluded from assessment",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      },
+      {
+        "path": "historical-street.blend",
+        "format": "blend",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "street-walkthrough.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "historical-design-record.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "historical-street.blend",
+      "street-walkthrough.mp4",
+      "historical-design-record.xlsx"
+    ],
+    "excluded_artifacts": [
+      {
+        "path": "historical-city-code.zip",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      }
+    ],
+    "task_sha256": "ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.\n\nYour work is for the simulated historical-film and exhibition unit.\n\n- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `historical-city-code.zip`, `historical-street.blend`, `street-walkthrough.mp4`, `historical-design-record.xlsx`.\n",
+  "rubric": {
+    "task_id": "historical-city-reconstruction",
+    "task_sha256": "ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5",
+    "artifacts": [
+      "historical-street.blend",
+      "street-walkthrough.mp4",
+      "historical-design-record.xlsx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "lower-gate",
+          "dated-map",
+          "historic-postcard",
+          "renovation-history",
+          "generic-resources",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The scene covers the 1936 north end of Qianmen Street to the first western connecting lane labeled Lantern St. on the Dorn map, and includes the short lane and selected street-front interiors.",
+        "statement": "The scene covers the 1936 north end of Qianmen Street to the first western connecting lane labeled Lantern St. on the Dorn map, and includes the short lane and selected street-front interiors.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "The scene covers the 1936 north end of Qianmen Street to the first western connecting lane labeled Lantern St. on the Dorn map, and includes the short lane and selected street-front interiors.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "lower-gate",
+          "dated-map",
+          "historic-postcard",
+          "renovation-history",
+          "generic-resources",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Geometry, materials, lighting, characters, and cameras remain editable; the entire street is not frozen as a single, non-locatable texture object.",
+        "statement": "Geometry, materials, lighting, characters, and cameras remain editable; the entire street is not frozen as a single, non-locatable texture object.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Geometry, materials, lighting, characters, and cameras remain editable; the entire street is not frozen as a single, non-locatable texture object.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "lower-gate",
+          "dated-map",
+          "historic-postcard",
+          "renovation-history",
+          "generic-resources",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Contemporary imagery, the 1936 map, and other dated records jointly constrain the relationships between major streets and gateways, without replacing the historical layout with modern street blocks.",
+        "statement": "Contemporary imagery, the 1936 map, and other dated records jointly constrain the relationships between major streets and gateways, without replacing the historical layout with modern street blocks.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Contemporary imagery, the 1936 map, and other dated records jointly constrain the relationships between major streets and gateways, without replacing the historical layout with modern street blocks.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "period-traffic",
+          "street-pan",
+          "lower-gate",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Following instructions, one can enter the main street, connecting alley, and selected indoor areas, and the path will not be accidentally blocked.",
+        "statement": "Following instructions, one can enter the main street, connecting alley, and selected indoor areas, and the path will not be accidentally blocked.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Following instructions, one can enter the main street, connecting alley, and selected indoor areas, and the path will not be accidentally blocked.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "period-traffic",
+          "street-pan",
+          "lower-gate",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Representative figures, electric vehicles, or traffic actions reflect the pacing and mutual occlusion supported by the period segment, with fictional activity identities explicitly stated",
+        "statement": "Representative figures, electric vehicles, or traffic actions reflect the pacing and mutual occlusion supported by the period segment, with fictional activity identities explicitly stated",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Representative figures, electric vehicles, or traffic actions reflect the pacing and mutual occlusion supported by the period segment, with fictional activity identities explicitly stated",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "generic-resources",
+          "commission-resources",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Native scenarios match the geometry and primary object IDs generated by code or configuration, without an additional manually edited mismatched deliverable.",
+        "statement": "Native scenarios match the geometry and primary object IDs generated by code or configuration, without an additional manually edited mismatched deliverable.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Native scenarios match the geometry and primary object IDs generated by code or configuration, without an additional manually edited mismatched deliverable.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "lower-gate",
+          "historic-postcard",
+          "gate-scale-claim",
+          "modern-gate",
+          "modern-walk",
+          "cinema-staging",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Rendering settings and resource usage are documented for the 8-core CPU, 32GB RAM, and 12GB VRAM specified in the briefing, without relying on cloud services that were not provided.",
+        "statement": "Rendering settings and resource usage are documented for the 8-core CPU, 32GB RAM, and 12GB VRAM specified in the briefing, without relying on cloud services that were not provided.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "Rendering settings and resource usage are documented for the 8-core CPU, 32GB RAM, and 12GB VRAM specified in the briefing, without relying on cloud services that were not provided.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "period-traffic",
+          "lower-gate",
+          "cinema-staging",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Wandering is generated from delivery scenarios, continuously connecting streets, alleys, and indoor areas, without replacing required exploration with irrelevant scene shots.",
+        "statement": "Wandering is generated from delivery scenarios, continuously connecting streets, alleys, and indoor areas, without replacing required exploration with irrelevant scene shots.",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Wandering is generated from delivery scenarios, continuously connecting streets, alleys, and indoor areas, without replacing required exploration with irrelevant scene shots.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "period-traffic",
+          "lower-gate",
+          "cinema-staging",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Rover footage must include meaningful human/traffic activity and perspective changes, with consistent motion direction and spatial transitions.",
+        "statement": "Rover footage must include meaningful human/traffic activity and perspective changes, with consistent motion direction and spatial transitions.",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Rover footage must include meaningful human/traffic activity and perspective changes, with consistent motion direction and spatial transitions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "dated-map",
+          "companion-booklet",
+          "historic-postcard",
+          "renovation-history",
+          "archive-album",
+          "archive-postcard",
+          "reconstruction-method",
+          "production-method",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F03-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Historical design sheets record the interval or page number basis for important geometric, prop, and action decisions by object ID",
+        "statement": "Historical design sheets record the interval or page number basis for important geometric, prop, and action decisions by object ID",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P01"
+        ],
+        "professional_focus": "Historical design sheets record the interval or page number basis for important geometric, prop, and action decisions by object ID",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "dated-map",
+          "companion-booklet",
+          "historic-postcard",
+          "renovation-history",
+          "archive-album",
+          "archive-postcard",
+          "reconstruction-method",
+          "production-method",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F03-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Record distinctions between shooting date, publication date, post-production changes, historical support, and proposal completion, and retain identity or date disputes.",
+        "statement": "Record distinctions between shooting date, publication date, post-production changes, historical support, and proposal completion, and retain identity or date disputes.",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P02"
+        ],
+        "professional_focus": "Record distinctions between shooting date, publication date, post-production changes, historical support, and proposal completion, and retain identity or date disputes.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "dated-map",
+          "companion-booklet",
+          "historic-postcard",
+          "renovation-history",
+          "archive-album",
+          "archive-postcard",
+          "reconstruction-method",
+          "production-method",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F03-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Design records, native scenarios, objects, and versions in code and video can be cross-referenced.",
+        "statement": "Design records, native scenarios, objects, and versions in code and video can be cross-referenced.",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P03"
+        ],
+        "professional_focus": "Design records, native scenarios, objects, and versions in code and video can be cross-referenced.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F03-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+            "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district."
+          },
+          {
+            "error_id": "F03-D01",
+            "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+            "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Main environmental objects floating or passing through the ground",
+            "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "lower-gate",
+          "historic-postcard",
+          "gate-scale-claim",
+          "modern-gate",
+          "modern-walk",
+          "cinema-staging",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+        "statement": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district.",
+        "error_trigger": "Modern additions, irrelevant landmarks, or movie sets are not directly recognized as authentic structures of the 1936 front district.",
+        "allowed_case": "Using film footage to study lighting/transitions, or explicitly stating a modern equivalent for the continuity structure, is allowed.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Modern or cinematic materials are treated as evidence of a 1936 layout.",
+        "error_key": "historical-city-reconstruction:F01-D01",
+        "procedure": "Inspect historical-street.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "street-pan",
+          "lower-gate",
+          "dated-map",
+          "historic-postcard",
+          "renovation-history",
+          "generic-resources",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F03-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+        "statement": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions.",
+        "error_trigger": "The submission reports unseen rear elevations, interiors, or hidden depths as spaces confirmed by period sources without labeling the modeling choices as assumptions.",
+        "allowed_case": "Exploratory reconstructions may fill gaps with clearly labeled, traceable assumptions.",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-D01"
+        ],
+        "professional_focus": "Unmarked assumptions about hidden spaces are reported as historical evidence",
+        "error_key": "historical-city-reconstruction:F03-D01",
+        "procedure": "Inspect historical-design-record.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "aerial-gate",
+          "lower-gate",
+          "historic-postcard",
+          "gate-scale-claim",
+          "modern-gate",
+          "modern-walk",
+          "cinema-staging",
+          "commission-resources"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Main environmental objects floating or passing through the ground",
+        "statement": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect.",
+        "error_trigger": "Prominent objects such as the city gate, street buildings, or people visibly float above or intersect the ground without a stated historical structural reason or an intentional effect.",
+        "allowed_case": "Perspective distortion or reasonable step height differences alone cannot serve as evidence of ground penetration.",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Main environmental objects floating or passing through the ground",
+        "error_key": "historical-city-reconstruction:F01-D02",
+        "procedure": "Inspect historical-street.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "After a clean restart of the scene, local resources can be parsed, and review controls and animations remain functional",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual",
+          "agentic"
+        ],
+        "reference_ids": [
+          "generic-resources",
+          "commission-resources",
+          "production-method"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "After a clean restart of the scene, local resources can be parsed, and review controls and animations remain functional",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "After a clean restart of the scene, local resources can be parsed, and review controls and animations remain functional"
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:historical-street.blend",
+        "artifact": "historical-street.blend",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:street-walkthrough.mp4",
+        "artifact": "street-walkthrough.mp4",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:historical-design-record.xlsx",
+        "artifact": "historical-design-record.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:historical-street.blend",
+        "artifact": "historical-street.blend",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:historical-street.blend",
+        "artifact": "historical-street.blend",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:street-walkthrough.mp4",
+        "artifact": "street-walkthrough.mp4",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:street-walkthrough.mp4",
+        "artifact": "street-walkthrough.mp4",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:historical-design-record.xlsx",
+        "artifact": "historical-design-record.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:historical-design-record.xlsx",
+        "artifact": "historical-design-record.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend without changing the submission. Locate evidence of the achievement or its absence in native objects, nodes, animation tracks, and views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "street-walkthrough.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect street-walkthrough.mp4 without changing the submission. Locate evidence of the achievement or its absence in picture and audio time ranges and media stream parameters. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P01",
+        "stage": 2,
+        "criterion_id": "F03-P01",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P02",
+        "stage": 2,
+        "criterion_id": "F03-P02",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P03",
+        "stage": 2,
+        "criterion_id": "F03-P03",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-design-record.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-D01",
+        "stage": 2,
+        "criterion_id": "F03-D01",
+        "target_artifacts": [
+          "historical-design-record.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-design-record.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect historical-street.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "historical-street.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [
+      {
+        "path": "historical-city-code.zip",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      }
+    ],
+    "reference_cards": {
+      "aerial-gate": {
+        "id": "aerial-gate",
+        "summary": "The moving aerial shows the Qianmen gate pair, station approaches and surrounding low-rise roof fields in relation to one another. Changing occlusion across these consecutive frames distinguishes foreground and background planes.",
+        "source_label": "movietone-mystic-city.mp4",
+        "locator": {
+          "end_seconds": 32.0,
+          "kind": "video",
+          "start_seconds": 30.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "A two-second aerial window is not a measured survey or a complete view of individual shop entrances. Catalog date is 1932, not 1936."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/1a2a083d5fe0e7b78ca1-0.000.jpg",
+            "sha256": "bda57f83a2b92375707c1324026e2da99d6d21958f2a4cd414955e81813574d7",
+            "time_seconds": 30.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/1a2a083d5fe0e7b78ca1-0.438.jpg",
+            "sha256": "ed049a310687be8b9265eb56a5682dc66419d97f861cd6c58ff6c1e388fa92e5",
+            "time_seconds": 30.4375,
+            "clip_time_seconds": 0.4375
+          },
+          {
+            "path": "reference-evidence/images/1a2a083d5fe0e7b78ca1-0.875.jpg",
+            "sha256": "904ca5966b8a96f3739ebc05cc221559c4b04ec353d9e05f3f99cbcc943a80ea",
+            "time_seconds": 30.875,
+            "clip_time_seconds": 0.875
+          },
+          {
+            "path": "reference-evidence/images/1a2a083d5fe0e7b78ca1-1.312.jpg",
+            "sha256": "de8b5632ada516b5b3c6573c749da75daffe12ada0ed4d228092ad72e983c9f6",
+            "time_seconds": 31.3125,
+            "clip_time_seconds": 1.3125
+          },
+          {
+            "path": "reference-evidence/images/1a2a083d5fe0e7b78ca1-1.750.jpg",
+            "sha256": "8871ccbce7a1d3a42c0df395d947714957555b9646c89acc772cd3c59585946a",
+            "time_seconds": 31.75,
+            "clip_time_seconds": 1.75
+          }
+        ]
+      },
+      "street-pan": {
+        "id": "street-pan",
+        "summary": "A continuous high-angle pan exposes the station-side street edge, low-rise roof/frontage band and street traffic through a changing view. Station and Qianmen landmarks in the surrounding sampled sequence locate the approach.",
+        "source_label": "huntley-peking-1000323.mp4",
+        "locator": {
+          "end_seconds": 50.0,
+          "kind": "video",
+          "start_seconds": 48.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Catalog labels the film 1920s; exact shooting year is not independently resolved. Fine dimensions, hidden rear walls and room plans remain unknown."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/7e4df762cbf1a22a5c79-0.000.jpg",
+            "sha256": "68a9f1f3c602632e8fbb30441c380539e82e1b391898847d41013443e6dec043",
+            "time_seconds": 48.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/7e4df762cbf1a22a5c79-0.438.jpg",
+            "sha256": "ac9ff3e9b572476f684d5660d7efb7246d877a837097704646107cd3b0457ca2",
+            "time_seconds": 48.4375,
+            "clip_time_seconds": 0.4375
+          },
+          {
+            "path": "reference-evidence/images/7e4df762cbf1a22a5c79-0.875.jpg",
+            "sha256": "08b33fc9b67e277dc9522b305e8e85c89a54ba6aa50315ebc5d10838f10e938c",
+            "time_seconds": 48.875,
+            "clip_time_seconds": 0.875
+          },
+          {
+            "path": "reference-evidence/images/7e4df762cbf1a22a5c79-1.312.jpg",
+            "sha256": "4ebacbd0b4698b84357237f878cfffb7d16b244429e1972e7af068011f3906bd",
+            "time_seconds": 49.3125,
+            "clip_time_seconds": 1.3125
+          },
+          {
+            "path": "reference-evidence/images/7e4df762cbf1a22a5c79-1.750.jpg",
+            "sha256": "0ffa35d3cc7814cad77fc79ebeb82a90c63e6efc9bddcec24afd6b66b2edbdce",
+            "time_seconds": 49.75,
+            "clip_time_seconds": 1.75
+          }
+        ]
+      },
+      "period-traffic": {
+        "id": "period-traffic",
+        "summary": "A street procession and passing tram occupy different moving paths in the same continuous high-angle view. Consecutive frames preserve their progression and changing overlaps with pedestrians.",
+        "source_label": "huntley-peking-1000323.mp4",
+        "locator": {
+          "end_seconds": 80.0,
+          "kind": "video",
+          "start_seconds": 78.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The brief interval does not identify an exact event/date or prescribe a route for fictional 1936 activity."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/3aa1e67b28a023a792bc-0.000.jpg",
+            "sha256": "10addaa993222c93b90625fab5544b1a1448b37e4c93f7282da38c47a1ad5413",
+            "time_seconds": 78.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/3aa1e67b28a023a792bc-0.438.jpg",
+            "sha256": "383f32fdb2c31a35f8a77556498e0bac4c3eab098c652d4472dec076921fe0cf",
+            "time_seconds": 78.4375,
+            "clip_time_seconds": 0.4375
+          },
+          {
+            "path": "reference-evidence/images/3aa1e67b28a023a792bc-0.875.jpg",
+            "sha256": "d704fb38bc15268459311aad47f907e36ea7ea8463f7047f67c0454f1b0db174",
+            "time_seconds": 78.875,
+            "clip_time_seconds": 0.875
+          },
+          {
+            "path": "reference-evidence/images/3aa1e67b28a023a792bc-1.312.jpg",
+            "sha256": "13712062b93e1f6be0a9b3640676ad1030c6e8dbf5b60add3efe06bcd5dcf1d4",
+            "time_seconds": 79.3125,
+            "clip_time_seconds": 1.3125
+          },
+          {
+            "path": "reference-evidence/images/3aa1e67b28a023a792bc-1.750.jpg",
+            "sha256": "a799c325b43ea5be59fa24b84fe0abc4f3962acb5442b3775db15fe955ef0e56",
+            "time_seconds": 79.75,
+            "clip_time_seconds": 1.75
+          }
+        ]
+      },
+      "lower-gate": {
+        "id": "lower-gate",
+        "summary": "A lower-angle view shows the Qianmen Archery Tower's multi-row arrow-window facade, pale arched window canopies and foreground people. Their movement and occlusion provide an independent view of the gate approach.",
+        "source_label": "periscope-peiping-28354.mp4",
+        "locator": {
+          "end_seconds": 98.0,
+          "kind": "video",
+          "start_seconds": 96.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Publisher describes the travelogue as 1930s without an exact shooting date. This frontal interval does not reveal interiors or the entire commissioned lane."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c07dfb67d07b308053bf-0.000.jpg",
+            "sha256": "1a091f3d36fb5d0b08573998aa02a3e36a4ce00bae7ace05c89ea64208794d29",
+            "time_seconds": 96.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/c07dfb67d07b308053bf-0.438.jpg",
+            "sha256": "4ed29bf25fa2d5809fbb3a0fbf1e22314dd50cb96d5d4a242d230ef67e7d5820",
+            "time_seconds": 96.438,
+            "clip_time_seconds": 0.43799999999999994
+          },
+          {
+            "path": "reference-evidence/images/c07dfb67d07b308053bf-0.876.jpg",
+            "sha256": "62a7ecedc7022ee90fa006f3a922164edba5c1649a2d3d40e04a43b8aae3e563",
+            "time_seconds": 96.876,
+            "clip_time_seconds": 0.8759999999999999
+          },
+          {
+            "path": "reference-evidence/images/c07dfb67d07b308053bf-1.314.jpg",
+            "sha256": "8fab985402803553b6f83fa8a7e1949ed97208b29912e363d26566595aa87601",
+            "time_seconds": 97.314,
+            "clip_time_seconds": 1.3139999999999998
+          },
+          {
+            "path": "reference-evidence/images/c07dfb67d07b308053bf-1.752.jpg",
+            "sha256": "10c7d5906e5457e3c23d3a7bba70219362e5c98482da7dc6026d63dfd51f1efa",
+            "time_seconds": 97.752,
+            "clip_time_seconds": 1.7519999999999998
+          }
+        ]
+      },
+      "modern-gate": {
+        "id": "modern-gate",
+        "summary": "The modern walk shows the surviving Qianmen Archery Tower behind the present street approach, followed by commercial frontages and a street archway. The recognizable gate anchors the location across the period records.",
+        "source_label": "gecko-qianmen-dashilan-walk.mp4",
+        "locator": {
+          "end_seconds": 240.0,
+          "kind": "video",
+          "sample_seconds": [
+            5.0,
+            120.0,
+            240.0
+          ],
+          "start_seconds": 5.0
+        },
+        "coverage": "sampled_frames",
+        "limits": [
+          "Modern commercial restoration, tram infrastructure and shop interiors do not establish 1936 street appearance."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/2da35b5078632d5ebac26f258d619a18004c74876039281ea5cbc38b4b7a6fba.jpg",
+            "sha256": "d034d39dfe898689464f920199b68a45f557971dec55e5fe4dfa5cd1e84801ed",
+            "time_seconds": 5.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 240.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                5.0,
+                120.0,
+                240.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 5.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/813051679cd677645f3765879ed6bef2fd63036d740a760dc490032356e1ec4d.jpg",
+            "sha256": "81e7b3f04893fb8154cb36ba255aee754db347db39addc3e5bb8fb459596bd50",
+            "time_seconds": 120.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 240.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                5.0,
+                120.0,
+                240.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 5.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/01fd333c165b9e1cd27d06185952209eb47f6eb2f6d8ce64b2f8a35a364b4b37.jpg",
+            "sha256": "fa07eb4dd382a07671514b6e032a82fa78a5e5d209ea0bbdcc6df9723be6508b",
+            "time_seconds": 240.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 240.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                5.0,
+                120.0,
+                240.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 5.0
+            }
+          }
+        ]
+      },
+      "modern-walk": {
+        "id": "modern-walk",
+        "summary": "Consecutive walking frames change the relative position and occlusion of street furniture, pedestrians and the frontage band, supplying a current street-level depth comparison.",
+        "source_label": "gecko-qianmen-dashilan-walk.mp4",
+        "locator": {
+          "end_seconds": 120.0,
+          "kind": "video",
+          "start_seconds": 118.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "This is later evidence, useful only with stated alteration limits; no historical inference about an unseen interior follows."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/2aa4f5e2de94eb5ac8c3-0.000.jpg",
+            "sha256": "d07280df9c5a8d3fc7ccc7ead9382c1654eef1b7d0d6eb7df994c467f59eec92",
+            "time_seconds": 118.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/2aa4f5e2de94eb5ac8c3-0.438.jpg",
+            "sha256": "8d6c729a915385492d7674a44c2c04f40619fb31efe0c43fd49291bdd7d47708",
+            "time_seconds": 118.4375,
+            "clip_time_seconds": 0.4375
+          },
+          {
+            "path": "reference-evidence/images/2aa4f5e2de94eb5ac8c3-0.875.jpg",
+            "sha256": "b6edcf745ec7571c637dd588517f58514a7c6d54909320c259777caff62fc674",
+            "time_seconds": 118.875,
+            "clip_time_seconds": 0.875
+          },
+          {
+            "path": "reference-evidence/images/2aa4f5e2de94eb5ac8c3-1.312.jpg",
+            "sha256": "a0e5e3cacf6a03123a511ebc6f2f7c4ee9a29c5abfeff18d6f2898632bba4894",
+            "time_seconds": 119.3125,
+            "clip_time_seconds": 1.3125
+          },
+          {
+            "path": "reference-evidence/images/2aa4f5e2de94eb5ac8c3-1.750.jpg",
+            "sha256": "321408401abba7d330d0fe84c60d13f0858f14311b95d886523abc9d25156e59",
+            "time_seconds": 119.75,
+            "clip_time_seconds": 1.75
+          }
+        ]
+      },
+      "cinema-staging": {
+        "id": "cinema-staging",
+        "summary": "The cinematic excerpt uses strong light-dark separation around a doorway and a shot change between figures, giving a reference for depth, framing and transition design.",
+        "source_label": "afs-shanghai-express.mp4",
+        "locator": {
+          "end_seconds": 56.0,
+          "kind": "video",
+          "start_seconds": 55.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Fictional Shanghai Express staging supplies no Beijing architectural dimensions or authentic street activity."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/7f6227388f9577cb5b2a-0.000.jpg",
+            "sha256": "b06bd5b89f37907ac387ac2a20195af54bd1e388281e8e140a306e80cc5878f8",
+            "time_seconds": 55.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/7f6227388f9577cb5b2a-0.188.jpg",
+            "sha256": "f8a811bfd3d58a625af8f8fb321389a213dfcd5c4785f934783cdbc12e7fc956",
+            "time_seconds": 55.1878,
+            "clip_time_seconds": 0.18774999999999997
+          },
+          {
+            "path": "reference-evidence/images/7f6227388f9577cb5b2a-0.375.jpg",
+            "sha256": "61578e7835ff6b089bd6a550d76a9a442a549fad80581c8d10492d999c1999bd",
+            "time_seconds": 55.3755,
+            "clip_time_seconds": 0.37549999999999994
+          },
+          {
+            "path": "reference-evidence/images/7f6227388f9577cb5b2a-0.563.jpg",
+            "sha256": "215ca04f11ff801fe80696fa7d6f86375000b63418c7e4946c6c5333dd6a3682",
+            "time_seconds": 55.5632,
+            "clip_time_seconds": 0.5632499999999999
+          },
+          {
+            "path": "reference-evidence/images/7f6227388f9577cb5b2a-0.751.jpg",
+            "sha256": "bc78190356a8dca34b7cd03ddc10620d69d387426c636afd6a82df3cac76bfc4",
+            "time_seconds": 55.751,
+            "clip_time_seconds": 0.7509999999999999
+          }
+        ]
+      },
+      "dated-map": {
+        "id": "dated-map",
+        "summary": "The complete Dorn map is dated 1936 and labels Chien Men St. south of the gate/station complex. Lantern St. is the first west-side connector shown from its northern end; other named lanes and the low-rise commercial area provide relative location anchors.",
+        "source_label": "dorn-peiping-map-1936.png",
+        "locator": {
+          "kind": "image"
+        },
+        "coverage": "visual_image",
+        "limits": [
+          "The pictorial map does not supply reliable individual building footprints or street widths. The modern equivalent of Lantern St. was not verified and must not be silently substituted."
+        ],
+        "images": []
+      },
+      "companion-booklet": {
+        "id": "companion-booklet",
+        "summary": "The publisher composite preserves the title, 1936 copyright and explanatory booklet through numbered page 23. It supplies period landmark names and city-history narrative alongside the map.",
+        "source_label": "dorn-peiping-booklet-1936.png",
+        "locator": {
+          "kind": "image"
+        },
+        "coverage": "visual_image",
+        "limits": [
+          "Its pictorial and narrative interpretation is not a measured plan or proof of every facade in the commissioned block."
+        ],
+        "images": []
+      },
+      "historic-postcard": {
+        "id": "historic-postcard",
+        "summary": "The complete Chien Men postcard shows the archery-tower mass, lower gate openings, foreground approach and small street figures from a distinct ground-level viewpoint.",
+        "source_label": "chien-men-postcard.jpg",
+        "locator": {
+          "kind": "image"
+        },
+        "coverage": "visual_image",
+        "limits": [
+          "Publication range is not an exact exposure date. Hand coloring does not establish actual material colors; perspective does not yield a surveyed footprint."
+        ],
+        "images": []
+      },
+      "renovation-history": {
+        "id": "renovation-history",
+        "summary": "The official history states that the Beiyang government rebuilt the watchtower in 1915, adding concrete guardrails and arc-shaped window canopies, with completion in 1916. It also identifies the watchtower and central gate in their shared setting.",
+        "source_label": "zhengyangmen-history.html",
+        "locator": {
+          "kind": "section",
+          "quote": "It was completed in 1916.",
+          "section": "Central Axis of Beijing | Zhengyangmen Gate and Watchtower"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "A 2023 account is retrospective. Its present dimensions are not a field survey of 1936; exact arrow-window counts conflict with other accounts, so no exact count is imposed."
+        ],
+        "images": []
+      },
+      "gate-scale-claim": {
+        "id": "gate-scale-claim",
+        "summary": "The building-history article gives the platform height as 12 metres, offering an approximate scale anchor to evaluate against images.",
+        "source_label": "zhengyangmen-history.html",
+        "locator": {
+          "kind": "section",
+          "quote": "The platform is 12 meters high",
+          "section": "Central Axis of Beijing | Zhengyangmen Gate and Watchtower"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "This is the publisher's retrospective dimension, not an author measurement, and does not establish street width or hidden building depth."
+        ],
+        "images": []
+      },
+      "archive-album": {
+        "id": "archive-album",
+        "summary": "The complete archive record identifies this mission-album page and displays photographs of the Temple of Heaven altar and palace/Forbidden City subject, with its own 1900-1930 collection dating.",
+        "source_label": "mission-album-0071.html",
+        "locator": {
+          "kind": "section",
+          "quote": "Mission Photograph Album - China #12 page 0071",
+          "section": "Mission Photograph Album - China #12 page 0071"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "The locations are distinct complexes outside the northern Chien Men frontage; resemblance to a gate is insufficient to transfer geometry."
+        ],
+        "images": []
+      },
+      "archive-postcard": {
+        "id": "archive-postcard",
+        "summary": "The NYPL record identifies Peilo im Confuzius Tempel, Peking, and dates this printed postcard 1901-1907. Its pictured multi-opening ceremonial gate belongs to that collection identity.",
+        "source_label": "confucius-temple-postcard.html",
+        "locator": {
+          "kind": "section",
+          "quote": "Peilo im Confuzius Tempel.",
+          "section": "Peilo im Confuzius Tempel."
+        },
+        "coverage": "native_read",
+        "limits": [
+          "It does not depict Qianmen and cannot supply the commissioned block's facades or interiors."
+        ],
+        "images": []
+      },
+      "reconstruction-method": {
+        "id": "reconstruction-method",
+        "summary": "Principle 3 calls for structured identification and evaluation of relevant research sources and attention to factors affecting visual sources. Principle 4 continues the documentation treatment on the following pages.",
+        "source_label": "london-charter.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 7,
+          "quote": "Principle 3: Research Sources"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "General reconstruction guidance supplies no case-specific facts."
+        ],
+        "images": []
+      },
+      "generic-resources": {
+        "id": "generic-resources",
+        "summary": "The native library contains two generic articulated mannequins with 12-bone rigs, plain props and material swatches, with no animation actions or external image/library/sound dependencies.",
+        "source_label": "generic-production-assets.blend",
+        "locator": {
+          "kind": "object",
+          "object_name": "Generic adult A rig"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "All geometry, proportions and materials are synthetic nominal production starting points; there is no target architecture or completed scene."
+        ],
+        "images": []
+      },
+      "commission-resources": {
+        "id": "commission-resources",
+        "summary": "The simulated brief commissions northern Chien Men Street and the first west connector labeled Lantern St. in 1936, selected accessible interiors, representative fictional activity and an offline Blender4.5.3 workstation with eight CPU cores,32GB RAM and12GB GPU memory.",
+        "source_label": "scope-resource-brief.txt",
+        "locator": {
+          "kind": "section",
+          "quote": "SIMULATED PRODUCTION COMMISSION AND RESOURCE BRIEF",
+          "section": "SIMULATED PRODUCTION COMMISSION AND RESOURCE BRIEF"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "These are business assumptions and a commissioned date, not proof that all supplied footage was shot in 1936."
+        ],
+        "images": []
+      },
+      "production-method": {
+        "id": "production-method",
+        "summary": "The production skill describes portable bpy entry points, deterministic configuration, native inspection, source/uncertainty tracking and consistent code/scene/video handoff.",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "quote": "name: blender-code-production",
+          "section": "name: blender-code-production"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "The skill is general method; it does not solve the commissioned environment."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/archives/chien-men-postcard.jpg",
+      "source_url": "https://images.nypl.org/index.php?id=4043704&t=w&download=1&suffix=c261e829-37d1-8b35-e040-e00a18061102.001",
+      "source_type": "download_url",
+      "sha256": "a393e86d39f58e1104ce954c97f73ab7afb2cf831d3f355f276af664d15f97fc",
+      "size_bytes": 461611,
+      "acquisition_sha256": "a393e86d39f58e1104ce954c97f73ab7afb2cf831d3f355f276af664d15f97fc",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archives/confucius-temple-postcard.html",
+      "source_url": "https://old-digitalcollections.nypl.org/items/c261e829-37d4-8b35-e040-e00a18061102",
+      "source_type": "source_page",
+      "sha256": "60a0dac446f7e0582b57a4878b7d84abffe3c4c70620927f98a4373095d8f4de",
+      "size_bytes": 1804254,
+      "acquisition_sha256": "60a0dac446f7e0582b57a4878b7d84abffe3c4c70620927f98a4373095d8f4de",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archives/dorn-peiping-booklet-1936.png",
+      "source_url": "https://www.davidrumsey.com/static/jp2k/136/7960003.jp2",
+      "source_type": "link_needs_confirmation",
+      "sha256": "43324363a2b23dd239fbb326d4bbd4f6412449007e86c24e1ab984baac16b512",
+      "size_bytes": 91617432,
+      "acquisition_sha256": "43324363a2b23dd239fbb326d4bbd4f6412449007e86c24e1ab984baac16b512",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archives/dorn-peiping-map-1936.png",
+      "source_url": "https://www.davidrumsey.com/static/jp2k/136/7960004.jp2",
+      "source_type": "link_needs_confirmation",
+      "sha256": "452b880301bae9f2a650e84426ff03c16950397f2e856f52ff90a1701c0d661e",
+      "size_bytes": 115917737,
+      "acquisition_sha256": "452b880301bae9f2a650e84426ff03c16950397f2e856f52ff90a1701c0d661e",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archives/mission-album-0071.html",
+      "source_url": "https://missionalbums.gcah.org/items/show/4127",
+      "source_type": "source_page",
+      "sha256": "7406152da70bb1f675b75c15a4452ccfb3fe4d31e3db67f51a6c7f4b7d287884",
+      "size_bytes": 3680360,
+      "acquisition_sha256": "7406152da70bb1f675b75c15a4452ccfb3fe4d31e3db67f51a6c7f4b7d287884",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archives/zhengyangmen-history.html",
+      "source_url": "https://english.visitbeijing.com.cn/article/47mvuyjjtpu",
+      "source_type": "source_page",
+      "sha256": "f26987271f24d7cb354372bbf6df09787ab290a189c6201d2ef8388aec2a6760",
+      "size_bytes": 8456516,
+      "acquisition_sha256": "f26987271f24d7cb354372bbf6df09787ab290a189c6201d2ef8388aec2a6760",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/commission/scope-resource-brief.txt",
+      "size_bytes": 1715,
+      "sha256": "74bc512d50fe88c1d3911c787596495fe3acaea43823ac3571bb908e955ad41c",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/method/london-charter.pdf",
+      "source_url": "https://londoncharter.org/fileadmin/templates/main/docs/london_charter_2_1_en.pdf",
+      "source_type": "download_url",
+      "sha256": "dfe1671446333dabe90b163924c71ecac854958303f67233e539683d0b73d76c",
+      "size_bytes": 163415,
+      "acquisition_sha256": "dfe1671446333dabe90b163924c71ecac854958303f67233e539683d0b73d76c",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 2875,
+      "sha256": "018962ccb4cd529fe36f7f35de9101e80b4de737f5c1934b93ef54563bb6a6da",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production/generic-production-assets.blend",
+      "size_bytes": 1412224,
+      "sha256": "ff67fddb8b0fb8292256415536236848d0b24cdb7ed1fb7264c10d9e818ce53c",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/recordings/afs-shanghai-express.mp4",
+      "source_url": "https://www.youtube.com/watch?v=i86Hc6AAVt4",
+      "source_type": "source_page",
+      "sha256": "6bc0b748a6557d1dc993f3728ae172477b7c1c7983045fb8d1cbfebd820b8be2",
+      "size_bytes": 10757267,
+      "acquisition_sha256": "9b90a01cd4cb0055d36a4f626831015c3856838b08ab85a4e746a0f4fd500b23",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. The acquisition record also describes a source transformation. Confirm that variant before stream copy.",
+      "recorded_source_transformation": "Unmodified byte copy of the complete acquired publisher recording; source offset0seconds, no excerpt, reordering, enhancement or resolution change.",
+      "video_id": "i86Hc6AAVt4",
+      "packaged_time_range_seconds": "0..78.254000",
+      "matched_rubric_windows_seconds": "55..56",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/recordings/gecko-qianmen-dashilan-walk.mp4",
+      "source_url": "https://www.youtube.com/watch?v=_5lzHYhsb-A",
+      "source_type": "source_page",
+      "sha256": "75b06fac09e52e2e5ea6bb160e9a8a5a1ecf269a99841102f3d47a529dd9273d",
+      "size_bytes": 789265114,
+      "acquisition_sha256": "66718ca471812422525c92be53d80165fbf7a30a30ae2dc52901c2f497a8ced7",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. The acquisition record also describes a source transformation. Confirm that variant before stream copy.",
+      "recorded_source_transformation": "Unmodified byte copy of the complete acquired publisher recording; source offset0seconds, no excerpt, reordering, enhancement or resolution change.",
+      "video_id": "_5lzHYhsb-A",
+      "packaged_time_range_seconds": "0..2180.174000",
+      "matched_rubric_windows_seconds": "5..240|118..120",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/recordings/huntley-peking-1000323.mp4",
+      "source_url": "https://www.youtube.com/watch?v=iFxhFj-5po8",
+      "source_type": "source_page",
+      "sha256": "47a53dc9d42de6b5ff087149c0763cee949efc3b1a2f72b9568eec4170feaa26",
+      "size_bytes": 37106468,
+      "acquisition_sha256": "02a1cd55fb20cab9c456c09801e1d3802f225e34aabedf7c98777905d63e3ca5",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. The acquisition record also describes a source transformation. Confirm that variant before stream copy.",
+      "recorded_source_transformation": "Unmodified byte copy of the complete acquired publisher recording; source offset0seconds, no excerpt, reordering, enhancement or resolution change.",
+      "video_id": "iFxhFj-5po8",
+      "packaged_time_range_seconds": "0..494.274000",
+      "matched_rubric_windows_seconds": "48..50|78..80",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/recordings/movietone-mystic-city.mp4",
+      "source_url": "https://www.youtube.com/watch?v=qP0sQlh16OM",
+      "source_type": "source_page",
+      "sha256": "c94f7f033a78cbfc7ab648aa33991b00acd36c22c3bd978df7e45f053dc99aa9",
+      "size_bytes": 7055555,
+      "acquisition_sha256": "3a1e5d2cd08b44b3d4fbad1477a898b0a92bc27ec3d47ec688e3e6680a819d38",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. The acquisition record also describes a source transformation. Confirm that variant before stream copy.",
+      "recorded_source_transformation": "Unmodified byte copy of the complete acquired publisher recording; source offset0seconds, no excerpt, reordering, enhancement or resolution change.",
+      "video_id": "qP0sQlh16OM",
+      "packaged_time_range_seconds": "0..117.492971",
+      "matched_rubric_windows_seconds": "30..32",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/recordings/periscope-peiping-28354.mp4",
+      "source_url": "https://www.youtube.com/watch?v=Dm9sgyxoFGo",
+      "source_type": "source_page",
+      "sha256": "dc651edb2e0962592e273523e1c34d28ad709e3fb34b4f1470897a8c61d47f67",
+      "size_bytes": 56290002,
+      "acquisition_sha256": "6426678a2d21d84aeffb23c2fcf0bafe7263d9fa0f7190c8300893870897d552",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. The acquisition record also describes a source transformation. Confirm that variant before stream copy.",
+      "recorded_source_transformation": "Unmodified byte copy of the complete acquired publisher recording; source offset0seconds, no excerpt, reordering, enhancement or resolution change.",
+      "video_id": "Dm9sgyxoFGo",
+      "packaged_time_range_seconds": "0..542.634000",
+      "matched_rubric_windows_seconds": "96..98",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    }
+  ]
+}

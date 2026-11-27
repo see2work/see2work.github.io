@@ -1,81 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "surgical-case-comparison-teaching",
+  "website_task_id": "surgical-case-comparison-teaching",
+  "display_metadata": {
+    "workflow": "Cross-case operative-video review and specialist teaching preparation",
+    "occupation": "Surgeon and clinical educator",
+    "domain": "Healthcare & care",
+    "scenario_en": "Clinical workflows & procedures",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a surgeon and clinical educator. Prepare a resident discussion on laparoscopic cholecystectomy using the three supplied complete HeiChole case recordings. The specialist faculty need a lesson that helps learners compare corresponding passages and understand the evidence behind the teaching choices. Use Gupta and Jain's 2019 culture-of-safety review as the procedural framework and the LAP-VEGaS educational-video paper as the presentation framework. The accompanying teaching-unit brief defines the audience and available clinical context.\n\nYour work is for the specialist faculty of a simulated surgical teaching unit.\n\n- Create an editable offline case lesson with local media and teaching controls. Let residents navigate corresponding consequential events across all three cases, inspect contextual passages and pause for discussion without forcing equal-tempo alignment.\n- Explain consequential similarities and differences in visible actions, anatomy and viewing conditions through the supplied procedural and educational frameworks. Preserve case identity, factual uncertainty and the limits of clinical interpretation.\n- Produce an annotated comparative teaching edit with connected critical passages from each case, readable case/time labels and useful visual annotations. Preserve the context needed to assess actions and visibility.\n- Create an editable comparison and specialist-review register linking aligned events, observations, professional interpretations and discussion points to source intervals and records. Distinguish unavailable context, competing explanations and questions requiring specialist confirmation.\n\nUse English for notes, code, intermediate work, teaching text and final deliverables. Work offline within the current task workspace using the supplied materials, ordinary professional knowledge and installed tools. Treat source URLs as provenance, keep scripts and intermediates in the workspace, and save final deliverables under outputs/. This simulated commission is retrospective teaching preparation for specialist review. Keep the three original case identities, distinguish visible evidence from inference, and retain unreported patient history, preoperative context and outcomes as unknown. Do not claim clinical certification.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `teaching/index.html`, `case-comparison.mp4`, `case-comparison.xlsx`.\n",
+  "recipient": "the specialist faculty of a simulated surgical teaching unit",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Let learners navigate corresponding events across all three cases, inspect contextual passages and use pause/discussion prompts without forcing equal-tempo alignment.",
-        "Explain consequential similarities and differences through visible evidence and the supplied teaching framework; preserve case identity, factual uncertainty and clinical interpretation limits."
-      ],
-      "format": "other",
       "path": "teaching/index.html",
-      "purpose": "Primary editable offline case lesson with local media and teaching controls in teaching/."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Present connected critical passages from each case with readable case/time labels and useful visual annotations, preserving the context needed to assess actions and visibility."
-      ],
-      "format": "mp4",
       "path": "case-comparison.mp4",
-      "purpose": "Annotated comparative teaching edit."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Link aligned events, observations, professional interpretations and discussion points to source intervals/records; distinguish unavailable context, competing explanations and questions requiring specialist confirmation."
-      ],
-      "format": "xlsx",
       "path": "case-comparison.xlsx",
-      "purpose": "Editable comparison and specialist-review register."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Align heterogeneous operative timelines and interpret partial visual evidence using a professional framework while maintaining a usable lesson, comparative edit and consistent review register. General procedural text cannot establish the actual case sequence or viewing limitations.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use three actual cases of one declared procedure and a stated specialist teaching framework; preserve differences in available clinical context.",
-    "The commission is retrospective teaching preparation for specialist review. Bound clinical judgments to supplied evidence and professional references, keeping unobserved outcomes and unsupported causal explanations unresolved."
+  "assessed_artifacts": [
+    "teaching/index.html",
+    "case-comparison.mp4",
+    "case-comparison.xlsx"
   ],
-  "flexible_preferences": [
-    "Prefer established, accessible teaching/research collections with complete recordings and identifiable cases; image detail must support the chosen teaching comparisons."
-  ],
-  "id": "surgical-case-comparison-teaching",
-  "input_limits": {
-    "max_files": 11,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Three complete, distinct cases of the same procedure, retaining native picture, timing and any available sound. Identify source cases and preserve useful before/action/after context around comparable events.",
-    "Actual available case/procedure metadata and an audience/teaching brief. Keep unreported patient histories, preoperative findings and outcomes explicit as unknown rather than constructing clinical records.",
-    "Complete applicable expert-authored procedural teaching and comparison references, with their source/version and scope; one interactive-case-and-video production SKILL.md. Target-case phase/tool/quality annotations and completed analyses remain author-only.",
-    "Two genuine teaching-archive records, such as another procedure's guide and a superseded educational delivery specification. Aim for six to eight necessary non-video files, including the references, records and skill."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 360,
-  "min_width": 640,
-  "objective": "For a simulated surgical teaching unit, compare three complete recordings of one named laparoscopic procedure. Produce an interactive case lesson and evidence-linked comparisons for resident discussion and specialist review, explaining consequential differences in visible actions, anatomy and viewing conditions.",
-  "occupation": "Surgeon and clinical educator",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 15,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines meaningful alignment, comparison boundaries and the explanations used in the lesson.",
-      "description": "Continuous instrument actions, tissue relationships and event transitions establish comparable passages despite different case durations and camera positions.",
-      "id": "cross-case-event-alignment"
-    },
-    {
-      "decision_impact": "Determines supported annotations, discussion questions and the limits of technical interpretation under the supplied professional framework.",
-      "description": "Occlusion, camera changes, interruptions and recovery alter what an observer can establish from the operative field.",
-      "id": "visibility-and-interpretation"
-    }
-  ],
-  "workflow": "Cross-case operative-video review and specialist teaching preparation"
+  "excluded_artifacts": [],
+  "task_sha256": "e142a14c012e5d674e0269550a8311564e09e0d8c0b8529922d488424281b217",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

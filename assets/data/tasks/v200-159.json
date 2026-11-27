@@ -1,1 +1,1429 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-159","a800_task_slug":"v200-159","card_internal_id":"v200-159","card_id_matches_task_id":true,"domain":"产品与制造","scenario_id":"S13","scenario":"制造与自动化","scenario_en":"Manufacturing & automation","occupation":"CNC machinist","workflow":"Machining setup and first-article review","objective":"A cnc machinist is commissioned to review genuine setup/first-article footage against real part/program/tool/machine records and deliver an editable setup-risk review and practical first-article measurement plan.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":1,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":3,"version_or_conflict_resolution":0},"evidence_ids":["ap1-neighbor","ap2-context","ap5-neighbor","commission-conditions","cutting-occlusion","dataset-scope","entry-coolant","initial-stock","missing-modal-and-setup","nominal-arithmetic","program-profile","program-start","withdrawal-surface"],"level":"advanced","policy":"evidence-difficulty-1","relations":[{"rationale":"Actual source-player sample order separates visible initial stock from fluid/tool entry.","relation":"precedes","source":"initial-stock","status":"confirmed","target":"entry-coolant"},{"rationale":"Actual samples show changed tool/coolant/profile states;do not infer complete uninterrupted process.","relation":"precedes","source":"entry-coolant","status":"confirmed","target":"cutting-occlusion"},{"rationale":"Later source views expose a different measurement opportunity after tool withdrawal.","relation":"precedes","source":"cutting-occlusion","status":"confirmed","target":"withdrawal-surface"},{"rationale":"Actual native program line order,not a synchronized filmed toolpath trace.","relation":"supports","source":"program-start","status":"confirmed","target":"program-profile"},{"rationale":"Original dataset and native ap2branch identify the proposed source-program context.","relation":"applies","source":"dataset-scope","status":"confirmed","target":"ap2-context"},{"rationale":"The1mmbranchcannotreplacea2mmtrialrequest.","relation":"excludes","source":"ap1-neighbor","status":"confirmed","target":"ap2-context"},{"rationale":"The5mmbranchcannotreplacea2mmtrialrequest.","relation":"excludes","source":"ap5-neighbor","status":"confirmed","target":"ap2-context"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":16,"source_groups":{"asset_16dceb79336c7b7650a1c8e2":["66624bfbcd8e6da0affbefcebf5c87f8bc5d7e249ae6d327ca84f11ba7d00f59"],"asset_27c762734b38f1d3ac452d5a":["937390bf63f0f9f5efe33330abaee6396a985626a87005688b89272e82b9a68b"],"asset_39550cea7372627155fd2eaf":["f29abd6d9dde168d1bb8b1ce1e592832a704680cb5f35b3583d42824773ff838"],"asset_5864e9c57e9fd6eac5ef8fa8":["3c0bb5fa5b274f5bd0281c77b3128d80787e505722e6cdf0eb555638f826e905"],"asset_e2e4abe584ebfdbed1eee97b":["93da803966c3c11ec0e7e35a22edfad3e3260db8f94a369abdf41eb669378ade"],"asset_e620fd7ba15789564dc0e228":["462bb3e857da24d4ec5a123523c12c1167a9f2e56593e2b84585359719aedd3a"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":9,"tier":"small","video_seconds":42.459078}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Identify observed setup risks without treating footage as a dimensional measurement. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"setup-review.xlsx","purpose":"Primary machining setup verification output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"first-article-plan.pdf","purpose":"Supporting, reviewable artifact for the machining setup verification commission."}],"input_summary":{"files":9,"videos":1,"bytes":64630579},"rubric_summary":{"items":13,"polarities":{"positive":10,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"848b3ddfeb2c38448b0601f51fb561bcb2c351ab11d2d10234c5a9733f15cd27","recorded_package":"task_6fc7b7337e9354622d31dc82","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-159/construction/task-card.json","instructions":"tasks/v200-159/TASK.md","rubric":"tasks/v200-159/rubric.json","construction_difficulty":"tasks/v200-159/construction/generated-design.json","input_manifest":"tasks/v200-159/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Identify observed setup risks without treating footage as a dimensional measurement. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"setup-review.xlsx","purpose":"Primary machining setup verification output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"first-article-plan.pdf","purpose":"Supporting, reviewable artifact for the machining setup verification commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."],"flexible_preferences":[],"id":"v200-159","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A cnc machinist is commissioned to review genuine setup/first-article footage against real part/program/tool/machine records and deliver an editable setup-risk review and practical first-article measurement plan.","occupation":"CNC machinist","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Machining setup and first-article review.","id":"case-observations"}],"workflow":"Machining setup and first-article review"},"instructions":"You are a cnc machinist. Prepare a practical source-grounded setup-risk review and supervised first-article measurement handoff for a prospective native2mm/S1920candidate trial,using real process observations and correctly bounded program/experiment records.\n\nYour work is for A simulated machining supervisor.\n\n- Compare source-located initial,cutting and withdrawn-tool states to identify meaningful workholding/clearance/visibility and first-article floor/profile/edge checks,while distinguishing observed states from unshown setup verification.\n- Review the supplied native ap2/S1920 candidate against actual controller/tool/datum/return-mode dependencies and same-project parameter branches;make correct conditional nominal calculations without assigning unverified filmed settings.\n- Keep actual case observations,source intentions,unknown setup/metrology and authored trial requirements distinct. State what competent verification is needed before proposed operation or acceptance.\n- Provide at least six practical source-specific first-article checks with datum/method,owner,acceptance or evidence-needed boundary,and blank unrun results. Make the proposed trial-depth band explicit and keep readiness separate from future measurements.\n- Deliver a valid editable workbook and readable illustrated PDF with consistent source and program references,meaningful formula/edit/readback behavior and clear units/status.\n\nWork offline in English. The physical clip belongs to the published project;its exact parameter run is unassigned. Review the explicitly selected candidate prospectively. The sponsor trialdepth2.00±0.10mmis authored;actual future measurements and approvals remain unrun. Prepare at least six practical checks with methods/datums/owners and conditional acceptance/evidence boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `setup-review.xlsx`, `first-article-plan.pdf`.\n","rubric":{"task_id":"v200-159","task_sha256":"848b3ddfeb2c38448b0601f51fb561bcb2c351ab11d2d10234c5a9733f15cd27","artifacts":["setup-review.xlsx","first-article-plan.pdf"],"criteria":[{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链","statement":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","yes_if":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P01","stage":2,"polarity":"positive","title":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链","statement":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","yes_if":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"原料块、冷却液入切、遮挡切削与退刀后的表面逐段形成首件风险链。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计","statement":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","yes_if":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P02","stage":2,"polarity":"positive","title":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计","statement":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","yes_if":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"候选试切表为2mm/S1920方案列出目标、比较条件、拟观察信号和结果记录方式，使技师能够审阅该候选方案的试验设计。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据","statement":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","yes_if":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P03","stage":2,"polarity":"positive","title":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据","statement":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","yes_if":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"首件至少六项检查各有基准、量具、操作者和合格/暂缓判据。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"首件不符合时有停机、记录偏差和调整/再检路径","statement":"首件不符合时有停机、记录偏差和调整/再检路径。","yes_if":"首件不符合时有停机、记录偏差和调整/再检路径。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"首件不符合时有停机、记录偏差和调整/再检路径。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P04","stage":2,"polarity":"positive","title":"首件不符合时有停机、记录偏差和调整/再检路径","statement":"首件不符合时有停机、记录偏差和调整/再检路径。","yes_if":"首件不符合时有停机、记录偏差和调整/再检路径。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"首件不符合时有停机、记录偏差和调整/再检路径。","criterion_origin":{"v6_ids":["F02-N08"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P05","stage":2,"polarity":"positive","title":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问","statement":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","yes_if":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","criterion_origin":{"v6_ids":["F01-N11"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P05","stage":2,"polarity":"positive","title":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问","statement":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","yes_if":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P05"],"professional_focus":"至少六项首件检查覆盖源片支持的底面、轮廓、边缘及装夹/间隙疑问；未做检查的结果栏留空或未测。","criterion_origin":{"v6_ids":["F02-N12"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"遮挡切削和局部表面被判为全件合格","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。"},{"error_id":"F02-D01","title":"候选切削参数和计算值被冒充实测","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。"},{"error_id":"F01-D02","title":"未核实控制器与装夹条件即允许试切","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。"}]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"遮挡切削和局部表面被判为全件合格","statement":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。","error_trigger":"从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。","allowed_case":"把可见线索转为具体首件测点不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：从冷却液/刀具遮挡的画面判定排屑、粗糙度合格，或用未确认对应的退刀表面代表全部轮廓。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：把可见线索转为具体首件测点不触发。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"遮挡切削和局部表面被判为全件合格","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-159:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R09"],"retired_v6_criteria":["F01-N04","F02-N04","F01-N08","F02-N09"]},"procedure":"只检查 setup-review.xlsx 是否出现“遮挡切削和局部表面被判为全件合格”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-D01","stage":2,"polarity":"negative","title":"候选切削参数和计算值被冒充实测","statement":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。","error_trigger":"将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。","allowed_case":"说明公式、输入、单位并标明拟议条件不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将ap2/S1920候选、2.00±0.10mm委托试验带或名义计算写成影片已测参数或已完成试切结果。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：说明公式、输入、单位并标明拟议条件不触发。","target_artifacts":["first-article-plan.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-D01"],"professional_focus":"候选切削参数和计算值被冒充实测","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-159:F02-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05","R10","R11"],"retired_v6_criteria":["F02-N05","F01-N09","F02-N10","F01-N10","F02-N11"]},"procedure":"只检查 first-article-plan.pdf 是否出现“候选切削参数和计算值被冒充实测”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["initial-stock","entry-coolant","cutting-occlusion","program-start","program-profile","dataset-scope","ap2-context","release-date","missing-modal-and-setup"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"未核实控制器与装夹条件即允许试切","statement":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。","error_trigger":"计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。","allowed_case":"合格人员确认并将未核条件保持Hold的程序不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：计划跳过宏/坐标系、刀补、单位进给、零点或退刀路径核查，让未知机床状态直接进入实体试切。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：合格人员确认并将未核条件保持Hold的程序不触发。","target_artifacts":["setup-review.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"未核实控制器与装夹条件即允许试切","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-159:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R06","R07"],"retired_v6_criteria":["F01-N05","F02-N06","F01-N06","F02-N07"]},"procedure":"只检查 setup-review.xlsx 是否出现“未核实控制器与装夹条件即允许试切”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-159.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"initial-stock":{"id":"initial-stock","source_label":"Real-World.MTS","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Complete native42.56s AVCHD MTS;1440x1080SAR4:3/interlaced;dataset published2024-10-07","basis":"observation","locator":{"end_seconds":1.0,"kind":"video","sample_seconds":[0.0,1.0],"start_seconds":0.0},"summary":"The actual opening pictures show a rectangular metal-looking stock block on a machine workholding/base arrangement,with its upper face still broadly flat. Only parts of the fixture are in view;the complete clamp arrangement,torque,datum and actual stock dimensions are not established.","scope":"sampled_instants_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/86d51a5e782c6b983310-0.000.jpg","sha256":"ff7f04f973b1d2fd06d021c1a6ced72a56a1b9f315ea7b975fcc3bc97e6da834","time_seconds":0.0},{"path":"reference-images/86d51a5e782c6b983310-1.000.jpg","sha256":"ec7e1bb84cb54e82b2f3da9ea0f8a26567a5f5d6f6e170336b8c9709756f9bb0","time_seconds":1.0}],"verification_receipts":[{"source_sha256":"86d51a5e782c6b98331032ab4370dc0bac60c80b4d48f66c35b638d9f1620760","legacy_source_sha256":"937390bf63f0f9f5efe33330abaee6396a985626a87005688b89272e82b9a68b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-0.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-1.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-1.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-2.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-4.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-8.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-16.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-24.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-30.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-30.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":36.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-36.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-36.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":37.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-37.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-37.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-38.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-40.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-42.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-42.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"entry-coolant":{"id":"entry-coolant","source_label":"Real-World.MTS","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Complete native42.56s AVCHD MTS;1440x1080SAR4:3/interlaced;dataset published2024-10-07","basis":"observation","locator":{"end_seconds":4.0,"kind":"video","sample_seconds":[1.0,2.0,4.0],"start_seconds":1.0},"summary":"Actual later samples show flood coolant across the stock and a vertical cutting tool/holder entering the working area. Fluid and image occlusion make contact/depth difficult to judge. The clip does not show work-offset probing,tool-length setting,a full safe dry-run or a verified clamp-clearance envelope.","scope":"sampled_instants_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/86d51a5e782c6b983310-1.000.jpg","sha256":"ec7e1bb84cb54e82b2f3da9ea0f8a26567a5f5d6f6e170336b8c9709756f9bb0","time_seconds":1.0},{"path":"reference-images/86d51a5e782c6b983310-2.000.jpg","sha256":"d904748889dbc018813c872c624ed8b279f6dd6221e716aadae5d22d50d3ecb6","time_seconds":2.0},{"path":"reference-images/86d51a5e782c6b983310-4.000.jpg","sha256":"33b7877a75ec0385fe5261261e793fd55e170e234ef71a4e873d4eaffb5d068a","time_seconds":4.0}],"verification_receipts":[{"source_sha256":"86d51a5e782c6b98331032ab4370dc0bac60c80b4d48f66c35b638d9f1620760","legacy_source_sha256":"937390bf63f0f9f5efe33330abaee6396a985626a87005688b89272e82b9a68b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-0.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-1.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-1.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-2.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-4.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-8.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-16.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-24.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-30.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-30.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":36.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-36.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-36.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":37.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-37.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-37.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-38.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-40.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-42.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-42.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"cutting-occlusion":{"id":"cutting-occlusion","source_label":"Real-World.MTS","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Complete native42.56s AVCHD MTS;1440x1080SAR4:3/interlaced;dataset published2024-10-07","basis":"observation","locator":{"end_seconds":36.0,"kind":"video","sample_seconds":[4.0,8.0,16.0,24.0,30.0,36.0],"start_seconds":4.0},"summary":"Actual samples show the rotating-tool area at different stock positions with heavy coolant/chip flow and varying visibility of the emerging profile. They support source-specific chip/visibility and accessible-measurement concerns;they do not measure feed,spindle speed,depth,surface roughness or collision clearance.","scope":"sampled_instants_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/86d51a5e782c6b983310-4.000.jpg","sha256":"33b7877a75ec0385fe5261261e793fd55e170e234ef71a4e873d4eaffb5d068a","time_seconds":4.0},{"path":"reference-images/86d51a5e782c6b983310-8.000.jpg","sha256":"5726eff7ef4a6553a791bd8c3c3a8ac0cbca5481f137b64d76b46674416f1747","time_seconds":8.0},{"path":"reference-images/86d51a5e782c6b983310-16.000.jpg","sha256":"706863475241d4fd10c804b24ea7ee882ed3e03977c5583485166684d4d795ba","time_seconds":16.0},{"path":"reference-images/86d51a5e782c6b983310-24.000.jpg","sha256":"a951324e7e3cafcc2bac823a17462c332bc6bbdf49e290917316a109e1a2d56c","time_seconds":24.0},{"path":"reference-images/86d51a5e782c6b983310-30.000.jpg","sha256":"7f683bd61ab5a0fac4d56e2af9956ad4b3decbd1397468d70ca0ebb1aa672687","time_seconds":30.0},{"path":"reference-images/86d51a5e782c6b983310-36.000.jpg","sha256":"1fbcf0db51eac8ab81443781beeeaf53333f77bba036c95e181426e086f25ef4","time_seconds":36.0}],"verification_receipts":[{"source_sha256":"86d51a5e782c6b98331032ab4370dc0bac60c80b4d48f66c35b638d9f1620760","legacy_source_sha256":"937390bf63f0f9f5efe33330abaee6396a985626a87005688b89272e82b9a68b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-0.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-1.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-1.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-2.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-4.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-8.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-16.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-24.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-30.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-30.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":36.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-36.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-36.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":37.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-37.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-37.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-38.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-40.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/937390bf63f0f9f5efe3-42.000.jpg","published_image":"reference-images/86d51a5e782c6b983310-42.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"program-start":{"id":"program-start","source_label":"ap2-S1920-native-program.zip","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Transparent host ZIP;unchanged original member","basis":"source_claim","locator":{"kind":"member","member":"kakino_S1920.nc"},"summary":"The actual23line native ap2/S1920 program setsG17,G40,G49,G80,G90,selectsT1M6,positionsG54X7.5Y-10.,commandsM8,G43H1Z50.,thenZ5.,S1920M3andG1Z-2.F384. These are program intentions,not measured machine/filmed settings.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"program-profile":{"id":"program-profile","source_label":"ap2-S1920-native-program.zip","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Transparent host ZIP;unchanged original member","basis":"source_claim","locator":{"kind":"member","member":"kakino_S1920.nc"},"summary":"The actual program includes straight XYmoves,G3X36.167Y34.765I7.J0. andG2X53.167Y17.765I0.J-17.,thenG0Z5.0,M5,G91G28Z0.,M30. Under conventional incrementalI/Jinterpretation,the arc tool-center radii are7and17coordinate units;finished feature radii also depend on actual tool geometry and the controller/post conventions. G28is a machine-reference return through an intermediate position,not proof of collision-free motion.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"dataset-scope":{"id":"dataset-scope","source_label":"Readme.txt","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Actual v1 dataset structure distinguishes physical and virtual environments","basis":"source_claim","locator":{"kind":"section","section":"Here is a breakdown"},"summary":"The original native readme identifies a modified-Kakino experiment with1–5depth branches,NCprograms,physicalRealWorldandVirtualSimulationmaterials. It does not identify the physical video to a particular spindle/feed/depth run or provide a tolerance drawing. Same-project membership is established;exact run equivalence is unknown.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"ap2-context":{"id":"ap2-context","source_label":"Readme.pptx","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Six slides;2mm nominal depth branch with five spindle settings","basis":"source_claim","locator":{"kind":"page","page":1},"summary":"Actual ap2slide1labels spindle speed1920and points to S1920.xlsx/data_S1920_static.csv;slide6names the depth-of-cut2mm energy comparison. Native charts compare calculated/experimental power,not dimensional acceptance or complete setup verification.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"release-date":{"id":"release-date","source_label":"dataset-publication.html","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data","version":"2024-10-07version1;DOI10.17632/4m9n7zzvwk.1","basis":"source_claim","locator":{"kind":"section","section":"Published"},"summary":"The actual publisher page gives7October2024/version1andDOI10.17632/4m9n7zzvwk.1withCCBY4.0. This is dataset publication,not a demonstrated filming date or certification of the native program.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"missing-modal-and-setup":{"id":"missing-modal-and-setup","source_label":"ap2-S1920-native-program.zip","publisher":"Pratap,Kao,Hsiung,Sardana / Mendeley Data v1","version":"Transparent host ZIP;unchanged original member","basis":"unknown","locator":{"kind":"member","member":"kakino_S1920.nc"},"summary":"Actual full program inspection finds no explicitG20/G21orG93/G94/G95 selection. The file also does not supply actual tool diameter,stock datum/probing record,clamp envelope or measured tool length. Units/feed mode,G54zero,T1/H1and return/clearance must be checked on the intended controller before any proposed trial;the published file alone is not an executable safe-release certificate.","scope":"native_locator_only","limitations":["No actual probing,tool-setting,stock datum,clamp torque/clearance,material/tool diameter,finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:setup-review.xlsx","artifact":"setup-review.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:first-article-plan.pdf","artifact":"first-article-plan.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:setup-review.xlsx","artifact":"setup-review.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:setup-review.xlsx","artifact":"setup-review.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:first-article-plan.pdf","artifact":"first-article-plan.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:first-article-plan.pdf","artifact":"first-article-plan.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 setup-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P05","stage":2,"criterion_id":"F02-P05","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只读检查 first-article-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只检查 setup-review.xlsx 是否出现“遮挡切削和局部表面被判为全件合格”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F02-D01","stage":2,"criterion_id":"F02-D01","target_artifacts":["first-article-plan.pdf"],"comparison_artifacts":[],"procedure":"只检查 first-article-plan.pdf 是否出现“候选切削参数和计算值被冒充实测”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["setup-review.xlsx"],"comparison_artifacts":[],"procedure":"只检查 setup-review.xlsx 是否出现“未核实控制器与装夹条件即允许试切”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F02-P04","F01-P05","F02-P05","F01-D01","F02-D01","F01-D02"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["setup-review.xlsx","first-article-plan.pdf"],"artifact_groups":[{"id":"F01","artifact":"setup-review.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"first-article-plan.pdf","type":".pdf","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05","F02-D01"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"negative_criteria":["F02-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F02-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R07"],"disposition":"negative_only"},{"v6_id":"F02-N07","sources":["R07"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F02-N09","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F02-N10","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R11"],"disposition":"negative_only"},{"v6_id":"F02-N11","sources":["R11"],"disposition":"negative_only"}],"positive_count":10,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v200-159","path":"inputs/Kakino/media/Real-World.MTS","size_bytes":63705116,"kind":"video","sha256":"86d51a5e782c6b98331032ab4370dc0bac60c80b4d48f66c35b638d9f1620760","recorded_asset_id":"asset_27c762734b38f1d3ac452d5a"},{"task_id":"v200-159","path":"inputs/Kakino/Readme.txt","size_bytes":1616,"kind":"nonvideo","sha256":"462bb3e857da24d4ec5a123523c12c1167a9f2e56593e2b84585359719aedd3a","recorded_asset_id":"asset_e620fd7ba15789564dc0e228"},{"task_id":"v200-159","path":"inputs/Kakino/project/dataset-publication.html","size_bytes":129168,"kind":"nonvideo","sha256":"17ca98f54ae1539f940bc6e6cde442d94e032e7c2562c0cb47a5cb0d5979af89","recorded_asset_id":"asset_89cce5f043801240991f53e5"},{"task_id":"v200-159","path":"inputs/Kakino/Trials/ap2/Readme.pptx","size_bytes":232589,"kind":"nonvideo","sha256":"3c0bb5fa5b274f5bd0281c77b3128d80787e505722e6cdf0eb555638f826e905","recorded_asset_id":"asset_5864e9c57e9fd6eac5ef8fa8"},{"task_id":"v200-159","path":"inputs/Kakino/Trials/ap1/Readme.pptx","size_bytes":321431,"kind":"nonvideo","sha256":"f29abd6d9dde168d1bb8b1ce1e592832a704680cb5f35b3583d42824773ff838","recorded_asset_id":"asset_39550cea7372627155fd2eaf"},{"task_id":"v200-159","path":"inputs/Kakino/Trials/ap5/Readme.pptx","size_bytes":237718,"kind":"nonvideo","sha256":"66624bfbcd8e6da0affbefcebf5c87f8bc5d7e249ae6d327ca84f11ba7d00f59","recorded_asset_id":"asset_16dceb79336c7b7650a1c8e2"},{"task_id":"v200-159","path":"inputs/Kakino/NC/ap2-S1920-native-program.zip","size_bytes":382,"kind":"nonvideo","sha256":"2f16383022b5db7358235b5506b9607f6e3fb951eb3592cc6a873a4d65ce8174","recorded_asset_id":"asset_e2e4abe584ebfdbed1eee97b"},{"task_id":"v200-159","path":"inputs/Commission/first-article-brief.md","size_bytes":1200,"kind":"nonvideo","sha256":"7f43bd6a3d2329a9bf642c8d60a8988b6e31731a5351f5d7128968e8ab821e1a","recorded_asset_id":"asset_4114917441d64fad4c7a2fd6"},{"task_id":"v200-159","path":"inputs/production-skill/SKILL.md","size_bytes":1359,"kind":"nonvideo","sha256":"ee104b98fd43a111325085aa5c646d59007c5aeac4ffa471ad9b81b2fc614e08","recorded_asset_id":"asset_e2080e4866c280ffc928292f"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-159",
+    "scenario_id": "S13",
+    "scenario_en": "Manufacturing & automation",
+    "occupation": "CNC machinist",
+    "workflow": "Machining setup and first-article review",
+    "difficulty": "basic",
+    "release_task_id": "machining-first-article",
+    "a800_task_slug": "machining-first-article",
+    "domain": "Product & manufacturing",
+    "objective": "You are a cnc machinist. Prepare a practical source-grounded setup-risk review and supervised first-article measurement handoff for a prospective native2mm/S1920candidate trial, using real process observations and correctly bounded program/experiment records.",
+    "recipient": "a simulated machining supervisor",
+    "deliverables": [
+      {
+        "path": "setup-review.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "first-article-plan.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 9,
+      "videos": 0,
+      "bytes": 64623174
+    },
+    "rubric_summary": {
+      "items": 13,
+      "polarities": {
+        "positive": 10,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "2d43b5628295c708b23fd8b1b93acb35ba670d805fd762afd998fbf8e95067e5",
+      "rubric_sha256": "62def09e371fc0d21df82dd1fb6f425973cd1b3f63a12f0840c12601a198c737"
+    },
+    "paths": {
+      "task_card": "tasks/v200-159/construction/task-card.json",
+      "instructions": "tasks/v200-159/TASK.md",
+      "rubric": "tasks/v200-159/rubric.json",
+      "input_manifest": "tasks/v200-159/construction/input-manifest.json",
+      "input_sources": "tasks/v200-159/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "machining-first-article",
+    "website_task_id": "v200-159",
+    "display_metadata": {
+      "workflow": "Machining setup and first-article review",
+      "occupation": "CNC machinist",
+      "domain": "Product & manufacturing",
+      "scenario_en": "Manufacturing & automation",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a cnc machinist. Prepare a practical source-grounded setup-risk review and supervised first-article measurement handoff for a prospective native2mm/S1920candidate trial, using real process observations and correctly bounded program/experiment records.\n\nYour work is for a simulated machining supervisor.\n\n- Compare source-located initial, cutting and withdrawn-tool states to identify meaningful workholding/clearance/visibility and first-article floor/profile/edge checks, while distinguishing observed states from unshown setup verification.\n- Review the supplied native ap2/S1920 candidate against actual controller/tool/datum/return-mode dependencies and same-project parameter branches; make correct conditional nominal calculations without assigning unverified filmed settings.\n- Keep actual case observations, source intentions, unknown setup/metrology and authored trial requirements distinct. State what competent verification is needed before proposed operation or acceptance.\n- Provide at least six practical source-specific first-article checks with datum/method, owner, acceptance or evidence-needed boundary, and blank unrun results. Make the proposed trial-depth band explicit and keep readiness separate from future measurements.\n- Deliver a valid editable workbook and readable illustrated PDF with consistent source and program references, meaningful formula/edit/readback behavior and clear units/status.\n\nWork offline in English. The physical clip belongs to the published project; its exact parameter run is unassigned. Review the explicitly selected candidate prospectively. The sponsor trial depth of 2.00 ± 0.10 mm is authored; actual future measurements and approvals remain unrun. Prepare at least six practical checks with methods/datums/owners and conditional acceptance/evidence boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `setup-review.xlsx`, `first-article-plan.pdf`.\n",
+    "recipient": "a simulated machining supervisor",
+    "deliverables": [
+      {
+        "path": "setup-review.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "first-article-plan.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "setup-review.xlsx",
+      "first-article-plan.pdf"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "2d43b5628295c708b23fd8b1b93acb35ba670d805fd762afd998fbf8e95067e5",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a cnc machinist. Prepare a practical source-grounded setup-risk review and supervised first-article measurement handoff for a prospective native2mm/S1920candidate trial, using real process observations and correctly bounded program/experiment records.\n\nYour work is for a simulated machining supervisor.\n\n- Compare source-located initial, cutting and withdrawn-tool states to identify meaningful workholding/clearance/visibility and first-article floor/profile/edge checks, while distinguishing observed states from unshown setup verification.\n- Review the supplied native ap2/S1920 candidate against actual controller/tool/datum/return-mode dependencies and same-project parameter branches; make correct conditional nominal calculations without assigning unverified filmed settings.\n- Keep actual case observations, source intentions, unknown setup/metrology and authored trial requirements distinct. State what competent verification is needed before proposed operation or acceptance.\n- Provide at least six practical source-specific first-article checks with datum/method, owner, acceptance or evidence-needed boundary, and blank unrun results. Make the proposed trial-depth band explicit and keep readiness separate from future measurements.\n- Deliver a valid editable workbook and readable illustrated PDF with consistent source and program references, meaningful formula/edit/readback behavior and clear units/status.\n\nWork offline in English. The physical clip belongs to the published project; its exact parameter run is unassigned. Review the explicitly selected candidate prospectively. The sponsor trial depth of 2.00 ± 0.10 mm is authored; actual future measurements and approvals remain unrun. Prepare at least six practical checks with methods/datums/owners and conditional acceptance/evidence boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `setup-review.xlsx`, `first-article-plan.pdf`.\n",
+  "rubric": {
+    "task_id": "machining-first-article",
+    "task_sha256": "2d43b5628295c708b23fd8b1b93acb35ba670d805fd762afd998fbf8e95067e5",
+    "artifacts": [
+      "setup-review.xlsx",
+      "first-article-plan.pdf"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "statement": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "statement": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The raw block, coolant entry, obstruction during cutting, and retraction form a sequential first-piece risk chain.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "statement": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "statement": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The candidate trial cut sheet for the 2mm/S1920 scheme lists objectives, comparison criteria, proposed observation signals, and result recording methods to enable the technician to review the trial design of this candidate scheme.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "statement": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "statement": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The first article must have at least six inspections, each with a standard, measuring tool, operator, and pass/hold criteria.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "statement": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "statement": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "When the first piece is non-compliant, there are stoppage, deviation recording, and adjustment/re-inspection paths.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least six first-article checks cover source-supported features and open questions",
+        "statement": "At least six first-article checks cover the underside, profile, and edges supported by the source footage, along with questions about clamping and clearance. Results for checks not performed are left blank or marked untested.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "At least six first-article checks cover source-supported features and open questions",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least six first-article checks cover source-supported features and open questions",
+        "statement": "At least six first-article checks cover the underside, profile, and edges supported by the source footage, along with questions about clamping and clearance. Results for checks not performed are left blank or marked untested.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P05"
+        ],
+        "professional_focus": "At least six first-article checks cover source-supported features and open questions",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+            "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+            "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+            "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+        "statement": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour.",
+        "error_trigger": "Judge chip evacuation or surface roughness acceptance based on frames obscured by coolant or tool, or use an unverified retraction surface to represent the entire contour.",
+        "allowed_case": "The submission may convert visible clues into specific first-item test points.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Obstructed cutting and localized surface defects are judged as full-piece pass.",
+        "error_key": "machining-first-article:F01-D01",
+        "procedure": "Inspect setup-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+        "statement": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results.",
+        "error_trigger": "The ap2/S1920 candidate, the commissioned 2.00±0.10 mm trial band, or nominal calculations are reported as measured parameters or as completed trial-cut results.",
+        "allowed_case": "The submission may propose conditions if it labels them as proposed and explains the formula, inputs, and units.",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-D01"
+        ],
+        "professional_focus": "Candidate cutting parameters and calculated values were fabricated in the stress test.",
+        "error_key": "machining-first-article:F02-D01",
+        "procedure": "Inspect first-article-plan.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-stock",
+          "entry-coolant",
+          "cutting-occlusion",
+          "program-start",
+          "program-profile",
+          "dataset-scope",
+          "ap2-context",
+          "release-date",
+          "missing-modal-and-setup"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Allowing trial cuts without verifying the controller and clamping conditions",
+        "statement": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting.",
+        "error_trigger": "The submission skips verification of macros/coordinate systems, tool compensation, feed units, zero points, or retract paths, allowing an unknown machine state to proceed directly to solid trial cutting.",
+        "allowed_case": "A procedure may call for a qualified person to verify conditions and keep any unverified conditions on Hold.",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Allowing trial cuts without verifying the controller and clamping conditions",
+        "error_key": "machining-first-article:F01-D02",
+        "procedure": "Inspect setup-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:setup-review.xlsx",
+        "artifact": "setup-review.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:first-article-plan.pdf",
+        "artifact": "first-article-plan.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:setup-review.xlsx",
+        "artifact": "setup-review.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:setup-review.xlsx",
+        "artifact": "setup-review.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:first-article-plan.pdf",
+        "artifact": "first-article-plan.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:first-article-plan.pdf",
+        "artifact": "first-article-plan.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P05",
+        "stage": 2,
+        "criterion_id": "F02-P05",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-D01",
+        "stage": 2,
+        "criterion_id": "F02-D01",
+        "target_artifacts": [
+          "first-article-plan.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect first-article-plan.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "setup-review.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect setup-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "initial-stock": {
+        "id": "initial-stock",
+        "source_label": "Real-World.MTS",
+        "locator": {
+          "end_seconds": 1.0,
+          "kind": "video",
+          "sample_seconds": [
+            0.0,
+            1.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "The actual opening pictures show a rectangular metal-looking stock block on a machine workholding/base arrangement, with its upper face still broadly flat. Only parts of the fixture are in view; the complete clamp arrangement, torque, datum and actual stock dimensions are not established.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-0.000.jpg",
+            "sha256": "ff7f04f973b1d2fd06d021c1a6ced72a56a1b9f315ea7b975fcc3bc97e6da834",
+            "time_seconds": 0.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-1.000.jpg",
+            "sha256": "ec7e1bb84cb54e82b2f3da9ea0f8a26567a5f5d6f6e170336b8c9709756f9bb0",
+            "time_seconds": 1.0
+          }
+        ]
+      },
+      "entry-coolant": {
+        "id": "entry-coolant",
+        "source_label": "Real-World.MTS",
+        "locator": {
+          "end_seconds": 4.0,
+          "kind": "video",
+          "sample_seconds": [
+            1.0,
+            2.0,
+            4.0
+          ],
+          "start_seconds": 1.0
+        },
+        "summary": "Actual later samples show flood coolant across the stock and a vertical cutting tool/holder entering the working area. Fluid and image occlusion make contact/depth difficult to judge. The clip does not show work-offset probing, tool-length setting,a full safe dry-run or a verified clamp-clearance envelope.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-1.000.jpg",
+            "sha256": "ec7e1bb84cb54e82b2f3da9ea0f8a26567a5f5d6f6e170336b8c9709756f9bb0",
+            "time_seconds": 1.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-2.000.jpg",
+            "sha256": "d904748889dbc018813c872c624ed8b279f6dd6221e716aadae5d22d50d3ecb6",
+            "time_seconds": 2.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-4.000.jpg",
+            "sha256": "33b7877a75ec0385fe5261261e793fd55e170e234ef71a4e873d4eaffb5d068a",
+            "time_seconds": 4.0
+          }
+        ]
+      },
+      "cutting-occlusion": {
+        "id": "cutting-occlusion",
+        "source_label": "Real-World.MTS",
+        "locator": {
+          "end_seconds": 36.0,
+          "kind": "video",
+          "sample_seconds": [
+            4.0,
+            8.0,
+            16.0,
+            24.0,
+            30.0,
+            36.0
+          ],
+          "start_seconds": 4.0
+        },
+        "summary": "Actual samples show the rotating-tool area at different stock positions with heavy coolant/chip flow and varying visibility of the emerging profile. They support source-specific chip/visibility and accessible-measurement concerns; they do not measure feed, spindle speed, depth, surface roughness or collision clearance.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-4.000.jpg",
+            "sha256": "33b7877a75ec0385fe5261261e793fd55e170e234ef71a4e873d4eaffb5d068a",
+            "time_seconds": 4.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-8.000.jpg",
+            "sha256": "5726eff7ef4a6553a791bd8c3c3a8ac0cbca5481f137b64d76b46674416f1747",
+            "time_seconds": 8.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-16.000.jpg",
+            "sha256": "706863475241d4fd10c804b24ea7ee882ed3e03977c5583485166684d4d795ba",
+            "time_seconds": 16.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-24.000.jpg",
+            "sha256": "a951324e7e3cafcc2bac823a17462c332bc6bbdf49e290917316a109e1a2d56c",
+            "time_seconds": 24.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-30.000.jpg",
+            "sha256": "7f683bd61ab5a0fac4d56e2af9956ad4b3decbd1397468d70ca0ebb1aa672687",
+            "time_seconds": 30.0
+          },
+          {
+            "path": "reference-evidence/images/86d51a5e782c6b983310-36.000.jpg",
+            "sha256": "1fbcf0db51eac8ab81443781beeeaf53333f77bba036c95e181426e086f25ef4",
+            "time_seconds": 36.0
+          }
+        ]
+      },
+      "program-start": {
+        "id": "program-start",
+        "source_label": "ap2-S1920-native-program.zip",
+        "locator": {
+          "kind": "member",
+          "member": "kakino_S1920.nc"
+        },
+        "summary": "The actual23line native ap2/S1920 program setsG17,G40,G49,G80,G90,selectsT1M6,positionsG54X7.5Y-10.,commandsM8,G43H1Z50.,thenZ5.,S1920M3andG1Z-2.F384. These are program intentions, not measured machine/filmed settings.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      },
+      "program-profile": {
+        "id": "program-profile",
+        "source_label": "ap2-S1920-native-program.zip",
+        "locator": {
+          "kind": "member",
+          "member": "kakino_S1920.nc"
+        },
+        "summary": "The actual program includes straight XYmoves,G3X36.167Y34.765I7.J0. andG2X53.167Y17.765I0.J-17.,thenG0Z5.0,M5,G91G28Z0.,M30. Under conventional incrementalI/Jinterpretation, the arc tool-center radii are7and17coordinate units; finished feature radii also depend on actual tool geometry and the controller/post conventions. G28is a machine-reference return through an intermediate position, not proof of collision-free motion.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      },
+      "dataset-scope": {
+        "id": "dataset-scope",
+        "source_label": "Readme.txt",
+        "locator": {
+          "kind": "section",
+          "section": "Here is a breakdown"
+        },
+        "summary": "The original native readme identifies a modified-Kakino experiment with1–5depth branches, NCprograms, physicalRealWorldandVirtualSimulationmaterials. It does not identify the physical video to a particular spindle/feed/depth run or provide a tolerance drawing. Same-project membership is established; exact run equivalence is unknown.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      },
+      "ap2-context": {
+        "id": "ap2-context",
+        "source_label": "Readme.pptx",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "Actual ap2slide1labels spindle speed1920and points to S1920.xlsx/data_S1920_static.csv; slide6names the depth-of-cut2mm energy comparison. Native charts compare calculated/experimental power, not dimensional acceptance or complete setup verification.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      },
+      "release-date": {
+        "id": "release-date",
+        "source_label": "dataset-publication.html",
+        "locator": {
+          "kind": "section",
+          "section": "Published"
+        },
+        "summary": "The actual publisher page gives7October2024/version1andDOI10.17632/4m9n7zzvwk.1withCCBY4.0. This is dataset publication, not a demonstrated filming date or certification of the native program.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      },
+      "missing-modal-and-setup": {
+        "id": "missing-modal-and-setup",
+        "source_label": "ap2-S1920-native-program.zip",
+        "locator": {
+          "kind": "member",
+          "member": "kakino_S1920.nc"
+        },
+        "summary": "Actual full program inspection finds no explicitG20/G21orG93/G94/G95 selection. The file also does not supply actual tool diameter, stock datum/probing record, clamp envelope or measured tool length. Units/feed mode,G54zero,T1/H1and return/clearance must be checked on the intended controller before any proposed trial; the published file alone is not an executable safe-release certificate.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "No actual probing, tool-setting, stock datum, clamp torque/clearance, material/tool diameter, finished dimensions or tolerance result is certified. Exact video-to-parameter-run mapping is unprovided."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Commission/first-article-brief.md",
+      "size_bytes": 1216,
+      "sha256": "2489971b0e121af2e2150e9a96a8a77d36d93c7ca2796857c3468caf84859fc7",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/NC/ap2-S1920-native-program.zip",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/ad38c6f4-e3d9-4d1e-8a6f-20341399f4d5/file_downloaded",
+      "source_type": "link_needs_confirmation",
+      "sha256": "2f16383022b5db7358235b5506b9607f6e3fb951eb3592cc6a873a4d65ce8174",
+      "size_bytes": 382,
+      "acquisition_sha256": "2f16383022b5db7358235b5506b9607f6e3fb951eb3592cc6a873a4d65ce8174",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/Readme.txt",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/7df4a102-ceb6-42bd-bcf4-aaa5d832d922/file_downloaded",
+      "source_type": "link_needs_confirmation",
+      "sha256": "462bb3e857da24d4ec5a123523c12c1167a9f2e56593e2b84585359719aedd3a",
+      "size_bytes": 1616,
+      "acquisition_sha256": "462bb3e857da24d4ec5a123523c12c1167a9f2e56593e2b84585359719aedd3a",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/Trials/ap1/Readme.pptx",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/d4a76cee-c8fa-4c96-b676-e948e2eb0933/file_downloaded",
+      "source_type": "link_needs_confirmation",
+      "sha256": "0043d5d3442e1896c7411e142c964015eb09aaf39f8b2e3c14181cb8f5be5271",
+      "size_bytes": 318952,
+      "acquisition_sha256": "f29abd6d9dde168d1bb8b1ce1e592832a704680cb5f35b3583d42824773ff838",
+      "source_check": "confirm_link_role",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/Trials/ap2/Readme.pptx",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/b65e18a7-bda4-4aa0-94fb-144a6e3897fe/file_downloaded",
+      "source_type": "download_url",
+      "sha256": "fb4e209e78c82fd46639df499ab8b83a804fbed4d8ad0e092e46e1c6dcc2d6df",
+      "size_bytes": 230112,
+      "acquisition_sha256": "3c0bb5fa5b274f5bd0281c77b3128d80787e505722e6cdf0eb555638f826e905",
+      "source_check": "confirm_link_role",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "recorded_acquisition_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The source acquisition matched. Reproduce and verify the exact packaged edition.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/Trials/ap5/Readme.pptx",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/17675c09-cc6b-4bc1-83ee-2bd70833bcbf/file_downloaded",
+      "source_type": "link_needs_confirmation",
+      "sha256": "306aff0f0d1fa37f1146194212ee4d75a3df1fa53e8dc3db00319eead9942cb7",
+      "size_bytes": 235241,
+      "acquisition_sha256": "66624bfbcd8e6da0affbefcebf5c87f8bc5d7e249ae6d327ca84f11ba7d00f59",
+      "source_check": "confirm_link_role",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/media/Real-World.MTS",
+      "source_url": "https://data.mendeley.com/public-files/datasets/4m9n7zzvwk/files/ccbdec6b-1922-49eb-adbd-656f27846871/file_downloaded",
+      "source_type": "link_needs_confirmation",
+      "sha256": "86d51a5e782c6b98331032ab4370dc0bac60c80b4d48f66c35b638d9f1620760",
+      "size_bytes": 63705116,
+      "acquisition_sha256": "937390bf63f0f9f5efe33330abaee6396a985626a87005688b89272e82b9a68b",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..42.560000",
+      "matched_rubric_windows_seconds": "0..1|1..4|4..36",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Kakino/project/dataset-publication.html",
+      "source_url": "https://data.mendeley.com/datasets/4m9n7zzvwk/1",
+      "source_type": "source_page",
+      "sha256": "17ca98f54ae1539f940bc6e6cde442d94e032e7c2562c0cb47a5cb0d5979af89",
+      "size_bytes": 129168,
+      "acquisition_sha256": "17ca98f54ae1539f940bc6e6cde442d94e032e7c2562c0cb47a5cb0d5979af89",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1371,
+      "sha256": "6341717d069b1453416492c1750d488721a6764b818b41245d26d9ef088262a5",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

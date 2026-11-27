@@ -1,6 +1,6 @@
-import { loadCatalog, deliverableFormat } from "./lib/data.js";
+import { loadCatalog, deliverableFormat } from "./lib/data.js?release=final-20261127";
 import { readState, writeState, taskURL } from "./lib/state.js";
-import { stations, layout } from "./studio/manifest.js";
+import { stations, layout } from "./studio/manifest.js?release=final-20261127";
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const esc = (s) =>
   String(s).replace(

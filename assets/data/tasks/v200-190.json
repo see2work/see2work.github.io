@@ -1,1 +1,1326 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-190","a800_task_slug":"v200-190","card_internal_id":"v200-190","card_id_matches_task_id":true,"domain":"法律与公共安全","scenario_id":"S21","scenario":"法律与政策分析","scenario_en":"Legal & policy analysis","occupation":"Public policy analyst","workflow":"Street-proposal public-meeting synthesis and decision follow-up","objective":"Synthesize a new genuine public hearing or council planning meeting about a street/access redesign. Reconcile actual speaker claims and visible map/demonstration references with the proposal and measured source evidence, identify decision-relevant disagreements and propose concrete follow-up or conditional recommendations.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":1,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","council-questions","design-bus-section","design-lane-section","design-parking","later-environment-scope","later-sheets-scope","method-conditions","performed-cross-section","performed-loop-map","planner-response","proposal-testimony","question-response-sequence","research-and-hypothetical","study-cmf","study-covariate-context","study-segments"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Contemporary agency design is the source baseline for comparing the performed alternative.","relation":"applies","source":"design-lane-section","status":"confirmed","target":"performed-cross-section"},{"rationale":"Actual performance moves from map/loop pointing to cross-section comparison.","relation":"precedes","source":"performed-loop-map","status":"confirmed","target":"performed-cross-section"},{"rationale":"Spoken route claims accompany the actual map, not a built route.","relation":"supports","source":"proposal-testimony","status":"confirmed","target":"performed-loop-map"},{"rationale":"Presented four-lane alternative differs from agency three-lane design.","relation":"compares","source":"performed-cross-section","status":"confirmed","target":"design-lane-section"},{"rationale":"Later environmental event does not establish November proposal approval.","relation":"excludes","source":"later-environment-scope","status":"confirmed","target":"performed-loop-map"},{"rationale":"Later streetscape sheet does not replace actual shown alternative.","relation":"excludes","source":"later-sheets-scope","status":"confirmed","target":"performed-cross-section"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":11,"source_groups":{"asset_17b8c9e3e051975ddf852fde":["d8e8de9dc57e9d91576111090cfd618af076edae2f7eda4acc4728d6dab139cd"],"asset_35087c252deef600d0d9b81b":["770458fd24b08c438167f6a9c65865976f049b908674631cb9d11ddc5565e61b"],"asset_8bd6597f44a6a907a58e5fce":["ad1458cc2898972f114cc5c05bf1f82729fa4d06bab548fa82d349e98bafa847"],"asset_f71cc41db5272f2c545ef650":["9ebea0339bac4811deebba16bdb78c4a7c3ea03be9eea1e4b43941c840f5be85"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":7,"tier":"small","video_seconds":2620.0174}},"difficulty_rationale_from_task_card":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","deliverables":[{"acceptance_criteria":["Separate testimony, observed demonstrations, and measured evidence. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"docx","path":"hearing-synthesis.docx","purpose":"Primary public-planning evidence synthesis output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"claim-map.xlsx","purpose":"Supporting, reviewable artifact for the public-hearing evidence synthesis commission."}],"input_summary":{"files":7,"videos":1,"bytes":203003697},"rubric_summary":{"items":11,"polarities":{"positive":9,"negative":2},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"278dddd6662f1461ae414de0a3117ee8e1416595148904f70eb3f9176f7fad01","recorded_package":"task_93d16ac3639779655c70eb32","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-190/construction/task-card.json","instructions":"tasks/v200-190/TASK.md","rubric":"tasks/v200-190/rubric.json","construction_difficulty":"tasks/v200-190/construction/generated-design.json","input_manifest":"tasks/v200-190/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Separate testimony, observed demonstrations, and measured evidence. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"docx","path":"hearing-synthesis.docx","purpose":"Primary public-planning evidence synthesis output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"claim-map.xlsx","purpose":"Supporting, reviewable artifact for the public-hearing evidence synthesis commission."}],"difficulty_rationale":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","distractor_count_min":2,"duration":null,"fixed_constraints":["Preserve the listed practical native deliverables and the occupational decisions in the objective. Each consequential case-specific decision needs an inspectable native source/time/page/object locator.","Keep observed evidence, published claims, professional proposals and material unknowns distinct. The intended new case parameters may change, but the main professional work must remain substantive."],"flexible_preferences":["Prefer substantial complete processes when evidence coverage and readability are comparable; retain acquisition failures and explicit candidate tradeoffs."],"id":"v200-190","input_limits":{"max_files":15,"max_images":3,"max_records":10,"min_files":5,"min_images":0,"min_records":3},"input_requirements":["A new coherent externally acquired public professional/teaching case with source identities, native media and necessary compatible stages/views; retain publisher/date and actual original/derivation lineage.","Authentic case work materials and primary professional references that fill necessary knowledge gaps, with actual version and scope. Explicitly authored commission conditions or blank templates may set the local recipient constraints but cannot impersonate historical/clinical/legal factual records.","At least two genuine, distinguishable adjacent archive versions/events/objects from the same business or teaching collection, in native non-video formats; their applicability must be inspected rather than revealed by distractor filenames.","One concise offline production SKILL.md for the listed native outputs, without case judgments or target answers."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"Synthesize a new genuine public hearing or council planning meeting about a street/access redesign. Reconcile actual speaker claims and visible map/demonstration references with the proposal and measured source evidence, identify decision-relevant disagreements and propose concrete follow-up or conditional recommendations.","occupation":"Public policy analyst","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":3,"video_count_min":1,"video_requirements":[{"decision_impact":"Policy decision support must separate testimony from what is visibly demonstrated and from independently measured evidence; the agenda alone cannot determine the performed claim context.","description":"Actual speaker statements and disagreements together with visible map/display demonstrations, pointing and access/spatial references in the target public hearing or council planning meeting.","id":"case-observations"}],"workflow":"Street-proposal public-meeting synthesis and decision follow-up"},"instructions":"You are a public policy analyst. As a public policy analyst, deliver hearing-synthesis.docx and claim-map.xlsx for the selected public November16_2023 Northampton council alternative-design presentation and questions. Ground at least three consequential policy comparisons in actual performed maps/cross-sections and necessary original audio, integrating attributed proposal/challenges/replies with contemporary agency plans and full supplied research. It is not the April statutory hearing, all public comments, a representative survey or a final vote.\n\nSeparate observed demonstration, testimony, publication, inference and unknowns. Check denominator/causality/study scope and genuine later archive versions. Do not invent local measurements, total potentially overlapping spoken crash categories or treat illustrative numbers as observed crashes. No local underlying dataset/model/cost/funding decision/accessibility approval is supplied.\n\nGive a conditional recommended next step, a reasonable alternative, material disagreement and evidence-linked owners/acceptance gates before a design choice. The workbook must map claims to comparisons, consequences and next verification with blank future results. A different defensible priority is welcome. Use inputs/production-skill/SKILL.md and save both English native outputs under outputs/.\n\nYour work is for Municipal policy lead commissioning a bounded next-stage street-design decision.\n\n- Integrate actual map/cross-section performance and spoken proposal/questions into at least three consequential policy comparisons, with attributed positions and concrete engineering/accessibility/parking/safety/capacity/funding implications. Avoid a generic meeting summary.\n- Keep observation, attributed testimony, published evidence, inference and unknowns distinct. Hypothetical denominators are not local crash measurements, spoken categories may overlap, no final vote/representativeness/causal outcome is invented.\n- Use contemporary agency design and actual FHWA segment/exposure/CMF findings, including covariate/route-choice limits; scope genuine later environmental/streetscape materials rather than treat them as November approval or as-built proof.\n- Give a conditional recommendation and reasonable alternative, disagreement/priority, evidence-linked owner and acceptance gates for consequential unresolved checks, plus blank future evidence/decision fields. Both native artifacts agree.\n- Provide readable editable DOCX and XLSX, actual complete native read/edit-save-reopen checks and validated scenario arithmetic/formulas if used. Source locators and evidence relationships are usable.\n\nWork offline in English. Selected public council session, not a statutory hearing/full-comment/final-vote record. Actual original English PCM automatically analyzed; no manually certified listening, exact word timing or independent traffic/engineering certification. Selected media transparently normalized from acquired parts; original full audio retained, upstream full-video SHA unavailable. Future evidence, accessibility/engineering/funding approval and decision blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `hearing-synthesis.docx`, `claim-map.xlsx`.\n","rubric":{"task_id":"v200-190","task_sha256":"278dddd6662f1461ae414de0a3117ee8e1416595148904f70eb3f9176f7fad01","artifacts":["hearing-synthesis.docx","claim-map.xlsx"],"criteria":[{"reference_ids":["performed-loop-map","performed-cross-section","question-response-sequence","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-P01","stage":2,"polarity":"positive","title":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果","statement":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","yes_if":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["performed-loop-map","performed-cross-section","question-response-sequence","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P01","stage":2,"polarity":"positive","title":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果","statement":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","yes_if":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["claim-map.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"至少三项源特定政策比较连接实际地图/剖面或问答，说明各自工程、通行、停车/公交、安全、容量或资金后果。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["performed-loop-map","performed-cross-section","question-response-sequence","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-P02","stage":2,"polarity":"positive","title":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者","statement":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","yes_if":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["performed-loop-map","performed-cross-section","question-response-sequence","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者","statement":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","yes_if":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["claim-map.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"议员对坡度、保护方式和缓冲的质疑与答复归属说话者。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["research-and-hypothetical","council-questions","planner-response","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-P03","stage":2,"polarity":"positive","title":"三车道容量说法与路由选择解释保持为有来源的主张","statement":"三车道容量说法与路由选择解释保持为有来源的主张。","yes_if":"三车道容量说法与路由选择解释保持为有来源的主张。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"三车道容量说法与路由选择解释保持为有来源的主张。","criterion_origin":{"v6_ids":["F01-N05"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["research-and-hypothetical","council-questions","planner-response","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P03","stage":2,"polarity":"positive","title":"三车道容量说法与路由选择解释保持为有来源的主张","statement":"三车道容量说法与路由选择解释保持为有来源的主张。","yes_if":"三车道容量说法与路由选择解释保持为有来源的主张。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["claim-map.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"三车道容量说法与路由选择解释保持为有来源的主张。","criterion_origin":{"v6_ids":["F02-N05"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["performed-cross-section","council-questions","planner-response","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-P04","stage":2,"polarity":"positive","title":"给出有条件下一步建议、合理替代及实质分歧","statement":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","yes_if":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["performed-cross-section","council-questions","planner-response","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P04","stage":2,"polarity":"positive","title":"给出有条件下一步建议、合理替代及实质分歧","statement":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","yes_if":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["claim-map.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"给出有条件下一步建议、合理替代及实质分歧；未决检查各有证据责任人/验收门槛，未来审批、资金及结果留空。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["method-conditions","commission-conditions","design-lane-section","design-parking","design-bus-section","study-segments","study-cmf"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-P05","stage":2,"polarity":"positive","title":"综合文档与主张图中的来源、支持等级和条件结论一致","statement":"综合文档与主张图中的来源、支持等级和条件结论一致。","yes_if":"综合文档与主张图中的来源、支持等级和条件结论一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":["claim-map.xlsx"],"requires":["evidence:F01-P05"],"professional_focus":"综合文档与主张图中的来源、支持等级和条件结论一致。","criterion_origin":{"v6_ids":["F01-N08"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"假设事故比率或CMF被转成当地必然效果","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。"},{"error_id":"F01-D02","title":"规划供给和后期档案被写成当时已建批准状态","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。"}]},{"reference_ids":["research-and-hypothetical","council-questions","planner-response","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-D01","stage":2,"polarity":"negative","title":"假设事故比率或CMF被转成当地必然效果","statement":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。","error_trigger":"把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。","allowed_case":"保留暴露分母、协变量、路线选择和适用范围的比较不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把100/10与200/15示例当当地观测，重复相加可能重叠类别，或用CMF保证当地路口必然减事故50%。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留暴露分母、协变量、路线选择和适用范围的比较不触发。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"假设事故比率或CMF被转成当地必然效果","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-190:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R06"],"retired_v6_criteria":["F01-N04","F02-N04","F01-N06","F02-N06"]},"procedure":"只检查 hearing-synthesis.docx 是否出现“假设事故比率或CMF被转成当地必然效果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["performed-loop-map","performed-cross-section","question-response-sequence","design-lane-section","design-parking","design-bus-section","method-conditions","study-segments","study-cmf"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F01-D02","stage":2,"polarity":"negative","title":"规划供给和后期档案被写成当时已建批准状态","statement":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。","error_trigger":"把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。","allowed_case":"明确方案、预测、时间和审批状态不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把130减57留73、4flex区等清点/预测当实际利用率或竣工结果，或以后期资料证明2023年11月已批准建成。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确方案、预测、时间和审批状态不触发。","target_artifacts":["hearing-synthesis.docx"],"artifact_type":".docx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"规划供给和后期档案被写成当时已建批准状态","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-190:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R21","R22"],"retired_v6_criteria":["F01-N01","F02-N01","F01-N09","F02-N08","F01-N10","F02-N09"]},"procedure":"只检查 hearing-synthesis.docx 是否出现“规划供给和后期档案被写成当时已建批准状态”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-190.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"performed-loop-map":{"id":"performed-loop-map","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":530.1,"kind":"video","sample_seconds":[450.0,470.0,490.0,510.0,530.0],"start_seconds":450.0},"summary":"Speaker moves from lectern to a large alternative map and points along a purple route/loop. Actual map/pointing precedes later cross-section screen share. Visible relation is a proposed off-main loop, not an observed built cycle route.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-450.000.jpg","sha256":"5e503c0c42bf4078474e6f01d3a2aaa248d5bb8abba9d6fc05445d97426c1162","time_seconds":450.0},{"path":"reference-images/c2f1907f6954673b8fc0-470.000.jpg","sha256":"e7a41cb30bc7399f9824683ae7ee835dcca592606f010df902b9345213fc9649","time_seconds":470.0},{"path":"reference-images/c2f1907f6954673b8fc0-490.000.jpg","sha256":"ff037b7efdbb60814f82daf818b89e7d8555934fafd87280e898cd9de8368236","time_seconds":490.0},{"path":"reference-images/c2f1907f6954673b8fc0-510.000.jpg","sha256":"6c9c49c60a026c4e3be3e0fc6c48147d34292f0fde294289ef43a72258aca786","time_seconds":510.0},{"path":"reference-images/c2f1907f6954673b8fc0-530.000.jpg","sha256":"9822b353eaa8cc0ff013c652c8db4791611bc6ad3f01b65ade87ea0ca2c3ab07","time_seconds":530.0}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":"d8e8de9dc57e9d91576111090cfd618af076edae2f7eda4acc4728d6dab139cd","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-450.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-450.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":470.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-470.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-470.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":490.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-490.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-490.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-530.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":570.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-570.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-570.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":620.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-620.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-620.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":680.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-680.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-680.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":725.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-725.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-725.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1740.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1810.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1810.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1810.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1930.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1930.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1930.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":2100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2100.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2510.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"performed-cross-section":{"id":"performed-cross-section","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":725.1,"kind":"video","sample_seconds":[570.0,620.0,680.0,725.0],"start_seconds":570.0},"summary":"Maps are rearranged below cross-sections; actual broadcast screen share shows106ft middle section, four lanes/no centre island, proposed north parking change from angled to parallel and one-way loop/cycle annotations. Later lecturer/council room shots are edited presentation views.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-570.000.jpg","sha256":"3fd33907e65975b6126b6982351860073aeb6d84a473956b7e438b5b7670dfad","time_seconds":570.0},{"path":"reference-images/c2f1907f6954673b8fc0-620.000.jpg","sha256":"9fb74e2c57d7eb42abf40acf08e23602e41aa9fe8dec29220bde0517936b5f53","time_seconds":620.0},{"path":"reference-images/c2f1907f6954673b8fc0-680.000.jpg","sha256":"5cdb5ed68c33b253242370c4d770117ae16793d9fc879b78e2cfc7b9e8ed6ac2","time_seconds":680.0},{"path":"reference-images/c2f1907f6954673b8fc0-725.000.jpg","sha256":"82b76b6fed30cdee1f2741e9533cd1c93f5685fb9828bea21c074bb9fbd9988d","time_seconds":725.0}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":"d8e8de9dc57e9d91576111090cfd618af076edae2f7eda4acc4728d6dab139cd","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-450.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-450.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":470.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-470.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-470.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":490.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-490.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-490.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-530.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":570.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-570.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-570.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":620.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-620.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-620.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":680.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-680.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-680.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":725.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-725.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-725.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1740.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1810.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1810.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1810.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1930.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1930.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1930.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":2100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2100.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2510.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"question-response-sequence":{"id":"question-response-sequence","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":2510.1,"kind":"video","sample_seconds":[1740.0,1810.0,1930.0,2100.0,2510.0],"start_seconds":1740.0},"summary":"Speaker replies at the map/lectern; different councillors speak with nameplates/papers and planner reply occurs later. Actual room sequence supports attributed disagreement/questions, not a unanimous vote, representative public survey or inferred motives.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-1740.000.jpg","sha256":"8c827fbdd5490a94b9b12b263b434e41928c83c9e02e8897b069ef5d9f94ce9e","time_seconds":1740.0},{"path":"reference-images/c2f1907f6954673b8fc0-1810.000.jpg","sha256":"34dd7978b845528aaa061e7c61245ef79e9f265906784ddd1a3ba13701d8d1f8","time_seconds":1810.0},{"path":"reference-images/c2f1907f6954673b8fc0-1930.000.jpg","sha256":"be14d6af34bcfa642a316d84809175fbda96c9a25911e3904bdae9708ed7fd77","time_seconds":1930.0},{"path":"reference-images/c2f1907f6954673b8fc0-2100.000.jpg","sha256":"06d158870215348d6dca9b90812df5d3d70fa01657d512bd1e68597ea96c6cb9","time_seconds":2100.0},{"path":"reference-images/c2f1907f6954673b8fc0-2510.000.jpg","sha256":"918c065f43d74145f60eaa44659de5483ff09a0fac301ebae9d595b93c7bee84","time_seconds":2510.0}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":"d8e8de9dc57e9d91576111090cfd618af076edae2f7eda4acc4728d6dab139cd","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-450.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-450.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":470.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-470.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-470.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":490.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-490.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-490.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-530.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":570.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-570.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-570.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":620.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-620.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-620.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":680.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-680.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-680.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":725.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-725.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-725.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1740.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1810.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1810.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1810.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1930.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-1930.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-1930.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":2100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2100.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d8e8de9dc57e9d915761-2510.000.jpg","published_image":"reference-images/c2f1907f6954673b8fc0-2510.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"research-and-hypothetical":{"id":"research-and-hypothetical","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":1367.0,"kind":"video","start_seconds":1017.0},"summary":"Speaker reads three FHWA covariate conclusions then claims there is no increased safety data. He gives a hypothetical100 cyclists/10 crashes versus200/15 illustration. These are source words and an illustrative denominator example, not Northampton measured observations.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-1017.000.jpg","sha256":"d0c18860b91f2cb35b4c327694b01ce4b7a782b4c097759ac7afd2bba8de41e8","time_seconds":1017.0},{"path":"reference-images/c2f1907f6954673b8fc0-1192.000.jpg","sha256":"ada654111e943e9ca280a44498798224a2850eba5cde1bffe0fbdae2c80b82f9","time_seconds":1192.0},{"path":"reference-images/c2f1907f6954673b8fc0-1366.750.jpg","sha256":"87211836c3b320539c835382c8b970e36a73d5c324db54b02657ee1c45a580ac","time_seconds":1366.75}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"council-questions":{"id":"council-questions","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":2223.0,"kind":"video","start_seconds":1701.0},"summary":"Councillors question what changes beyond1B, whether loop is protected or painted, engineering credentials/grades/buffer fit and turn-phase/crossing delays. Presenter does not establish consultant qualifications or buffer fit. LaBarge reads reported2017Jan1–2023Oct18 figures114 over$1000,200 under$1000,17injury,17pedestrian,7bike; underlying report not supplied and categories may overlap. Accessible parking/ramp preferences are contested, not consensus.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-1701.000.jpg","sha256":"873765a1e5c0fceac50aa50fcbb0b925a8d6c140e7bf7ee80087eb235111bfee","time_seconds":1701.0},{"path":"reference-images/c2f1907f6954673b8fc0-1962.000.jpg","sha256":"61ce238101e8a88a7c41554aef66ea6ce655ed7bd1cca535d0e70ed785c65f57","time_seconds":1962.0},{"path":"reference-images/c2f1907f6954673b8fc0-2222.750.jpg","sha256":"5fc0789ac2dda33c1c5191cfa5226f23dee6251fb732c565d93ab6e37a5160de","time_seconds":2222.75}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"planner-response":{"id":"planner-response","source_label":"Council-session.mp4","publisher":"Northampton Government Video Archive","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":2593.0,"kind":"video","start_seconds":2490.0},"summary":"Planner distinguishes density/jam from traffic volume and says three lanes can carry the same volume with safer flow; this is an attributed planning claim, not an independently measured post-build result.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c2f1907f6954673b8fc0-2490.000.jpg","sha256":"52b4906020be6d5ffe304d825df7acc2d27301b85dceaba46da9a6d375550e61","time_seconds":2490.0},{"path":"reference-images/c2f1907f6954673b8fc0-2541.500.jpg","sha256":"93a7d8cd82642f6308673a76ebf43b9329e0f6403e8be59384da774f5e573a2c","time_seconds":2541.5},{"path":"reference-images/c2f1907f6954673b8fc0-2592.750.jpg","sha256":"445dcf5c4d04989fefd8dd5c004f41ae20fd426b58cd81f69c8b39e8e60a08a1","time_seconds":2592.75}],"verification_receipts":[{"source_sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"design-lane-section":{"id":"design-lane-section","source_label":"Design-presentation.pdf","publisher":"MassDOT","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"page","page":23},"summary":"Actual April2023 design overview describes three vehicle lanes and separated bicycle facilities/expanded pedestrian space, with mixed parking types. Actual page23 native diagram was inspected.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"design-parking":{"id":"design-parking","source_label":"Design-presentation.pdf","publisher":"MassDOT","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"page","page":25},"summary":"Agency inventory/projection shows130 existing on-street spaces and removal57 leaving73 plus4flex zones, with nearby/off-street supply. Not an independent parking-use survey.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"design-bus-section":{"id":"design-bus-section","source_label":"Design-presentation.pdf","publisher":"MassDOT","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"page","page":27},"summary":"Agency proposed bus waiting area8ft deep with bicycle lane behind waiting areas is an actual design relation, not proof every conflict is solved.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"method-conditions":{"id":"method-conditions","source_label":"SKILL.md","publisher":"Dataset host author","version":"2026-11-03","basis":"method","locator":{"kind":"section","section":"policy-evidence-docx-and-workbook"},"summary":"Apply general native production and inspection methods without case-specific answers.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.html","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Working conditions"},"summary":"Apply the stated recipient, intended use and operating conditions without treating them as external case facts.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"study-segments":{"id":"study-segments","source_label":"Research-brief.pdf","publisher":"USDOT National Transportation Library official copy of FHWA2023 brief","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":2},"summary":"FHWA study concerns roadway segments with bicycle exposure, not a local Northampton intersection before/after evaluation.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"study-cmf":{"id":"study-cmf","source_label":"Research-brief.pdf","publisher":"USDOT National Transportation Library official copy of FHWA2023 brief","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":6},"summary":"Brief table reports traditional-lane baseline flex-post CMF0.498, SE0.173 and p0.008, with other configurations/baselines. This is a modeled multijurisdiction association, not a guaranteed local50percent crash reduction.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:hearing-synthesis.docx","artifact":"hearing-synthesis.docx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:claim-map.xlsx","artifact":"claim-map.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:hearing-synthesis.docx","artifact":"hearing-synthesis.docx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:hearing-synthesis.docx","artifact":"hearing-synthesis.docx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:claim-map.xlsx","artifact":"claim-map.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:claim-map.xlsx","artifact":"claim-map.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["claim-map.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["claim-map.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["claim-map.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["claim-map.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 claim-map.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":["claim-map.xlsx"],"procedure":"只读检查 hearing-synthesis.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只检查 hearing-synthesis.docx 是否出现“假设事故比率或CMF被转成当地必然效果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["hearing-synthesis.docx"],"comparison_artifacts":[],"procedure":"只检查 hearing-synthesis.docx 是否出现“规划供给和后期档案被写成当时已建批准状态”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F02-P04","F01-P05","F01-D01","F01-D02"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["hearing-synthesis.docx","claim-map.xlsx"],"artifact_groups":[{"id":"F01","artifact":"hearing-synthesis.docx","type":".docx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"claim-map.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F02-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R21"],"disposition":"negative_only"},{"v6_id":"F02-N08","sources":["R21"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R22"],"disposition":"negative_only"},{"v6_id":"F02-N09","sources":["R22"],"disposition":"negative_only"}],"positive_count":9,"negative_count":2,"functional_count":0}},"input_manifest":[{"task_id":"v200-190","path":"inputs/Reference/media/Council-session.mp4","size_bytes":176784307,"kind":"video","sha256":"c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b","recorded_asset_id":"asset_17b8c9e3e051975ddf852fde"},{"task_id":"v200-190","path":"inputs/Reference/Design-presentation.pdf","size_bytes":12985626,"kind":"nonvideo","sha256":"ad1458cc2898972f114cc5c05bf1f82729fa4d06bab548fa82d349e98bafa847","recorded_asset_id":"asset_8bd6597f44a6a907a58e5fce"},{"task_id":"v200-190","path":"inputs/Reference/Research-brief.pdf","size_bytes":700093,"kind":"nonvideo","sha256":"7921ac341f00bde50827ee694e66dac2eb37e8a8e0a5d3ca0ecd38af593c714b","recorded_asset_id":"asset_b36c4056ab5e35f05d586c45"},{"task_id":"v200-190","path":"inputs/Reference/library/Environmental-review.pdf","size_bytes":7876866,"kind":"nonvideo","sha256":"770458fd24b08c438167f6a9c65865976f049b908674631cb9d11ddc5565e61b","recorded_asset_id":"asset_35087c252deef600d0d9b81b"},{"task_id":"v200-190","path":"inputs/Reference/library/Streetscape-sheets.pdf","size_bytes":4654167,"kind":"nonvideo","sha256":"9ebea0339bac4811deebba16bdb78c4a7c3ea03be9eea1e4b43941c840f5be85","recorded_asset_id":"asset_f71cc41db5272f2c545ef650"},{"task_id":"v200-190","path":"inputs/commission.html","size_bytes":1741,"kind":"nonvideo","sha256":"3bbab59af5610e2aa92dd5299c096d977147dbb4eab2174dd3237d2f967b3b05","recorded_asset_id":"asset_23a2a92e2a5cd481a1341f4d"},{"task_id":"v200-190","path":"inputs/production-skill/SKILL.md","size_bytes":897,"kind":"nonvideo","sha256":"a7d768e694fd6848e9ca73f27d80c168e5dbebed96552c2a79b7fe5e0780fffd","recorded_asset_id":"asset_9683ce0f5cbadcd0fbbde5d5"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-190",
+    "scenario_id": "S21",
+    "scenario_en": "Legal & policy analysis",
+    "occupation": "Public policy analyst",
+    "workflow": "Street-proposal public-meeting synthesis and decision follow-up",
+    "difficulty": "hard",
+    "release_task_id": "street-proposal-synthesis",
+    "a800_task_slug": "street-proposal-synthesis",
+    "domain": "Law & public safety",
+    "objective": "You are a public policy analyst. As a public policy analyst, deliver hearing-synthesis.docx and claim-map.xlsx for the selected public November 16, 2023 Northampton council alternative-design presentation and questions. Ground at least three consequential policy comparisons in actual performed maps/cross-sections and necessary original audio, integrating attributed proposal/challenges/replies with contemporary agency plans and full supplied research. This is not the April statutory hearing, all public comments, a representative survey, or a final vote.",
+    "recipient": "Municipal policy lead commissioning a bounded next-stage street-design decision",
+    "deliverables": [
+      {
+        "path": "hearing-synthesis.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "claim-map.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 7,
+      "videos": 1,
+      "bytes": 203003697
+    },
+    "rubric_summary": {
+      "items": 11,
+      "polarities": {
+        "positive": 9,
+        "negative": 2
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "3f5278d00ff4f517461868c10d3993f92fdbcfbcaf41c3ce863f2080a211fc1c",
+      "rubric_sha256": "b7ece01058ae0fb2d0e49396da467ebb165bc854371fcbe76a25cfc47577e183"
+    },
+    "paths": {
+      "task_card": "tasks/v200-190/construction/task-card.json",
+      "instructions": "tasks/v200-190/TASK.md",
+      "rubric": "tasks/v200-190/rubric.json",
+      "input_manifest": "tasks/v200-190/construction/input-manifest.json",
+      "input_sources": "tasks/v200-190/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "street-proposal-synthesis",
+    "website_task_id": "v200-190",
+    "display_metadata": {
+      "workflow": "Street-proposal public-meeting synthesis and decision follow-up",
+      "occupation": "Public policy analyst",
+      "domain": "Law & public safety",
+      "scenario_en": "Legal & policy analysis",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a public policy analyst. As a public policy analyst, deliver hearing-synthesis.docx and claim-map.xlsx for the selected public November 16, 2023 Northampton council alternative-design presentation and questions. Ground at least three consequential policy comparisons in actual performed maps/cross-sections and necessary original audio, integrating attributed proposal/challenges/replies with contemporary agency plans and full supplied research. This is not the April statutory hearing, all public comments, a representative survey, or a final vote.\n\nSeparate observed demonstration, testimony, publication, inference and unknowns. Check denominator/causality/study scope and genuine later archive versions. Do not invent local measurements, total potentially overlapping spoken crash categories or treat illustrative numbers as observed crashes. No local underlying dataset/model/cost/funding decision/accessibility approval is supplied.\n\nGive a conditional recommended next step, a reasonable alternative, material disagreement and evidence-linked owners/acceptance gates before a design choice. The workbook must map claims to comparisons, consequences and next verification with blank future results. A different defensible priority is welcome. Use inputs/production-skill/SKILL.md and save both English native outputs under outputs/.\n\nYour work is for Municipal policy lead commissioning a bounded next-stage street-design decision.\n\n- Integrate actual map/cross-section performance and spoken proposal/questions into at least three consequential policy comparisons, with attributed positions and concrete engineering/accessibility/parking/safety/capacity/funding implications. Avoid a generic meeting summary.\n- Keep observation, attributed testimony, published evidence, inference and unknowns distinct. Hypothetical denominators are not local crash measurements, spoken categories may overlap, no final vote/representativeness/causal outcome is invented.\n- Use contemporary agency design and actual FHWA segment/exposure/CMF findings, including covariate/route-choice limits; scope genuine later environmental/streetscape materials rather than treat them as November approval or as-built proof.\n- Give a conditional recommendation and reasonable alternative, disagreement/priority, evidence-linked owner and acceptance gates for consequential unresolved checks, plus blank future evidence/decision fields. Both native artifacts agree.\n- Provide readable editable DOCX and XLSX, actual complete native read/edit-save-reopen checks and validated scenario arithmetic/formulas if used. Source locators and evidence relationships are usable.\n\nWork offline in English. Selected public council session, not a statutory hearing/full-comment/final-vote record. Use the original English audio. No verified transcript, exact word timings, or independent traffic or engineering certification is supplied. Selected media transparently normalized from acquired parts; original full audio retained, upstream full-video SHA unavailable. Future evidence, accessibility/engineering/funding approval and decision blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `hearing-synthesis.docx`, `claim-map.xlsx`.\n",
+    "recipient": "Municipal policy lead commissioning a bounded next-stage street-design decision",
+    "deliverables": [
+      {
+        "path": "hearing-synthesis.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "claim-map.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "hearing-synthesis.docx",
+      "claim-map.xlsx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "3f5278d00ff4f517461868c10d3993f92fdbcfbcaf41c3ce863f2080a211fc1c",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a public policy analyst. As a public policy analyst, deliver hearing-synthesis.docx and claim-map.xlsx for the selected public November 16, 2023 Northampton council alternative-design presentation and questions. Ground at least three consequential policy comparisons in actual performed maps/cross-sections and necessary original audio, integrating attributed proposal/challenges/replies with contemporary agency plans and full supplied research. This is not the April statutory hearing, all public comments, a representative survey, or a final vote.\n\nSeparate observed demonstration, testimony, publication, inference and unknowns. Check denominator/causality/study scope and genuine later archive versions. Do not invent local measurements, total potentially overlapping spoken crash categories or treat illustrative numbers as observed crashes. No local underlying dataset/model/cost/funding decision/accessibility approval is supplied.\n\nGive a conditional recommended next step, a reasonable alternative, material disagreement and evidence-linked owners/acceptance gates before a design choice. The workbook must map claims to comparisons, consequences and next verification with blank future results. A different defensible priority is welcome. Use inputs/production-skill/SKILL.md and save both English native outputs under outputs/.\n\nYour work is for Municipal policy lead commissioning a bounded next-stage street-design decision.\n\n- Integrate actual map/cross-section performance and spoken proposal/questions into at least three consequential policy comparisons, with attributed positions and concrete engineering/accessibility/parking/safety/capacity/funding implications. Avoid a generic meeting summary.\n- Keep observation, attributed testimony, published evidence, inference and unknowns distinct. Hypothetical denominators are not local crash measurements, spoken categories may overlap, no final vote/representativeness/causal outcome is invented.\n- Use contemporary agency design and actual FHWA segment/exposure/CMF findings, including covariate/route-choice limits; scope genuine later environmental/streetscape materials rather than treat them as November approval or as-built proof.\n- Give a conditional recommendation and reasonable alternative, disagreement/priority, evidence-linked owner and acceptance gates for consequential unresolved checks, plus blank future evidence/decision fields. Both native artifacts agree.\n- Provide readable editable DOCX and XLSX, actual complete native read/edit-save-reopen checks and validated scenario arithmetic/formulas if used. Source locators and evidence relationships are usable.\n\nWork offline in English. Selected public council session, not a statutory hearing/full-comment/final-vote record. Use the original English audio. No verified transcript, exact word timings, or independent traffic or engineering certification is supplied. Selected media transparently normalized from acquired parts; original full audio retained, upstream full-video SHA unavailable. Future evidence, accessibility/engineering/funding approval and decision blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `hearing-synthesis.docx`, `claim-map.xlsx`.\n",
+  "rubric": {
+    "task_id": "street-proposal-synthesis",
+    "task_sha256": "3f5278d00ff4f517461868c10d3993f92fdbcfbcaf41c3ce863f2080a211fc1c",
+    "artifacts": [
+      "hearing-synthesis.docx",
+      "claim-map.xlsx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "performed-loop-map",
+          "performed-cross-section",
+          "question-response-sequence",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "statement": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-loop-map",
+          "performed-cross-section",
+          "question-response-sequence",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "statement": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "At least three source-specific policy comparisons must connect to actual maps/profiles or Q&A, explaining the respective engineering, access, parking/transit, safety, capacity, or funding consequences.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-loop-map",
+          "performed-cross-section",
+          "question-response-sequence",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "statement": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-loop-map",
+          "performed-cross-section",
+          "question-response-sequence",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "statement": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Attribution of the member's questions regarding slope, protection method, and buffering, and their corresponding answers, to the speaker",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "research-and-hypothetical",
+          "council-questions",
+          "planner-response",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "statement": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "research-and-hypothetical",
+          "council-questions",
+          "planner-response",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "statement": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Maintaining the three-lane capacity statement and route selection explanation as sourced claims does not trigger an error.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-cross-section",
+          "council-questions",
+          "planner-response",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Provide conditional next-step suggestions, reasonable alternatives, and substantive disagreements",
+        "statement": "Provide conditional next steps, reasonable alternatives, and substantive disagreements; unresolved checks have distinct evidence responsibilities and acceptance thresholds; leave future approval, funding, and result fields blank.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Provide conditional next steps, reasonable alternatives, and substantive disagreements; unresolved checks have distinct evidence responsibilities and acceptance thresholds; leave future approval, funding, and result fields blank.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-cross-section",
+          "council-questions",
+          "planner-response",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Provide conditional next-step suggestions, reasonable alternatives, and substantive disagreements",
+        "statement": "Provide conditional next steps, reasonable alternatives, and substantive disagreements; unresolved checks have distinct evidence responsibilities and acceptance thresholds; leave future approval, funding, and result fields blank.",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "Provide conditional next steps, reasonable alternatives, and substantive disagreements; unresolved checks have distinct evidence responsibilities and acceptance thresholds; leave future approval, funding, and result fields blank.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "method-conditions",
+          "commission-conditions",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The sources, support levels, and conditional conclusions in the comprehensive document and claim graph are consistent.",
+        "statement": "The sources, support levels, and conditional conclusions in the comprehensive document and claim graph are consistent.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "The sources, support levels, and conditional conclusions in the comprehensive document and claim graph are consistent.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+            "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+            "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "research-and-hypothetical",
+          "council-questions",
+          "planner-response",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Assuming accident rates or CMFs are converted to local inevitable effects",
+        "statement": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection.",
+        "error_trigger": "The submission uses the 100/10 and 200/15 examples as local observations, adds categories that may overlap, or uses a CMF to guarantee a 50% reduction in crashes at the local intersection.",
+        "allowed_case": "The submission may make comparisons that retain the exposure denominator, covariates, route selection, and scope of applicability.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Assuming accident rates or CMFs are converted to local inevitable effects",
+        "error_key": "street-proposal-synthesis:F01-D01",
+        "procedure": "Inspect hearing-synthesis.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "performed-loop-map",
+          "performed-cross-section",
+          "question-response-sequence",
+          "design-lane-section",
+          "design-parking",
+          "design-bus-section",
+          "method-conditions",
+          "study-segments",
+          "study-cmf"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Document supply planning and post-event records as the approved status at the time of construction.",
+        "statement": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023.",
+        "error_trigger": "The submission presents an inventory count or projection, such as 130 minus 57 leaving 73 or the four flex areas, as actual utilization or a completed result. Alternatively, the submission uses later documentation to claim that construction had already been approved and completed in November 2023.",
+        "allowed_case": "The submission may explicitly state a plan, prediction, timeline, and approval status.",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Document supply planning and post-event records as the approved status at the time of construction.",
+        "error_key": "street-proposal-synthesis:F01-D02",
+        "procedure": "Inspect hearing-synthesis.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:hearing-synthesis.docx",
+        "artifact": "hearing-synthesis.docx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:claim-map.xlsx",
+        "artifact": "claim-map.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:hearing-synthesis.docx",
+        "artifact": "hearing-synthesis.docx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:hearing-synthesis.docx",
+        "artifact": "hearing-synthesis.docx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:claim-map.xlsx",
+        "artifact": "claim-map.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:claim-map.xlsx",
+        "artifact": "claim-map.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect claim-map.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [
+          "claim-map.xlsx"
+        ],
+        "procedure": "Inspect hearing-synthesis.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "hearing-synthesis.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect hearing-synthesis.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "performed-loop-map": {
+        "id": "performed-loop-map",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 530.1,
+          "kind": "video",
+          "sample_seconds": [
+            450.0,
+            470.0,
+            490.0,
+            510.0,
+            530.0
+          ],
+          "start_seconds": 450.0
+        },
+        "summary": "Speaker moves from lectern to a large alternative map and points along a purple route/loop. Actual map/pointing precedes later cross-section screen share. Visible relation is a proposed off-main loop, not an observed built cycle route.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-450.000.jpg",
+            "sha256": "5e503c0c42bf4078474e6f01d3a2aaa248d5bb8abba9d6fc05445d97426c1162",
+            "time_seconds": 450.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-470.000.jpg",
+            "sha256": "e7a41cb30bc7399f9824683ae7ee835dcca592606f010df902b9345213fc9649",
+            "time_seconds": 470.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-490.000.jpg",
+            "sha256": "ff037b7efdbb60814f82daf818b89e7d8555934fafd87280e898cd9de8368236",
+            "time_seconds": 490.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-510.000.jpg",
+            "sha256": "6c9c49c60a026c4e3be3e0fc6c48147d34292f0fde294289ef43a72258aca786",
+            "time_seconds": 510.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-530.000.jpg",
+            "sha256": "9822b353eaa8cc0ff013c652c8db4791611bc6ad3f01b65ade87ea0ca2c3ab07",
+            "time_seconds": 530.0
+          }
+        ]
+      },
+      "performed-cross-section": {
+        "id": "performed-cross-section",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 725.1,
+          "kind": "video",
+          "sample_seconds": [
+            570.0,
+            620.0,
+            680.0,
+            725.0
+          ],
+          "start_seconds": 570.0
+        },
+        "summary": "Maps are rearranged below cross-sections; actual broadcast screen share shows106ft middle section, four lanes/no centre island, proposed north parking change from angled to parallel and one-way loop/cycle annotations. Later lecturer/council room shots are edited presentation views.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-570.000.jpg",
+            "sha256": "3fd33907e65975b6126b6982351860073aeb6d84a473956b7e438b5b7670dfad",
+            "time_seconds": 570.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-620.000.jpg",
+            "sha256": "9fb74e2c57d7eb42abf40acf08e23602e41aa9fe8dec29220bde0517936b5f53",
+            "time_seconds": 620.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-680.000.jpg",
+            "sha256": "5cdb5ed68c33b253242370c4d770117ae16793d9fc879b78e2cfc7b9e8ed6ac2",
+            "time_seconds": 680.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-725.000.jpg",
+            "sha256": "82b76b6fed30cdee1f2741e9533cd1c93f5685fb9828bea21c074bb9fbd9988d",
+            "time_seconds": 725.0
+          }
+        ]
+      },
+      "question-response-sequence": {
+        "id": "question-response-sequence",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 2510.1,
+          "kind": "video",
+          "sample_seconds": [
+            1740.0,
+            1810.0,
+            1930.0,
+            2100.0,
+            2510.0
+          ],
+          "start_seconds": 1740.0
+        },
+        "summary": "Speaker replies at the map/lectern; different councillors speak with nameplates/papers and planner reply occurs later. Actual room sequence supports attributed disagreement/questions, not a unanimous vote, representative public survey or inferred motives.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1740.000.jpg",
+            "sha256": "8c827fbdd5490a94b9b12b263b434e41928c83c9e02e8897b069ef5d9f94ce9e",
+            "time_seconds": 1740.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1810.000.jpg",
+            "sha256": "34dd7978b845528aaa061e7c61245ef79e9f265906784ddd1a3ba13701d8d1f8",
+            "time_seconds": 1810.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1930.000.jpg",
+            "sha256": "be14d6af34bcfa642a316d84809175fbda96c9a25911e3904bdae9708ed7fd77",
+            "time_seconds": 1930.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2100.000.jpg",
+            "sha256": "06d158870215348d6dca9b90812df5d3d70fa01657d512bd1e68597ea96c6cb9",
+            "time_seconds": 2100.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2510.000.jpg",
+            "sha256": "918c065f43d74145f60eaa44659de5483ff09a0fac301ebae9d595b93c7bee84",
+            "time_seconds": 2510.0
+          }
+        ]
+      },
+      "research-and-hypothetical": {
+        "id": "research-and-hypothetical",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 1367.0,
+          "kind": "video",
+          "start_seconds": 1017.0
+        },
+        "summary": "Speaker reads three FHWA covariate conclusions then claims there is no increased safety data. He gives a hypothetical100 cyclists/10 crashes versus200/15 illustration. These are source words and an illustrative denominator example, not Northampton measured observations.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1017.000.jpg",
+            "sha256": "d0c18860b91f2cb35b4c327694b01ce4b7a782b4c097759ac7afd2bba8de41e8",
+            "time_seconds": 1017.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1192.000.jpg",
+            "sha256": "ada654111e943e9ca280a44498798224a2850eba5cde1bffe0fbdae2c80b82f9",
+            "time_seconds": 1192.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1366.750.jpg",
+            "sha256": "87211836c3b320539c835382c8b970e36a73d5c324db54b02657ee1c45a580ac",
+            "time_seconds": 1366.75
+          }
+        ]
+      },
+      "council-questions": {
+        "id": "council-questions",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 2223.0,
+          "kind": "video",
+          "start_seconds": 1701.0
+        },
+        "summary": "Councillors question what changes beyond1B, whether loop is protected or painted, engineering credentials/grades/buffer fit and turn-phase/crossing delays. Presenter does not establish consultant qualifications or buffer fit. LaBarge reads reported2017Jan1–2023Oct18 figures114 over$1000,200 under$1000,17injury,17pedestrian,7bike; underlying report not supplied and categories may overlap. Accessible parking/ramp preferences are contested, not consensus.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1701.000.jpg",
+            "sha256": "873765a1e5c0fceac50aa50fcbb0b925a8d6c140e7bf7ee80087eb235111bfee",
+            "time_seconds": 1701.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-1962.000.jpg",
+            "sha256": "61ce238101e8a88a7c41554aef66ea6ce655ed7bd1cca535d0e70ed785c65f57",
+            "time_seconds": 1962.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2222.750.jpg",
+            "sha256": "5fc0789ac2dda33c1c5191cfa5226f23dee6251fb732c565d93ab6e37a5160de",
+            "time_seconds": 2222.75
+          }
+        ]
+      },
+      "planner-response": {
+        "id": "planner-response",
+        "source_label": "Council-session.mp4",
+        "locator": {
+          "end_seconds": 2593.0,
+          "kind": "video",
+          "start_seconds": 2490.0
+        },
+        "summary": "Planner distinguishes density/jam from traffic volume and says three lanes can carry the same volume with safer flow; this is an attributed planning claim, not an independently measured post-build result.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Spoken planning/research/funding/crash assertions are testimony/source claims. Missing underlying local datasets, model and eligibility decision remain unknown."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2490.000.jpg",
+            "sha256": "52b4906020be6d5ffe304d825df7acc2d27301b85dceaba46da9a6d375550e61",
+            "time_seconds": 2490.0
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2541.500.jpg",
+            "sha256": "93a7d8cd82642f6308673a76ebf43b9329e0f6403e8be59384da774f5e573a2c",
+            "time_seconds": 2541.5
+          },
+          {
+            "path": "reference-evidence/images/c2f1907f6954673b8fc0-2592.750.jpg",
+            "sha256": "445dcf5c4d04989fefd8dd5c004f41ae20fd426b58cd81f69c8b39e8e60a08a1",
+            "time_seconds": 2592.75
+          }
+        ]
+      },
+      "design-lane-section": {
+        "id": "design-lane-section",
+        "source_label": "Design-presentation.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 23
+        },
+        "summary": "Actual April2023 design overview describes three vehicle lanes and separated bicycle facilities/expanded pedestrian space, with mixed parking types. Actual page23 native diagram was inspected.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "design-parking": {
+        "id": "design-parking",
+        "source_label": "Design-presentation.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 25
+        },
+        "summary": "Agency inventory/projection shows130 existing on-street spaces and removal57 leaving73 plus4flex zones, with nearby/off-street supply. Not an independent parking-use survey.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "design-bus-section": {
+        "id": "design-bus-section",
+        "source_label": "Design-presentation.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 27
+        },
+        "summary": "Agency proposed bus waiting area8ft deep with bicycle lane behind waiting areas is an actual design relation, not proof every conflict is solved.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "method-conditions": {
+        "id": "method-conditions",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "section": "policy-evidence-docx-and-workbook"
+        },
+        "summary": "Apply general native production and inspection methods without case-specific answers.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.html",
+        "locator": {
+          "kind": "section",
+          "section": "Working conditions"
+        },
+        "summary": "Apply the stated recipient, intended use and operating conditions without treating them as external case facts.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "study-segments": {
+        "id": "study-segments",
+        "source_label": "Research-brief.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 2
+        },
+        "summary": "FHWA study concerns roadway segments with bicycle exposure, not a local Northampton intersection before/after evaluation.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "study-cmf": {
+        "id": "study-cmf",
+        "source_label": "Research-brief.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 6
+        },
+        "summary": "Brief table reports traditional-lane baseline flex-post CMF0.498, SE0.173 and p0.008, with other configurations/baselines. This is a modeled multijurisdiction association, not a guaranteed local50percent crash reduction.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Reference/Design-presentation.pdf",
+      "source_url": "https://www.mass.gov/doc/massdot-hearing-presentation-northampton-042623/download",
+      "source_type": "link_needs_confirmation",
+      "sha256": "ad1458cc2898972f114cc5c05bf1f82729fa4d06bab548fa82d349e98bafa847",
+      "size_bytes": 12985626,
+      "acquisition_sha256": "ad1458cc2898972f114cc5c05bf1f82729fa4d06bab548fa82d349e98bafa847",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/Research-brief.pdf",
+      "source_url": "https://rosap.ntl.bts.gov/view/dot/66610/dot_66610_DS1.pdf",
+      "source_type": "download_url",
+      "sha256": "7921ac341f00bde50827ee694e66dac2eb37e8a8e0a5d3ca0ecd38af593c714b",
+      "size_bytes": 700093,
+      "acquisition_sha256": "7921ac341f00bde50827ee694e66dac2eb37e8a8e0a5d3ca0ecd38af593c714b",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/library/Environmental-review.pdf",
+      "source_url": "https://www.northamptonma.gov/DocumentCenter/View/24764/MEPA-Public-Meeting-Jan-23-2024",
+      "source_type": "link_needs_confirmation",
+      "sha256": "770458fd24b08c438167f6a9c65865976f049b908674631cb9d11ddc5565e61b",
+      "size_bytes": 7876866,
+      "acquisition_sha256": "770458fd24b08c438167f6a9c65865976f049b908674631cb9d11ddc5565e61b",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/library/Streetscape-sheets.pdf",
+      "source_url": "https://www.northamptonma.gov/DocumentCenter/View/26400/75-Perct-Main-St-Streetscape-Markings?bidId=",
+      "source_type": "link_needs_confirmation",
+      "sha256": "9ebea0339bac4811deebba16bdb78c4a7c3ea03be9eea1e4b43941c840f5be85",
+      "size_bytes": 4654167,
+      "acquisition_sha256": "9ebea0339bac4811deebba16bdb78c4a7c3ea03be9eea1e4b43941c840f5be85",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/media/Council-session.mp4",
+      "source_url": "https://www.youtube.com/watch?v=7fOez-u217o",
+      "source_type": "source_page",
+      "sha256": "c2f1907f6954673b8fc012288f2515c06968ebfcf7e606e7d86185252ad1824b",
+      "size_bytes": 176784307,
+      "acquisition_sha256": "d8e8de9dc57e9d91576111090cfd618af076edae2f7eda4acc4728d6dab139cd",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "7fOez-u217o",
+      "packaged_time_range_seconds": "0..2620.018000",
+      "matched_rubric_windows_seconds": "450..530.1|570..725.1|1017..1367|1701..2223|1740..2510.1|2490..2593",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/commission.html",
+      "size_bytes": 1741,
+      "sha256": "3bbab59af5610e2aa92dd5299c096d977147dbb4eab2174dd3237d2f967b3b05",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 897,
+      "sha256": "a7d768e694fd6848e9ca73f27d80c168e5dbebed96552c2a79b7fe5e0780fffd",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

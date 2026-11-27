@@ -1,75 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "charge-tension-teaser",
+  "website_task_id": "v100-013",
+  "display_metadata": {
+    "workflow": "Charge tension teaser",
+    "occupation": "Trailer editor",
+    "domain": "Media & communication",
+    "scenario_en": "Film & storytelling",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a trailer editor. Edit a concise Charge teaser that introduces the visible protagonist/conflict and builds tension while withholding the film resolution. Choose actual visual story/action beats and retain an editable native sequence.\n\nYour work is for a short-film promotional editor.\n\n- Select and order actual visible story/action/framing beats into a coherent tension-building teaser, preserving meaningful relationships without pretending unrelated cuts are an uninterrupted action or exposing the resolution.\n- In the primary result, retain usable original source/player context and label consequential observations, attributed context and authored choices/unknowns. Keep original-source identity, scope and applicable source credits clear.\n- In the editable handoff, retain usable original source/player and output references plus material support boundaries. Separate authored parameters/estimates from original production facts and keep other-film library records appropriately scoped.\n- Retain a portable editable native timeline with local chosen clips, independent title/caption elements and source/output cut references matching the teaser.\n- Deliver a playable concise promotional review with legible titles, deliberate pacing, preserved aspect and appropriate source credit.\n\nWork offline in English. Deliver a 25–40 second, 1280 × 720 caption-first teaser.mp4 and teaser-project.zip. Use supported setup/conflict views and practical pacing/title choices, preserve picture aspect and credit the original film. Withhold the source-supported resolution reveal. Keep an editable native timeline, local selected media/caption assets and a usable original-source/output cut handoff. Different supported promotional routes are acceptable; silent caption-first delivery is permitted. Work offline in English, preserve source aspect and credits, and identify new authored changes/estimates without claiming original production data.\nDelivery settings for `teaser.mp4`: width: 1280; height: 720; min duration seconds: 25.0; max duration seconds: 40.0.\nDelivery settings for `teaser-project.zip`: required members: ['README.md'].\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `teaser.mp4`, `teaser-project.zip`.\n",
+  "recipient": "a short-film promotional editor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Choose and order visible story/action beats that communicate the setup and tension without fabricating action continuity or spoiling the resolution.",
-        "Keep the recipient result usable offline and retain native editable structures/dependencies where commissioned.",
-        "Retain original source/time context, adjustment/staging assumptions and material support limits."
-      ],
-      "format": "mp4",
       "path": "teaser.mp4",
-      "purpose": "A coherent 25-40second caption-first teaser for editorial review, ending before a source-supported resolution reveal."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Make practical pacing and title choices from actual footage, preserving picture aspect and source attribution.",
-        "Keep the recipient result usable offline and retain native editable structures/dependencies where commissioned.",
-        "Retain original source/time context, adjustment/staging assumptions and material support limits."
-      ],
-      "format": "other",
       "path": "teaser-project.zip",
-      "purpose": "Portable editable timeline, local selected media/caption assets and a usable original-source/output cut handoff."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "difficulty_rationale": "Initial intent: actual shot analysis, temporal/visual tradeoffs and native professional production. Final difficulty follows the inspected evidence subgraph and commissioned scope, not file counts or video length.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Choose and order visible story/action beats that communicate the setup and tension without fabricating action continuity or spoiling the resolution.",
-    "Make practical pacing and title choices from actual footage, preserving picture aspect and source attribution."
+  "assessed_artifacts": [
+    "teaser.mp4"
   ],
-  "flexible_preferences": [
-    "Different supported intervals, aesthetics and production routes are acceptable when the recipient needs and source scope are met."
-  ],
-  "id": "v100-013",
-  "input_limits": {
-    "max_files": 9,
-    "max_images": 1,
-    "max_records": 7,
-    "min_files": 6,
-    "min_images": 0,
-    "min_records": 4
-  },
-  "input_requirements": [
-    "The original full publishedChargeanimatedfilmwithrecoverablesourceidentity,dateandcredits.",
-    "Originalfilmpublication/licensingrecordsandtwogenuineadjacentopen-filmarchiverecordswhoseprojectapplicabilitycanbechecked.",
-    "AnexplicitlyauthoredrecipientcommissionandgenericterminalproductionSKILLforthenativedeliverable."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Build a short promotional teaser that introduces the visible protagonist/conflict and creates tension without revealing the film resolution. Use actual action, framing and cut relationships and retain an editable native sequence. This is an explicitly authored post-production review commission using a published fictional animated film, not a real factory incident record.",
-  "occupation": "Trailer editor",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "A plot synopsis or production press record cannot determine a feasible tracking interval, selective look, cut, scope estimate or proxy pose.",
-      "description": "Actual visible character/prop relationships, lighting, motion, surface geometry, occlusion and/or pose silhouettes must determine the chosen production work.",
-      "id": "shot-properties"
-    },
-    {
-      "decision_impact": "Single unrelated stills cannot establish motion/occlusion, contrast between shots or whether a proposed story beat belongs before the resolution.",
-      "description": "The film must provide inspectable changes across source intervals and story/action context for a meaningful production choice.",
-      "id": "temporal-context"
+      "path": "teaser-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Charge tension teaser"
+  "task_sha256": "70c099858fa2f931f84cd7dd73e30daeb11e7852b0c13bf8ab96f92fa01af08e",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

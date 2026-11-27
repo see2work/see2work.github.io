@@ -1,58 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "housing-repair-explainer",
+  "website_task_id": "v200-107",
+  "display_metadata": {
+    "workflow": "Regina Road housing repair accountability explainer",
+    "occupation": "News journalist",
+    "domain": "Media & communication",
+    "scenario_en": "Journalism & visual communication",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a news journalist. Deliver the retrospective Regina Road accountability feature and supporting traceable evidence CSV.\n\nYour work is for a simulated local public-interest investigations editor.\n\n- Write a substantive offline accountability feature with defensible lead, at least four source pictures and meaningful comparison between visible conditions, official claimed action and unresolved repair verification.\n- Separate observed condition, attributed claims, interpretation and unknowns while keeping cutoff / case boundaries.\n- Keep supporting CSV claims aligned with the feature and usable original source / native locators.\n- Deliver a coherent editable CSV with one claim per row, scope, corroboration / follow-up and meaningful native values.\n- Deliver readable offline HTML with usable navigation, local pictures / media references and source context.\n\nWork offline in English. Use a retrospective feature cutoff of 30 March 2021. Do not infer spoken quotations from unauditioned frames; attribute written council / publication metadata precisely. No new outreach is part of this offline commission; list concrete unanswered reporting requests.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `housing-investigation.html`, `case-evidence.csv`.\n",
+  "recipient": "a simulated local public-interest investigations editor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Distinguish documented repair failures from individual accounts that need corroboration. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "other",
       "path": "housing-investigation.html",
-      "purpose": "Primary housing-repair delay investigation output for the commissioning recipient."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The table must have stable column names, one interpretable record per row, and usable source locators.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "csv",
       "path": "case-evidence.csv",
-      "purpose": "Supporting, reviewable artifact for the housing-repair delay investigation commission."
+      "format": "csv",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work with work-order summaries, housing policy, inspection reports, and interview permissions, then distinguish documented repair failures from individual accounts that need corroboration.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Work with a retrospective publication cutoff of 30 March 2021 for the feature; later records in the archive do not establish what was known in the initial reporting window. No private work orders or fresh interviews are supplied. Video stills are essential to the observable-condition reporting."
+  "assessed_artifacts": [
+    "housing-investigation.html",
+    "case-evidence.csv"
   ],
-  "flexible_preferences": [],
-  "id": "v200-107",
-  "input_requirements": [
-    "Two complete authentic ITV News videos: the original filmed housing-condition report and the council-leader response with their recoverable publication identity.",
-    "Original native council response and two genuine adjacent records about other housing cases or later oversight periods; an explicitly simulated editorial commission and a concise offline production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "An investigative journalist must prepare an offline retrospective accountability feature about the Regina Road housing-repair controversy using ITV’s filmed tenant walkthrough/report and the council-leader response. Distinguish observable housing conditions, attributed tenant/report claims, the public council response and facts still requiring records. Deliver an HTML feature and a traceable CSV evidence ledger.",
-  "occupation": "News journalist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to distinguish documented repair failures from individual accounts that need corroboration. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Legible task footage must show recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work in enough continuous context for the commission.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Regina Road housing repair accountability explainer"
+  "excluded_artifacts": [],
+  "task_sha256": "a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

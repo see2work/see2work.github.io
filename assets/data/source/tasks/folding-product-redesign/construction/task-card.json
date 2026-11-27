@@ -1,73 +1,45 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "folding-product-redesign",
+  "website_task_id": "folding-product-redesign",
+  "display_metadata": {
+    "workflow": "Handling analysis, folding-mechanism concept design and motion demonstration",
+    "occupation": "Industrial product designer",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Product & mechanism design",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an industrial product designer. Develop an easier-to-operate compact stroller concept for the simulated foyer scenario in `inputs/commission-and-method/simulated-brief.txt`. The product team needs to understand the handling problem, the proposed mechanism and the whole operation before it commissions physical development. Use the supplied operating recordings and product archive to make the comparison and justify your design choices.\n\nThe commission brief defines the available hand and supports, start and end states, retained functions and dimensional limits. Keep the concept at engineering review level, with enough editable geometry and motion to inspect the proposal. The accompanying production skill provides an offline workflow for modeling, illustration and animation.\n\nYour work is for The product development team at its concept review meeting.\n\n- Compare BABYZEN YOYO2 in its 6+ seat configuration, the original Bugaboo Butterfly and Joolz Aer+. Use all five operating recordings and the applicable model-specific originals to explain actions, grip and support changes, retention and state confirmation. Cite video intervals and document locations. Separate what is visible, what a publisher claims, demonstrator differences and your interpretation; explain transfer limits and any consequential source/version conflicts.\n- Explain the concept's complete operation with action, flow and component diagrams. Discuss alternatives and the handling, retention and motion-space tradeoffs behind your choices. Link consequential decisions to observed actions, the simulated brief, sourced dimensions and identifiable model parts.\n- Provide editable major parts, motion relationships and operating points, a neutral geometry export and concise opening/inspection instructions in design-model.zip. Source critical dimensions. Label proposed dimensions and any geometry representing undocumented internals as concept assumptions.\n- Implement the complete operation and retained functions defined in the simulated brief. Make operating and storage retention, support changes and intermediate clearance inspectable in repeatable motion checks. Identify load, locking and other performance questions that need later physical validation.\n- Show the model from the retained compact carrying state through placement, deployment and operating-state confirmation, then back through folding, storage-retention confirmation and carrying. Make the available hand, occupied arm, permitted supports, operating points and retention changes visible throughout.\n- Keep the operation demo, editable model and illustrated review consistent in part identifiers and model revision. Show consequential intermediate poses and label unresolved steps. A skipped difficult action or a static model turntable does not demonstrate a complete operation.\n\nUse English for working notes, intermediate work and all deliverables. Work offline with the supplied inputs and installed tools; Blender4.5.3 LTS and FFmpeg are available. The three comparison targets are BABYZEN YOYO2 with its6+ seat unit, original Bugaboo Butterfly and Joolz Aer+. Match source model and configuration identifiers before applying dimensions or instructions. The project brief is simulated. Treat its one-arm-occupied use conditions and numeric limits as future design requirements, distinct from observed facts and source product specifications. Inspect complete folding and unfolding actions. When footage changes camera setup, do not infer missing transfers, unseen hand actions or elapsed round-trip timing across the edit. Treat general mechanism and hand-tool references as methods whose application needs justification. Hidden original mechanisms remain unknown; digital inspection does not validate production loads, locking reliability, stability or compliance.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `design-review.pdf`, `design-model.zip`, `operation-demo.mp4`.\n",
+  "recipient": "The product development team at its concept review meeting",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Compare all products' actions, grip/support changes and state confirmation with source intervals and model-specific references. Separate observation, user differences and interpretation; explain transfer limits.",
-        "Use action, flow and component diagrams to explain the complete operation, alternatives and tradeoffs. Link choices to observations, constraints and model parts; resolve consequential source conflicts."
-      ],
-      "format": "pdf",
       "path": "design-review.pdf",
-      "purpose": "Concise illustrated concept review for the development meeting."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Provide editable major parts, motion relationships and operating points, plus a neutral export. Source critical dimensions and label new geometry or undocumented internals as assumptions.",
-        "Implement the complete operation and retained functions, making retention, support and intermediate clearance inspectable through repeatable motion checks; identify load/locking performance requiring later validation."
-      ],
-      "format": "other",
       "path": "design-model.zip",
-      "purpose": "Editable concept model with neutral export and concise inspection instructions."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Show the carrying/stored state through deployment and confirmation back to storage, making available hands, supports, operating points and retention changes visible.",
-        "Match the model and review book. Show critical intermediate poses and label unresolved steps; skipped difficult actions or a static model turntable cannot substitute for the operation."
-      ],
-      "format": "mp4",
       "path": "operation-demo.mp4",
-      "purpose": "Model-based demonstration of complete deployment and storage."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Reconcile continuous actions, dimensions and use conditions, trading handling convenience against retention and motion space. Video supplies grip transitions and intermediate dependencies missing from specifications.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Three target products, five operating videos, two to three supporting-material groups and three delivery items. Scope is an engineering concept for review; do not claim reconstruction of hidden original mechanisms or validated production performance."
+  "assessed_artifacts": [
+    "design-review.pdf",
+    "operation-demo.mp4"
   ],
-  "flexible_preferences": [
-    "Prefer comparable strollers, carts or similar products with complete repeated use. Select tools and object type around available evidence."
-  ],
-  "id": "folding-product-redesign",
-  "input_requirements": [
-    "Five operating videos covering three comparable products: one continuous deployment/storage cycle each, plus two complementary views, repeated uses or conditions. Preserve preparation, support and retries.",
-    "A simulated brief defining available hands, supports, start/end states, retained functions and dimensional limits; complete model-matched dimensional/operating originals and references on mechanisms, retention, handling and clearance.",
-    "One modeling-and-animation SKILL.md and at least two distinct real archive distractors, such as a nearby-model specification and older-configuration manual, retaining identifiers. Source essential dimensions; undocumented internals remain unknown."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a product development team, compare three folding products and design an easier-to-operate concept for a specified scenario, such as solo use with one hand occupied. Deliver an illustrated review, editable mechanism model and complete operation demonstration.",
-  "occupation": "Industrial product designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-24",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines handling burdens and the proposed sequence; one demonstrator's performance is not a universal user finding.",
-      "description": "Continuous use reveals grip changes, support, release order, deployment, storage and any adjustments across the three products.",
-      "id": "handling-and-action-order"
-    },
-    {
-      "decision_impact": "Connects operating evidence and sourced dimensions to mechanism, retention and clearance decisions that static product images cannot establish.",
-      "description": "Relative motion, state confirmation, occupied space and potential interference evolve through intermediate poses.",
-      "id": "folding-motion-and-feedback"
+      "path": "design-model.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Handling analysis, folding-mechanism concept design and motion demonstration"
+  "task_sha256": "73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

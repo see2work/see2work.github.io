@@ -1,88 +1,52 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "launch-photography",
+  "website_task_id": "launch-photography",
+  "display_metadata": {
+    "workflow": "Launch picture selection and campaign visual design",
+    "occupation": "Photographer",
+    "domain": "Media & communication",
+    "scenario_en": "Journalism & visual communication",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a photographer. Create launch imagery for Northbank Science Museum's simulated NIGHT LAUNCH campaign. Develop a coherent print and web campaign that makes the launch compelling to the museum's audience, with an editable master and an editorial handoff that makes your picture choices reproducible. Start with the editable campaign brief at `inputs/campaign/campaign-brief.html`; it sets the fictional event, approved copy, publication sizes and brand conditions.\n\nYour work is for the publicity editor at the simulated Northbank Science Museum.\n\n- Produce the A4 campaign poster specified in `inputs/campaign/campaign-brief.html`, using a photograph extracted from the supplied launch videos. Retain the approved copy and branding, clear reserved copy areas, the stated trim/bleed and safe margins, and at least 150 effective ppi from actual retained source pixels at the placed crop size.\n- Create a 1600 by 600 pixel desktop banner with the brief's required copy, logo, credit, text area and safe margin. Choose the source image and crop so that the launch subject, useful context and event information remain readable at the intended size.\n- Create an 800 by 1000 pixel mobile banner, recomposed for its distinct canvas and reserved information area. Retain the required information and a recognizable launch subject while keeping the campaign identity consistent with the other layouts.\n- Provide one editable SVG master with clearly named poster, desktop and mobile layout groups. Keep embedded source photographs, crop paths, text and logo objects separately editable, use the supplied Noto fonts, and make the master reproduce the delivered layouts.\n- Give the publicity editor a concise selection handoff locating adopted frames and credible alternatives by source filename and exact timestamp or native frame index. Compare neighboring moments and the two independent same-launch camera perspectives, explain timing, subject/background, crop and copy-placement tradeoffs across the three formats, and show retained crop pixels and placed-size calculations for the print image. State whether a common photograph works across the campaign and explain any justified image changes. Include the master group dimensions and export method so the editor can reproduce the files.\n\nUse English for working notes, intermediate files and final deliverables. Work offline with the supplied files and installed local tools; source URLs record provenance. Extract campaign photographs only from the supplied launch videos. Preserve each image's actual subject and environment relationships through the permitted crop, exposure and colour adjustments. Follow the brief's source acknowledgements and the supplied image-use guidance. The museum, programme and brand are simulated, and no creator or agency endorsement is implied.\nDelivery settings for `web-banner-desktop.png`: width: 1600; height: 600.\nDelivery settings for `web-banner-mobile.png`: width: 800; height: 1000.\nDelivery settings for `campaign-master.svg`: editable text required: True.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `launch-poster.pdf`, `web-banner-desktop.png`, `web-banner-mobile.png`, `campaign-master.svg`, `selection-handoff.pdf`.\n",
+  "recipient": "the publicity editor at the simulated Northbank Science Museum",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Serve the theme and approved copy/branding, meeting print dimensions, bleed/margins and effective resolution at the actual crop size."
-      ],
-      "format": "pdf",
       "path": "launch-poster.pdf",
-      "purpose": "Print-ready campaign poster."
-    },
-    {
-      "acceptance_criteria": [
-        "Meet desktop pixel and text-area specifications while retaining the subject, useful context and campaign identity."
-      ],
-      "format": "other",
-      "path": "web-banner-desktop.png",
-      "purpose": "Desktop campaign banner."
-    },
-    {
-      "acceptance_criteria": [
-        "Recompose for the mobile dimensions with a recognizable subject, legible information and identity consistent with the other layouts."
-      ],
-      "format": "other",
-      "path": "web-banner-mobile.png",
-      "purpose": "Mobile campaign banner."
-    },
-    {
-      "acceptance_criteria": [
-        "Keep photographs, crops, text and logos independently editable, with embedded images and usable fonts; reproduce the delivered layouts."
-      ],
-      "format": "other",
-      "path": "campaign-master.svg",
-      "purpose": "Editable master for all three layouts."
-    },
-    {
-      "acceptance_criteria": [
-        "Locate adopted frames and credible alternatives by source/time, explaining timing, camera, crop, pixel and copy-placement tradeoffs across layouts."
-      ],
       "format": "pdf",
-      "path": "selection-handoff.pdf",
-      "purpose": "Supporting editorial selection handoff."
-    }
-  ],
-  "difficulty_rationale": "Compare fleeting moments and independent views, then reconcile visual impact with usable pixels and incompatible layout proportions. Without video, neither the source photographs nor these temporal comparisons are available.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use photographs from the supplied launch footage, preserving each image's actual subject/environment relationship through permitted crop, exposure and color adjustments."
-  ],
-  "flexible_preferences": [
-    "Prefer native 4K or higher and substantial continuous coverage. Another thematically relevant launch may broaden selection after same-launch camera coverage is met.",
-    "Choose final print/web specifications from publication needs and source pixels; a shared campaign image is preferred when it works across layouts."
-  ],
-  "id": "j03-f1",
-  "input_requirements": [
-    "Continuous launch footage with complementary cameras, including two independent views of the same launch. All videos are picture-selection evidence.",
-    "An editable campaign brief specifying audience, theme, approved copy, date/venue, print and web dimensions, text areas, branding and credits; reusable SVG logo and licensed fonts.",
-    "Complete official mission information, a composition reference, applicable image-use guidance and one production SKILL.md for frame extraction and multi-format artwork.",
-    "Two real publicity-archive distractors, such as another mission's media record and an earlier public event's promotional page."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 1080,
-  "min_width": 1920,
-  "objective": "For a simulated science museum campaign, select launch photographs and produce a print poster, desktop/mobile banners and editable master. Resolve timing, composition, crop and image-quality tradeoffs for the publicity editor.",
-  "occupation": "Photographer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-31",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 4,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines which neighboring moment is visually effective and usable.",
-      "description": "Continuous liftoff shots reveal changes in vehicle position, plume, highlights, blur and occlusion.",
-      "id": "launch-moments"
+      "assessment": "Assessed"
     },
     {
-      "decision_impact": "Determines whether one image serves all layouts or another view/moment is needed; the source photographs exist only in the videos.",
-      "description": "Independent cameras reveal different subject scales, backgrounds and text/crop space, with comparable same-launch intervals.",
-      "id": "camera-and-crop"
+      "path": "web-banner-desktop.png",
+      "format": "png",
+      "assessment": "Assessed"
+    },
+    {
+      "path": "web-banner-mobile.png",
+      "format": "png",
+      "assessment": "Assessed"
+    },
+    {
+      "path": "campaign-master.svg",
+      "format": "svg",
+      "assessment": "Assessed"
+    },
+    {
+      "path": "selection-handoff.pdf",
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "workflow": "Launch picture selection and campaign visual design"
+  "assessed_artifacts": [
+    "launch-poster.pdf",
+    "web-banner-desktop.png",
+    "web-banner-mobile.png",
+    "campaign-master.svg",
+    "selection-handoff.pdf"
+  ],
+  "excluded_artifacts": [],
+  "task_sha256": "c602ce614419f75e22af5501fb2f886b22240220ef669a5ba1cd855e949eac09",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

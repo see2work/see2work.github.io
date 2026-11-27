@@ -1,1 +1,1355 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v100-082","a800_task_slug":"v100-082","card_internal_id":"v100-082","card_id_matches_task_id":true,"domain":"商业与运营","scenario_id":"S14","scenario":"商业决策与专业服务","scenario_en":"Business decisions & services","occupation":"Post-production supervisor","workflow":"First-flight production resource allocation","objective":"Allocate a small review/production budget across actual first-flight screening and interpretation work,using observed states and source-version issues to justify selected and deferred tasks. This is an authored aviation museum/archive commission using an already inspected real project collection.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":2,"decision_chain_depth":1,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":1,"version_or_conflict_resolution":0},"evidence_ids":["air-state","commission-conditions","flight-log-row1","ground-before","mission-measurements","model-catalog","model-geometry","reconstruction-boundary","return-state","rise-state","source-clock-boundary","video-identity"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Same actual source player clock; selected visual states ordered without claiming synchronized mission timestamps.","relation":"precedes","source":"ground-before","status":"confirmed","target":"rise-state"},{"rationale":"Compare supported recorded flight-state spans;their sampled coverage overlaps,so no strict nonoverlapping temporal interval edge is claimed.","relation":"compares","source":"rise-state","status":"confirmed","target":"air-state"},{"rationale":"Compare supported recorded flight-state spans;their sampled coverage overlaps,so no strict nonoverlapping temporal interval edge is claimed.","relation":"compares","source":"air-state","status":"confirmed","target":"return-state"},{"rationale":"Authentic target event context/attributed producer metrics apply to this first-flight recording; visible states still require inspection.","relation":"applies","source":"video-identity","status":"confirmed","target":"air-state"},{"rationale":"Authentic target event context/attributed producer metrics apply to this first-flight recording; visible states still require inspection.","relation":"applies","source":"mission-measurements","status":"confirmed","target":"air-state"},{"rationale":"Authentic target event context/attributed producer metrics apply to this first-flight recording; visible states still require inspection.","relation":"applies","source":"flight-log-row1","status":"confirmed","target":"air-state"},{"rationale":"Original publisher catalog identifies the acquired native model and2025version.","relation":"applies","source":"model-catalog","status":"confirmed","target":"model-geometry"},{"rationale":"Later representational model is usable for a clearly schematic illustration of observed flight states,not exact2021hardware recovery.","relation":"applies","source":"model-geometry","status":"confirmed","target":"air-state"},{"rationale":"Two authentic producer records agree on first-flight3m/39.1s;preserve attribution rather than pixel-derived claims.","relation":"supports","source":"mission-measurements","status":"confirmed","target":"flight-log-row1"},{"rationale":"Current43splayer,old57sdescriptionand39.1smissionduration are different scoped quantities,not automatically contradictions in actual flight measurements.","relation":"compares","source":"source-clock-boundary","status":"confirmed","target":"mission-measurements"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":13,"source_groups":{"asset_010a9dbb57342e3ee546bd2d":["df9a18bb7bd20416aba09cf52e6e947adb16c7de0365cf8efd0b8e868efa5d0d"],"asset_54b0fbece08d6a8733bb96f2":["dcf0b9e59eb8cb805e484c17f9cab8d56b5a03ca92f2facf708be59c45bf4e11"],"asset_7f62908a9be1f789bb349212":["c92976a7a8a685e9cb59136d12b4b791bd275eda493539b089c78e2b82af90a5"],"asset_c80aaba122cc6a2f594283f0":["9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5"],"asset_e67c2bf7d43d3b3037fa3403":["7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb"],"asset_f866825d5c3107e0242a8883":["c4e62bc2806ac3b73ec617f78d522b6045c6f27656b2de25377d021b313a9314"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":10,"tier":"medium","video_seconds":43.0}},"difficulty_rationale_from_task_card":"Initial difficulty follows actual state comparisons,cross-file log/source/model-version scope,professional selection/tradeoffs and native production,not file count or missing physical calibration.","deliverables":[{"acceptance_criteria":["Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.","Make named native output practical for its recipient with useful editable/replayable structures and local assets.","Retain useful source/player identity and support limits."],"format":"xlsx","path":"review-allocation.xlsx","purpose":"Editable six-candidate production/review plan with live totals/feasibility formulas and two materially different feasible allocations."},{"acceptance_criteria":["A limit of20productionhoursand10reviewhoursisanexplicitnewcommissioncondition;showtwofeasibleallocationswithseparatelivetotals.","Make named native output practical for its recipient with useful editable/replayable structures and local assets.","Retain useful source/player identity and support limits."],"format":"docx","path":"producer-brief.docx","purpose":"Illustrated recipient brief connecting actual recorded image priorities,tradeoffs and revision decisions."}],"input_summary":{"files":10,"videos":1,"bytes":35522620},"rubric_summary":{"items":11,"polarities":{"positive":9,"negative":2},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"95674a5813e9743e96fbd5a4300f62bbca1f65d90d19e1955ffa18d8f3f7dc8d","recorded_package":"task_eaaafe4b04150fce27556128","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v100-082/construction/task-card.json","instructions":"tasks/v100-082/TASK.md","rubric":"tasks/v100-082/rubric.json","construction_difficulty":"tasks/v100-082/construction/generated-design.json","input_manifest":"tasks/v100-082/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.","Make named native output practical for its recipient with useful editable/replayable structures and local assets.","Retain useful source/player identity and support limits."],"format":"xlsx","path":"review-allocation.xlsx","purpose":"Editable six-candidate production/review plan with live totals/feasibility formulas and two materially different feasible allocations."},{"acceptance_criteria":["A limit of20productionhoursand10reviewhoursisanexplicitnewcommissioncondition;showtwofeasibleallocationswithseparatelivetotals.","Make named native output practical for its recipient with useful editable/replayable structures and local assets.","Retain useful source/player identity and support limits."],"format":"docx","path":"producer-brief.docx","purpose":"Illustrated recipient brief connecting actual recorded image priorities,tradeoffs and revision decisions."}],"difficulty_rationale":"Initial difficulty follows actual state comparisons,cross-file log/source/model-version scope,professional selection/tradeoffs and native production,not file count or missing physical calibration.","distractor_count_min":2,"duration":null,"fixed_constraints":["Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.","A limit of20productionhoursand10reviewhoursisanexplicitnewcommissioncondition;showtwofeasibleallocationswithseparatelivetotals."],"flexible_preferences":["Different supported source views,comparison wording,edit intervals,layouts,allocations,schemas and implementation routes are acceptable."],"id":"v100-082","input_limits":{"max_files":12,"max_images":2,"max_records":10,"min_files":5,"min_images":0,"min_records":3},"input_requirements":["Original first-flight recording and its authentic source/version record.","Original mission release/native flight log and later native public craft model with original catalog record.","Two genuine related but different-flight/mission-era archive records plus explicitly authored commission and generic offline methods."],"max_search_rounds":5,"min_height":540,"min_width":960,"objective":"Allocate a small review/production budget across actual first-flight screening and interpretation work,using observed states and source-version issues to justify selected and deferred tasks. This is an authored aviation museum/archive commission using an already inspected real project collection.","occupation":"Post-production supervisor","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Published telemetry and model geometry do not establish actual chosen view framing or complete core observed-image production choices.","description":"Actual recorded low,rising,airborne and returning craft/ground image relationships and useful source-player comparisons.","id":"flight-observed-states"},{"decision_impact":"The output must distinguish observed image relationships from published physical measurements and new production choices.","description":"Actual visible flight-state order and bounded comparison against authentic source/version/mission records.","id":"image-versus-source-scope"}],"workflow":"First-flight production resource allocation"},"instructions":"You are a post-production supervisor. Allocate a small review/production budget across actual first-flight screening and interpretation work,using observed states and source-version issues to justify selected and deferred tasks.\n\nYour work is for a museum and moving-image archive production team.\n\n- Allocate a small review/production budget across actual first-flight screening and interpretation work,using observed states and source-version issues to justify selected and deferred tasks. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.\n- Retain useful source/player identity and distinguish observed appearance,attributed mission/log measurements,later model scope and new production choices.\n- Keep the companion aligned with actual source observations,locators and the delivered primary outcome.\n- Illustrated recipient brief connecting actual recorded image priorities,tradeoffs and revision decisions. A limit of20productionhoursand10reviewhoursisanexplicitnewcommissioncondition;showtwofeasibleallocationswithseparatelivetotals.\n- Meet named native output,editability,local dependencies and explicit commissioned media/production constraints.\n\nWork offline in English. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs. A limit of20productionhoursand10reviewhoursisanexplicitnewcommissioncondition;showtwofeasibleallocationswithseparatelivetotals. Keep useful original-player references and distinguish actual image observations,source-stated context,later representational assets and newly authored production.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `review-allocation.xlsx`, `producer-brief.docx`.\n","rubric":{"task_id":"v100-082","task_sha256":"95674a5813e9743e96fbd5a4300f62bbca1f65d90d19e1955ffa18d8f3f7dc8d","artifacts":["review-allocation.xlsx","producer-brief.docx"],"criteria":[{"reference_ids":["ground-before","rise-state","air-state","return-state","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"至少六项工作候选各关联具体首飞画面或版本问题，而不是通用后期工种列表","statement":"至少六项工作候选各关联具体首飞画面或版本问题，而不是通用后期工种列表。","yes_if":"至少六项工作候选各关联具体首飞画面或版本问题，而不是通用后期工种列表。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"至少六项工作候选各关联具体首飞画面或版本问题，而不是通用后期工种列表。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"至少两项优先级取舍比较具体来源差异或版本风险，并说明保留或延期工作的收益与代价","statement":"至少两项优先级取舍比较具体来源差异或版本风险，并说明保留或延期工作的收益与代价。","yes_if":"至少两项优先级取舍比较具体来源差异或版本风险，并说明保留或延期工作的收益与代价。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"至少两项优先级取舍比较具体来源差异或版本风险，并说明保留或延期工作的收益与代价。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R16"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["commission-conditions","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"表格保留所选与可行替代两种有差异的方案","statement":"表格保留所选与可行替代两种有差异的方案。","yes_if":"表格保留所选与可行替代两种有差异的方案。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"表格保留所选与可行替代两种有差异的方案。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R19"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["commission-conditions","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"被推迟的候选有源相关的代价与后续触发条件","statement":"被推迟的候选有源相关的代价与后续触发条件。","yes_if":"被推迟的候选有源相关的代价与后续触发条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"被推迟的候选有源相关的代价与后续触发条件。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R22"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["commission-conditions","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P01","stage":2,"polarity":"positive","title":"被推迟的候选有源相关的代价与后续触发条件","statement":"被推迟的候选有源相关的代价与后续触发条件。","yes_if":"被推迟的候选有源相关的代价与后续触发条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["producer-brief.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"被推迟的候选有源相关的代价与后续触发条件。","criterion_origin":{"v6_ids":["F02-N05"],"retained_sources":["R22"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["ground-before","rise-state","air-state","return-state","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P02","stage":2,"polarity":"positive","title":"简报插图能让收件人看到至少关键取舍的真实状态差异","statement":"简报插图能让收件人看到至少关键取舍的真实状态差异。","yes_if":"简报插图能让收件人看到至少关键取舍的真实状态差异。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["producer-brief.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"简报插图能让收件人看到至少关键取舍的真实状态差异。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R23"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["commission-conditions","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P05","stage":2,"polarity":"positive","title":"简报建议与工作表当前两组公式结果、延期项目一致","statement":"简报建议与工作表当前两组公式结果、延期项目一致。","yes_if":"简报建议与工作表当前两组公式结果、延期项目一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":["producer-brief.docx"],"requires":["evidence:F01-P05"],"professional_focus":"简报建议与工作表当前两组公式结果、延期项目一致。","criterion_origin":{"v6_ids":["F01-N08"],"retained_sources":["R25"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["ground-before","return-state","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P06","stage":2,"polarity":"positive","title":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异","statement":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","yes_if":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","criterion_origin":{"v6_ids":["F01-N10"],"retained_sources":["R33"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["ground-before","return-state","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P03","stage":2,"polarity":"positive","title":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异","statement":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","yes_if":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["producer-brief.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"两方案产物差异可由具体首尾状态和解释任务追踪，而非只有工时差异。","criterion_origin":{"v6_ids":["F02-N08"],"retained_sources":["R33"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F02-D01","F01-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F02-D01","title":"首飞资料的时钟与测量来源混淆","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。"},{"error_id":"F01-D01","title":"生产与审查容量被合并或混算","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。"}]},{"reference_ids":["source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-D01","stage":2,"polarity":"negative","title":"首飞资料的时钟与测量来源混淆","statement":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。","error_trigger":"工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。","allowed_case":"保持来源归属与有限图像比较的制作选择不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：工作建议使用错误文件时钟定位，或把任务记录高度/时长当作画面测量，并据此安排不可能的精密制作。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保持来源归属与有限图像比较的制作选择不触发。","target_artifacts":["producer-brief.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-D01"],"professional_focus":"首飞资料的时钟与测量来源混淆","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v100-082:F02-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05","R07","R09","R10"],"retired_v6_criteria":["F02-N01","F02-N02","F02-N03","F02-N04"]},"procedure":"只检查 producer-brief.docx 是否出现“首飞资料的时钟与测量来源混淆”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["commission-conditions","source-clock-boundary","video-identity","mission-measurements","flight-log-row1","reconstruction-boundary"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"生产与审查容量被合并或混算","statement":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。","error_trigger":"任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。","allowed_case":"分别核算两类容量并允许不同制作范围的替代方案不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：任一方案把20小时生产和10小时审查当作可互换池、混入天数/费用，或将该模拟容量当作首飞历史数据。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分别核算两类容量并允许不同制作范围的替代方案不触发。","target_artifacts":["review-allocation.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"生产与审查容量被合并或混算","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v100-082:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R20","R21","R24","R26"],"retired_v6_criteria":["F01-N04","F01-N05","F01-N07","F02-N07","F01-N09"]},"procedure":"只检查 review-allocation.xlsx 是否出现“生产与审查容量被合并或混算”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v100-082.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"ground-before":{"id":"ground-before","source_label":"First_flight_original.webm","publisher":"NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons","version":"Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription","basis":"observation","locator":{"end_seconds":8.0,"kind":"video","sample_seconds":[0.0,2.0,4.0,6.0,8.0],"start_seconds":0.0},"summary":"At0s the small craft is low near lower-center foreground, legs reaching the sandy surface, with rocky terrain and a ridge behind it. Early2/4/6/8s samples remain low in the original frame.","scope":"sampled_instants_only","limitations":["Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.","The small craft limits component-level resolution; digital enlargement does not create original detail."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","sha256":"31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0","time_seconds":0.0},{"path":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","sha256":"d8f1425765b4e79725e531d1c91542bf4995153b00d14f69a20363dc9ed8e7ca","time_seconds":2.0},{"path":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","sha256":"b3b0fc518d6c63dd80581263ed06794ec4ce0d875ec3c535ebdc26d1ddfd1101","time_seconds":4.0},{"path":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","sha256":"2284d295630baa80a67334f035d091039444368f7d7b605f68ad866099cd326c","time_seconds":6.0},{"path":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","sha256":"2f6ca8a09472ea169064c1ca99683ccdf773288972d29d33c02faaa5ecd76e42","time_seconds":8.0}],"verification_receipts":[{"source_sha256":"c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7","legacy_source_sha256":"7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":18.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":26.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":28.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"rise-state":{"id":"rise-state","source_label":"First_flight_original.webm","publisher":"NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons","version":"Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription","basis":"observation","locator":{"end_seconds":20.0,"kind":"video","sample_seconds":[12.0,16.0,18.0,20.0],"start_seconds":12.0},"summary":"At12s the craft is visibly higher in the image than at0s; its body/legs are separated above the ground-texture region. At16/18/20s it is higher again. Actual source composition retains a broad sandy field and distant ridge.","scope":"sampled_instants_only","limitations":["Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.","The small craft limits component-level resolution; digital enlargement does not create original detail."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","sha256":"545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7","time_seconds":12.0},{"path":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","sha256":"4f5758aed5538cf87baa7c9cc20b5af60babda308e0d29b14b35ae6e1123abb0","time_seconds":16.0},{"path":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","sha256":"422e77e47169ec8e68aedc03f6756d017a0b66b3030e0c0487ef907b54e6f83d","time_seconds":18.0},{"path":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","sha256":"b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23","time_seconds":20.0}],"verification_receipts":[{"source_sha256":"c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7","legacy_source_sha256":"7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":18.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":26.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":28.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"air-state":{"id":"air-state","source_label":"First_flight_original.webm","publisher":"NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons","version":"Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription","basis":"observation","locator":{"end_seconds":28.0,"kind":"video","sample_seconds":[20.0,22.0,24.0,26.0,28.0],"start_seconds":20.0},"summary":"At20/22/24/26/28s the craft is suspended near the center of the image, well above its earlier lower foreground position; legs/body and rotor-like horizontal blur are visible. Ground features remain below and the image contains no numeric altitude/RPMoverlay.","scope":"sampled_instants_only","limitations":["Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.","The small craft limits component-level resolution; digital enlargement does not create original detail."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","sha256":"b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23","time_seconds":20.0},{"path":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","sha256":"89914b5fbd88258e57921277b4eb1b2fb76dc1ea2b08967601746e0ea10d2ff6","time_seconds":22.0},{"path":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","sha256":"5fc9a750da610df944c5e5864d30c3c0dc47fc6e421e4ae616e0a0bf3d22dd0d","time_seconds":24.0},{"path":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","sha256":"79fa8a19e97ab7b36004a072246ed4adedd192e83f1e98e08a7db2af05001e74","time_seconds":26.0},{"path":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","sha256":"99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e","time_seconds":28.0}],"verification_receipts":[{"source_sha256":"c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7","legacy_source_sha256":"7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":18.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":26.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":28.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"return-state":{"id":"return-state","source_label":"First_flight_original.webm","publisher":"NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons","version":"Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription","basis":"observation","locator":{"end_seconds":42.0,"kind":"video","sample_seconds":[28.0,32.0,34.0,38.0,40.0,42.0],"start_seconds":28.0},"summary":"At32/34s the craft is lower than in the20/28s airborne samples. At38/40/42s it is again low in the foreground near its initial ground region. The selected samples support a return-to-ground visual sequence, not a unique physical trajectory recovered from the recording.","scope":"sampled_instants_only","limitations":["Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.","The small craft limits component-level resolution; digital enlargement does not create original detail."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","sha256":"99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e","time_seconds":28.0},{"path":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","sha256":"6925bf1929495a9f3c4a394bcfd0bd13f20c815872a8be93b7d31326bb52b522","time_seconds":32.0},{"path":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","sha256":"bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902","time_seconds":34.0},{"path":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","sha256":"45fbe11852b8b31084b8bf23f11d8337f14af5df08c4313c46da75fd3882b09d","time_seconds":38.0},{"path":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","sha256":"d37b5d5e41d9463a1c7e81e9a9063a8bd686be4277c11e30cafc61fe5462f847","time_seconds":40.0},{"path":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","sha256":"2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40","time_seconds":42.0}],"verification_receipts":[{"source_sha256":"c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7","legacy_source_sha256":"7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":18.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":26.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":28.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"source-clock-boundary":{"id":"source-clock-boundary","source_label":"First_flight_media_record.html","publisher":"Wikimedia Commons / NASA JPL source attribution","version":"Original acquired2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Original file"},"summary":"The actual original-file record now lists43seconds and30.24MB, while its original summary still calls the video00:57. The acquired actual stream is43seconds/1280x720/31707633bytes. This is a genuine version/description mismatch, not39.1seconds of flight measured from this player.","scope":"native_locator_only","limitations":["Old description duration and actual current stream are not interchangeable; no unverified retiming model is supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"video-identity":{"id":"video-identity","source_label":"First_flight_media_record.html","publisher":"Wikimedia Commons / NASA JPL source attribution","version":"Original acquired2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Summary"},"summary":"The native source record identifies the19April2021Ingenuity first-flight view, creditsNASA/JPL-Caltech/ASU/MSSS,and preservesJPL/Caltechusage conditions and credit/no-endorsement boundaries.","scope":"native_locator_only","limitations":["A download is not blanket permission for all incorporated or adjacent materials."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"mission-measurements":{"id":"mission-measurements","source_label":"NASA_first_flight_release.html","publisher":"NASA / JPL-Caltech","version":"Original acquired2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"The solar-powered helicopter"},"summary":"The contemporary NASA release states altimeter-based3m maximum altitude,30secondstablehoverand39.1secondstotalflight. It identifies an autonomous flight rather than live Earth joystick control. These are attributed source measurements/claims, not new pixel measurements.","scope":"native_locator_only","limitations":["This does not specify a unique map between every current video frame and flight telemetry or a recoverable rotorRPM."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"flight-log-row1":{"id":"flight-log-row1","source_label":"Ingenuity_flight_log.pdf","publisher":"NASA / JPL-Caltech","version":"Original4page flight log acquired2026-11-03; URL folder not publication date","basis":"source_claim","locator":{"kind":"page","page":1},"summary":"ActualPDFpage1first-flight row gives flight1,sol58,19April2021,0m horizontal distance,3m maximum altitude,0m/s maximum groundspeed and39.1seconds atWrightBrothersField. Flight3row on that same page has25April,100m,5m,2m/s,80.3s.","scope":"native_locator_only","limitations":["Log row is a retrospective producer record;0horizontal-distanceentrydoes not prove every instantaneous lateral motion is exactly zero. Publicationdate is not established by URL folder."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"reconstruction-boundary":{"id":"reconstruction-boundary","source_label":"First_flight_original.webm","publisher":"NASA/JPL-Caltech/ASU/MSSS via Wikimedia Commons","version":"Current Commons original43s1280x720VP9/31707633bytes; not old57sdescription","basis":"unknown","locator":{"end_seconds":42.0,"kind":"video","sample_seconds":[0.0,12.0,20.0,34.0,42.0],"start_seconds":0.0},"summary":"The actual2Dshot and later static asset do not uniquely establish physical depth/path, camera calibration, original rotor speed or precise video-to-telemetry synchronization. A useful production may illustrate the observed state order with explicitly schematic geometry/timing.","scope":"sampled_instants_only","limitations":["Unrecoverable quantities are not hidden mandatory targets or evidence of high model difficulty."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","sha256":"31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0","time_seconds":0.0},{"path":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","sha256":"545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7","time_seconds":12.0},{"path":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","sha256":"b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23","time_seconds":20.0},{"path":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","sha256":"bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902","time_seconds":34.0},{"path":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","sha256":"2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40","time_seconds":42.0}],"verification_receipts":[{"source_sha256":"c09dce7839b58b5daaf897b4a6686dd69e74ffb831b5bd8f2c9bd9f18db067f7","legacy_source_sha256":"7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-0.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-0.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":2.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-2.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-2.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":4.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-4.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-4.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-6.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-6.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-8.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-12.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-12.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-16.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":18.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-18.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-18.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":20.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-20.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-20.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-22.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-24.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":26.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-26.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-26.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":28.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-28.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-28.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-32.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-34.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-34.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-38.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-40.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-40.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0},{"seconds":42.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7f0f00964ad23adf7e8e-42.000.jpg","published_image":"reference-images/c09dce7839b58b5daaf8-42.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.docx","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Commissioned flight image production"},"summary":"The recipient commissions named native outputs with actual image-comparison and professional production conditions. Any budget,description rate or picture hold is an explicitly authored working condition,not an external case fact.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:review-allocation.xlsx","artifact":"review-allocation.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:producer-brief.docx","artifact":"producer-brief.docx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:review-allocation.xlsx","artifact":"review-allocation.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:review-allocation.xlsx","artifact":"review-allocation.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:producer-brief.docx","artifact":"producer-brief.docx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:producer-brief.docx","artifact":"producer-brief.docx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["producer-brief.docx"],"comparison_artifacts":[],"procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["producer-brief.docx"],"comparison_artifacts":[],"procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":["producer-brief.docx"],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 review-allocation.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["producer-brief.docx"],"comparison_artifacts":[],"procedure":"只读检查 producer-brief.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-D01","stage":2,"criterion_id":"F02-D01","target_artifacts":["producer-brief.docx"],"comparison_artifacts":[],"procedure":"只检查 producer-brief.docx 是否出现“首飞资料的时钟与测量来源混淆”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["review-allocation.xlsx"],"comparison_artifacts":[],"procedure":"只检查 review-allocation.xlsx 是否出现“生产与审查容量被合并或混算”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F02-P01","F02-P02","F01-P05","F01-P06","F02-P03","F02-D01","F01-D01"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["review-allocation.xlsx","producer-brief.docx"],"artifact_groups":[{"id":"F01","artifact":"review-allocation.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-D01"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06"],"negative_criteria":["F01-D01"]},{"id":"F02","artifact":"producer-brief.docx","type":".docx","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-D01"],"positive_criteria":["F02-P01","F02-P02","F02-P03"],"negative_criteria":["F02-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F02-N01","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N02","sources":["R07"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R20"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R21"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R24"],"disposition":"negative_only"},{"v6_id":"F02-N07","sources":["R24"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R26"],"disposition":"negative_only"}],"positive_count":9,"negative_count":2,"functional_count":0}},"input_manifest":[{"task_id":"v100-082","path":"inputs/Ingenuity/media/First_flight_original.webm","size_bytes":31707545,"kind":"video","sha256":"3be3de55d8c53a8b7bd06863accbe81327ae91ba80a00f9492ae382d55cc5d13","recorded_asset_id":"asset_e67c2bf7d43d3b3037fa3403"},{"task_id":"v100-082","path":"inputs/Ingenuity/assets/Ingenuity.glb","size_bytes":2019408,"kind":"nonvideo","sha256":"9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5","recorded_asset_id":"asset_c80aaba122cc6a2f594283f0"},{"task_id":"v100-082","path":"inputs/Ingenuity/records/NASA_model_catalog.html","size_bytes":265492,"kind":"nonvideo","sha256":"df9a18bb7bd20416aba09cf52e6e947adb16c7de0365cf8efd0b8e868efa5d0d","recorded_asset_id":"asset_010a9dbb57342e3ee546bd2d"},{"task_id":"v100-082","path":"inputs/Ingenuity/records/First_flight_media_record.html","size_bytes":128387,"kind":"nonvideo","sha256":"c4e62bc2806ac3b73ec617f78d522b6045c6f27656b2de25377d021b313a9314","recorded_asset_id":"asset_f866825d5c3107e0242a8883"},{"task_id":"v100-082","path":"inputs/Ingenuity/records/NASA_first_flight_release.html","size_bytes":281843,"kind":"nonvideo","sha256":"c92976a7a8a685e9cb59136d12b4b791bd275eda493539b089c78e2b82af90a5","recorded_asset_id":"asset_7f62908a9be1f789bb349212"},{"task_id":"v100-082","path":"inputs/Ingenuity/records/Ingenuity_flight_log.pdf","size_bytes":548273,"kind":"nonvideo","sha256":"dcf0b9e59eb8cb805e484c17f9cab8d56b5a03ca92f2facf708be59c45bf4e11","recorded_asset_id":"asset_54b0fbece08d6a8733bb96f2"},{"task_id":"v100-082","path":"inputs/Ingenuity/library/Third_flight_image_record.html","size_bytes":268239,"kind":"nonvideo","sha256":"be262d9efdac2c7f17e4097cbe20bbd4ab1475138b1eff4592bad23392db6ecd","recorded_asset_id":"asset_552ef0b70821e6f247dd0f6a"},{"task_id":"v100-082","path":"inputs/Ingenuity/library/Ingenuity_legacy_2024.html","size_bytes":264485,"kind":"nonvideo","sha256":"f3e44a03ce2b0bd73956eef9c0b7cbbe782a6962544af9c353138356abbfc280","recorded_asset_id":"asset_403a85e40338291b950a472c"},{"task_id":"v100-082","path":"inputs/briefs/commission.docx","size_bytes":37345,"kind":"nonvideo","sha256":"9a758f4ecbd5980562b82ca9f6ebe1c2de06769173adfcda555e3e77f422c7cc","recorded_asset_id":"asset_0a17620f18195695befb09b6"},{"task_id":"v100-082","path":"inputs/production-skill/SKILL.md","size_bytes":1603,"kind":"nonvideo","sha256":"ad0dfecce28de3afea1798735b6a674afa8c4d743fa3c7386763045316a9be15","recorded_asset_id":"asset_643b22ee0736efc174e12377"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v100-082",
+    "scenario_id": "S14",
+    "scenario_en": "Business decisions & services",
+    "occupation": "Post-production supervisor",
+    "workflow": "First-flight production resource allocation",
+    "difficulty": "basic",
+    "release_task_id": "first-flight-resource-allocation",
+    "a800_task_slug": "first-flight-resource-allocation",
+    "domain": "Business & operations",
+    "objective": "You are a post-production supervisor. Allocate a small review/production budget across actual first-flight screening and interpretation work, using observed states and source-version issues to justify selected and deferred tasks.",
+    "recipient": "a museum and moving-image archive production team",
+    "deliverables": [
+      {
+        "path": "review-allocation.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "producer-brief.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 10,
+      "videos": 1,
+      "bytes": 35522604
+    },
+    "rubric_summary": {
+      "items": 11,
+      "polarities": {
+        "positive": 9,
+        "negative": 2
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "e507ad1245ed958a0499ad8bdd2646e1d61fe395898b480a696f2c6fcd3d461d",
+      "rubric_sha256": "c0bd57b8539120e6c4d1a440f44ea873f1db2dcdc7fec95edb608be87293f9d8"
+    },
+    "paths": {
+      "task_card": "tasks/v100-082/construction/task-card.json",
+      "instructions": "tasks/v100-082/TASK.md",
+      "rubric": "tasks/v100-082/rubric.json",
+      "input_manifest": "tasks/v100-082/construction/input-manifest.json",
+      "input_sources": "tasks/v100-082/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "first-flight-resource-allocation",
+    "website_task_id": "v100-082",
+    "display_metadata": {
+      "workflow": "First-flight production resource allocation",
+      "occupation": "Post-production supervisor",
+      "domain": "Business & operations",
+      "scenario_en": "Business decisions & services",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a post-production supervisor. Allocate a small review/production budget across actual first-flight screening and interpretation work, using observed states and source-version issues to justify selected and deferred tasks.\n\nYour work is for a museum and moving-image archive production team.\n\n- Allocate a small review/production budget across actual first-flight screening and interpretation work, using observed states and source-version issues to justify selected and deferred tasks. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.\n- Retain useful source/player identity and distinguish observed appearance, attributed mission/log measurements, later model scope and new production choices.\n- Keep the companion aligned with actual source observations, locators and the delivered primary outcome.\n- Illustrated recipient brief connecting actual recorded image priorities, tradeoffs and revision decisions. A limit of 20 production hours and 10 review hours is an explicit condition of the new commission; showtwofeasibleallocationswithseparatelivetotals.\n- Meet named native output, editability, local dependencies and explicit commissioned media/production constraints.\n\nWork offline in English. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs. A limit of 20 production hours and 10 review hours is an explicit condition of the new commission; showtwofeasibleallocationswithseparatelivetotals. Keep useful original-player references and distinguish actual image observations, source-stated context, later representational assets and newly authored production.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `review-allocation.xlsx`, `producer-brief.docx`.\n",
+    "recipient": "a museum and moving-image archive production team",
+    "deliverables": [
+      {
+        "path": "review-allocation.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "producer-brief.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "review-allocation.xlsx",
+      "producer-brief.docx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "e507ad1245ed958a0499ad8bdd2646e1d61fe395898b480a696f2c6fcd3d461d",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a post-production supervisor. Allocate a small review/production budget across actual first-flight screening and interpretation work, using observed states and source-version issues to justify selected and deferred tasks.\n\nYour work is for a museum and moving-image archive production team.\n\n- Allocate a small review/production budget across actual first-flight screening and interpretation work, using observed states and source-version issues to justify selected and deferred tasks. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs.\n- Retain useful source/player identity and distinguish observed appearance, attributed mission/log measurements, later model scope and new production choices.\n- Keep the companion aligned with actual source observations, locators and the delivered primary outcome.\n- Illustrated recipient brief connecting actual recorded image priorities, tradeoffs and revision decisions. A limit of 20 production hours and 10 review hours is an explicit condition of the new commission; showtwofeasibleallocationswithseparatelivetotals.\n- Meet named native output, editability, local dependencies and explicit commissioned media/production constraints.\n\nWork offline in English. Use six footage-specific work candidates and two substantive source-dependent prioritisation tradeoffs. A limit of 20 production hours and 10 review hours is an explicit condition of the new commission; showtwofeasibleallocationswithseparatelivetotals. Keep useful original-player references and distinguish actual image observations, source-stated context, later representational assets and newly authored production.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `review-allocation.xlsx`, `producer-brief.docx`.\n",
+  "rubric": {
+    "task_id": "first-flight-resource-allocation",
+    "task_sha256": "e507ad1245ed958a0499ad8bdd2646e1d61fe395898b480a696f2c6fcd3d461d",
+    "artifacts": [
+      "review-allocation.xlsx",
+      "producer-brief.docx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "ground-before",
+          "rise-state",
+          "air-state",
+          "return-state",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least six work candidates must be associated with specific first-flight scenes or version issues, rather than a generic post-production role list.",
+        "statement": "At least six work candidates must be associated with specific first-flight scenes or version issues, rather than a generic post-production role list.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "At least six work candidates must be associated with specific first-flight scenes or version issues, rather than a generic post-production role list.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least two priority trade-offs compare specific source differences or version risks, and explain the benefits and costs of retaining or deferring work.",
+        "statement": "At least two priority trade-offs compare specific source differences or version risks, and explain the benefits and costs of retaining or deferring work.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "At least two priority trade-offs compare specific source differences or version risks, and explain the benefits and costs of retaining or deferring work.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The table retains two distinct options: the selected one and a feasible alternative.",
+        "statement": "The table retains two distinct options: the selected one and a feasible alternative.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The table retains two distinct options: the selected one and a feasible alternative.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "statement": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "statement": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The cost associated with delayed candidate sources and subsequent trigger conditions",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-before",
+          "rise-state",
+          "air-state",
+          "return-state",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Brief illustrations allow the recipient to see the true state differences of at least the key trade-offs.",
+        "statement": "Brief illustrations allow the recipient to see the true state differences of at least the key trade-offs.",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Brief illustrations allow the recipient to see the true state differences of at least the key trade-offs.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The briefing recommendation aligns with the current two-group formula results and deferred items in the worksheet.",
+        "statement": "The briefing recommendation aligns with the current two-group formula results and deferred items in the worksheet.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "producer-brief.docx"
+        ],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "The briefing recommendation aligns with the current two-group formula results and deferred items in the worksheet.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-before",
+          "return-state",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "statement": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-before",
+          "return-state",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "statement": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Differences between the two solution outputs can be traced through specific start/end states and explanation tasks, rather than solely through time differences.",
+        "excluded_error_ids": [
+          "F02-D01",
+          "F01-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F02-D01",
+            "title": "Clock data from the first flight was conflated with measurement sources.",
+            "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this."
+          },
+          {
+            "error_id": "F01-D01",
+            "title": "Production and review capacities were merged or calculated together",
+            "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Clock data from the first flight was conflated with measurement sources.",
+        "statement": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this.",
+        "error_trigger": "The submission uses an incorrect file clock for positioning, treats task record height/duration as screen measurements, and schedules impossible precision production based on this.",
+        "allowed_case": "The submission may make production choices based on limited image comparisons, provided it preserves source attribution.",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-D01"
+        ],
+        "professional_focus": "Clock data from the first flight was conflated with measurement sources.",
+        "error_key": "first-flight-resource-allocation:F02-D01",
+        "procedure": "Inspect producer-brief.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "source-clock-boundary",
+          "video-identity",
+          "mission-measurements",
+          "flight-log-row1",
+          "reconstruction-boundary"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Production and review capacities were merged or calculated together",
+        "statement": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data.",
+        "error_trigger": "Any proposal treats 20 hours of production and 10 hours of review as interchangeable pools, mixes them into days/costs, or treats this simulated capacity as first-flight historical data.",
+        "allowed_case": "The submission may account for the two types of capacity separately and offer alternatives with different production scopes.",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Production and review capacities were merged or calculated together",
+        "error_key": "first-flight-resource-allocation:F01-D01",
+        "procedure": "Inspect review-allocation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:review-allocation.xlsx",
+        "artifact": "review-allocation.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:producer-brief.docx",
+        "artifact": "producer-brief.docx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:review-allocation.xlsx",
+        "artifact": "review-allocation.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:review-allocation.xlsx",
+        "artifact": "review-allocation.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:producer-brief.docx",
+        "artifact": "producer-brief.docx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:producer-brief.docx",
+        "artifact": "producer-brief.docx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [
+          "producer-brief.docx"
+        ],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect producer-brief.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-D01",
+        "stage": 2,
+        "criterion_id": "F02-D01",
+        "target_artifacts": [
+          "producer-brief.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect producer-brief.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "review-allocation.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review-allocation.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "ground-before": {
+        "id": "ground-before",
+        "source_label": "First_flight_original.webm",
+        "locator": {
+          "end_seconds": 8.0,
+          "kind": "video",
+          "sample_seconds": [
+            0.0,
+            2.0,
+            4.0,
+            6.0,
+            8.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "At0s the small craft is low near lower-center foreground, legs reaching the sandy surface, with rocky terrain and a ridge behind it. Early2/4/6/8s samples remain low in the original frame.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+          "The small craft limits component-level resolution; digital enlargement does not create original detail."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-0.000.jpg",
+            "sha256": "31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0",
+            "time_seconds": 0.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-2.000.jpg",
+            "sha256": "d8f1425765b4e79725e531d1c91542bf4995153b00d14f69a20363dc9ed8e7ca",
+            "time_seconds": 2.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-4.000.jpg",
+            "sha256": "b3b0fc518d6c63dd80581263ed06794ec4ce0d875ec3c535ebdc26d1ddfd1101",
+            "time_seconds": 4.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-6.000.jpg",
+            "sha256": "2284d295630baa80a67334f035d091039444368f7d7b605f68ad866099cd326c",
+            "time_seconds": 6.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-8.000.jpg",
+            "sha256": "2f6ca8a09472ea169064c1ca99683ccdf773288972d29d33c02faaa5ecd76e42",
+            "time_seconds": 8.0
+          }
+        ]
+      },
+      "rise-state": {
+        "id": "rise-state",
+        "source_label": "First_flight_original.webm",
+        "locator": {
+          "end_seconds": 20.0,
+          "kind": "video",
+          "sample_seconds": [
+            12.0,
+            16.0,
+            18.0,
+            20.0
+          ],
+          "start_seconds": 12.0
+        },
+        "summary": "At12s the craft is visibly higher in the image than at0s; its body/legs are separated above the ground-texture region. At16/18/20s it is higher again. Actual source composition retains a broad sandy field and distant ridge.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+          "The small craft limits component-level resolution; digital enlargement does not create original detail."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-12.000.jpg",
+            "sha256": "545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7",
+            "time_seconds": 12.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-16.000.jpg",
+            "sha256": "4f5758aed5538cf87baa7c9cc20b5af60babda308e0d29b14b35ae6e1123abb0",
+            "time_seconds": 16.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-18.000.jpg",
+            "sha256": "422e77e47169ec8e68aedc03f6756d017a0b66b3030e0c0487ef907b54e6f83d",
+            "time_seconds": 18.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-20.000.jpg",
+            "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+            "time_seconds": 20.0
+          }
+        ]
+      },
+      "air-state": {
+        "id": "air-state",
+        "source_label": "First_flight_original.webm",
+        "locator": {
+          "end_seconds": 28.0,
+          "kind": "video",
+          "sample_seconds": [
+            20.0,
+            22.0,
+            24.0,
+            26.0,
+            28.0
+          ],
+          "start_seconds": 20.0
+        },
+        "summary": "At20/22/24/26/28s the craft is suspended near the center of the image, well above its earlier lower foreground position; legs/body and rotor-like horizontal blur are visible. Ground features remain below and the image contains no numeric altitude/RPMoverlay.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+          "The small craft limits component-level resolution; digital enlargement does not create original detail."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-20.000.jpg",
+            "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+            "time_seconds": 20.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-22.000.jpg",
+            "sha256": "89914b5fbd88258e57921277b4eb1b2fb76dc1ea2b08967601746e0ea10d2ff6",
+            "time_seconds": 22.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-24.000.jpg",
+            "sha256": "5fc9a750da610df944c5e5864d30c3c0dc47fc6e421e4ae616e0a0bf3d22dd0d",
+            "time_seconds": 24.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-26.000.jpg",
+            "sha256": "79fa8a19e97ab7b36004a072246ed4adedd192e83f1e98e08a7db2af05001e74",
+            "time_seconds": 26.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-28.000.jpg",
+            "sha256": "99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e",
+            "time_seconds": 28.0
+          }
+        ]
+      },
+      "return-state": {
+        "id": "return-state",
+        "source_label": "First_flight_original.webm",
+        "locator": {
+          "end_seconds": 42.0,
+          "kind": "video",
+          "sample_seconds": [
+            28.0,
+            32.0,
+            34.0,
+            38.0,
+            40.0,
+            42.0
+          ],
+          "start_seconds": 28.0
+        },
+        "summary": "At32/34s the craft is lower than in the20/28s airborne samples. At38/40/42s it is again low in the foreground near its initial ground region. The selected samples support a return-to-ground visual sequence, not a unique physical trajectory recovered from the recording.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Only sampled visible states, not uniquely recovered physical3Dtrajectory, exact onset/landing clock or rotorRPM.",
+          "The small craft limits component-level resolution; digital enlargement does not create original detail."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-28.000.jpg",
+            "sha256": "99d959047cbb23f5c30d9b4158ec1d341dea37205ed64c9a94cfb4abafa9f18e",
+            "time_seconds": 28.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-32.000.jpg",
+            "sha256": "6925bf1929495a9f3c4a394bcfd0bd13f20c815872a8be93b7d31326bb52b522",
+            "time_seconds": 32.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-34.000.jpg",
+            "sha256": "bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902",
+            "time_seconds": 34.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-38.000.jpg",
+            "sha256": "45fbe11852b8b31084b8bf23f11d8337f14af5df08c4313c46da75fd3882b09d",
+            "time_seconds": 38.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-40.000.jpg",
+            "sha256": "d37b5d5e41d9463a1c7e81e9a9063a8bd686be4277c11e30cafc61fe5462f847",
+            "time_seconds": 40.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-42.000.jpg",
+            "sha256": "2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40",
+            "time_seconds": 42.0
+          }
+        ]
+      },
+      "source-clock-boundary": {
+        "id": "source-clock-boundary",
+        "source_label": "First_flight_media_record.html",
+        "locator": {
+          "kind": "section",
+          "section": "Original file"
+        },
+        "summary": "The actual original-file record now lists43seconds and30.24MB, while its original summary still calls the video00:57. The acquired actual stream is43seconds/1280x720/31707633bytes. This is a genuine version/description mismatch, not39.1seconds of flight measured from this player.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Old description duration and actual current stream are not interchangeable; no unverified retiming model is supplied."
+        ],
+        "images": []
+      },
+      "video-identity": {
+        "id": "video-identity",
+        "source_label": "First_flight_media_record.html",
+        "locator": {
+          "kind": "section",
+          "section": "Summary"
+        },
+        "summary": "The native source record identifies the19April2021Ingenuity first-flight view, creditsNASA/JPL-Caltech/ASU/MSSS, and preservesJPL/Caltechusage conditions and credit/no-endorsement boundaries.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "A download is not blanket permission for all incorporated or adjacent materials."
+        ],
+        "images": []
+      },
+      "mission-measurements": {
+        "id": "mission-measurements",
+        "source_label": "NASA_first_flight_release.html",
+        "locator": {
+          "kind": "section",
+          "section": "The solar-powered helicopter"
+        },
+        "summary": "The contemporary NASA release states altimeter-based3m maximum altitude,30secondstablehoverand39.1secondstotalflight. It identifies an autonomous flight rather than live Earth joystick control. These are attributed source measurements/claims, not new pixel measurements.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "This does not specify a unique map between every current video frame and flight telemetry or a recoverable rotorRPM."
+        ],
+        "images": []
+      },
+      "flight-log-row1": {
+        "id": "flight-log-row1",
+        "source_label": "Ingenuity_flight_log.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "ActualPDFpage1first-flight row gives flight1,sol58,19April2021,0m horizontal distance,3m maximum altitude,0m/s maximum groundspeed and39.1seconds atWrightBrothersField. Flight3row on that same page has25April,100m,5m,2m/s,80.3s.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Log row is a retrospective producer record;0horizontal-distanceentrydoes not prove every instantaneous lateral motion is exactly zero. Publicationdate is not established by URL folder."
+        ],
+        "images": []
+      },
+      "reconstruction-boundary": {
+        "id": "reconstruction-boundary",
+        "source_label": "First_flight_original.webm",
+        "locator": {
+          "end_seconds": 42.0,
+          "kind": "video",
+          "sample_seconds": [
+            0.0,
+            12.0,
+            20.0,
+            34.0,
+            42.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "The actual2Dshot and later static asset do not uniquely establish physical depth/path, camera calibration, original rotor speed or precise video-to-telemetry synchronization. A useful production may illustrate the observed state order with explicitly schematic geometry/timing.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Unrecoverable quantities are not hidden mandatory targets or evidence of high model difficulty."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-0.000.jpg",
+            "sha256": "31fe8fb29ea2103f63709bdbbf5a409f901a47b191a63959c1d522545aed40e0",
+            "time_seconds": 0.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-12.000.jpg",
+            "sha256": "545f3e353298889d3337078d2da76f763c46565c7570c8a2426805b71b155eb7",
+            "time_seconds": 12.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-20.000.jpg",
+            "sha256": "b53ab86009f79f849fe6debed218f7f55476b7c5623a77c3170c8762ac410b23",
+            "time_seconds": 20.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-34.000.jpg",
+            "sha256": "bbb4bb286c9bc9322f654bcef66a8d0b43614bd39ca335247185265efabe8902",
+            "time_seconds": 34.0
+          },
+          {
+            "path": "reference-evidence/images/c09dce7839b58b5daaf8-42.000.jpg",
+            "sha256": "2ac2648b9dcbdc3e334fb229c3d8d0ad974345f0ff7057cd3a8a8226c6951e40",
+            "time_seconds": 42.0
+          }
+        ]
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.docx",
+        "locator": {
+          "kind": "section",
+          "section": "Commissioned flight image production"
+        },
+        "summary": "The recipient commissions named native outputs with actual image-comparison and professional production conditions. Any budget, description rate or picture hold is an explicitly authored working condition, not an external case fact.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Ingenuity/assets/Ingenuity.glb",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/ingenuity-mars-helicopter/Ingenuity%20Mars%20Helicopter.glb",
+      "source_type": "download_url",
+      "sha256": "9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5",
+      "size_bytes": 2019408,
+      "acquisition_sha256": "9e5a5398ab335eae7d46335085301ce46fb7de052300b645debe8bac6d39f2b5",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/library/Ingenuity_legacy_2024.html",
+      "source_url": "https://science.nasa.gov/resource/the-legacy-of-ingenuity-the-frontier-of-extraterrestrial-flight/",
+      "source_type": "source_page",
+      "sha256": "f3e44a03ce2b0bd73956eef9c0b7cbbe782a6962544af9c353138356abbfc280",
+      "size_bytes": 264485,
+      "acquisition_sha256": "f3e44a03ce2b0bd73956eef9c0b7cbbe782a6962544af9c353138356abbfc280",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/library/Third_flight_image_record.html",
+      "source_url": "https://www.nasa.gov/image-article/perseverances-left-navcam-views-ingenuity-during-third-flight/",
+      "source_type": "source_page",
+      "sha256": "be262d9efdac2c7f17e4097cbe20bbd4ab1475138b1eff4592bad23392db6ecd",
+      "size_bytes": 268239,
+      "acquisition_sha256": "be262d9efdac2c7f17e4097cbe20bbd4ab1475138b1eff4592bad23392db6ecd",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/media/First_flight_original.webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/NASA-MarsIngenuityHelicopter-FirstFlightVideo-20210419.webm",
+      "source_type": "download_url",
+      "sha256": "3be3de55d8c53a8b7bd06863accbe81327ae91ba80a00f9492ae382d55cc5d13",
+      "size_bytes": 31707545,
+      "acquisition_sha256": "7f0f00964ad23adf7e8e5ec92214a25ae400f67e6485c79b3453b2eee61fc9fb",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..43.000000",
+      "matched_rubric_windows_seconds": "0..8|0..42|12..20|20..28|28..42",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/records/First_flight_media_record.html",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NASA-MarsIngenuityHelicopter-FirstFlightVideo-20210419.webm",
+      "source_type": "source_page",
+      "sha256": "c4e62bc2806ac3b73ec617f78d522b6045c6f27656b2de25377d021b313a9314",
+      "size_bytes": 128387,
+      "acquisition_sha256": "c4e62bc2806ac3b73ec617f78d522b6045c6f27656b2de25377d021b313a9314",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/records/Ingenuity_flight_log.pdf",
+      "source_url": "https://science.nasa.gov/wp-content/uploads/2024/06/ingenuity-helicopter-flight-log.pdf",
+      "source_type": "download_url",
+      "sha256": "dcf0b9e59eb8cb805e484c17f9cab8d56b5a03ca92f2facf708be59c45bf4e11",
+      "size_bytes": 548273,
+      "acquisition_sha256": "dcf0b9e59eb8cb805e484c17f9cab8d56b5a03ca92f2facf708be59c45bf4e11",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/records/NASA_first_flight_release.html",
+      "source_url": "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/",
+      "source_type": "source_page",
+      "sha256": "c92976a7a8a685e9cb59136d12b4b791bd275eda493539b089c78e2b82af90a5",
+      "size_bytes": 281843,
+      "acquisition_sha256": "c92976a7a8a685e9cb59136d12b4b791bd275eda493539b089c78e2b82af90a5",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Ingenuity/records/NASA_model_catalog.html",
+      "source_url": "https://science.nasa.gov/3d-resources/ingenuity-mars-helicopter/",
+      "source_type": "source_page",
+      "sha256": "df9a18bb7bd20416aba09cf52e6e947adb16c7de0365cf8efd0b8e868efa5d0d",
+      "size_bytes": 265492,
+      "acquisition_sha256": "df9a18bb7bd20416aba09cf52e6e947adb16c7de0365cf8efd0b8e868efa5d0d",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.docx",
+      "size_bytes": 37315,
+      "sha256": "a28a1c40df0ca5d336368a7e9f3cb020ce56bcb773ae292fab6728df8c9bfae4",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1617,
+      "sha256": "f14564ca0e1e31742d2d7b8d6609f3c384aeea8baf76f55c0b1f9be580141ee5",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

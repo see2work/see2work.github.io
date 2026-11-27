@@ -1,57 +1,28 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "film-clue-investigation-game",
+  "website_task_id": "film-clue-investigation-game",
+  "display_metadata": {
+    "workflow": "Visual clue interpretation, discovery-path design and investigation-game implementation",
+    "occupation": "Software engineer and interactive narrative designer",
+    "domain": "Software & interaction",
+    "scenario_en": "Games & interactive narrative",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `game/index.html`.\n",
+  "recipient": "the producer and content editor at a simulated interactive-content team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Provide a complete local investigation loop with clip search/discovery, viewing, notes, progress feedback and a reachable ending.",
-        "Make evidence connections change understanding through credible different discovery paths and useful anti-dead-end hints; preserve source context and distinguish adaptation from original events.",
-        "Include a non-player maintenance page mapping clues, unlocks and hints to source intervals, with reset/edit instructions and a repeatable full-playthrough check consistent with the game."
-      ],
-      "format": "other",
       "path": "game/index.html",
-      "purpose": "Playable offline game with editable code/data/media and separate maintenance material inside game/."
+      "format": "html",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Transform a full film's distributed visual information into active discovery and implement consistent content/progress states. Without video, plot summaries cannot establish the required visual clues or clip-boundary decisions.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep one coherent source narrative and one complete game product. Separate developer answers from the player experience; fictional material remains identified as fiction."
+  "assessed_artifacts": [
+    "game/index.html"
   ],
-  "flexible_preferences": [
-    "Prefer a complete source with rich visual discovery relationships; select search mechanics and visual style within a feasible short-game scope."
-  ],
-  "id": "film-clue-investigation-game",
-  "input_requirements": [
-    "One complete film/case video with distributed visual clues, changing interpretations and sufficient event/ending context.",
-    "A commission defining players, scope and adaptation/ending boundaries; genuine character/project records only where needed.",
-    "Real investigation-game information/discovery design references and one offline game/media production SKILL.md.",
-    "Two real content-archive distractors, such as another title's cast/project sheet and another release/platform's media-delivery specification."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated interactive-content team, adapt a complete mystery film or coherent fictional case video into a short offline investigation game. Players discover and connect filmed clues through active viewing/search; deliver a playable editable product with internal design and maintenance material.",
-  "occupation": "Software engineer and interactive narrative designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-24",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines what players must connect and which explanations have visual support beyond dialogue summaries.",
-      "description": "Actions, object states and spatial/before-after differences provide complementary clues across separated passages.",
-      "id": "distributed-visual-clues"
-    },
-    {
-      "decision_impact": "Determines search/unlock entry points, context, hints and credible alternative discovery paths.",
-      "description": "Later passages change earlier meanings, with clip boundaries affecting premature disclosure.",
-      "id": "revelation-and-context"
-    }
-  ],
-  "workflow": "Visual clue interpretation, discovery-path design and investigation-game implementation"
+  "excluded_artifacts": [],
+  "task_sha256": "b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

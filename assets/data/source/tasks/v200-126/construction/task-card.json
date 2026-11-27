@@ -1,70 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "pouch-sealer-procurement",
+  "website_task_id": "v200-126",
+  "display_metadata": {
+    "workflow": "Three-option small-batch pouch-sealer procurement",
+    "occupation": "Procurement specialist",
+    "domain": "Business & operations",
+    "scenario_en": "Business decisions & services",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a procurement specialist. Compare three genuine vendor-demonstrated pouch-sealer options for this simulated buyer. Deliver an operational selection workbook, editable cost model and conditional purchase/acceptance recommendation.\n\nYour work is for A small-batch dry-parts packaging buyer and operations lead.\n\n- Compare all three candidates using actual source-timed handling observations and applicable native model constraints; make these differences affect feasibility and purchase conditions.\n- Keep model/version differences, actual observations, written instructions and scenario assumptions distinct. Identify unresolved changeover, recovery and seal-quality claims and the evidence needed to close them.\n- Build an editable formula-driven one-year total-cost model for every option from the commissioned inputs, show units and a workload/handling sensitivity, and distinguish planning costs from vendor quotations.\n- Recommend a conditional option, explain tradeoffs across selection and cost workbooks, and give a practical supplier-confirmation and acceptance trial covering throughput, changeover, recovery and quality risks.\n- Deliver readable decision material and native editable XLSX comparisons and formulas with interpretable rows, units and local references.\n\nWork offline in English. Use inputs/Buyer/buyer-planning.xlsx as explicitly simulated business and cost conditions. Compare three distinct options. Treat each vendor demonstration as a separate recording and retain usable source-player locators. Match native specifications to actual model/variant scope. Keep the recommendation conditional where operating performance, model availability or specification applicability requires confirmation; design a practical acceptance trial.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `machine-selection.xlsx`, `cost-model.xlsx`, `recommendation.pdf`.\n",
+  "recipient": "A small-batch dry-parts packaging buyer and operations lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Recommend a machine for small-batch work based on observed operation and total cost. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "machine-selection.xlsx",
-      "purpose": "Primary packaging machine procurement comparison output for the commissioning recipient."
-    },
-    {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
       "format": "xlsx",
-      "path": "cost-model.xlsx",
-      "purpose": "Supporting, reviewable artifact for the packaging machine procurement comparison commission."
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
-      "path": "recommendation.pdf",
-      "purpose": "Supporting, reviewable artifact for the packaging machine procurement comparison commission."
-    }
-  ],
-  "difficulty_rationale": "Integrates separate machine demonstrations, native model/specification scope, workload constraints, formula-driven scenario sensitivity and uncertainty-aware purchase/acceptance decisions. Difficulty is estimated from the selected evidence subgraph after inspection.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Compare three distinct machine options and preserve the editable selection workbook, calculable total-cost workbook and recipient recommendation PDF. The buyer workload, cost assumptions and risk appetite are explicitly simulated.",
-    "Historical vendor demonstrations may be compared using their real dates and model identities; technical applicability and current commercial availability require explicit confirmation. No historical price is a current quotation."
-  ],
-  "flexible_preferences": [],
-  "id": "v200-126",
-  "input_requirements": [
-    "Three complete externally acquired vendor machine demonstrations for distinct hand, foot or conveyor-assisted options, with native manuals/specification records and source identities. Compare distinct options as separate demonstrations rather than pretending a common production trial.",
-    "An editable, explicitly simulated buyer workload and commercial planning assumptions workbook; no fabricated vendor quotation, measured line output or historical maintenance record.",
-    "Two genuine adjacent-model or maintenance archive records with native model identifiers, plus a concise offline production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A procurement specialist must compare three genuine vendor-demonstrated pouch-sealing options for a simulated small-batch operation, build an editable scenario total-cost model and recommend a conditional purchase and acceptance trial based on actual operator handling, compatibility, manual scope and explicit remaining performance gaps.",
-  "occupation": "Procurement specialist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 20,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 4,
-  "video_count_min": 3,
-  "video_requirements": [
+      "path": "cost-model.xlsx",
+      "format": "xlsx",
+      "assessment": "Assessed"
+    },
     {
-      "decision_impact": "Determines operator burden, workflow fit and which vendor claims still require the buyer acceptance trial; native specifications cannot establish how handling is actually demonstrated.",
-      "description": "Readable actual demonstrations showing machine identity, operator handling and repeated sealing or material-handling steps. Locate visible actions and distinguish edited intervals and untested claims.",
-      "id": "case-observations"
+      "path": "recommendation.pdf",
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "workflow": "Three-option small-batch pouch-sealer procurement"
+  "assessed_artifacts": [
+    "machine-selection.xlsx",
+    "cost-model.xlsx",
+    "recommendation.pdf"
+  ],
+  "excluded_artifacts": [],
+  "task_sha256": "5a0656652bd3ad8e24dce1dbdae62f1707ec76621b9d3eb7f566b592303eb379",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

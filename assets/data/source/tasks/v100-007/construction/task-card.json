@@ -1,65 +1,28 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "artemis-museum-briefing",
+  "website_task_id": "v100-007",
+  "display_metadata": {
+    "workflow": "Artemis museum staff briefing",
+    "occupation": "Science engagement producer",
+    "domain": "Education & coaching",
+    "scenario_en": "Classroom & curriculum design",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a science engagement producer. Create an eight-slide editable staff briefing for introducing an Artemis I retrospective. Choose actual visual comparisons and concise presenter notes that help staff explain the journey and respond accurately to visitor interpretations.\n\nYour work is for a museum floor-staff engagement lead.\n\n- Use the actual launch, cabin, spacecraft/lunar and descent imagery to teach a coherent visitor explanation. Staff notes must distinguish direct visible contents, publisher context and meaningful unknowns.\n- Retain usable original source/player locators and distinguish direct observation, publisher context, prospective plans and actual postflight coverage. Resolve adjacent archive applicability, preserve material timing qualifiers and state unknowns without inventing identities or measurements.\n- Keep slide text, picture arrangement and presenter notes editable and internally aligned with the actual displayed views.\n- Deliver exactly eight readable, well-organized native slides with useful actual imagery and practical speaker notes.\n\nWork offline in English. Deliver staff-briefing.pptx with exactly eight editable slides. Include actual source images, concise visitor-facing messages, usable presenter notes and source/player references. Organize a coherent journey or thematic route, retain meaningful source/timing qualifiers, and give flexible guidance for likely visitor questions. Different supported routes and picture choices are acceptable. Original source resolution and actual visual support apply; do not invent missing picture detail or claim unperformed recordings/checks.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `staff-briefing.pptx`.\n",
+  "recipient": "a museum floor-staff engagement lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Build an understandable visitor route with specific visual comparisons and concise presenter notes, preserving source type and visible sequence.",
-        "Keep the native professional result editable and usable offline for its recipient.",
-        "Retain source/time support and relevant uncertainty for consequential case-specific decisions."
-      ],
-      "format": "pptx",
       "path": "staff-briefing.pptx",
-      "purpose": "Eight editable slides with actual source images, presenter notes, a coherent visitor explanation and source-located follow-up guidance."
+      "format": "pptx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial intent: source-qualified visual selection, cross-source alignment and recipient-oriented professional judgment/production. Actual difficulty must follow the inspected evidence subgraph and commissioned work.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Build an understandable visitor route with specific visual comparisons and concise presenter notes, preserving source type and visible sequence.",
-    "Give staff usable guidance for likely visitor interpretations and distinguish visible evidence from producer context."
+  "assessed_artifacts": [
+    "staff-briefing.pptx"
   ],
-  "flexible_preferences": [
-    "Prefer original full publisher files; retain exact offsets for any necessary derived excerpts."
-  ],
-  "id": "v100-007",
-  "input_limits": {
-    "max_files": 10,
-    "max_images": 1,
-    "max_records": 7,
-    "min_files": 7,
-    "min_images": 0,
-    "min_records": 4
-  },
-  "input_requirements": [
-    "Institution-published preflight mission visualization and postflight Artemis I coverage, retaining each original native file and publisher record.",
-    "An authored recipient commission and genuine related archive records whose event/version applicability can be checked.",
-    "A concise generic offline production skill for the primary deliverable."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Prepare an eight-slide editable briefing for museum floor staff who will introduce an Artemis I retrospective. Use actual visual examples to explain the journey and help staff answer what each source view does and does not establish. This is an explicitly authored retrospective commission; no case-specific source observations are assumed before inspection.",
-  "occupation": "Science engagement producer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "The deliverable must rely on visible geometry/action and source-specific selection beyond a textual mission synopsis.",
-      "description": "Actual videos must contain distinguishable views, action states or scene changes that materially affect the recipient decisions and proposed descriptions.",
-      "id": "visual-sequence"
-    },
-    {
-      "decision_impact": "The professional output must align the actual visible sources without treating animation or editorial montage as a single continuous recording.",
-      "description": "A preflight visualization and postflight publication of the same mission provide recoverable source identity, timing and meaningful visual comparison.",
-      "id": "source-alignment"
-    }
-  ],
-  "workflow": "Artemis museum staff briefing"
+  "excluded_artifacts": [],
+  "task_sha256": "8cc29b04109546a5bc04d55b8b72e5fad380a9ed0020844e3acc5e846efe4044",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

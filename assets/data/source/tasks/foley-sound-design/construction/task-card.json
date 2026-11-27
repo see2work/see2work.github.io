@@ -1,65 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "foley-sound-design",
+  "website_task_id": "foley-sound-design",
+  "display_metadata": {
+    "workflow": "Foley, environmental sound and editable mix handoff",
+    "occupation": "Sound engineer for film sound design and Foley",
+    "domain": "Media & communication",
+    "scenario_en": "Sound design",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a film sound designer and Foley editor. Rebuild the sound of the supplied silent short, Coffee Run, for a simulated studio review. Create a restrained, stylized Foley, effects and ambience pass that supports the action, then hand over a synchronized review film and an editable session for later revisions.\n\nYour work is for the director and supervising sound editor at a simulated independent film studio.\n\n- Preserve the full locked picture, its original 24 fps and timing, from picture zero through the final frame. Deliver a synchronized MP4 review with no drift.\n- Match action timing, material and force, with coherent distance, direction, occlusion and ambience across changes in the picture. Keep the mix clean and target -16 LUFS integrated, within 1 LU, with true peak at or below -1 dBTP.\n- Collect a native REAPER session and its media in sound_project.zip. Retain functional tracks, clip edits, routing and spatial/level automation so the session reopens and reproduces the review mix using the installed bundled processors.\n- Include the matching full-length 48 kHz, 24-bit stereo PCM WAV master and concise handover notes in the ZIP. Credit the source materials and explain consequential sync and perspective decisions for the next sound editor.\n\nUse the supplied recordings as an unaligned source palette; editing, layering, time/pitch changes and processing are allowed. Scope covers Foley, effects and ambience, with no added dialogue or music. Use REAPER 7.84 and its bundled processors in the supplied production environment; the complete 7.83 manual covers the required operations. The production skill gives the installed executable and isolated configuration. Work offline within this task workspace using the supplied materials and installed tools. Keep notes, intermediate work and deliverables in English. Picture credit: Coffee Run, (CC) Blender Foundation | studio.blender.org, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); the supplied copy has its audio removed.\nDelivery settings for `sound_redesign.mp4`: width: 1920; height: 804; sample rate: 48000; channels: 2; min duration seconds: 184.54; max duration seconds: 184.63.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `sound_redesign.mp4`, `sound_project.zip`.\n",
+  "recipient": "the director and supervising sound editor at a simulated independent film studio",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Preserve locked picture, frame rate and duration; deliver 48 kHz stereo aligned to picture zero without drift.",
-        "Match action timing, material and force, with coherent distance, direction, occlusion and cross-cut ambience; meet the brief's loudness and clean-mix requirements."
-      ],
-      "format": "mp4",
       "path": "sound_redesign.mp4",
-      "purpose": "Synchronized Foley and environmental-sound review film."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Retain functional tracks, clip edits, routing and spatial/level automation; the collected native session reopens and reproduces the review mix in the specified environment.",
-        "Include the matching full-length 48 kHz, 24-bit stereo PCM WAV master and concise session/credit notes explaining consequential sync and perspective decisions."
-      ],
-      "format": "other",
       "path": "sound_project.zip",
-      "purpose": "Editable sound session, media, mix master and handover."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "difficulty_rationale": "Infer events from motion, adapt a limited sound palette and maintain spatial continuity across cuts. Without the film, the recordings cannot establish this sequence's cue timing or listening perspective.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep picture locked. Scope covers Foley, effects and ambience, with no added dialogue or music; the original soundtrack and existing target sound work stay outside solver inputs."
+  "assessed_artifacts": [
+    "sound_redesign.mp4"
   ],
-  "flexible_preferences": [
-    "Prefer a complete three-to-six-minute film with substantive action and spatial variation, and an installed DAW with included processors. Realistic or restrained stylized sound is acceptable."
-  ],
-  "id": "j06-f3",
-  "input_requirements": [
-    "One silent, visually driven short with varied contacts, motion, spatial changes and cross-cut events; preserve its picture and timing.",
-    "A production brief specifying style, stereo web review, sync origin, loudness and installed DAW/plugins.",
-    "Prefer eight to ten independent WAV/FLAC recordings covering actions and ambience, with a neutral sound/credit inventory and no aligned target cues.",
-    "Complete Foley/sound-design and DAW references, one audio-production SKILL.md, and two real archive distractors such as broadcast and music-master delivery guides."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated film studio, rebuild a short film's sound from silent locked picture. Deliver a synchronized review film and editable multitrack session for director review and later sound revisions.",
-  "occupation": "Sound engineer for film sound design and Foley",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-31",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines onset, duration, rhythm and material treatment unavailable from sound-file labels.",
-      "description": "Continuous picture exposes preparations, contacts, sustained motion and stops across different materials and intensities.",
-      "id": "contact-motion-timing"
-    },
-    {
-      "decision_impact": "Determines spatial processing and sound continuity across cuts; the silent picture supplies the missing cue relationships.",
-      "description": "Source movement, distance, occlusion and camera/environment changes remain visible through connected events.",
-      "id": "perspective-occlusion-continuity"
+      "path": "sound_project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Foley, environmental sound and editable mix handoff"
+  "task_sha256": "43abdd40e3b21e9f091e7a721e57cd896eae770a28942f111049a37ef9fdb2b1",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

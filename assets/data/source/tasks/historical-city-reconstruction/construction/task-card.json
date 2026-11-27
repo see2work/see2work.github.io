@@ -1,90 +1,51 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "historical-city-reconstruction",
+  "website_task_id": "historical-city-reconstruction",
+  "display_metadata": {
+    "workflow": "Archival reconstruction, procedural scene building and interactive cinematography",
+    "occupation": "Technical environment artist",
+    "domain": "Media & communication",
+    "scenario_en": "Animation & spatial creation",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a technical environment artist. Create an inhabited review environment for the northern end of Beijing's Chien Men Street in 1936. Bound the work from the approach to Zhengyangmen Archery Tower to the first west-side connector labeled Lantern St. on the supplied Dorn map. Include that short connector and selected street-facing interiors; use the gate and surrounding skyline as location context. The team will use the environment to review historical interpretation and visual development.\n\nYour work is for the simulated historical-film and exhibition unit.\n\n- Rebuild the bounded 1936 block from a documented bpy entry point using local resources. Expose editable geometry, materials, lighting, actors and cameras; reconcile the period moving views with the dated records and declare unsupported depth or hidden geometry.\n- Provide documented navigation into the main street, connecting lane and selected interiors, viewpoint switching and repeatable human/traffic playback. Base representative action timing and interaction on the period recordings.\n- Deliver the generated editable scene from the same code and configuration. Resolve local dependencies and make the review controls usable after reopening the file.\n- Create cinematic visual realism through credible scale, architectural detail, materials, light, depth and actor/ground contact. Use the surviving-site and cinematic references within their stated historical limits, choosing render settings against the supplied resource brief.\n- Render a cinematic walkthrough from the delivered scene that connects street, lane and interior exploration, changing viewpoints and meaningful human/traffic activity with spatial and temporal continuity.\n- Keep an editable historical-design record linking consequential geometry, props and activity decisions to object IDs and source intervals/pages. Distinguish archival support, later evidence, interpretation and proposed hidden geometry, retaining date and identification uncertainty.\n\nUse English for working notes, code comments, intermediate files and deliverables, preserving necessary original historical labels. Work offline within this workspace using the supplied inputs and installed tools; source URLs are provenance. Treat source shooting dates, publication dates and later alterations separately. Earlier film, modern records and fictional cinema have different applicability; do not present assumed measurements or unobserved interiors as historical findings. Representative human/traffic activity and hidden room layouts may be proposed design choices, clearly distinguished from historical observations. Blender Python is the primary handoff. Generate the scene and walkthrough from the same source/configuration and work within the simulated offline resources in the brief.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `historical-city-code.zip`, `historical-street.blend`, `street-walkthrough.mp4`, `historical-design-record.xlsx`.\n",
+  "recipient": "the simulated historical-film and exhibition unit",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Rebuild the commissioned scene from the supplied local assets through a documented bpy entry point, retaining editable geometry, materials, lighting, activity and camera controls.",
-        "Expose coherent navigation, interior access and viewpoint switching, with parameterized scene choices and repeatable actor/traffic playback."
-      ],
-      "format": "other",
       "path": "historical-city-code.zip",
-      "purpose": "Primary Blender Python source project with configuration, asset manifest and run instructions."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Match the delivered code/configuration and resolve local dependencies; allow reviewers to enter the block, inspect activity and switch viewpoints using documented controls.",
-        "Support cinematic visual realism through credible scale, architectural detail, surface response, lighting, depth and actor/ground contact across commissioned views."
-      ],
-      "format": "other",
       "path": "historical-street.blend",
-      "purpose": "Code-generated interactive review scene."
+      "format": "blend",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Show street-to-interior exploration, changing viewpoints and meaningful human/traffic activity from the delivered scene, preserving spatial and temporal continuity."
-      ],
-      "format": "mp4",
       "path": "street-walkthrough.mp4",
-      "purpose": "Cinematic demonstration of the generated environment."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Link consequential geometry, props and activity decisions to object IDs and source intervals/pages; distinguish archival support, later evidence, interpretation and proposed hidden geometry."
-      ],
-      "format": "xlsx",
       "path": "historical-design-record.xlsx",
-      "purpose": "Supporting historical and modeling decision record for reviewers."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Reconcile incomplete moving views and dated records, implement active space in code, and balance exploration with cinematic presentation. Without video, occlusion relationships and activity timing remain unresolved.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use one city, one bounded block and a declared 1930s date, with a main street, connecting lane and selected accessible interiors. Separate historical observations, representative fictional activity and modeling assumptions.",
-    "Blender code is the primary handoff; the scene and walkthrough must come from it. Use cinematic references for visual direction, with historical geometry and activity grounded separately."
+  "assessed_artifacts": [
+    "historical-street.blend",
+    "street-walkthrough.mp4",
+    "historical-design-record.xlsx"
   ],
-  "flexible_preferences": [
-    "Prefer Beijing when its archival and surviving-site records support the commission; another Chinese city may be selected for stronger coverage. Prefer longer traceable archival sequences and legible scans. Choose interactive and high-quality rendering settings against the supplied production resources."
-  ],
-  "id": "video-grounded-shanghai-city",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Five complementary recordings: three period street/activity sources with locatable spatial overlap, one surviving-architecture recording and one cinematic reference. Select a block and date supported by the archival coverage; later views and fiction have distinct applicability.",
-    "Complete dated map, photograph and building/history records with usable location or scale anchors; original archival labels may remain. Distinguish shooting date, publication date, alterations and uncertain identification.",
-    "Reusable character/prop and material assets, a simulated scope/render-resource brief, an applicable reconstruction reference and one Blender-code production SKILL.md. Retain complete native files and necessary local dependencies.",
-    "Two genuine collection-archive records, such as a differently dated street map and another building's catalog entry. Plan within the fifteen-file ceiling."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 360,
-  "min_width": 640,
-  "objective": "For a simulated historical-film and exhibition team, reconstruct a bounded 1930s Chinese city block as an inhabited, explorable environment. Select the city and block for usable archival coverage, considering Beijing first. Deliver runnable Blender Python code, its generated scene and a cinematic walkthrough for historical and visual-development review.",
-  "occupation": "Technical environment artist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 120,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines spatial relationships and viewpoint-dependent reconstruction choices that isolated photographs and maps leave unresolved.",
-      "description": "Camera movement, parallax, occlusion and repeated landmarks connect street frontage, depth and entrances across archival views.",
-      "id": "spatial-reconstruction"
-    },
-    {
-      "decision_impact": "Determines plausible activity paths, timing, contact and visual staging while separating historical support from later conditions and artistic choices.",
-      "description": "Period recordings show people, vehicles, street occupations and their action order; complementary architecture and cinematography reveal details within their stated scope.",
-      "id": "inhabited-scene"
+      "path": "historical-city-code.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Archival reconstruction, procedural scene building and interactive cinematography"
+  "task_sha256": "ef86e62dfe0fb4aa8caa4ffa3c4f003f63319e184b0bbce0cf0012015c67c3e5",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

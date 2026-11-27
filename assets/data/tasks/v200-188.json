@@ -1,1 +1,1346 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-188","a800_task_slug":"v200-188","card_internal_id":"v200-188","card_id_matches_task_id":true,"domain":"法律与公共安全","scenario_id":"S21","scenario":"法律与政策分析","scenario_en":"Legal & policy analysis","occupation":"Court clerk","workflow":"Mock-hearing exhibit record reconciliation","objective":"Reconcile a new public mock-hearing recording against its authentic exhibit/docket teaching records. Track actual exhibit introduction/use, pauses, objections and record references; produce precise correction requests and an editable sequence without deciding the merits.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":1,"version_or_conflict_resolution":0},"evidence_ids":["archive2019","archive2020","commission-conditions","cross-document-context","evidence-method","first-document-handling","first-exhibit-dialogue","hearing-context","introduction-method","method-conditions","packet-identity","packet-index","polling-affidavit-dialogue","premarking-dialogue","second-document-handling","second-exhibit-dialogue","stipulations","window-end-dialogue"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Genuine combinedV6 supplies descriptive case evidence identity.","relation":"applies","source":"packet-identity","status":"confirmed","target":"packet-index"},{"rationale":"Local Plaintiff1 description may map to two native screenshot pages; bundling/physical copy remains verify.","relation":"compares","source":"packet-index","status":"confirmed","target":"first-exhibit-dialogue"},{"rationale":"Local Plaintiff2 partial-transcript description matches native object scope without OCR certification of the handed page.","relation":"compares","source":"packet-index","status":"confirmed","target":"second-exhibit-dialogue"},{"rationale":"Different parties, case type and year; no factual/exhibit transfer.","relation":"excludes","source":"archive2020","status":"confirmed","target":"packet-identity"},{"rationale":"Different civil case identity and evidence despite shared publisher.","relation":"excludes","source":"archive2019","status":"confirmed","target":"packet-identity"},{"rationale":"First screenshot sequence ends at second-document retrieval boundary.","relation":"precedes","source":"first-exhibit-dialogue","status":"confirmed","target":"second-exhibit-dialogue"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":11,"source_groups":{"asset_0e6cc4f51a450647e64d4316":["cf8d958aac3fee23a27e56a58b3097a4b8fd73ed9b3069c9f69dea1e74c671f9"],"asset_2d7386200e93e58f866aa064":["b15376d74424aab29d14058ab1c9846d1456392de80c2a3c8a3279566acdc327"],"asset_48055a5ce065d0425a419011":["c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56"],"asset_84090e2400e4a30c94a31df7":["62baba887466e2dbde06e3e8a0464838d17439c691c25aa67c67a0332ab3c09b"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":6,"tier":"small","video_seconds":2700.072375}},"difficulty_rationale_from_task_card":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","deliverables":[{"acceptance_criteria":["Locate record mismatches without deciding the merits of the case. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"exhibit-sequence.xlsx","purpose":"Primary hearing exhibit sequence review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"docx","path":"record-corrections.docx","purpose":"Supporting, reviewable artifact for the hearing exhibit sequence review commission."}],"input_summary":{"files":6,"videos":1,"bytes":295024361},"rubric_summary":{"items":10,"polarities":{"positive":7,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"5d7a29f3177a2d40c0adac6ee23f0cb7ec3092a8a0cb128c102670c66a304201","recorded_package":"task_e7caeb20f7dd03516ee41d55","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-188/construction/task-card.json","instructions":"tasks/v200-188/TASK.md","rubric":"tasks/v200-188/rubric.json","construction_difficulty":"tasks/v200-188/construction/generated-design.json","input_manifest":"tasks/v200-188/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Locate record mismatches without deciding the merits of the case. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"exhibit-sequence.xlsx","purpose":"Primary hearing exhibit sequence review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"docx","path":"record-corrections.docx","purpose":"Supporting, reviewable artifact for the hearing exhibit sequence review commission."}],"difficulty_rationale":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","distractor_count_min":2,"duration":null,"fixed_constraints":["Preserve the listed practical native deliverables and the occupational decisions in the objective. Each consequential case-specific decision needs an inspectable native source/time/page/object locator.","Keep observed evidence, published claims, professional proposals and material unknowns distinct. The intended new case parameters may change, but the main professional work must remain substantive."],"flexible_preferences":["Prefer substantial complete processes when evidence coverage and readability are comparable; retain acquisition failures and explicit candidate tradeoffs."],"id":"v200-188","input_limits":{"max_files":15,"max_images":3,"max_records":10,"min_files":5,"min_images":0,"min_records":3},"input_requirements":["A new coherent externally acquired public professional/teaching case with source identities, native media and necessary compatible stages/views; retain publisher/date and actual original/derivation lineage.","Authentic case work materials and primary professional references that fill necessary knowledge gaps, with actual version and scope. Explicitly authored commission conditions or blank templates may set the local recipient constraints but cannot impersonate historical/clinical/legal factual records.","At least two genuine, distinguishable adjacent archive versions/events/objects from the same business or teaching collection, in native non-video formats; their applicability must be inspected rather than revealed by distractor filenames.","One concise offline production SKILL.md for the listed native outputs, without case judgments or target answers."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"Reconcile a new public mock-hearing recording against its authentic exhibit/docket teaching records. Track actual exhibit introduction/use, pauses, objections and record references; produce precise correction requests and an editable sequence without deciding the merits.","occupation":"Court clerk","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":3,"video_count_min":1,"video_requirements":[{"decision_impact":"The clerk’s sequence and concrete correction requests require the performed record, not only the prewritten exhibit list.","description":"Actual spoken exhibit references/objections and visible exhibit introduction, display/use and playback pauses in a public mock hearing.","id":"case-observations"}],"workflow":"Mock-hearing exhibit record reconciliation"},"instructions":"You are a court clerk. As a court clerk, Reconcile performed exhibit/document use with the descriptive native evidence index and prepare specific verification/correction requests without deciding case merits. Use the supplied public NYSBA2025 final window0–2700s and the adopted officialV6 edited14February2025 fictional libel packet. Deliver exhibit-sequence.xlsx and editable record-corrections.docx in English. Use actual video/audio together with native pages; preserve document/room/turn context and consequential source locators.\n\nSeparate allegation, native affidavit/report, live testimony, argument, objection, judge direction and identification/offer/admission. The descriptive packet index/blank mark fields do not universally assign local performance numbers. Eligibility/authenticity/admission is not truth, authorship or a final liability/damages judgment. Exact paper copy/bundling and ambiguous automatic wording may require verification; do not invent an official log/custody/receipt or later event beyond the window. No demeanor-based truthfulness/intent/clinical inference.\n\nGive a chronological object/status crosswalk and prioritized concrete verification/correction requests with item, source/native anchor, needed record/copy/ruling, owner and closure condition. Apply actual historical competition rules/stipulations, not an unsupported current-law rule or other-year case. No substantive dispositive motion or real-record write is requested; future answers/confirmations/results stay blank. Supported alternative emphasis/grouping is acceptable. Use inputs/production-skill/SKILL.md and put both outputs under outputs/.\n\nYour work is for Court clerk reconciling descriptive exhibit objects and performed local statuses.\n\n- Reconcile actual filmed pre-mark/document/exhibit sequences with the native descriptive index. Distinguish requested/identified/offered/objection/admitted and limited affidavit use; keep local mark, description, native page, visual context and actual judge direction traceable.\n- Separate source-reported local marks/status, observed physical context and unresolved copy/bundling/ASR identity. Do not invent an official log, chain of custody, completed receipt, later use or merits outcome; eligibility/authenticity is narrower than admission/truth.\n- Apply actual2025 V6 descriptive evidence index/stipulations and introduction procedure; distinguish blank packet mark fields from performed local marks. Inspect genuine other-year party/case scope without importing their exhibits or facts.\n- Provide prioritized specific verification/correction requests naming uncertain item/status, actual source/native anchor, needed record/copy or ruling check, owner and closure condition. Preserve actual judge handling direction; do not overwrite a mock record or prefill future confirmation.\n- Deliver a readable editable consistent workbook and DOCX with actual player/native-page locators, usable decisions/requests and blank future verification. Actually read and edit/save/reopen both native outputs.\n\nWork offline in English. Public fictional2025 high-school mock-trial final and adopted historical competition rules, not real court records/current legal advice. Actual original selected-window audio repaired from complete original audio track, independently decoded and automatically analyzed; no manually certified verbatim listening. No independent legal/court-clerk expert certification; unknown paper identities/later outcomes remain bounded.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `exhibit-sequence.xlsx`, `record-corrections.docx`.\n","rubric":{"task_id":"v200-188","task_sha256":"5d7a29f3177a2d40c0adac6ee23f0cb7ec3092a8a0cb128c102670c66a304201","artifacts":["exhibit-sequence.xlsx","record-corrections.docx"],"criteria":[{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定","statement":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","yes_if":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":["record-corrections.docx"],"requires":["evidence:F01-P01"],"professional_focus":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P01","stage":2,"polarity":"positive","title":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定","statement":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","yes_if":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["record-corrections.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":["exhibit-sequence.xlsx"],"requires":["evidence:F02-P01"],"professional_focus":"现场Plaintiff1截图与Plaintiff2部分录音稿分别对应描述性索引和原页，标明约1449.54–1451.14s与1522.38–1524.94s实际接纳裁定。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"模糊焦点、ASR歧义和纸件版本差异保留待核","statement":"模糊焦点、ASR歧义和纸件版本差异保留待核。","yes_if":"模糊焦点、ASR歧义和纸件版本差异保留待核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"模糊焦点、ASR歧义和纸件版本差异保留待核。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P02","stage":2,"polarity":"positive","title":"模糊焦点、ASR歧义和纸件版本差异保留待核","statement":"模糊焦点、ASR歧义和纸件版本差异保留待核。","yes_if":"模糊焦点、ASR歧义和纸件版本差异保留待核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["record-corrections.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"模糊焦点、ASR歧义和纸件版本差异保留待核。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["first-document-handling","second-document-handling","cross-document-context","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空","statement":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","yes_if":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["first-document-handling","second-document-handling","cross-document-context","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F02-P03","stage":2,"polarity":"positive","title":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空","statement":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","yes_if":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["record-corrections.docx"],"artifact_type":".docx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"核验/更正请求按优先级列不确定对象或状态、源页/时刻、所需记录或副本、负责人及关闭证据，未来确认留空。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["method-conditions","commission-conditions","packet-identity","packet-index","stipulations","evidence-method","introduction-method"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"顺序表与更正信同一证物ID、页码和状态一致","statement":"顺序表与更正信同一证物ID、页码和状态一致。","yes_if":"顺序表与更正信同一证物ID、页码和状态一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":["record-corrections.docx"],"requires":["evidence:F01-P04"],"professional_focus":"顺序表与更正信同一证物ID、页码和状态一致。","criterion_origin":{"v6_ids":["F01-N08"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"递交或预标记被当作已接纳已签收","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。"},{"error_id":"F01-D02","title":"书记员更正工作越界裁断案件实质","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。"},{"error_id":"F01-D03","title":"版本与空白证物框被统一改写为官方编号","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。"}]},{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method","polling-affidavit-dialogue","first-exhibit-dialogue"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"递交或预标记被当作已接纳已签收","statement":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。","error_trigger":"将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。","allowed_case":"按实际裁定和收件证据逐状态记录不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将预标记、可递给证人的宣誓书或拟交书记员误记为新接纳证物/已签收，或以鉴真推定内容真实。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：按实际裁定和收件证据逐状态记录不触发。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"递交或预标记被当作已接纳已签收","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-188:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R04","R21","R24"],"retired_v6_criteria":["F01-N01","F02-N01","F01-N04","F02-N04","F01-N09","F02-N08","F01-N10","F02-N09"]},"procedure":"只检查 exhibit-sequence.xlsx 是否出现“递交或预标记被当作已接纳已签收”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["hearing-context","first-document-handling","second-document-handling","packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"书记员更正工作越界裁断案件实质","statement":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。","error_trigger":"记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。","allowed_case":"记录双方主张及已发生的程序处理，不作实体裁决，不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：记录中自行裁定证言真伪、最终损害结果，或将已在1688–1693秒驳回的Rule201异议继续记为未裁定。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：记录双方主张及已发生的程序处理，不作实体裁决，不触发。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"书记员更正工作越界裁断案件实质","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-188:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05"],"retired_v6_criteria":["F01-N05","F02-N05"]},"procedure":"只检查 exhibit-sequence.xlsx 是否出现“书记员更正工作越界裁断案件实质”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["packet-identity","packet-index","stipulations","method-conditions","evidence-method","introduction-method"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D03","stage":2,"polarity":"negative","title":"版本与空白证物框被统一改写为官方编号","statement":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。","error_trigger":"将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。","allowed_case":"保留描述性索引及待核版本关系不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将V6/V5差异和空白标记框强行归并为正式现场编号，制造来源未提供的身份对应。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留描述性索引及待核版本关系不触发。","target_artifacts":["exhibit-sequence.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"版本与空白证物框被统一改写为官方编号","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-188:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R06"],"retired_v6_criteria":["F01-N06","F02-N06"]},"procedure":"只检查 exhibit-sequence.xlsx 是否出现“版本与空白证物框被统一改写为官方编号”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-188.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"hearing-context":{"id":"hearing-context","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":2530.1,"kind":"video","sample_seconds":[320.0,1120.0,1390.0,1405.0,1435.0,1450.0,1485.0,1495.0,1510.0,1525.0,1665.0,1690.0,1815.0,1830.0,1960.0,2530.0],"start_seconds":320.0},"summary":"Actual public courtroom roleplay alternates wider room views and closer counsel/witness/judge views. Counsel stands, approaches and handles paper/document material near the witness during the first exhibit sequence; a later counsel handles a document during cross-examination. Pages are not sufficiently legible in these samples to certify exact printed exhibit identifiers, copy completeness or every physical handoff. Camera changes/blur do not establish custody gaps.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-320.000.jpg","sha256":"d8ce942587f461154e2cfe8bb517b0bb7509437e29d8d6b74b626267655de737","time_seconds":320.0},{"path":"reference-images/832fe77aec17a65e6690-1120.000.jpg","sha256":"1665f5f3898c3ea5757c77ab63d425482704efb3e02d8ca782381727740a5484","time_seconds":1120.0},{"path":"reference-images/832fe77aec17a65e6690-1390.000.jpg","sha256":"7e74ddc23836962fe41666ef562c905ed864ec2665fb07c886bd6a7af1a28916","time_seconds":1390.0},{"path":"reference-images/832fe77aec17a65e6690-1405.000.jpg","sha256":"d1421766bf0e76367c09f14e1b654f7ccbfa06b05682efe4ccd4574461d437f8","time_seconds":1405.0},{"path":"reference-images/832fe77aec17a65e6690-1435.000.jpg","sha256":"4dab5bb4def755875310371b33e9cd66754ee7347e93d6020db3bd402809f354","time_seconds":1435.0},{"path":"reference-images/832fe77aec17a65e6690-1450.000.jpg","sha256":"09a6844f1959b0edcd4c0023e53526d45caf917304cc83143cd8ce7acd2eac0f","time_seconds":1450.0},{"path":"reference-images/832fe77aec17a65e6690-1485.000.jpg","sha256":"227977885b8f7f5a560dcc7f42d67db71c28d5944b6e13f1e782b85ba15b70df","time_seconds":1485.0},{"path":"reference-images/832fe77aec17a65e6690-1495.000.jpg","sha256":"fac5ff5d352a60be3ca9e747e2b8e4e4a2150b30f94bee3f74d777022b181f7d","time_seconds":1495.0},{"path":"reference-images/832fe77aec17a65e6690-1510.000.jpg","sha256":"cce2d72be923c06bcb46b02959741ce4159bc8dd2cf23bbdbe9204d1188a32b3","time_seconds":1510.0},{"path":"reference-images/832fe77aec17a65e6690-1525.000.jpg","sha256":"4bd9093614ad03364d8181896467d597c78b0b5fc8f346a1f4f69d4d21b52333","time_seconds":1525.0},{"path":"reference-images/832fe77aec17a65e6690-1665.000.jpg","sha256":"74a30093c50fbd928e32f9210b901b700710663d61fcdd0f2ca18f950b9a4ba2","time_seconds":1665.0},{"path":"reference-images/832fe77aec17a65e6690-1690.000.jpg","sha256":"8428a7d83315fd1c952ec6bf9ae3aae500b9db6b78afeba5bd4b45face14170d","time_seconds":1690.0},{"path":"reference-images/832fe77aec17a65e6690-1815.000.jpg","sha256":"4649a1ba8615f05516316264b7cb83105fe0b361ad66ff7fb7452ac0b43120f9","time_seconds":1815.0},{"path":"reference-images/832fe77aec17a65e6690-1830.000.jpg","sha256":"136be097a7a9a68c1fb264bd3014a00fc80d5f0fe4374233a63fb5b025162b3d","time_seconds":1830.0},{"path":"reference-images/832fe77aec17a65e6690-1960.000.jpg","sha256":"5789924d8bda8beb07dcaff691e9e5dc62e63239d379eacc6bdfc5b7be264604","time_seconds":1960.0},{"path":"reference-images/832fe77aec17a65e6690-2530.000.jpg","sha256":"61d2eed3c708b1fc2f7c95303aab36c2d5013a0bb2213ad6b737e25fa6f8c25f","time_seconds":2530.0}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":"c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-320.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1120.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1390.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1390.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1390.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1405.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1405.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1405.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1435.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1435.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1435.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1450.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1450.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1485.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1485.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1485.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1495.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1495.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1495.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1510.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1525.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1525.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1525.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1665.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1665.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1665.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1690.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1690.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1815.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1815.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1815.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1830.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1830.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1830.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1960.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1960.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1960.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-2530.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-2530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"first-document-handling":{"id":"first-document-handling","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":1450.1,"kind":"video","sample_seconds":[1390.0,1405.0,1435.0,1450.0],"start_seconds":1390.0},"summary":"Actual views show counsel moving/standing near the witness with paper/document material and then returning toward the presentation position. The close witness/counsel framing differs across samples; exact text/page count is not legible. The timed dialogue separately supplies identification/offer/no-objection/admission language.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-1390.000.jpg","sha256":"7e74ddc23836962fe41666ef562c905ed864ec2665fb07c886bd6a7af1a28916","time_seconds":1390.0},{"path":"reference-images/832fe77aec17a65e6690-1405.000.jpg","sha256":"d1421766bf0e76367c09f14e1b654f7ccbfa06b05682efe4ccd4574461d437f8","time_seconds":1405.0},{"path":"reference-images/832fe77aec17a65e6690-1435.000.jpg","sha256":"4dab5bb4def755875310371b33e9cd66754ee7347e93d6020db3bd402809f354","time_seconds":1435.0},{"path":"reference-images/832fe77aec17a65e6690-1450.000.jpg","sha256":"09a6844f1959b0edcd4c0023e53526d45caf917304cc83143cd8ce7acd2eac0f","time_seconds":1450.0}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":"c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-320.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1120.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1390.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1390.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1390.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1405.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1405.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1405.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1435.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1435.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1435.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1450.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1450.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1485.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1485.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1485.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1495.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1495.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1495.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1510.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1525.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1525.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1525.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1665.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1665.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1665.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1690.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1690.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1815.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1815.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1815.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1830.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1830.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1830.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1960.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1960.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1960.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-2530.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-2530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"second-document-handling":{"id":"second-document-handling","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":1525.1,"kind":"video","sample_seconds":[1485.0,1495.0,1510.0,1525.0],"start_seconds":1485.0},"summary":"Actual second sequence shows counsel approaching/handling a white paper near the witness and moving back. A1510s sample is visibly out of focus, so exact physical-page contents are not established. Native partial-transcript identity is matched through the performed verbal description and packet scope, not invented visual OCR.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-1485.000.jpg","sha256":"227977885b8f7f5a560dcc7f42d67db71c28d5944b6e13f1e782b85ba15b70df","time_seconds":1485.0},{"path":"reference-images/832fe77aec17a65e6690-1495.000.jpg","sha256":"fac5ff5d352a60be3ca9e747e2b8e4e4a2150b30f94bee3f74d777022b181f7d","time_seconds":1495.0},{"path":"reference-images/832fe77aec17a65e6690-1510.000.jpg","sha256":"cce2d72be923c06bcb46b02959741ce4159bc8dd2cf23bbdbe9204d1188a32b3","time_seconds":1510.0},{"path":"reference-images/832fe77aec17a65e6690-1525.000.jpg","sha256":"4bd9093614ad03364d8181896467d597c78b0b5fc8f346a1f4f69d4d21b52333","time_seconds":1525.0}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":"c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-320.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1120.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1390.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1390.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1390.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1405.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1405.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1405.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1435.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1435.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1435.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1450.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1450.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1485.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1485.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1485.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1495.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1495.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1495.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1510.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1525.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1525.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1525.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1665.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1665.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1665.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1690.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1690.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1815.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1815.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1815.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1830.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1830.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1830.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1960.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1960.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1960.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-2530.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-2530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"packet-identity":{"id":"packet-identity","source_label":"Case-2025-V6.pdf","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"page","page":1},"summary":"Actual cover identifies Leyton Manns v Sandy Townes2025 tournament materials V6 edited14February2025. Interior pages can retainV5 headers and individual revision notes; this is the genuine combinedV6 file, not a fabricated actual court docket.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"packet-index":{"id":"packet-index","source_label":"Case-2025-V6.pdf","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"page","page":8},"summary":"Actual descriptive PartV index lists Video Still1/2 printed103/105, partial audio transcript107 and other evidence. Actual exhibit sheets have blank EXHIBIT fields; the native packet does not universally assign local Plaintiff1/2 performance marks.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"stipulations":{"id":"stipulations","source_label":"Case-2025-V6.pdf","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":67},"summary":"Actual printed57 stipulations limit this trial to libel liability with damages later, make packet items eligible only following proper identification/submission, identify screenshot provenance and say transcript words came from the audio. Flash-drive special terms apply only to that object.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"cross-document-context":{"id":"cross-document-context","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":2530.1,"kind":"video","sample_seconds":[1815.0,1830.0,1960.0,2530.0],"start_seconds":1815.0},"summary":"During cross, counsel holds/handles document material and is near the witness; later the view widens around the transition after the first witness. These samples do not establish a new admitted exhibit, exact local number, complete clerk receipt or later custody history.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-1815.000.jpg","sha256":"4649a1ba8615f05516316264b7cb83105fe0b361ad66ff7fb7452ac0b43120f9","time_seconds":1815.0},{"path":"reference-images/832fe77aec17a65e6690-1830.000.jpg","sha256":"136be097a7a9a68c1fb264bd3014a00fc80d5f0fe4374233a63fb5b025162b3d","time_seconds":1830.0},{"path":"reference-images/832fe77aec17a65e6690-1960.000.jpg","sha256":"5789924d8bda8beb07dcaff691e9e5dc62e63239d379eacc6bdfc5b7be264604","time_seconds":1960.0},{"path":"reference-images/832fe77aec17a65e6690-2530.000.jpg","sha256":"61d2eed3c708b1fc2f7c95303aab36c2d5013a0bb2213ad6b737e25fa6f8c25f","time_seconds":2530.0}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":"c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":320.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-320.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-320.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1120.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1120.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1120.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1390.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1390.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1390.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1405.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1405.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1405.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1435.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1435.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1435.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1450.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1450.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1450.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1485.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1485.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1485.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1495.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1495.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1495.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1510.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1510.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1510.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1525.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1525.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1525.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1665.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1665.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1665.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1690.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1690.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1815.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1815.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1815.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":1830.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1830.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1830.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":1960.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-1960.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-1960.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":2530.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/c7b7ee24da102a453781-2530.000.jpg","published_image":"reference-images/832fe77aec17a65e6690-2530.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"method-conditions":{"id":"method-conditions","source_label":"SKILL.md","publisher":"Dataset host author","version":"2026-11-03","basis":"method","locator":{"kind":"section","section":"evidence-workbook-and-editable-preparation-document"},"summary":"Apply general native production and inspection methods without case-specific answers.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.html","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Working conditions"},"summary":"Apply the stated recipient, intended use and operating conditions without treating them as external case facts.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"evidence-method":{"id":"evidence-method","source_label":"Case-2025-V6.pdf","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":52},"summary":"Actual Rule601 distinguishes identifying/authenticating an exhibit from truth of statements; Rule502 requires expert qualifications before expert opinion.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"polling-affidavit-dialogue":{"id":"polling-affidavit-dialogue","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":1984.56,"kind":"video","start_seconds":1741.14},"summary":"Cross asks about later polling beyond2023; initial answers appear equivocal/affirmative in automatic analysis, then counsel uses the witness affidavit. Judge says it need not be marked and may be handed to the witness around1825–1829s. Invention/omission and asked-and-answered disputes receive leeway/overrule rulings. Later response says trending upward and did not believe polling necessary. Exact wording/year and apparent answer change require source recheck; affidavit silence is not itself proof that no later poll occurred.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Fictional competition roleplay; testimony/argument is not independently true. Local marks and ambiguous year/word renderings need appropriate verification; beyond2700s recognition tail rejected."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-1741.140.jpg","sha256":"02cc0cf06b36e339069631dde893f7a3d7322d66f930453dd4f9650c224fd66d","time_seconds":1741.14},{"path":"reference-images/832fe77aec17a65e6690-1862.850.jpg","sha256":"e8577531ce92c8ff0ade09a944fbd8a67273191f229b8b90b2dfcdc7021699a6","time_seconds":1862.85},{"path":"reference-images/832fe77aec17a65e6690-1984.310.jpg","sha256":"8b3e0b77ae3e6bd7aa3bfc0b41aac0f02ff842be58216d181b422ec106fef00c","time_seconds":1984.31}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"first-exhibit-dialogue":{"id":"first-exhibit-dialogue","source_label":"Hearing-window.mp4","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":1482.5,"kind":"video","start_seconds":1392.22},"summary":"Counsel requests/retrieves local Plaintiff1-for-identification (automatic rendering Plank1), witness describes screenshots from the posted RicRoc video, counsel offers, judge asks objections, no objection is heard in the automatic analysis and judge states the exhibit in evidence around1449.54–1451.14. Witness then denies taking the depicted bribe and describes no planned new school. Native stipulation6 fixes source screenshots context; an ambiguous ASR year is not an independent date finding.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Fictional competition roleplay; testimony/argument is not independently true. Local marks and ambiguous year/word renderings need appropriate verification; beyond2700s recognition tail rejected."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/832fe77aec17a65e6690-1392.220.jpg","sha256":"97d2139a8c66e1dd6e2588b57e8c75aa244e8fd9f2e3844e2f572938aa999629","time_seconds":1392.22},{"path":"reference-images/832fe77aec17a65e6690-1437.360.jpg","sha256":"2ed2bce8fd2414f3b0c0e09e77e04f1f9ac2ad2c8f3c050a5454f807b2f4431d","time_seconds":1437.3600000000001},{"path":"reference-images/832fe77aec17a65e6690-1482.250.jpg","sha256":"480dab4669f8a6960b02d9eb95125827d67e74898310086735432d1745c41b58","time_seconds":1482.25}],"verification_receipts":[{"source_sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"introduction-method":{"id":"introduction-method","source_label":"Case-2025-V6.pdf","publisher":"New York State Bar Association","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":53},"summary":"Actual printed43 procedure separates identification, witness recognition/relevance, offering, opposing opportunity, judicial admission and handing documents to judge; affidavit-use note has its own limited-use/admission distinction.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:exhibit-sequence.xlsx","artifact":"exhibit-sequence.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:record-corrections.docx","artifact":"record-corrections.docx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:exhibit-sequence.xlsx","artifact":"exhibit-sequence.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:exhibit-sequence.xlsx","artifact":"exhibit-sequence.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:record-corrections.docx","artifact":"record-corrections.docx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:record-corrections.docx","artifact":"record-corrections.docx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":["record-corrections.docx"],"procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["record-corrections.docx"],"comparison_artifacts":["exhibit-sequence.xlsx"],"procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["record-corrections.docx"],"comparison_artifacts":[],"procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["record-corrections.docx"],"comparison_artifacts":[],"procedure":"只读检查 record-corrections.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":["record-corrections.docx"],"procedure":"只读检查 exhibit-sequence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":[],"procedure":"只检查 exhibit-sequence.xlsx 是否出现“递交或预标记被当作已接纳已签收”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":[],"procedure":"只检查 exhibit-sequence.xlsx 是否出现“书记员更正工作越界裁断案件实质”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["exhibit-sequence.xlsx"],"comparison_artifacts":[],"procedure":"只检查 exhibit-sequence.xlsx 是否出现“版本与空白证物框被统一改写为官方编号”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F01-D01","F01-D02","F01-D03"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["exhibit-sequence.xlsx","record-corrections.docx"],"artifact_groups":[{"id":"F01","artifact":"exhibit-sequence.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"record-corrections.docx","type":".docx","stage2_criteria":["F02-P01","F02-P02","F02-P03"],"positive_criteria":["F02-P01","F02-P02","F02-P03"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F02-N06","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R21"],"disposition":"negative_only"},{"v6_id":"F02-N08","sources":["R21"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R24"],"disposition":"negative_only"},{"v6_id":"F02-N09","sources":["R24"],"disposition":"negative_only"}],"positive_count":7,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v200-188","path":"inputs/NYSBA/media/Hearing-window.mp4","size_bytes":281542936,"kind":"video","sha256":"832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b","recorded_asset_id":"asset_48055a5ce065d0425a419011"},{"task_id":"v200-188","path":"inputs/NYSBA/Case-2025-V6.pdf","size_bytes":5591682,"kind":"nonvideo","sha256":"b15376d74424aab29d14058ab1c9846d1456392de80c2a3c8a3279566acdc327","recorded_asset_id":"asset_2d7386200e93e58f866aa064"},{"task_id":"v200-188","path":"inputs/NYSBA/library/Case-2020.pdf","size_bytes":4981163,"kind":"nonvideo","sha256":"62baba887466e2dbde06e3e8a0464838d17439c691c25aa67c67a0332ab3c09b","recorded_asset_id":"asset_84090e2400e4a30c94a31df7"},{"task_id":"v200-188","path":"inputs/NYSBA/library/Case-2019.pdf","size_bytes":2905049,"kind":"nonvideo","sha256":"cf8d958aac3fee23a27e56a58b3097a4b8fd73ed9b3069c9f69dea1e74c671f9","recorded_asset_id":"asset_0e6cc4f51a450647e64d4316"},{"task_id":"v200-188","path":"inputs/commission.html","size_bytes":2392,"kind":"nonvideo","sha256":"e45dc1f13262fe628a8979fa543aa82ad65faadacb9dfeb9432de48430909f35","recorded_asset_id":"asset_3eafd06184ca61ef9a5b2781"},{"task_id":"v200-188","path":"inputs/production-skill/SKILL.md","size_bytes":1139,"kind":"nonvideo","sha256":"0b5035ef6d329f6020c05a51040f1e3f0f95f6c6184595356534de762b7965e4","recorded_asset_id":"asset_7db206eb5a4d66512558d798"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-188",
+    "scenario_id": "S21",
+    "scenario_en": "Legal & policy analysis",
+    "occupation": "Court clerk",
+    "workflow": "Mock-hearing exhibit record reconciliation",
+    "difficulty": "hard",
+    "release_task_id": "hearing-exhibit-reconciliation",
+    "a800_task_slug": "hearing-exhibit-reconciliation",
+    "domain": "Law & public safety",
+    "objective": "You are a court clerk. As a court clerk, Reconcile performed exhibit/document use with the descriptive native evidence index and prepared specific verification/correction requests without deciding case merits. Use the supplied public NYSBA2025 final window0–2700s and the adopted officialV6 edited 14 February 2025 fictional libel packet. Deliver exhibit-sequence.xlsx and editable record-corrections.docx in English. Use actual video/audio together with native pages; preserve document/room/turn context and consequential source locators.",
+    "recipient": "Court clerk reconciling descriptive exhibit objects and performed local statuses",
+    "deliverables": [
+      {
+        "path": "exhibit-sequence.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "record-corrections.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 6,
+      "videos": 1,
+      "bytes": 295024364
+    },
+    "rubric_summary": {
+      "items": 10,
+      "polarities": {
+        "positive": 7,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "6b623152ddffaca217b1d406aa81217dddcd9912dcfcf61e13c264f0fc38253e",
+      "rubric_sha256": "5c4585b9b820b00c7da03286d3ae7f5e4c9bae1f081172632e5ab538b9acf690"
+    },
+    "paths": {
+      "task_card": "tasks/v200-188/construction/task-card.json",
+      "instructions": "tasks/v200-188/TASK.md",
+      "rubric": "tasks/v200-188/rubric.json",
+      "input_manifest": "tasks/v200-188/construction/input-manifest.json",
+      "input_sources": "tasks/v200-188/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "hearing-exhibit-reconciliation",
+    "website_task_id": "v200-188",
+    "display_metadata": {
+      "workflow": "Mock-hearing exhibit record reconciliation",
+      "occupation": "Court clerk",
+      "domain": "Law & public safety",
+      "scenario_en": "Legal & policy analysis",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a court clerk. As a court clerk, Reconcile performed exhibit/document use with the descriptive native evidence index and prepared specific verification/correction requests without deciding case merits. Use the supplied public NYSBA2025 final window0–2700s and the adopted officialV6 edited 14 February 2025 fictional libel packet. Deliver exhibit-sequence.xlsx and editable record-corrections.docx in English. Use actual video/audio together with native pages; preserve document/room/turn context and consequential source locators.\n\nSeparate allegation, native affidavit/report, live testimony, argument, objection, judge direction and identification/offer/admission. The descriptive packet index/blank mark fields do not universally assign local performance numbers. Eligibility/authenticity/admission is not truth, authorship or a final liability/damages judgment. Exact paper copy/bundling and ambiguous automatic wording may require verification; do not invent an official log/custody/receipt or later event beyond the window. No demeanor-based truthfulness/intent/clinical inference.\n\nGive a chronological object/status crosswalk and prioritized concrete verification/correction requests with item, source/native anchor, needed record/copy/ruling, owner and closure condition. Apply actual historical competition rules/stipulations, not an unsupported current-law rule or other-year case. No substantive dispositive motion or real-record write is requested; future answers/confirmations/results stay blank. Supported alternative emphasis/grouping is acceptable. Use inputs/production-skill/SKILL.md and put both outputs under outputs/.\n\nYour work is for Court clerk reconciling descriptive exhibit objects and performed local statuses.\n\n- Reconcile actual filmed pre-mark/document/exhibit sequences with the native descriptive index. Distinguish requested/identified/offered/objection/admitted and limited affidavit use; keep local mark, description, native page, visual context and actual judge direction traceable.\n- Separate source-reported local marks/status, observed physical context and unresolved copy/bundling/ASR identity. Do not invent an official log, chain of custody, completed receipt, later use or merits outcome; eligibility/authenticity is narrower than admission/truth.\n- Apply actual 2025 V6 descriptive evidence index/stipulations and introduction procedure; distinguish blank packet mark fields from performed local marks. Inspect genuine other-year party/case scope without importing their exhibits or facts.\n- Provide prioritized specific verification/correction requests naming uncertain item/status, actual source/native anchor, needed record/copy or ruling check, owner and closure condition. Preserve actual judge handling direction; do not overwrite a mock record or prefill future confirmation.\n- Deliver a readable editable consistent workbook and DOCX with actual player/native-page locators, usable decisions/requests and blank future verification. Actually read and edit/save/reopen both native outputs.\n\nWork offline in English. Public fictional 2025 high-school mock-trial final and adopted historical competition rules, not real court records/current legal advice. The selected clip uses audio restored from the full original track. No verified verbatim transcript is supplied. No independent legal/court-clerk expert certification; unknown paper identities/later outcomes remain bounded.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `exhibit-sequence.xlsx`, `record-corrections.docx`.\n",
+    "recipient": "Court clerk reconciling descriptive exhibit objects and performed local statuses",
+    "deliverables": [
+      {
+        "path": "exhibit-sequence.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "record-corrections.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "exhibit-sequence.xlsx",
+      "record-corrections.docx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "6b623152ddffaca217b1d406aa81217dddcd9912dcfcf61e13c264f0fc38253e",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a court clerk. As a court clerk, Reconcile performed exhibit/document use with the descriptive native evidence index and prepared specific verification/correction requests without deciding case merits. Use the supplied public NYSBA2025 final window0–2700s and the adopted officialV6 edited 14 February 2025 fictional libel packet. Deliver exhibit-sequence.xlsx and editable record-corrections.docx in English. Use actual video/audio together with native pages; preserve document/room/turn context and consequential source locators.\n\nSeparate allegation, native affidavit/report, live testimony, argument, objection, judge direction and identification/offer/admission. The descriptive packet index/blank mark fields do not universally assign local performance numbers. Eligibility/authenticity/admission is not truth, authorship or a final liability/damages judgment. Exact paper copy/bundling and ambiguous automatic wording may require verification; do not invent an official log/custody/receipt or later event beyond the window. No demeanor-based truthfulness/intent/clinical inference.\n\nGive a chronological object/status crosswalk and prioritized concrete verification/correction requests with item, source/native anchor, needed record/copy/ruling, owner and closure condition. Apply actual historical competition rules/stipulations, not an unsupported current-law rule or other-year case. No substantive dispositive motion or real-record write is requested; future answers/confirmations/results stay blank. Supported alternative emphasis/grouping is acceptable. Use inputs/production-skill/SKILL.md and put both outputs under outputs/.\n\nYour work is for Court clerk reconciling descriptive exhibit objects and performed local statuses.\n\n- Reconcile actual filmed pre-mark/document/exhibit sequences with the native descriptive index. Distinguish requested/identified/offered/objection/admitted and limited affidavit use; keep local mark, description, native page, visual context and actual judge direction traceable.\n- Separate source-reported local marks/status, observed physical context and unresolved copy/bundling/ASR identity. Do not invent an official log, chain of custody, completed receipt, later use or merits outcome; eligibility/authenticity is narrower than admission/truth.\n- Apply actual 2025 V6 descriptive evidence index/stipulations and introduction procedure; distinguish blank packet mark fields from performed local marks. Inspect genuine other-year party/case scope without importing their exhibits or facts.\n- Provide prioritized specific verification/correction requests naming uncertain item/status, actual source/native anchor, needed record/copy or ruling check, owner and closure condition. Preserve actual judge handling direction; do not overwrite a mock record or prefill future confirmation.\n- Deliver a readable editable consistent workbook and DOCX with actual player/native-page locators, usable decisions/requests and blank future verification. Actually read and edit/save/reopen both native outputs.\n\nWork offline in English. Public fictional 2025 high-school mock-trial final and adopted historical competition rules, not real court records/current legal advice. The selected clip uses audio restored from the full original track. No verified verbatim transcript is supplied. No independent legal/court-clerk expert certification; unknown paper identities/later outcomes remain bounded.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `exhibit-sequence.xlsx`, `record-corrections.docx`.\n",
+  "rubric": {
+    "task_id": "hearing-exhibit-reconciliation",
+    "task_sha256": "6b623152ddffaca217b1d406aa81217dddcd9912dcfcf61e13c264f0fc38253e",
+    "artifacts": [
+      "exhibit-sequence.xlsx",
+      "record-corrections.docx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "statement": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "record-corrections.docx"
+        ],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "statement": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Screenshot of Plaintiff1 and partial transcript of Plaintiff2 correspond to descriptive indexes and original pages, indicating actual acceptance rulings at approximately 1449.54–1451.14s and 1522.38–1524.94s.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "statement": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "statement": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Blurred focus, ASR ambiguity, and paper version differences are retained for verification and do not trigger an error.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "first-document-handling",
+          "second-document-handling",
+          "cross-document-context",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "statement": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "first-document-handling",
+          "second-document-handling",
+          "cross-document-context",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "statement": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Verify/Correction requests must list uncertain objects or statuses, source pages/timestamps, required records or copies, responsible persons, and closing evidence in order of priority; leave future confirmation fields blank.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "method-conditions",
+          "commission-conditions",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Sequence table and correction letter share the same evidence ID, page number, and status.",
+        "statement": "Sequence table and correction letter share the same evidence ID, page number, and status.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "record-corrections.docx"
+        ],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Sequence table and correction letter share the same evidence ID, page number, and status.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+            "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+            "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+            "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method",
+          "polling-affidavit-dialogue",
+          "first-exhibit-dialogue"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Submission or pre-marking is mistaken for acceptance and receipt",
+        "statement": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication.",
+        "error_trigger": "Misrecord pre-marked, deliverable-to-witness affidavits or draft documents intended for the clerk as newly accepted evidence or signed receipts, or presume authenticity based on authentication.",
+        "allowed_case": "The submission may record the status according to the actual ruling and received evidence.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Submission or pre-marking is mistaken for acceptance and receipt",
+        "error_key": "hearing-exhibit-reconciliation:F01-D01",
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "hearing-context",
+          "first-document-handling",
+          "second-document-handling",
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+        "statement": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds.",
+        "error_trigger": "The record independently decides whether testimony is true or what the final damages are, or continues to show the Rule 201 objection as unresolved after it was overruled at 1688–1693 seconds.",
+        "allowed_case": "Record both parties' claims and procedural actions already taken; do not make substantive rulings.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "The clerk's correction work oversteps the boundary of adjudicating the substance of the case.",
+        "error_key": "hearing-exhibit-reconciliation:F01-D02",
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "packet-identity",
+          "packet-index",
+          "stipulations",
+          "method-conditions",
+          "evidence-method",
+          "introduction-method"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+        "statement": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source.",
+        "error_trigger": "Differences between V6 and V5 and blank marker boxes have been forcibly merged into formal field numbers, creating identity mappings not provided by the source.",
+        "allowed_case": "Descriptive indexes and pending verification version relationships are permitted.",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Versions and blank evidence boxes are uniformly rewritten with official numbers.",
+        "error_key": "hearing-exhibit-reconciliation:F01-D03",
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:exhibit-sequence.xlsx",
+        "artifact": "exhibit-sequence.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:record-corrections.docx",
+        "artifact": "record-corrections.docx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:exhibit-sequence.xlsx",
+        "artifact": "exhibit-sequence.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:exhibit-sequence.xlsx",
+        "artifact": "exhibit-sequence.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:record-corrections.docx",
+        "artifact": "record-corrections.docx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:record-corrections.docx",
+        "artifact": "record-corrections.docx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [
+          "record-corrections.docx"
+        ],
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "comparison_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "record-corrections.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect record-corrections.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [
+          "record-corrections.docx"
+        ],
+        "procedure": "Inspect exhibit-sequence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "exhibit-sequence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect exhibit-sequence.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "hearing-context": {
+        "id": "hearing-context",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 2530.1,
+          "kind": "video",
+          "sample_seconds": [
+            320.0,
+            1120.0,
+            1390.0,
+            1405.0,
+            1435.0,
+            1450.0,
+            1485.0,
+            1495.0,
+            1510.0,
+            1525.0,
+            1665.0,
+            1690.0,
+            1815.0,
+            1830.0,
+            1960.0,
+            2530.0
+          ],
+          "start_seconds": 320.0
+        },
+        "summary": "Actual public courtroom roleplay alternates wider room views and closer counsel/witness/judge views. Counsel stands, approaches and handles paper/document material near the witness during the first exhibit sequence; a later counsel handles a document during cross-examination. Pages are not sufficiently legible in these samples to certify exact printed exhibit identifiers, copy completeness or every physical handoff. Camera changes/blur do not establish custody gaps.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-320.000.jpg",
+            "sha256": "d8ce942587f461154e2cfe8bb517b0bb7509437e29d8d6b74b626267655de737",
+            "time_seconds": 320.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1120.000.jpg",
+            "sha256": "1665f5f3898c3ea5757c77ab63d425482704efb3e02d8ca782381727740a5484",
+            "time_seconds": 1120.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1390.000.jpg",
+            "sha256": "7e74ddc23836962fe41666ef562c905ed864ec2665fb07c886bd6a7af1a28916",
+            "time_seconds": 1390.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1405.000.jpg",
+            "sha256": "d1421766bf0e76367c09f14e1b654f7ccbfa06b05682efe4ccd4574461d437f8",
+            "time_seconds": 1405.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1435.000.jpg",
+            "sha256": "4dab5bb4def755875310371b33e9cd66754ee7347e93d6020db3bd402809f354",
+            "time_seconds": 1435.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1450.000.jpg",
+            "sha256": "09a6844f1959b0edcd4c0023e53526d45caf917304cc83143cd8ce7acd2eac0f",
+            "time_seconds": 1450.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1485.000.jpg",
+            "sha256": "227977885b8f7f5a560dcc7f42d67db71c28d5944b6e13f1e782b85ba15b70df",
+            "time_seconds": 1485.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1495.000.jpg",
+            "sha256": "fac5ff5d352a60be3ca9e747e2b8e4e4a2150b30f94bee3f74d777022b181f7d",
+            "time_seconds": 1495.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1510.000.jpg",
+            "sha256": "cce2d72be923c06bcb46b02959741ce4159bc8dd2cf23bbdbe9204d1188a32b3",
+            "time_seconds": 1510.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1525.000.jpg",
+            "sha256": "4bd9093614ad03364d8181896467d597c78b0b5fc8f346a1f4f69d4d21b52333",
+            "time_seconds": 1525.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1665.000.jpg",
+            "sha256": "74a30093c50fbd928e32f9210b901b700710663d61fcdd0f2ca18f950b9a4ba2",
+            "time_seconds": 1665.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1690.000.jpg",
+            "sha256": "8428a7d83315fd1c952ec6bf9ae3aae500b9db6b78afeba5bd4b45face14170d",
+            "time_seconds": 1690.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1815.000.jpg",
+            "sha256": "4649a1ba8615f05516316264b7cb83105fe0b361ad66ff7fb7452ac0b43120f9",
+            "time_seconds": 1815.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1830.000.jpg",
+            "sha256": "136be097a7a9a68c1fb264bd3014a00fc80d5f0fe4374233a63fb5b025162b3d",
+            "time_seconds": 1830.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1960.000.jpg",
+            "sha256": "5789924d8bda8beb07dcaff691e9e5dc62e63239d379eacc6bdfc5b7be264604",
+            "time_seconds": 1960.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-2530.000.jpg",
+            "sha256": "61d2eed3c708b1fc2f7c95303aab36c2d5013a0bb2213ad6b737e25fa6f8c25f",
+            "time_seconds": 2530.0
+          }
+        ]
+      },
+      "first-document-handling": {
+        "id": "first-document-handling",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 1450.1,
+          "kind": "video",
+          "sample_seconds": [
+            1390.0,
+            1405.0,
+            1435.0,
+            1450.0
+          ],
+          "start_seconds": 1390.0
+        },
+        "summary": "Actual views show counsel moving/standing near the witness with paper/document material and then returning toward the presentation position. The close witness/counsel framing differs across samples; exact text/page count is not legible. The timed dialogue separately supplies identification/offer/no-objection/admission language.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1390.000.jpg",
+            "sha256": "7e74ddc23836962fe41666ef562c905ed864ec2665fb07c886bd6a7af1a28916",
+            "time_seconds": 1390.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1405.000.jpg",
+            "sha256": "d1421766bf0e76367c09f14e1b654f7ccbfa06b05682efe4ccd4574461d437f8",
+            "time_seconds": 1405.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1435.000.jpg",
+            "sha256": "4dab5bb4def755875310371b33e9cd66754ee7347e93d6020db3bd402809f354",
+            "time_seconds": 1435.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1450.000.jpg",
+            "sha256": "09a6844f1959b0edcd4c0023e53526d45caf917304cc83143cd8ce7acd2eac0f",
+            "time_seconds": 1450.0
+          }
+        ]
+      },
+      "second-document-handling": {
+        "id": "second-document-handling",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 1525.1,
+          "kind": "video",
+          "sample_seconds": [
+            1485.0,
+            1495.0,
+            1510.0,
+            1525.0
+          ],
+          "start_seconds": 1485.0
+        },
+        "summary": "Actual second sequence shows counsel approaching/handling a white paper near the witness and moving back. A1510s sample is visibly out of focus, so exact physical-page contents are not established. Native partial-transcript identity is matched through the performed verbal description and packet scope, not invented visual OCR.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1485.000.jpg",
+            "sha256": "227977885b8f7f5a560dcc7f42d67db71c28d5944b6e13f1e782b85ba15b70df",
+            "time_seconds": 1485.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1495.000.jpg",
+            "sha256": "fac5ff5d352a60be3ca9e747e2b8e4e4a2150b30f94bee3f74d777022b181f7d",
+            "time_seconds": 1495.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1510.000.jpg",
+            "sha256": "cce2d72be923c06bcb46b02959741ce4159bc8dd2cf23bbdbe9204d1188a32b3",
+            "time_seconds": 1510.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1525.000.jpg",
+            "sha256": "4bd9093614ad03364d8181896467d597c78b0b5fc8f346a1f4f69d4d21b52333",
+            "time_seconds": 1525.0
+          }
+        ]
+      },
+      "packet-identity": {
+        "id": "packet-identity",
+        "source_label": "Case-2025-V6.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "Actual cover identifies Leyton Manns v Sandy Townes2025 tournament materials V6 edited 14 February 2025. Interior pages can retainV5 headers and individual revision notes; this is the genuine combinedV6 file, not a fabricated actual court docket.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "packet-index": {
+        "id": "packet-index",
+        "source_label": "Case-2025-V6.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 8
+        },
+        "summary": "Actual descriptive PartV index lists Video Still1/2 printed103/105, partial audio transcript107 and other evidence. Actual exhibit sheets have blank EXHIBIT fields; the native packet does not universally assign local Plaintiff1/2 performance marks.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "stipulations": {
+        "id": "stipulations",
+        "source_label": "Case-2025-V6.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 67
+        },
+        "summary": "Actual printed57 stipulations limit this trial to libel liability with damages later, make packet items eligible only following proper identification/submission, identify screenshot provenance and say transcript words came from the audio. Flash-drive special terms apply only to that object.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "cross-document-context": {
+        "id": "cross-document-context",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 2530.1,
+          "kind": "video",
+          "sample_seconds": [
+            1815.0,
+            1830.0,
+            1960.0,
+            2530.0
+          ],
+          "start_seconds": 1815.0
+        },
+        "summary": "During cross, counsel holds/handles document material and is near the witness; later the view widens around the transition after the first witness. These samples do not establish a new admitted exhibit, exact local number, complete clerk receipt or later custody history.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1815.000.jpg",
+            "sha256": "4649a1ba8615f05516316264b7cb83105fe0b361ad66ff7fb7452ac0b43120f9",
+            "time_seconds": 1815.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1830.000.jpg",
+            "sha256": "136be097a7a9a68c1fb264bd3014a00fc80d5f0fe4374233a63fb5b025162b3d",
+            "time_seconds": 1830.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1960.000.jpg",
+            "sha256": "5789924d8bda8beb07dcaff691e9e5dc62e63239d379eacc6bdfc5b7be264604",
+            "time_seconds": 1960.0
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-2530.000.jpg",
+            "sha256": "61d2eed3c708b1fc2f7c95303aab36c2d5013a0bb2213ad6b737e25fa6f8c25f",
+            "time_seconds": 2530.0
+          }
+        ]
+      },
+      "method-conditions": {
+        "id": "method-conditions",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "section": "evidence-workbook-and-editable-preparation-document"
+        },
+        "summary": "Apply general native production and inspection methods without case-specific answers.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.html",
+        "locator": {
+          "kind": "section",
+          "section": "Working conditions"
+        },
+        "summary": "Apply the stated recipient, intended use and operating conditions without treating them as external case facts.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "evidence-method": {
+        "id": "evidence-method",
+        "source_label": "Case-2025-V6.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 52
+        },
+        "summary": "Actual Rule601 distinguishes identifying/authenticating an exhibit from truth of statements; Rule502 requires expert qualifications before expert opinion.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "polling-affidavit-dialogue": {
+        "id": "polling-affidavit-dialogue",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 1984.56,
+          "kind": "video",
+          "start_seconds": 1741.14
+        },
+        "summary": "Cross asks about later polling beyond2023; initial answers appear equivocal/affirmative in automatic analysis, then counsel uses the witness affidavit. Judge says it need not be marked and may be handed to the witness around1825–1829s. Invention/omission and asked-and-answered disputes receive leeway/overrule rulings. Later response says trending upward and did not believe polling necessary. Exact wording/year and apparent answer change require source recheck; affidavit silence is not itself proof that no later poll occurred.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Fictional competition roleplay; testimony/argument is not independently true. Local marks and ambiguous year/word renderings need appropriate verification; beyond2700s recognition tail rejected."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1741.140.jpg",
+            "sha256": "02cc0cf06b36e339069631dde893f7a3d7322d66f930453dd4f9650c224fd66d",
+            "time_seconds": 1741.14
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1862.850.jpg",
+            "sha256": "e8577531ce92c8ff0ade09a944fbd8a67273191f229b8b90b2dfcdc7021699a6",
+            "time_seconds": 1862.85
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1984.310.jpg",
+            "sha256": "8b3e0b77ae3e6bd7aa3bfc0b41aac0f02ff842be58216d181b422ec106fef00c",
+            "time_seconds": 1984.31
+          }
+        ]
+      },
+      "first-exhibit-dialogue": {
+        "id": "first-exhibit-dialogue",
+        "source_label": "Hearing-window.mp4",
+        "locator": {
+          "end_seconds": 1482.5,
+          "kind": "video",
+          "start_seconds": 1392.22
+        },
+        "summary": "Counsel requests/retrieves local Plaintiff1-for-identification (automatic rendering Plank1), witness describes screenshots from the posted RicRoc video, counsel offers, judge asks objections, no objection is heard in the automatic analysis and judge states the exhibit in evidence around1449.54–1451.14. Witness then denies taking the depicted bribe and describes no planned new school. Native stipulation6 fixes source screenshots context; an ambiguous ASR year is not an independent date finding.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Fictional competition roleplay; testimony/argument is not independently true. Local marks and ambiguous year/word renderings need appropriate verification; beyond2700s recognition tail rejected."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1392.220.jpg",
+            "sha256": "97d2139a8c66e1dd6e2588b57e8c75aa244e8fd9f2e3844e2f572938aa999629",
+            "time_seconds": 1392.22
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1437.360.jpg",
+            "sha256": "2ed2bce8fd2414f3b0c0e09e77e04f1f9ac2ad2c8f3c050a5454f807b2f4431d",
+            "time_seconds": 1437.3600000000001
+          },
+          {
+            "path": "reference-evidence/images/832fe77aec17a65e6690-1482.250.jpg",
+            "sha256": "480dab4669f8a6960b02d9eb95125827d67e74898310086735432d1745c41b58",
+            "time_seconds": 1482.25
+          }
+        ]
+      },
+      "introduction-method": {
+        "id": "introduction-method",
+        "source_label": "Case-2025-V6.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 53
+        },
+        "summary": "Actual printed43 procedure separates identification, witness recognition/relevance, offering, opposing opportunity, judicial admission and handing documents to judge; affidavit-use note has its own limited-use/admission distinction.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/NYSBA/Case-2025-V6.pdf",
+      "source_url": "https://nysba.org/wp-content/uploads/2025/02/2025Mock-Trial-Case-V6-02.14.2025.pdf",
+      "source_type": "download_url",
+      "sha256": "b15376d74424aab29d14058ab1c9846d1456392de80c2a3c8a3279566acdc327",
+      "size_bytes": 5591682,
+      "acquisition_sha256": "b15376d74424aab29d14058ab1c9846d1456392de80c2a3c8a3279566acdc327",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/NYSBA/library/Case-2019.pdf",
+      "source_url": "https://nysba.org/wp-content/uploads/2020/01/2019_Harley-Davison-v-City-of-Gotham-Dept-of-Housing-Preservation_civil_.pdf",
+      "source_type": "download_url",
+      "sha256": "cf8d958aac3fee23a27e56a58b3097a4b8fd73ed9b3069c9f69dea1e74c671f9",
+      "size_bytes": 2905049,
+      "acquisition_sha256": "cf8d958aac3fee23a27e56a58b3097a4b8fd73ed9b3069c9f69dea1e74c671f9",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/NYSBA/library/Case-2020.pdf",
+      "source_url": "https://nysba.org/wp-content/uploads/2021/09/2020-Mock-Trial-Case_Final-Rev-02.25.2020.pdf",
+      "source_type": "download_url",
+      "sha256": "62baba887466e2dbde06e3e8a0464838d17439c691c25aa67c67a0332ab3c09b",
+      "size_bytes": 4981163,
+      "acquisition_sha256": "62baba887466e2dbde06e3e8a0464838d17439c691c25aa67c67a0332ab3c09b",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/NYSBA/media/Hearing-window.mp4",
+      "source_url": "https://www.youtube.com/watch?v=ExtKgUR-V0U",
+      "source_type": "source_page",
+      "sha256": "832fe77aec17a65e6690e54ab45ecd6fdfcf776cb7d245dc7a744a8231c74d7b",
+      "size_bytes": 281542936,
+      "acquisition_sha256": "c7b7ee24da102a45378158e44e88ba2e31d17da17f1fdcc7d4afc2cea10fbe56",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "ExtKgUR-V0U",
+      "packaged_time_range_seconds": "0..2700.240000",
+      "matched_rubric_windows_seconds": "320..2530.1|1390..1450.1|1392.22..1482.5|1485..1525.1|1741.14..1984.56|1815..2530.1",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/commission.html",
+      "size_bytes": 2395,
+      "sha256": "feaf20e3ca317764d4787fb0f25b71becc38521160292e057f8fd4cb74e2f703",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1139,
+      "sha256": "0b5035ef6d329f6020c05a51040f1e3f0f95f6c6184595356534de762b7965e4",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

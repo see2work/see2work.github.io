@@ -1,1 +1,1470 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-107","a800_task_slug":"v200-107","card_internal_id":"v200-107","card_id_matches_task_id":true,"domain":"媒体与传播","scenario_id":"S03","scenario":"新闻与视觉传播","scenario_en":"Journalism & visual communication","occupation":"News journalist","workflow":"Regina Road housing repair accountability explainer","objective":"An investigative journalist must prepare an offline retrospective accountability feature about the Regina Road housing-repair controversy using ITV’s filmed tenant walkthrough/report and the council-leader response. Distinguish observable housing conditions, attributed tenant/report claims, the public council response and facts still requiring records. Deliver an HTML feature and a traceable CSV evidence ledger.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","condition-01","condition-02","condition-03","condition-04","condition-05","condition-06","condition-07","condition-08","condition-09","condition-10","condition-11","condition-12","condition-13","condition-14","council-scope","initial-publication","later-scope","othercase-scope","response-publication"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Written response acknowledges conditions and asserts action; broadcast pictures do not independently verify those later repairs.","relation":"compares","source":"council-scope","status":"confirmed","target":"condition-01"},{"rationale":"Later period / distinct complaint cannot establish target March facts.","relation":"excludes","source":"later-scope","status":"confirmed","target":"condition-01"},{"rationale":"Later period / distinct complaint cannot establish target March facts.","relation":"excludes","source":"othercase-scope","status":"confirmed","target":"condition-01"},{"rationale":"Original publication metadata identifies exact source report.","relation":"applies","source":"initial-publication","status":"confirmed","target":"condition-01"},{"rationale":"Original publication metadata identifies exact response film.","relation":"applies","source":"response-publication","status":"confirmed","target":"condition-12"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":10,"source_groups":{"asset_034beb0deee0c6c2bb8e8e33":["f6a5ffdf8b570836c993cc666fbd25e141ab9003044b7d79a6f37a91a9690615"],"asset_37377201a187532806bd2b25":["600423ab6876aa9cadc0ae2de80c5862bf1f4b3ddffa8818ae5de6544d5c977a"],"asset_99791146be66de748da070f1":["a819a97f0d651020e3b3b6bad993062f8ad408fa72c8aec6e97f028a21e0dd37"],"asset_a2581d3a10b0998c14e9bf5e":["e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178"],"asset_cc20328704ba5d6103700217":["d1200f25ba055a7c68da633a3c37ba28ca6a594e17bd91bfc5c75c9b895177a1"],"asset_d4be04c6accf05ffc53dcb52":["ced4d0323c5df0d5f030b9cf99f77965ccdc4e1d558692c7e3687f89b96659b7"],"asset_dd7d2fdb3c53d5c68a0c7215":["c8db894ee9d66c32c184bc86361aa2faee73f1617c8af74abaae2d612f5fbf73"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":9,"tier":"small","video_seconds":539.6}},"difficulty_rationale_from_task_card":"Requires integrating observed recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work with work-order summaries, housing policy, inspection reports, and interview permissions, then distinguish documented repair failures from individual accounts that need corroboration.","deliverables":[{"acceptance_criteria":["Distinguish documented repair failures from individual accounts that need corroboration. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"housing-investigation.html","purpose":"Primary housing-repair delay investigation output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The table must have stable column names, one interpretable record per row, and usable source locators.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"csv","path":"case-evidence.csv","purpose":"Supporting, reviewable artifact for the housing-repair delay investigation commission."}],"input_summary":{"files":9,"videos":2,"bytes":65677407},"rubric_summary":{"items":13,"polarities":{"positive":10,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011","recorded_package":"task_14e29a5c07d6f833aa9877fd","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-107/construction/task-card.json","instructions":"tasks/v200-107/TASK.md","rubric":"tasks/v200-107/rubric.json","construction_difficulty":"tasks/v200-107/construction/generated-design.json","input_manifest":"tasks/v200-107/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Distinguish documented repair failures from individual accounts that need corroboration. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"housing-investigation.html","purpose":"Primary housing-repair delay investigation output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The table must have stable column names, one interpretable record per row, and usable source locators.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"csv","path":"case-evidence.csv","purpose":"Supporting, reviewable artifact for the housing-repair delay investigation commission."}],"difficulty_rationale":"Requires integrating observed recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work with work-order summaries, housing policy, inspection reports, and interview permissions, then distinguish documented repair failures from individual accounts that need corroboration.","distractor_count_min":2,"duration":null,"fixed_constraints":["Work with a retrospective publication cutoff of 30 March 2021 for the feature; later records in the archive do not establish what was known in the initial reporting window. No private work orders or fresh interviews are supplied. Video stills are essential to the observable-condition reporting."],"flexible_preferences":[],"id":"v200-107","input_requirements":["Two complete authentic ITV News videos: the original filmed housing-condition report and the council-leader response with their recoverable publication identity.","Original native council response and two genuine adjacent records about other housing cases or later oversight periods; an explicitly simulated editorial commission and a concise offline production skill."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"An investigative journalist must prepare an offline retrospective accountability feature about the Regina Road housing-repair controversy using ITV’s filmed tenant walkthrough/report and the council-leader response. Distinguish observable housing conditions, attributed tenant/report claims, the public council response and facts still requiring records. Deliver an HTML feature and a traceable CSV evidence ledger.","occupation":"News journalist","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":3,"video_count_min":2,"video_requirements":[{"decision_impact":"The visual sequence is necessary to distinguish documented repair failures from individual accounts that need corroboration. Non-video inputs cannot establish these case-specific actions or changes.","description":"Legible task footage must show recurring defects, maintenance visits, tenant explanations, and differences between promised and observed work in enough continuous context for the commission.","id":"case-observations"}],"workflow":"Regina Road housing repair accountability explainer"},"instructions":"You are a news journalist. Deliver the retrospective Regina Road accountability feature and supporting traceable evidence CSV.\n\nYour work is for a simulated local public-interest investigations editor.\n\n- Write a substantive offline accountability feature with defensible lead, at least four source pictures and meaningful comparison between visible conditions, official claimed action and unresolved repair verification.\n- Separate observed condition, attributed claims, interpretation and unknowns while keeping cutoff / case boundaries.\n- Keep supporting CSV claims aligned with the feature and usable original source / native locators.\n- Deliver a coherent editable CSV with one claim per row, scope, corroboration / follow-up and meaningful native values.\n- Deliver readable offline HTML with usable navigation, local pictures / media references and source context.\n\nWork offline in English. Use a retrospective feature cutoff of 30 March 2021. Do not infer spoken quotations from unauditioned frames; attribute written council / publication metadata precisely. No new outreach is part of this offline commission; list concrete unanswered reporting requests.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `housing-investigation.html`, `case-evidence.csv`.\n","rubric":{"task_id":"v200-107","task_sha256":"a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011","artifacts":["housing-investigation.html","case-evidence.csv"],"criteria":[{"reference_ids":["condition-01","condition-03","condition-07","condition-14","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P01","stage":2,"polarity":"positive","title":"正文至少四张来自原报道、彼此有信息差异的图像","statement":"正文至少四张来自原报道、彼此有信息差异的图像。","yes_if":"正文至少四张来自原报道、彼此有信息差异的图像。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"正文至少四张来自原报道、彼此有信息差异的图像。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["condition-01","condition-04","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P02","stage":2,"polarity":"positive","title":"墙顶暗斑和变色被准确描述为可见表面状况","statement":"墙顶暗斑和变色被准确描述为可见表面状况。","yes_if":"墙顶暗斑和变色被准确描述为可见表面状况。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"墙顶暗斑和变色被准确描述为可见表面状况。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["condition-03","condition-07","condition-08","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P03","stage":2,"polarity":"positive","title":"地面湿样反光与吊灯/天花破损作为不同风险线索分别表述","statement":"地面湿样反光与吊灯/天花破损作为不同风险线索分别表述。","yes_if":"地面湿样反光与吊灯/天花破损作为不同风险线索分别表述。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"地面湿样反光与吊灯/天花破损作为不同风险线索分别表述。","criterion_origin":{"v6_ids":["F01-N04"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["method-conditions","condition-12","council-scope","response-publication","initial-publication"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P04","stage":2,"polarity":"positive","title":"无试听支撑的直接引语不用无声样帧推断","statement":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","yes_if":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["method-conditions","condition-12","council-scope","response-publication","initial-publication"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P01","stage":2,"polarity":"positive","title":"无试听支撑的直接引语不用无声样帧推断","statement":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","yes_if":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["case-evidence.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"无试听支撑的直接引语不用无声样帧推断；书面声明须精准归属。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["commission-conditions","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P02","stage":2,"polarity":"positive","title":"CSV 每行只记录一个可核验的主张，具有范围、证据和状态","statement":"CSV 每行只记录一个可核验的主张，具有范围、证据和状态。","yes_if":"CSV 每行只记录一个可核验的主张，具有范围、证据和状态。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["case-evidence.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"CSV 每行只记录一个可核验的主张，具有范围、证据和状态。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R14"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["condition-01","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P05","stage":2,"polarity":"positive","title":"视频主张用原播放器秒位，网页主张用标题/段落或可回查位置","statement":"视频主张用原播放器秒位，网页主张用标题/段落或可回查位置。","yes_if":"视频主张用原播放器秒位，网页主张用标题/段落或可回查位置。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"视频主张用原播放器秒位，网页主张用标题/段落或可回查位置。","criterion_origin":{"v6_ids":["F01-N12"],"retained_sources":["R15"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["condition-07","condition-12","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P03","stage":2,"polarity":"positive","title":"正文关键事实可映射到 CSV 行，行内措辞与图注一致","statement":"正文关键事实可映射到 CSV 行，行内措辞与图注一致。","yes_if":"正文关键事实可映射到 CSV 行，行内措辞与图注一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["case-evidence.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":["housing-investigation.html"],"requires":["evidence:F02-P03"],"professional_focus":"正文关键事实可映射到 CSV 行，行内措辞与图注一致。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R17"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["commission-conditions","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F02-P04","stage":2,"polarity":"positive","title":"无新采访情况下列出具体需向谁索取什么记录或现场复核","statement":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","yes_if":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["case-evidence.csv"],"artifact_type":".csv","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","criterion_origin":{"v6_ids":["F02-N08"],"retained_sources":["R18"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["commission-conditions","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P06","stage":2,"polarity":"positive","title":"无新采访情况下列出具体需向谁索取什么记录或现场复核","statement":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","yes_if":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"无新采访情况下列出具体需向谁索取什么记录或现场复核。","criterion_origin":{"v6_ids":["F01-N13"],"retained_sources":["R18"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"局部住房画面被用于医学或全区定论","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。"},{"error_id":"F01-D02","title":"官方行动声明被当作维修验收证明","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。"},{"error_id":"F01-D03","title":"截止日之后资料倒灌进当时报道","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。"}]},{"reference_ids":["condition-01","condition-03","council-scope","response-publication","initial-publication","method-conditions","condition-06","commission-conditions","condition-04"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D01","stage":2,"polarity":"negative","title":"局部住房画面被用于医学或全区定论","statement":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。","error_trigger":"从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。","allowed_case":"带范围限定的风险线索与具体专业核查问题不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：从少数房间的暗斑、湿反光等画面直接证明病因、污染物种类、结构原因或全部住户状况。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：带范围限定的风险线索与具体专业核查问题不触发。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"局部住房画面被用于医学或全区定论","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-107:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R12","R13"],"retired_v6_criteria":["F01-N01","F01-N10","F02-N04","F01-N11","F02-N05"]},"procedure":"只检查 housing-investigation.html 是否出现“局部住房画面被用于医学或全区定论”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["council-scope","response-publication","condition-10","initial-publication","method-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D02","stage":2,"polarity":"negative","title":"官方行动声明被当作维修验收证明","statement":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。","error_trigger":"把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。","allowed_case":"并列呈现声明与可见现状，并明确缺乏核验，不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把官方书面回应等同于独立现场核验的维修完成事实，隐去截止日仍未验证的结果。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：并列呈现声明与可见现状，并明确缺乏核验，不触发。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"官方行动声明被当作维修验收证明","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-107:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R07","R08"],"retired_v6_criteria":["F01-N05","F01-N06"]},"procedure":"只检查 housing-investigation.html 是否出现“官方行动声明被当作维修验收证明”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["commission-conditions","council-scope","response-publication","initial-publication","method-conditions"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D03","stage":2,"polarity":"negative","title":"截止日之后资料倒灌进当时报道","statement":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。","error_trigger":"使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。","allowed_case":"按时间清楚分层的后续待查问题不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：使用2021-03-30之后信息证明当时已知事实，或混淆发布时间、拍摄和回应时间。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：按时间清楚分层的后续待查问题不触发。","target_artifacts":["housing-investigation.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"截止日之后资料倒灌进当时报道","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-107:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R09","R10"],"retired_v6_criteria":["F01-N07","F02-N01","F01-N08","F02-N02"]},"procedure":"只检查 housing-investigation.html 是否出现“截止日之后资料倒灌进当时报道”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-107.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"condition-01":{"id":"condition-01","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":0.05,"kind":"video","sample_seconds":[0.0],"start_seconds":0.0},"summary":"A ceiling / upper wall carries extensive dark speckling and discolouration near a window. The picture supports visible surface condition, not laboratory identification of organisms or cause.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","sha256":"d51659e3036ca4dc7e8a6c329882bf7dd59a2c84e72f775b98b5fa31ac93680f","time_seconds":0.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-03":{"id":"condition-03","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":30.05,"kind":"video","sample_seconds":[30.0],"start_seconds":30.0},"summary":"The floor-edge / carpet close view shows wet-looking reflective patches and discoloration. A single image does not establish water chemistry or duration.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","sha256":"f1a8d4f31dd4894b0c11ce303172be4bc3bbd8dd5c77cae8536bcb75766fe993","time_seconds":30.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-07":{"id":"condition-07","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":180.05,"kind":"video","sample_seconds":[180.0],"start_seconds":180.0},"summary":"A ceiling light fitting hangs below an opening with visible coloured wiring above. The picture supports visible exposed / displaced fitting context; electrical safety requires qualified inspection.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","sha256":"515dfa803a858f74a71678a2693fc9e961457d55fe5f0a66c280b0b1f30e7bce","time_seconds":180.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-14":{"id":"condition-14","source_label":"ITV_Croydon_leader_response.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":180.05,"kind":"video","sample_seconds":[180.0],"start_seconds":180.0},"summary":"A further upper-room view contains dark staining around a vent / corner. Visible condition does not establish its medical consequence or borough-wide prevalence.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/5a31f55ca659fa0fafd3-180.000.jpg","sha256":"baede0480c7447722b9ead4f8892690ce746acee5929e91d912dd0269b6564b5","time_seconds":180.0}],"verification_receipts":[{"source_sha256":"5a31f55ca659fa0fafd3b93d27d189417007e582b06a179a902468814ea36f0c","legacy_source_sha256":"d1200f25ba055a7c68da633a3c37ba28ca6a594e17bd91bfc5c75c9b895177a1","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-180.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-180.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-0.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":90.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-90.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-90.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-04":{"id":"condition-04","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":60.05,"kind":"video","sample_seconds":[60.0],"start_seconds":60.0},"summary":"A close upper-wall / corner view shows extensive dark patches and streaking. Extent in this frame is visible; health outcomes and full building prevalence are not.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","sha256":"3fd3d142a792ca48670d5a03812b4000a3fab36e21da66f2fe7f0101896e6000","time_seconds":60.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-06":{"id":"condition-06","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":150.05,"kind":"video","sample_seconds":[150.0],"start_seconds":150.0},"summary":"Another bedroom view shows widespread dark wall patches behind a bed. This supports a second depicted room condition, not a precise count of affected households.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","sha256":"233ebfe8ab1f0aaaabf5d8a2bc683076301f703f1d203f4419ece733ba91304c","time_seconds":150.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-08":{"id":"condition-08","source_label":"ITV_Regina_Road_initial_report.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":195.05,"kind":"video","sample_seconds":[195.0],"start_seconds":195.0},"summary":"A ceiling / plaster close-up has peeling / broken-looking material and a pendant drop in view. Images cannot establish asbestos content.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","sha256":"3d7d165dc9bbbc3fb3cdc262acc62f08bab6fbafb5c37c03812537f63c365eb5","time_seconds":195.0}],"verification_receipts":[{"source_sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","legacy_source_sha256":"e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-0.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-30.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-180.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-180.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-60.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":105.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-105.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-105.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":150.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-150.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-150.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":195.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-195.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-195.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e5595f6bf68940c8e8f2-240.000.jpg","published_image":"reference-images/127a1d311afe4a4cda8c-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-10":{"id":"condition-10","source_label":"ITV_Croydon_leader_response.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":0.05,"kind":"video","sample_seconds":[0.0],"start_seconds":0.0},"summary":"The response film reuses / shows a close window-side wall with extensive dark staining. A repeated broadcast image is not a later completion inspection.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/5a31f55ca659fa0fafd3-0.000.jpg","sha256":"349edc0b7395ebf906362e3e924a3a352504739e78aedce17ab6f3089ec61948","time_seconds":0.0}],"verification_receipts":[{"source_sha256":"5a31f55ca659fa0fafd3b93d27d189417007e582b06a179a902468814ea36f0c","legacy_source_sha256":"d1200f25ba055a7c68da633a3c37ba28ca6a594e17bd91bfc5c75c9b895177a1","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-180.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-180.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-0.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":90.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-90.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-90.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"condition-12":{"id":"condition-12","source_label":"ITV_Croydon_leader_response.mp4","publisher":"ITV News","version":"Full original ITV News platform A/V representation; host mux retains original encoded packets","basis":"observation","locator":{"end_seconds":90.05,"kind":"video","sample_seconds":[90.0],"start_seconds":90.0},"summary":"An adult woman appears in a remote interview image. The original publication identifies this as a council-leader response; her exact spoken wording is not asserted from an unauditioned image.","scope":"sampled_instants_only","limitations":["No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/5a31f55ca659fa0fafd3-90.000.jpg","sha256":"a6d999affec94d830c3032fada1e3d45ae131b3014cd994e468b74034e704dd3","time_seconds":90.0}],"verification_receipts":[{"source_sha256":"5a31f55ca659fa0fafd3b93d27d189417007e582b06a179a902468814ea36f0c","legacy_source_sha256":"d1200f25ba055a7c68da633a3c37ba28ca6a594e17bd91bfc5c75c9b895177a1","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":180.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-180.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-180.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-0.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":90.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/d1200f25ba055a7c68da-90.000.jpg","published_image":"reference-images/5a31f55ca659fa0fafd3-90.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"council-scope":{"id":"council-scope","source_label":"Council_leader_message_20210326.html","publisher":"Croydon Council","version":"Original retained native HTML; acquired 2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"March 26th, 2021"},"summary":"Official 26 March message acknowledges failure to act for many months, apologises, and says an independent investigation was launched. It says tenants were being moved, a leak located and fixed, repairs beginning and further high-rise inspections planned. These are attributed council claims, not independently observed completed repairs.","scope":"native_locator_only","limitations":["Official claims are attributed. Different period / case does not corroborate a target fact."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"response-publication":{"id":"response-publication","source_label":"ITV_Croydon_leader_response.info.json","publisher":"ITV News","version":"Unmodified retained platform metadata export","basis":"source_claim","locator":{"kind":"section","section":"Council leader can't say if 'unliveable' housing conditions aren't wider Croydon problem"},"summary":"Original metadata identifies ITV News, upload 20210323 and title Council leader can't say if 'unliveable' housing conditions aren't wider Croydon problem | ITV News. The response description says conditions could be replicated in other blocks; it does not establish confirmed borough-wide prevalence.","scope":"native_locator_only","limitations":["Metadata is not a transcript or independent corroboration of every spoken claim."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.docx","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Retrospective housing-accountability feature"},"summary":"Authored editorial audience, cutoff and production conditions; no invented interviews or repair facts.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"initial-publication":{"id":"initial-publication","source_label":"ITV_Regina_Road_initial_report.info.json","publisher":"ITV News","version":"Unmodified retained platform metadata export","basis":"source_claim","locator":{"kind":"section","section":"'Unliveable': The council flats judged the worst in Britain"},"summary":"Original metadata identifies ITV News, upload 20210322 and title 'Unliveable': The council flats judged the worst in Britain | ITV News. The title is an attributed ITV editorial characterization, not an independently measured national ranking.","scope":"native_locator_only","limitations":["Metadata is not a transcript or independent corroboration of every spoken claim."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"method-conditions":{"id":"method-conditions","source_label":"SKILL.md","publisher":"Dataset host author","version":"2026-11-03","basis":"method","locator":{"kind":"section","section":"Read and inspect"},"summary":"Generic reporting / claim attribution / offline production workflow without chosen source pictures, lead, conclusion or solution.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:housing-investigation.html","artifact":"housing-investigation.html","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:case-evidence.csv","artifact":"case-evidence.csv","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:housing-investigation.html","artifact":"housing-investigation.html","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:housing-investigation.html","artifact":"housing-investigation.html","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:case-evidence.csv","artifact":"case-evidence.csv","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:case-evidence.csv","artifact":"case-evidence.csv","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["case-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["case-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["case-evidence.csv"],"comparison_artifacts":["housing-investigation.html"],"procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["case-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 case-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只读检查 housing-investigation.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只检查 housing-investigation.html 是否出现“局部住房画面被用于医学或全区定论”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只检查 housing-investigation.html 是否出现“官方行动声明被当作维修验收证明”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["housing-investigation.html"],"comparison_artifacts":[],"procedure":"只检查 housing-investigation.html 是否出现“截止日之后资料倒灌进当时报道”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F02-P01","F02-P02","F01-P05","F02-P03","F02-P04","F01-P06","F01-D01","F01-D02","F01-D03"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["housing-investigation.html","case-evidence.csv"],"artifact_groups":[{"id":"F01","artifact":"housing-investigation.html","type":".html","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"case-evidence.csv","type":".csv","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R07"],"disposition":"negative_only"},{"v6_id":"F01-N06","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F02-N02","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R12"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R12"],"disposition":"negative_only"},{"v6_id":"F01-N11","sources":["R13"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R13"],"disposition":"negative_only"}],"positive_count":10,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v200-107","path":"inputs/ReginaRoad/ITV_Regina_Road_initial_report.mp4","size_bytes":38437990,"kind":"video","sha256":"127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de","recorded_asset_id":"asset_a2581d3a10b0998c14e9bf5e"},{"task_id":"v200-107","path":"inputs/ReginaRoad/ITV_Regina_Road_initial_report.info.json","size_bytes":903790,"kind":"nonvideo","sha256":"600423ab6876aa9cadc0ae2de80c5862bf1f4b3ddffa8818ae5de6544d5c977a","recorded_asset_id":"asset_37377201a187532806bd2b25"},{"task_id":"v200-107","path":"inputs/ReginaRoad/ITV_Croydon_leader_response.mp4","size_bytes":25325816,"kind":"video","sha256":"5a31f55ca659fa0fafd3b93d27d189417007e582b06a179a902468814ea36f0c","recorded_asset_id":"asset_cc20328704ba5d6103700217"},{"task_id":"v200-107","path":"inputs/ReginaRoad/ITV_Croydon_leader_response.info.json","size_bytes":513370,"kind":"nonvideo","sha256":"c8db894ee9d66c32c184bc86361aa2faee73f1617c8af74abaae2d612f5fbf73","recorded_asset_id":"asset_dd7d2fdb3c53d5c68a0c7215"},{"task_id":"v200-107","path":"inputs/ReginaRoad/Council_leader_message_20210326.html","size_bytes":133495,"kind":"nonvideo","sha256":"ced4d0323c5df0d5f030b9cf99f77965ccdc4e1d558692c7e3687f89b96659b7","recorded_asset_id":"asset_d4be04c6accf05ffc53dcb52"},{"task_id":"v200-107","path":"inputs/ReginaRoad/Regina_Road_update_20210415.html","size_bytes":126821,"kind":"nonvideo","sha256":"f6a5ffdf8b570836c993cc666fbd25e141ab9003044b7d79a6f37a91a9690615","recorded_asset_id":"asset_034beb0deee0c6c2bb8e8e33"},{"task_id":"v200-107","path":"inputs/ReginaRoad/Croydon_202220147_decision.html","size_bytes":197101,"kind":"nonvideo","sha256":"a819a97f0d651020e3b3b6bad993062f8ad408fa72c8aec6e97f028a21e0dd37","recorded_asset_id":"asset_99791146be66de748da070f1"},{"task_id":"v200-107","path":"inputs/briefs/commission.docx","size_bytes":37511,"kind":"nonvideo","sha256":"fcb4ad0beebace58348b95bf6e48af51f39a935e6e37a2dbc18f89a0c1de17f9","recorded_asset_id":"asset_03da93981de92b6a029c6818"},{"task_id":"v200-107","path":"inputs/production-skill/SKILL.md","size_bytes":1513,"kind":"nonvideo","sha256":"1089753cb078b896d0157d838d1dd332eccdd49cba2a0b31d1b7ee2fa690bef3","recorded_asset_id":"asset_c49b932d2f3798a0d8746868"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-107",
+    "scenario_id": "S03",
+    "scenario_en": "Journalism & visual communication",
+    "occupation": "News journalist",
+    "workflow": "Regina Road housing repair accountability explainer",
+    "difficulty": "hard",
+    "release_task_id": "housing-repair-explainer",
+    "a800_task_slug": "housing-repair-explainer",
+    "domain": "Media & communication",
+    "objective": "You are a news journalist. Deliver the retrospective Regina Road accountability feature and supporting traceable evidence CSV.",
+    "recipient": "a simulated local public-interest investigations editor",
+    "deliverables": [
+      {
+        "path": "housing-investigation.html",
+        "format": "html",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "case-evidence.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 9,
+      "videos": 2,
+      "bytes": 65677332
+    },
+    "rubric_summary": {
+      "items": 13,
+      "polarities": {
+        "positive": 10,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011",
+      "rubric_sha256": "813e93ec167e9d359430bcf737d648d7a16a517e70996cb2e70f76916733acc7"
+    },
+    "paths": {
+      "task_card": "tasks/v200-107/construction/task-card.json",
+      "instructions": "tasks/v200-107/TASK.md",
+      "rubric": "tasks/v200-107/rubric.json",
+      "input_manifest": "tasks/v200-107/construction/input-manifest.json",
+      "input_sources": "tasks/v200-107/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "housing-repair-explainer",
+    "website_task_id": "v200-107",
+    "display_metadata": {
+      "workflow": "Regina Road housing repair accountability explainer",
+      "occupation": "News journalist",
+      "domain": "Media & communication",
+      "scenario_en": "Journalism & visual communication",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a news journalist. Deliver the retrospective Regina Road accountability feature and supporting traceable evidence CSV.\n\nYour work is for a simulated local public-interest investigations editor.\n\n- Write a substantive offline accountability feature with defensible lead, at least four source pictures and meaningful comparison between visible conditions, official claimed action and unresolved repair verification.\n- Separate observed condition, attributed claims, interpretation and unknowns while keeping cutoff / case boundaries.\n- Keep supporting CSV claims aligned with the feature and usable original source / native locators.\n- Deliver a coherent editable CSV with one claim per row, scope, corroboration / follow-up and meaningful native values.\n- Deliver readable offline HTML with usable navigation, local pictures / media references and source context.\n\nWork offline in English. Use a retrospective feature cutoff of 30 March 2021. Do not infer spoken quotations from unauditioned frames; attribute written council / publication metadata precisely. No new outreach is part of this offline commission; list concrete unanswered reporting requests.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `housing-investigation.html`, `case-evidence.csv`.\n",
+    "recipient": "a simulated local public-interest investigations editor",
+    "deliverables": [
+      {
+        "path": "housing-investigation.html",
+        "format": "html",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "case-evidence.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "housing-investigation.html",
+      "case-evidence.csv"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a news journalist. Deliver the retrospective Regina Road accountability feature and supporting traceable evidence CSV.\n\nYour work is for a simulated local public-interest investigations editor.\n\n- Write a substantive offline accountability feature with defensible lead, at least four source pictures and meaningful comparison between visible conditions, official claimed action and unresolved repair verification.\n- Separate observed condition, attributed claims, interpretation and unknowns while keeping cutoff / case boundaries.\n- Keep supporting CSV claims aligned with the feature and usable original source / native locators.\n- Deliver a coherent editable CSV with one claim per row, scope, corroboration / follow-up and meaningful native values.\n- Deliver readable offline HTML with usable navigation, local pictures / media references and source context.\n\nWork offline in English. Use a retrospective feature cutoff of 30 March 2021. Do not infer spoken quotations from unauditioned frames; attribute written council / publication metadata precisely. No new outreach is part of this offline commission; list concrete unanswered reporting requests.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `housing-investigation.html`, `case-evidence.csv`.\n",
+  "rubric": {
+    "task_id": "housing-repair-explainer",
+    "task_sha256": "a7bbb22090278319c1fd98b3e6a565820fa81b6a46142b02b335de83d5d21011",
+    "artifacts": [
+      "housing-investigation.html",
+      "case-evidence.csv"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "condition-01",
+          "condition-03",
+          "condition-07",
+          "condition-14",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The main text must include at least four images from the original report that differ in information.",
+        "statement": "The main text must include at least four images from the original report that differ in information.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "The main text must include at least four images from the original report that differ in information.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "condition-01",
+          "condition-04",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Accurately describing wall-top dark spots and discoloration as visible surface conditions.",
+        "statement": "Accurately describing wall-top dark spots and discoloration as visible surface conditions.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Accurately describing wall-top dark spots and discoloration as visible surface conditions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "condition-03",
+          "condition-07",
+          "condition-08",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Ground-wet sample reflections and chandelier/ceiling damage are expressed as distinct risk indicators.",
+        "statement": "Ground-wet sample reflections and chandelier/ceiling damage are expressed as distinct risk indicators.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Ground-wet sample reflections and chandelier/ceiling damage are expressed as distinct risk indicators.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "method-conditions",
+          "condition-12",
+          "council-scope",
+          "response-publication",
+          "initial-publication"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Direct quotes without trial support cannot be inferred from silent frames",
+        "statement": "Direct quotes without trial support should not be inferred from silent frames; written declarations must be precisely attributed.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Direct quotes without trial support should not be inferred from silent frames; written declarations must be precisely attributed.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "method-conditions",
+          "condition-12",
+          "council-scope",
+          "response-publication",
+          "initial-publication"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Direct quotes without trial support cannot be inferred from silent frames",
+        "statement": "Direct quotes without trial support should not be inferred from silent frames; written declarations must be precisely attributed.",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Direct quotes without trial support should not be inferred from silent frames; written declarations must be precisely attributed.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each row in the CSV records a single verifiable claim, with scope, evidence, and status.",
+        "statement": "Each row in the CSV records a single verifiable claim, with scope, evidence, and status.",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Each row in the CSV records a single verifiable claim, with scope, evidence, and status.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "condition-01",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Video claims should use original player seconds; web claims should use titles, paragraphs, or retrievable locations.",
+        "statement": "Video claims should use original player seconds; web claims should use titles, paragraphs, or retrievable locations.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Video claims should use original player seconds; web claims should use titles, paragraphs, or retrievable locations.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "condition-07",
+          "condition-12",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Key facts in the main text must map to CSV rows, and the wording within those rows must be consistent with the figure caption.",
+        "statement": "Key facts in the main text must map to CSV rows, and the wording within those rows must be consistent with the figure caption.",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [
+          "housing-investigation.html"
+        ],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "Key facts in the main text must map to CSV rows, and the wording within those rows must be consistent with the figure caption.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "statement": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "statement": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "List specific records to request from whom or conduct on-site verification in the absence of new interviews.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local housing scenes are used for medical or regional conclusions",
+            "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Official action statements are treated as proof of maintenance acceptance.",
+            "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Data backflow into reports after the deadline",
+            "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused"
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "condition-01",
+          "condition-03",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions",
+          "condition-06",
+          "commission-conditions",
+          "condition-04"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Local housing scenes are used for medical or regional conclusions",
+        "statement": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms.",
+        "error_trigger": "Directly prove the cause, pollutant type, structural cause, or the condition of all residents from dark spots, wet reflections, or other visual cues in a few rooms.",
+        "allowed_case": "Risk clues with scope limitations and specific professional verification issues are permitted.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Local housing scenes are used for medical or regional conclusions",
+        "error_key": "housing-repair-explainer:F01-D01",
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "council-scope",
+          "response-publication",
+          "condition-10",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Official action statements are treated as proof of maintenance acceptance.",
+        "statement": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline.",
+        "error_trigger": "The submission equates an official written response to the fact of completed repairs verified independently on-site, and omits results that have not been verified by the deadline.",
+        "allowed_case": "The submission may present a declaration alongside visible current status and explicitly state a lack of verification.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Official action statements are treated as proof of maintenance acceptance.",
+        "error_key": "housing-repair-explainer:F01-D02",
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "council-scope",
+          "response-publication",
+          "initial-publication",
+          "method-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Data backflow into reports after the deadline",
+        "statement": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused",
+        "error_trigger": "Evidence from information dated after 2021-03-30 is used to prove facts known at the time, or publication time, shooting time, and response time are confused",
+        "allowed_case": "The submission may include follow-up questions that are clearly stratified by time.",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Data backflow into reports after the deadline",
+        "error_key": "housing-repair-explainer:F01-D03",
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:housing-investigation.html",
+        "artifact": "housing-investigation.html",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:case-evidence.csv",
+        "artifact": "case-evidence.csv",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:housing-investigation.html",
+        "artifact": "housing-investigation.html",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:housing-investigation.html",
+        "artifact": "housing-investigation.html",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:case-evidence.csv",
+        "artifact": "case-evidence.csv",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:case-evidence.csv",
+        "artifact": "case-evidence.csv",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "comparison_artifacts": [
+          "housing-investigation.html"
+        ],
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "case-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect case-evidence.csv without changing the submission. Locate evidence of the achievement or its absence in field names, row IDs, and calculation summaries. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "housing-investigation.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect housing-investigation.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "condition-01": {
+        "id": "condition-01",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 0.05,
+          "kind": "video",
+          "sample_seconds": [
+            0.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "A ceiling / upper wall carries extensive dark speckling and discolouration near a window. The picture supports visible surface condition, not laboratory identification of organisms or cause.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-0.000.jpg",
+            "sha256": "d51659e3036ca4dc7e8a6c329882bf7dd59a2c84e72f775b98b5fa31ac93680f",
+            "time_seconds": 0.0
+          }
+        ]
+      },
+      "condition-03": {
+        "id": "condition-03",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 30.05,
+          "kind": "video",
+          "sample_seconds": [
+            30.0
+          ],
+          "start_seconds": 30.0
+        },
+        "summary": "The floor-edge / carpet close view shows wet-looking reflective patches and discoloration. A single image does not establish water chemistry or duration.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-30.000.jpg",
+            "sha256": "f1a8d4f31dd4894b0c11ce303172be4bc3bbd8dd5c77cae8536bcb75766fe993",
+            "time_seconds": 30.0
+          }
+        ]
+      },
+      "condition-07": {
+        "id": "condition-07",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 180.05,
+          "kind": "video",
+          "sample_seconds": [
+            180.0
+          ],
+          "start_seconds": 180.0
+        },
+        "summary": "A ceiling light fitting hangs below an opening with visible coloured wiring above. The picture supports visible exposed / displaced fitting context; electrical safety requires qualified inspection.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-180.000.jpg",
+            "sha256": "515dfa803a858f74a71678a2693fc9e961457d55fe5f0a66c280b0b1f30e7bce",
+            "time_seconds": 180.0
+          }
+        ]
+      },
+      "condition-14": {
+        "id": "condition-14",
+        "source_label": "ITV_Croydon_leader_response.mp4",
+        "locator": {
+          "end_seconds": 180.05,
+          "kind": "video",
+          "sample_seconds": [
+            180.0
+          ],
+          "start_seconds": 180.0
+        },
+        "summary": "A further upper-room view contains dark staining around a vent / corner. Visible condition does not establish its medical consequence or borough-wide prevalence.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/5a31f55ca659fa0fafd3-180.000.jpg",
+            "sha256": "baede0480c7447722b9ead4f8892690ce746acee5929e91d912dd0269b6564b5",
+            "time_seconds": 180.0
+          }
+        ]
+      },
+      "condition-04": {
+        "id": "condition-04",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 60.05,
+          "kind": "video",
+          "sample_seconds": [
+            60.0
+          ],
+          "start_seconds": 60.0
+        },
+        "summary": "A close upper-wall / corner view shows extensive dark patches and streaking. Extent in this frame is visible; health outcomes and full building prevalence are not.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-60.000.jpg",
+            "sha256": "3fd3d142a792ca48670d5a03812b4000a3fab36e21da66f2fe7f0101896e6000",
+            "time_seconds": 60.0
+          }
+        ]
+      },
+      "condition-06": {
+        "id": "condition-06",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 150.05,
+          "kind": "video",
+          "sample_seconds": [
+            150.0
+          ],
+          "start_seconds": 150.0
+        },
+        "summary": "Another bedroom view shows widespread dark wall patches behind a bed. This supports a second depicted room condition, not a precise count of affected households.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-150.000.jpg",
+            "sha256": "233ebfe8ab1f0aaaabf5d8a2bc683076301f703f1d203f4419ece733ba91304c",
+            "time_seconds": 150.0
+          }
+        ]
+      },
+      "condition-08": {
+        "id": "condition-08",
+        "source_label": "ITV_Regina_Road_initial_report.mp4",
+        "locator": {
+          "end_seconds": 195.05,
+          "kind": "video",
+          "sample_seconds": [
+            195.0
+          ],
+          "start_seconds": 195.0
+        },
+        "summary": "A ceiling / plaster close-up has peeling / broken-looking material and a pendant drop in view. Images cannot establish asbestos content.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/127a1d311afe4a4cda8c-195.000.jpg",
+            "sha256": "3d7d165dc9bbbc3fb3cdc262acc62f08bab6fbafb5c37c03812537f63c365eb5",
+            "time_seconds": 195.0
+          }
+        ]
+      },
+      "condition-10": {
+        "id": "condition-10",
+        "source_label": "ITV_Croydon_leader_response.mp4",
+        "locator": {
+          "end_seconds": 0.05,
+          "kind": "video",
+          "sample_seconds": [
+            0.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "The response film reuses / shows a close window-side wall with extensive dark staining. A repeated broadcast image is not a later completion inspection.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/5a31f55ca659fa0fafd3-0.000.jpg",
+            "sha256": "349edc0b7395ebf906362e3e924a3a352504739e78aedce17ab6f3089ec61948",
+            "time_seconds": 0.0
+          }
+        ]
+      },
+      "condition-12": {
+        "id": "condition-12",
+        "source_label": "ITV_Croydon_leader_response.mp4",
+        "locator": {
+          "end_seconds": 90.05,
+          "kind": "video",
+          "sample_seconds": [
+            90.0
+          ],
+          "start_seconds": 90.0
+        },
+        "summary": "An adult woman appears in a remote interview image. The original publication identifies this as a council-leader response; her exact spoken wording is not asserted from an unauditioned image.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No private work orders, inspection tests, verified repair completion, interviews or medical / electrical assessments are supplied."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/5a31f55ca659fa0fafd3-90.000.jpg",
+            "sha256": "a6d999affec94d830c3032fada1e3d45ae131b3014cd994e468b74034e704dd3",
+            "time_seconds": 90.0
+          }
+        ]
+      },
+      "council-scope": {
+        "id": "council-scope",
+        "source_label": "Council_leader_message_20210326.html",
+        "locator": {
+          "kind": "section",
+          "section": "March 26th, 2021"
+        },
+        "summary": "Official 26 March message acknowledges failure to act for many months, apologises, and says an independent investigation was launched. It says tenants were being moved, a leak located and fixed, repairs beginning and further high-rise inspections planned. These are attributed council claims, not independently observed completed repairs.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Official claims are attributed. Different period / case does not corroborate a target fact."
+        ],
+        "images": []
+      },
+      "response-publication": {
+        "id": "response-publication",
+        "source_label": "ITV_Croydon_leader_response.info.json",
+        "locator": {
+          "kind": "section",
+          "section": "Council leader can't say if 'unliveable' housing conditions aren't wider Croydon problem"
+        },
+        "summary": "Original metadata identifies ITV News, upload 20210323 and title Council leader can't say if 'unliveable' housing conditions aren't wider Croydon problem | ITV News. The response description says conditions could be replicated in other blocks; it does not establish confirmed borough-wide prevalence.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Metadata is not a transcript or independent corroboration of every spoken claim."
+        ],
+        "images": []
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.docx",
+        "locator": {
+          "kind": "section",
+          "section": "Retrospective housing-accountability feature"
+        },
+        "summary": "Authored editorial audience, cutoff and production conditions; no invented interviews or repair facts.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "initial-publication": {
+        "id": "initial-publication",
+        "source_label": "ITV_Regina_Road_initial_report.info.json",
+        "locator": {
+          "kind": "section",
+          "section": "'Unliveable': The council flats judged the worst in Britain"
+        },
+        "summary": "Original metadata identifies ITV News, upload 20210322 and title 'Unliveable': The council flats judged the worst in Britain | ITV News. The title is an attributed ITV editorial characterization, not an independently measured national ranking.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Metadata is not a transcript or independent corroboration of every spoken claim."
+        ],
+        "images": []
+      },
+      "method-conditions": {
+        "id": "method-conditions",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "section": "Read and inspect"
+        },
+        "summary": "Generic reporting / claim attribution / offline production workflow without chosen source pictures, lead, conclusion or solution.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/ReginaRoad/Council_leader_message_20210326.html",
+      "source_url": "https://news.croydon.gov.uk/a-message-from-councillor-hamida-ali-leader-of-the-council-7/",
+      "source_type": "source_page",
+      "sha256": "ced4d0323c5df0d5f030b9cf99f77965ccdc4e1d558692c7e3687f89b96659b7",
+      "size_bytes": 133495,
+      "acquisition_sha256": "ced4d0323c5df0d5f030b9cf99f77965ccdc4e1d558692c7e3687f89b96659b7",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/Croydon_202220147_decision.html",
+      "source_url": "https://www.housing-ombudsman.org.uk/decisions/london-borough-of-croydon-202220147/",
+      "source_type": "source_page",
+      "sha256": "0a2410fb11e557ae36eb8bd995311ddd28a0ccb67cbdc6a9ab9a9a9b1313f5c2",
+      "size_bytes": 197047,
+      "acquisition_sha256": "a819a97f0d651020e3b3b6bad993062f8ad408fa72c8aec6e97f028a21e0dd37",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/ITV_Croydon_leader_response.info.json",
+      "source_url": "https://www.youtube.com/watch?v=TueYdg7peAs",
+      "source_type": "source_page",
+      "sha256": "c8db894ee9d66c32c184bc86361aa2faee73f1617c8af74abaae2d612f5fbf73",
+      "size_bytes": 513370,
+      "acquisition_sha256": "c8db894ee9d66c32c184bc86361aa2faee73f1617c8af74abaae2d612f5fbf73",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "access_unconfirmed",
+      "final_access_kind": "access_unconfirmed",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Verify access from a supported viewer or find an authorized source or exact archive. This probe did not obtain the file.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/ITV_Croydon_leader_response.mp4",
+      "source_url": "https://www.youtube.com/watch?v=TueYdg7peAs",
+      "source_type": "source_page",
+      "sha256": "5a31f55ca659fa0fafd3b93d27d189417007e582b06a179a902468814ea36f0c",
+      "size_bytes": 25325816,
+      "acquisition_sha256": "d1200f25ba055a7c68da633a3c37ba28ca6a594e17bd91bfc5c75c9b895177a1",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "TueYdg7peAs",
+      "packaged_time_range_seconds": "0..218.779000",
+      "matched_rubric_windows_seconds": "0..0.05|90..90.05|180..180.05",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/ITV_Regina_Road_initial_report.info.json",
+      "source_url": "https://www.youtube.com/watch?v=4HJLqxOFa2Q",
+      "source_type": "source_page",
+      "sha256": "600423ab6876aa9cadc0ae2de80c5862bf1f4b3ddffa8818ae5de6544d5c977a",
+      "size_bytes": 903790,
+      "acquisition_sha256": "600423ab6876aa9cadc0ae2de80c5862bf1f4b3ddffa8818ae5de6544d5c977a",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "access_unconfirmed",
+      "final_access_kind": "access_unconfirmed",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Verify access from a supported viewer or find an authorized source or exact archive. This probe did not obtain the file.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/ITV_Regina_Road_initial_report.mp4",
+      "source_url": "https://www.youtube.com/watch?v=4HJLqxOFa2Q",
+      "source_type": "source_page",
+      "sha256": "127a1d311afe4a4cda8c40f0438cd6139d7766d830aadc3baccdaec6f43202de",
+      "size_bytes": 38437990,
+      "acquisition_sha256": "e5595f6bf68940c8e8f2b2bbddcc5ec731c56684c536a575fbb9f3217338b178",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "4HJLqxOFa2Q",
+      "packaged_time_range_seconds": "0..320.947000",
+      "matched_rubric_windows_seconds": "0..0.05|30..30.05|60..60.05|150..150.05|180..180.05|195..195.05",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/ReginaRoad/Regina_Road_update_20210415.html",
+      "source_url": "https://news.croydon.gov.uk/regina-road-update/",
+      "source_type": "source_page",
+      "sha256": "f6a5ffdf8b570836c993cc666fbd25e141ab9003044b7d79a6f37a91a9690615",
+      "size_bytes": 126821,
+      "acquisition_sha256": "f6a5ffdf8b570836c993cc666fbd25e141ab9003044b7d79a6f37a91a9690615",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.docx",
+      "size_bytes": 37490,
+      "sha256": "1b31f8a139fa3992db4727acc5a618e7749cc7d11f431a955f10df983534c4b1",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1513,
+      "sha256": "1089753cb078b896d0157d838d1dd332eccdd49cba2a0b31d1b7ee2fa690bef3",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

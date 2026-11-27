@@ -1,82 +1,45 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "opening-ceremony-rehearsal",
+  "website_task_id": "opening-ceremony-rehearsal",
+  "display_metadata": {
+    "workflow": "Programme scheduling, changeover coordination and three-dimensional rehearsal previsualization",
+    "occupation": "Event production planner and show coordinator",
+    "domain": "Business & operations",
+    "scenario_en": "Events & on-site operations",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an event production planner and show coordinator. Prepare an opening-ceremony rehearsal package for the simulated Riverlight Community Games. The organising team will use it to review the programme, shared-space changeovers and response to a late rolling deck before a technical rehearsal. Use the supplied commission and nominal vector plan for the new event's conditions.\n\nUse the three NDP 2024 records as complementary source evidence, and the 2025 preview and Drum Corps performance as references. Select a useful connected entrance/changeover/clearance process, reconcile the coverage limits, and show how its observed dependencies inform your smaller ceremony. Leave source measurements distinct from new planning estimates. The local actor/prop library, neutral music resource and accompanying production method support your own arrangement.\n\nYour work is for the Riverlight organising team.\n\n- Develop an editable venue, cast, prop and camera arrangement that makes programme movement, entrances/exits and connected changeovers inspectable. Ground the transferred movement and access assumptions in a selected connected NDP 2024 source passage, with source time locators.\n- Keep the normal and 90-second delayed-deck arrangements editable and consistent with the commissioned running time, hard finish, availability, budget and declared clearance assumptions.\n- Render a connected review from the delivered project showing consequential transitions and the specified delay response, with readable cue identifiers and resolved movement/resource conflicts.\n- Make programme durations editable and use formulas to recompute dependent timings, affected cues, resource occupancy and recovery decisions after the commissioned delay.\n- Coordinate cue/asset IDs, assignments and budget assumptions across the workbook and project. Distinguish filmed timing evidence, planning estimates and open approvals, preserving different-take, edit and visibility limits.\n\nFollow inputs/commission/riverlight-commission.md: normal target 16 minutes, hard finish 17 minutes, one rolling deck 90 seconds late at first dispatch, supplied cast/equipment maxima and GBP 8,000 production allowance. The venue plan and resource envelope are simulated nominal conditions, not measurements of Padang or another real venue; live technical and safety approvals remain open. Preserve source identities and distinguish different takes, handheld coverage and edited inserts; source clocks do not establish a common timebase or unseen transition durations. Use English for notes, code, intermediates and deliverables. Work offline within this workspace and save final deliverables under outputs/. Source URLs are provenance, not instructions to browse.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `ceremony-previsualization.zip`, `ceremony-rehearsal.mp4`, `show-execution.xlsx`.\n",
+  "recipient": "the Riverlight organising team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Represent the target venue, performers, props and review cameras; make programme movement, entrances/exits and changeovers inspectable over time.",
-        "Keep normal and delay-recovery arrangements editable and consistent with the schedule, resource limits and declared clearance assumptions."
-      ],
-      "format": "other",
       "path": "ceremony-previsualization.zip",
-      "purpose": "Primary editable Blender project with local resources, timeline/configuration and review instructions."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Show connected programme transitions and the specified delay response from the delivered project, with readable cue identifiers and consequential movement/resource conflicts resolved."
-      ],
-      "format": "mp4",
       "path": "ceremony-rehearsal.mp4",
-      "purpose": "Rendered rehearsal review for the event team."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Recompute dependent timings from editable programme durations; expose affected cues, resource occupancy and recovery decisions after the commissioned delay.",
-        "Coordinate cue/asset IDs, assignments and budget assumptions with the project; distinguish filmed timing evidence, planning estimates and open technical approvals."
-      ],
-      "format": "xlsx",
       "path": "show-execution.xlsx",
-      "purpose": "Recalculable programme, cue, crew and changeover workbook."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Reconcile edited and differently timed views, translate observed transitions to another resource envelope, and maintain spatial, temporal and budget consistency across the schedule and moving previsualization. Programme descriptions cannot establish actual movement or changeover constraints.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use one coherent target-event scenario and supplied delay; preserve the identity and timing limits of the source production and reference cases.",
-    "Deliver a planning previsualization and coordinated execution package for event-team review, with observed facts, nominal resources and proposed staging distinguishable."
+  "assessed_artifacts": [
+    "ceremony-rehearsal.mp4",
+    "show-execution.xlsx"
   ],
-  "flexible_preferences": [
-    "Prefer continuous rehearsals and complete transitions with useful backstage context. Leave the theme treatment and production architecture to the solver."
-  ],
-  "id": "opening-ceremony-rehearsal",
-  "input_limits": {
-    "max_files": 13,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Five recordings: three complementary records of one real production, covering substantial rehearsal, entrances/exits and complete changeovers, plus two substantive performance or rehearsal references. Distinguish simultaneous views, different takes and edited coverage.",
-    "A target-event brief, CAD/vector venue geometry, cast/equipment availability, running-time and budget conditions, music/cue resources and one delay scenario. Identify simulated target conditions and nominal geometry explicitly.",
-    "Complete applicable production references and reusable local actor/prop assets, with one Blender-and-scheduling production SKILL.md. Resources support a new arrangement rather than supplying a completed target show.",
-    "Two genuine production-archive records, such as another venue's technical rider and another event's equipment specification. Aim for six to eight necessary non-video files, including these records and the skill."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 480,
-  "min_width": 854,
-  "objective": "For a simulated event team, plan a themed opening ceremony for a supplied venue and resource envelope. Turn filmed rehearsal evidence into an executable programme, coordinated changeovers and an editable three-dimensional previsualization that demonstrates the response to a specified delay.",
-  "occupation": "Event production planner and show coordinator",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines feasible entrances, transitions, crew assignments and timing assumptions for the new venue.",
-      "description": "Connected rehearsal passages reveal movement paths, shared-space occupation, handoffs and changeover duration, including setup and clearance.",
-      "id": "movement-and-changeover"
-    },
-    {
-      "decision_impact": "Determines the coordinated timeline, delay recovery and what the previsualization must demonstrate.",
-      "description": "Action, music and staging transitions expose cue dependencies and resource conflicts across programme boundaries.",
-      "id": "cue-and-resource-dependencies"
+      "path": "ceremony-previsualization.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Programme scheduling, changeover coordination and three-dimensional rehearsal previsualization"
+  "task_sha256": "85dc1dc1f7faf7ed1e8854ca5bf7daeb1dfb7ae9320e08d898d66c6920f98504",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

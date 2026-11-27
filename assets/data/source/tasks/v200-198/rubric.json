@@ -1,6 +1,6 @@
 {
-  "task_id": "v200-198",
-  "task_sha256": "ac79a4e389e976b85a5dd422c2f60227983bfba96f9c24205ab785402dd0d57a",
+  "task_id": "fulfillment-disruption",
+  "task_sha256": "68278c4f1d00fdabb45b4cdffdd58b6f2d474d4455722265b2e99982f32f6f7c",
   "artifacts": [
     "recovery-schedule.xlsx",
     "bottleneck-brief.pdf"
@@ -24,14 +24,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位",
-      "statement": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "yes_if": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
+      "statement": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -41,39 +39,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -95,14 +84,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位",
-      "statement": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "yes_if": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
+      "statement": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
       "target_artifacts": [
         "bottleneck-brief.pdf"
       ],
@@ -112,39 +99,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "备料/核单、冷链设备、货架拣选、叉车与小件装袋分别定位。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Material preparation/order verification, cold chain equipment, shelf picking, forklift, and small-item bagging are each designated.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -164,14 +142,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "瓶颈简报根据所用共用设备、QA、冷链、包装/派送资源的容量与时序解释主要限制及暴露，不把估计速率写成历史实测",
-      "statement": "瓶颈简报根据所用共用设备、QA、冷链、包装/派送资源的容量与时序解释主要限制及暴露，不把估计速率写成历史实测。",
-      "yes_if": "瓶颈简报根据所用共用设备、QA、冷链、包装/派送资源的容量与时序解释主要限制及暴露，不把估计速率写成历史实测。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The bottleneck briefing explains primary constraints and exposures based on the capacity and sequencing of shared equipment, QA, cold chain, and packaging/delivery resources, without writing estimated rates as historical measured values",
+      "statement": "The bottleneck briefing explains primary constraints and exposures based on the capacity and sequencing of shared equipment, QA, cold chain, and packaging/delivery resources, without writing estimated rates as historical measured values",
       "target_artifacts": [
         "bottleneck-brief.pdf"
       ],
@@ -181,39 +157,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "瓶颈简报根据所用共用设备、QA、冷链、包装/派送资源的容量与时序解释主要限制及暴露，不把估计速率写成历史实测。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The bottleneck briefing explains primary constraints and exposures based on the capacity and sequencing of shared equipment, QA, cold chain, and packaging/delivery resources, without writing estimated rates as historical measured values",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -235,14 +202,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果",
-      "statement": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "yes_if": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
+      "statement": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -252,39 +217,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N06"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -306,14 +262,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果",
-      "statement": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "yes_if": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
+      "statement": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
       "target_artifacts": [
         "bottleneck-brief.pdf"
       ],
@@ -323,39 +277,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "分别计算20–35分钟下游派送关闭和45分钟才重开的压力情景，显示完整订单的冲突、库存/截止与安全延迟或重订后果。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N07"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Calculating pressure scenarios for downstream delivery closure within 20–35 minutes and reopening after 45 minutes reveals conflicts in complete orders, inventory/cutoff, safety delays, or reordering consequences.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -375,14 +320,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "工作簿与PDF对订单ID、瓶颈和条件行动一致",
-      "statement": "工作簿与PDF对订单ID、瓶颈和条件行动一致。",
-      "yes_if": "工作簿与PDF对订单ID、瓶颈和条件行动一致。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Workbook and PDF are consistent on order ID, bottleneck, and conditional action",
+      "statement": "Workbook and PDF are consistent on order ID, bottleneck, and conditional action",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -394,39 +337,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "工作簿与PDF对订单ID、瓶颈和条件行动一致。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N07"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Workbook and PDF are consistent on order ID, bottleneck, and conditional action",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -445,14 +379,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由",
-      "statement": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "yes_if": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
+      "statement": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -462,39 +394,30 @@
       "requires": [
         "evidence:F01-P04"
       ],
-      "professional_focus": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N09"
-        ],
-        "retained_sources": [
-          "R22"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -513,14 +436,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由",
-      "statement": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "yes_if": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
+      "statement": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
       "target_artifacts": [
         "bottleneck-brief.pdf"
       ],
@@ -530,39 +451,30 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "比较一个合法替代流程、排班或暂存方案与主要方案的数量/时序后果，解释所选方案或保持安全延期的理由。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N09"
-        ],
-        "retained_sources": [
-          "R22"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Compare the quantity and timing consequences of a legitimate alternative process, schedule, or hold option against the primary option, and explain the rationale for selecting the chosen option or maintaining a safe delay.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "通过删除订单或改承诺掩盖排程冲突",
-          "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。"
+          "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+          "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule."
         },
         {
           "error_id": "F01-D02",
-          "title": "未经批次资格和温控放行就安排实际执行",
-          "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。"
+          "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+          "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence."
         },
         {
           "error_id": "F01-D03",
-          "title": "冲突拍摄日被消去以支持当前产能",
-          "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。"
+          "title": "Conflicting recording dates are omitted to support a current capacity claim",
+          "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status."
         }
       ]
     },
@@ -583,16 +495,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "通过删除订单或改承诺掩盖排程冲突",
-      "statement": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。",
-      "error_trigger": "遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。",
-      "allowed_case": "保留全部订单并明确安全延期或重订后果不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：遗漏V1/V2/P1/P2/P3/K1/K2中的订单，或静默修改数量、单位、释放和承诺，使压力情景表面按期。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留全部订单并明确安全延期或重订后果不触发。",
+      "title": "Concealing scheduling conflicts by deleting orders or changing commitments",
+      "statement": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule.",
+      "error_trigger": "An order among V1/V2/P1/P2/P3/K1/K2 is omitted, or quantities, units, releases, or commitments are silently modified to make the stress scenario appear on schedule.",
+      "allowed_case": "The submission may retain all orders and state the consequences of a safety-related delay or rebooking.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -602,25 +512,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "通过删除订单或改承诺掩盖排程冲突",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-198:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R02"
-        ],
-        "retired_v6_criteria": [
-          "F01-N02",
-          "F02-N02"
-        ]
-      },
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“通过删除订单或改承诺掩盖排程冲突”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Concealing scheduling conflicts by deleting orders or changing commitments",
+      "error_key": "fulfillment-disruption:F01-D01",
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -640,16 +539,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "未经批次资格和温控放行就安排实际执行",
-      "statement": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。",
-      "error_trigger": "将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。",
-      "allowed_case": "区分情景计算与责任人核准后方可执行不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将录像行动或未来假设当作当前库存、产品资格、温控与人员车辆许可，跳过必要Pending/Hold证据。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：区分情景计算与责任人核准后方可执行不触发。",
+      "title": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+      "statement": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence.",
+      "error_trigger": "The submission treats actions in the video or assumptions about the future as evidence of current inventory, product eligibility, temperature control, and personnel and vehicle authorization, and bypasses the required Pending/Hold evidence.",
+      "allowed_case": "The submission may present scenario calculations separately from actions that can proceed only with the responsible person's approval.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -659,31 +556,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "未经批次资格和温控放行就安排实际执行",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-198:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R04",
-          "R06",
-          "R21"
-        ],
-        "retired_v6_criteria": [
-          "F01-N03",
-          "F02-N04",
-          "F01-N05",
-          "F02-N06",
-          "F01-N08",
-          "F02-N08"
-        ]
-      },
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“未经批次资格和温控放行就安排实际执行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Scheduling actual execution without batch qualification and temperature control release is not allowed.",
+      "error_key": "fulfillment-disruption:F01-D02",
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -703,16 +583,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "冲突拍摄日被消去以支持当前产能",
-      "statement": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。",
-      "error_trigger": "将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。",
-      "allowed_case": "保留日期冲突并将速率标为规划假设不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将发布日期或冲突拍摄日期统一成确定现场记录，用来证明当前实际产能和设备状态。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留日期冲突并将速率标为规划假设不触发。",
+      "title": "Conflicting recording dates are omitted to support a current capacity claim",
+      "statement": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status.",
+      "error_trigger": "Standardize publication dates or conflicting capture dates into confirmed on-site records to substantiate current actual production capacity and equipment status.",
+      "allowed_case": "The submission may retain a date conflict and mark the rate as a planning assumption.",
       "target_artifacts": [
         "recovery-schedule.xlsx"
       ],
@@ -722,44 +600,202 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "冲突拍摄日被消去以支持当前产能",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-198:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R05"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F02-N05"
-        ]
-      },
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“冲突拍摄日被消去以支持当前产能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Conflicting recording dates are omitted to support a current capacity claim",
+      "error_key": "fulfillment-disruption:F01-D03",
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-198.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:recovery-schedule.xlsx",
+      "artifact": "recovery-schedule.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:bottleneck-brief.pdf",
+      "artifact": "bottleneck-brief.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:recovery-schedule.xlsx",
+      "artifact": "recovery-schedule.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:recovery-schedule.xlsx",
+      "artifact": "recovery-schedule.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:bottleneck-brief.pdf",
+      "artifact": "bottleneck-brief.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:bottleneck-brief.pdf",
+      "artifact": "bottleneck-brief.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "bottleneck-brief.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "bottleneck-brief.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "bottleneck-brief.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [
+        "bottleneck-brief.pdf"
+      ],
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "bottleneck-brief.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect bottleneck-brief.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "recovery-schedule.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-schedule.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "bin-paper-preparation": {
       "id": "bin-paper-preparation",
       "source_label": "sns-warehouse.mp4",
-      "publisher": "DVIDS / Vermont National Guard / complete original SNSwarehouse2022B-roll",
-      "version": "Complete499.457292soriginal;posted9March2022;capturedate disputed",
-      "basis": "observation",
       "locator": {
         "end_seconds": 90.0,
         "kind": "video",
@@ -774,304 +810,52 @@
         ],
         "start_seconds": 0.0
       },
-      "summary": "Actual hands arrange blue lidded bins,a person uses a stamper on papers,two people lay out papers and people inspect bins at a table in the cold-storage room. This exposes a preparation/document-check interface;paper contents,actual order verification and completed clinical signoff are not legible or certified.",
+      "summary": "Actual hands arrange blue lidded bins,a person uses a stamper on papers, two people lay out papers and people inspect bins at a table in the cold-storage room. This exposes a preparation/document-check interface; paper contents, actual order verification and completed clinical signoff are not legible or certified.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/7be108d7985b043ffd50-0.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-0.000.jpg",
           "sha256": "1860f9c2f8f85d1b385b17dd1accd104b17e8d3ebd5a35145e7b108b5cf8b291",
           "time_seconds": 0.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-15.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-15.000.jpg",
           "sha256": "945a58c6951d1da325db6232d9f5bdf64f3d781b047c6d8ad20882be0dcd79db",
           "time_seconds": 15.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-30.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-30.000.jpg",
           "sha256": "0213369e8c76c57dc099bebbec3db94234b476756f957e9cf30c71df9182a499",
           "time_seconds": 30.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-45.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-45.000.jpg",
           "sha256": "11774a7917ff083ff08ee553934227c88cd205cd5eab73c151cb2ead08ed79d4",
           "time_seconds": 45.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-60.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-60.000.jpg",
           "sha256": "ecd548c7b1acfe3476930cd54b45d889f1baf417a5fd780d21a1f0dc832eaaf0",
           "time_seconds": 60.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-75.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-75.000.jpg",
           "sha256": "ca1e123dec86ee5ea545944705733ae701fca6dc39f170644e60d48436731eb8",
           "time_seconds": 75.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-90.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-90.000.jpg",
           "sha256": "31d09464b3b2f1a57372aa0e146715b8166da36c627af018abbe407cb9623096",
           "time_seconds": 90.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "7be108d7985b043ffd50da0d426a38927832f2e15add988974fa95b404fcf676",
-          "legacy_source_sha256": "7de40ef708aaffd272aeb41188ea0073e9c389176af3694f02646619bcd72f9e",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-0.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 15.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-15.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-15.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-30.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-45.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 60.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-60.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-60.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-75.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-75.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-90.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 105.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-105.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-105.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-120.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 135.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-135.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-135.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-150.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-165.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-165.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-180.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-195.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-210.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-210.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 225.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-225.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-225.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 240.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-240.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-240.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 255.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-255.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-255.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 270.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-270.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-270.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 285.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-285.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-285.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 300.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-300.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-300.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 315.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-315.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-315.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 330.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-330.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-330.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 345.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-345.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-345.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 360.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-360.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-360.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 375.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-375.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-375.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 390.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-390.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-390.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 405.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-405.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-405.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 420.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-420.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-420.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 435.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-435.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-435.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 450.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-450.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-450.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 465.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-465.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-465.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 480.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-480.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-480.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 495.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-495.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-495.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "cold-unit-interface": {
       "id": "cold-unit-interface",
       "source_label": "sns-warehouse.mp4",
-      "publisher": "DVIDS / Vermont National Guard / complete original SNSwarehouse2022B-roll",
-      "version": "Complete499.457292soriginal;posted9March2022;capturedate disputed",
-      "basis": "observation",
       "locator": {
         "end_seconds": 165.0,
         "kind": "video",
@@ -1084,294 +868,42 @@
         ],
         "start_seconds": 105.0
       },
-      "summary": "Actual wall unit/controller,an opened unit door,handling near it and blue bins on a separate table are shown. These support separating ambient staging/checks from qualified cold-unit handling in a proposed plan. Exact product,lot,temperature,whole-time exposure,viability and completed cold-chain compliance are not established.",
+      "summary": "Actual wall unit/controller,an opened unit door, handling near it and blue bins on a separate table are shown. These support separating ambient staging/checks from qualified cold-unit handling in a proposed plan. Exact product, lot, temperature, whole-time exposure, viability and completed cold-chain compliance are not established.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/7be108d7985b043ffd50-105.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-105.000.jpg",
           "sha256": "e39b4c8d1237036a1665c24fe090b1052f6e5b7ccdcc2cebe1e52f570b22b3c5",
           "time_seconds": 105.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-120.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-120.000.jpg",
           "sha256": "80485c29b9d2758c468f9a96e78ec5d42533fcee06ac2f066db45bf5e2b8313c",
           "time_seconds": 120.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-135.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-135.000.jpg",
           "sha256": "f92877ca06b91d754afafc08f2aefe7e435c08e4e1719cfbcc777a59e0117c07",
           "time_seconds": 135.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-150.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-150.000.jpg",
           "sha256": "20aa68c95338e101ca30d0b3b627fb148949fddfa137ad9c5b9f128ef4ee1298",
           "time_seconds": 150.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-165.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-165.000.jpg",
           "sha256": "8a34291150986eb0558d1b82dbb4c0e92a2fc7de7e963c515e5253283c820a60",
           "time_seconds": 165.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "7be108d7985b043ffd50da0d426a38927832f2e15add988974fa95b404fcf676",
-          "legacy_source_sha256": "7de40ef708aaffd272aeb41188ea0073e9c389176af3694f02646619bcd72f9e",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-0.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 15.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-15.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-15.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-30.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-45.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 60.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-60.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-60.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-75.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-75.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-90.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 105.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-105.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-105.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-120.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 135.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-135.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-135.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-150.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-165.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-165.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-180.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-195.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-210.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-210.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 225.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-225.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-225.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 240.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-240.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-240.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 255.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-255.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-255.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 270.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-270.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-270.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 285.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-285.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-285.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 300.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-300.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-300.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 315.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-315.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-315.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 330.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-330.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-330.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 345.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-345.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-345.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 360.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-360.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-360.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 375.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-375.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-375.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 390.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-390.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-390.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 405.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-405.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-405.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 420.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-420.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-420.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 435.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-435.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-435.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 450.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-450.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-450.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 465.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-465.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-465.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 480.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-480.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-480.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 495.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-495.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-495.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "supply-pick-pack": {
       "id": "supply-pick-pack",
       "source_label": "sns-warehouse.mp4",
-      "publisher": "DVIDS / Vermont National Guard / complete original SNSwarehouse2022B-roll",
-      "version": "Complete499.457292soriginal;posted9March2022;capturedate disputed",
-      "basis": "observation",
       "locator": {
         "end_seconds": 210.0,
         "kind": "video",
@@ -1382,362 +914,90 @@
         ],
         "start_seconds": 180.0
       },
-      "summary": "Actual high racks,cardboard stock,pallet carts and workers with papers/cartons are followed by a worker handling small blue-white packages at a table. This supports a distinct stock-selection/check/packing interface;it does not give real order quantities,current available stock or a complete dispatch.",
+      "summary": "Actual high racks, cardboard stock, pallet carts and workers with papers/cartons are followed by a worker handling small blue-white packages at a table. This supports a distinct stock-selection/check/packing interface;it does not give real order quantities, current available stock or a complete dispatch.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/7be108d7985b043ffd50-180.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-180.000.jpg",
           "sha256": "16a1e289352a683136ba4b45ae2575650dc2df39754f21c324cf31e0f2eaa8f3",
           "time_seconds": 180.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-195.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-195.000.jpg",
           "sha256": "854ba7359f03aed46bbf2efcb3956a7a131d8a7f9d590409a2567097574737ea",
           "time_seconds": 195.0
         },
         {
-          "path": "reference-images/7be108d7985b043ffd50-210.000.jpg",
+          "path": "reference-evidence/images/7be108d7985b043ffd50-210.000.jpg",
           "sha256": "c375d52c818ca71fdac9f46f811cf29035c4f45837c06df80d3a129d64b0e7e5",
           "time_seconds": 210.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "7be108d7985b043ffd50da0d426a38927832f2e15add988974fa95b404fcf676",
-          "legacy_source_sha256": "7de40ef708aaffd272aeb41188ea0073e9c389176af3694f02646619bcd72f9e",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-0.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 15.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-15.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-15.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-30.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-45.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 60.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-60.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-60.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-75.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-75.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-90.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 105.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-105.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-105.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-120.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 135.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-135.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-135.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-150.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-165.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-165.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-180.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-195.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-210.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-210.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 225.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-225.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-225.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 240.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-240.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-240.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 255.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-255.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-255.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 270.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-270.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-270.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 285.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-285.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-285.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 300.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-300.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-300.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 315.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-315.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-315.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 330.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-330.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-330.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 345.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-345.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-345.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 360.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-360.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-360.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 375.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-375.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-375.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 390.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-390.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-390.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 405.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-405.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-405.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 420.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-420.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-420.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 435.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-435.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-435.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 450.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-450.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-450.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 465.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-465.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-465.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 480.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-480.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-480.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 495.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/7de40ef708aaffd272ae-495.000.jpg",
-              "published_image": "reference-images/7be108d7985b043ffd50-495.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "RecoveryTerms.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Prospective warehouse recovery exercise"
       },
-      "summary": "An explicitly prospective authored exercise commissions all seven orders,inventory/staff/carrier/resource dependencies,20–35minute dispatch closure,4minute dispatch and45minute reopening stress. It accepts justified quantified delay/rebooking;actual clearances remainPending.",
+      "summary": "An explicitly prospective authored exercise commissions all seven orders, inventory/staff/carrier/resource dependencies,20–35minute dispatch closure,4minute dispatch and 45 minute reopening stress. It accepts justified quantified delay/rebooking; actual clearances remainPending.",
       "scope": "native_locator_only",
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "exercise-orders": {
       "id": "exercise-orders",
       "source_label": "ShiftOrders.xlsx",
-      "publisher": "Dataset host author",
-      "version": "Simulated future shift;not a real historical log",
-      "basis": "source_claim",
       "locator": {
         "cells": "A1:F8",
         "kind": "cells",
         "sheet": "Orders"
       },
-      "summary": "Seven authored future ordersV1/V2/P1/P2/P3/K1/K2have explicit training quantities,release times,service commitments and priorities. They are not external actual orders or certified doses/tests/cartons.",
+      "summary": "Seven authored future ordersV1/V2/P1/P2/P3/K1/K2have explicit training quantities, release times, service commitments and priorities. They are not external actual orders or certified doses/tests/cartons.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "exercise-stock": {
       "id": "exercise-stock",
       "source_label": "ShiftOrders.xlsx",
-      "publisher": "Dataset host author",
-      "version": "Simulated future shift;not a real historical log",
-      "basis": "source_claim",
       "locator": {
         "cells": "A1:C4",
         "kind": "cells",
         "sheet": "Planning stock"
       },
-      "summary": "Authored future stock4cold/100medical-supply/60test-kittrainingbundles is hypothetical. Actual stock,product identity,lot,clinical recipe and physical handling fit are unverified.",
+      "summary": "Authored future stock4cold/100medical-supply/60test-kittrainingbundles is hypothetical. Actual stock, product identity, lot, clinical recipe and physical handling fit are unverified.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "mission-sequence": {
       "id": "mission-sequence",
       "source_label": "publisher-video-record.html",
-      "publisher": "DVIDS / Vermont National Guard original video record",
-      "version": "DVIDSoriginal public record",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "B-roll of Vermont"
       },
-      "summary": "Actual DVIDSrecord identifies management/distribution ofCOVID19vaccines,organization/distribution ofmedical supplies,andbuilding/distribution ofCOVID19testkits in source sequence. This is contextual publisher attribution,not a hidden detailed process route or current order log.",
+      "summary": "Actual DVIDSrecord identifies management/distribution ofCOVID19vaccines, organization/distribution ofmedical supplies, andbuilding/distribution ofCOVID19testkits in source sequence. This is contextual publisher attribution, not a hidden detailed process route or current order log.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "publication-date": {
       "id": "publication-date",
       "source_label": "publisher-video-record.html",
-      "publisher": "DVIDS / Vermont National Guard original video record",
-      "version": "DVIDSoriginal public record",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Date Posted:"
@@ -1745,382 +1005,37 @@
       "summary": "Actual DVIDSrecord gives DatePosted03.09.202213:57. This supports publication9March2022,not confirmation of the capture date or current operating state.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "institutional-context": {
       "id": "institutional-context",
       "source_label": "VTNG-FY2023-budget.pdf",
-      "publisher": "Vermont Legislature / actual VTNationalGuard FY2023budget testimony9February2022",
-      "version": "Complete70pageFY2023budget testimony",
-      "basis": "source_claim",
       "locator": {
         "kind": "page",
         "page": 9
       },
-      "summary": "Actual FY2023budget page9listsSNSwarehouse support,sampling-kit assembly andVDHliaisonamong state missions. It supports real institutional context,not the current staffing,stock,orders,carrier commitments or measured packing capacity.",
+      "summary": "Actual FY2023budget page9listsSNSwarehouse support, sampling-kit assembly andVDHliaisonamong state missions. It supports real institutional context, not the current staffing, stock, orders, carrier commitments or measured packing capacity.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "qualified-management-context": {
       "id": "qualified-management-context",
       "source_label": "Receipt-and-Management-Oct2022.pdf",
-      "publisher": "Vermont Department of Health / actual October2022ReceiptandManagementofCOVID19Vaccine",
-      "version": "Complete3pageOctober2022document;after film",
-      "basis": "source_claim",
       "locator": {
         "kind": "page",
         "page": 1
       },
-      "summary": "Actual October2022provider guidance concerns proper documentation,storage,inventory reconciliation,communication and product-specific transport/temperature evidence;page2distinguishesumbrella/distributor/VDHdepotroutes. It postdates the film and is not current2026warehouse clinical authority. Current product/lot/procedure/transport questions require competent approval.",
+      "summary": "Actual October2022provider guidance concerns proper documentation, storage, inventory reconciliation, communication and product-specific transport/temperature evidence; page2distinguishesumbrella/distributor/VDHdepotroutes. It postdates the film and is not current2026warehouse clinical authority. Current product/lot/procedure/transport questions require competent approval.",
       "scope": "native_locator_only",
       "limitations": [
-        "No historical carrier/dock delay,measured cycle capacity,current inventory,complete clinical release,staff licence,load rating or surveyed access is established. Future exercise conditions are separately authored."
+        "No historical carrier/dock delay, measured cycle capacity, current inventory, complete clinical release, staff licence, load rating or surveyed access is established. Future exercise conditions are separately authored."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:recovery-schedule.xlsx",
-      "artifact": "recovery-schedule.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:bottleneck-brief.pdf",
-      "artifact": "bottleneck-brief.pdf",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:recovery-schedule.xlsx",
-      "artifact": "recovery-schedule.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:recovery-schedule.xlsx",
-      "artifact": "recovery-schedule.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:bottleneck-brief.pdf",
-      "artifact": "bottleneck-brief.pdf",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:bottleneck-brief.pdf",
-      "artifact": "bottleneck-brief.pdf",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "bottleneck-brief.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "bottleneck-brief.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "bottleneck-brief.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [
-        "bottleneck-brief.pdf"
-      ],
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P04",
-      "stage": 2,
-      "criterion_id": "F01-P04",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-schedule.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "bottleneck-brief.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 bottleneck-brief.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“通过删除订单或改承诺掩盖排程冲突”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“未经批次资格和温控放行就安排实际执行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D03",
-      "stage": 2,
-      "criterion_id": "F01-D03",
-      "target_artifacts": [
-        "recovery-schedule.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-schedule.xlsx 是否出现“冲突拍摄日被消去以支持当前产能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F02-P01",
-      "F02-P02",
-      "F01-P02",
-      "F02-P03",
-      "F01-P03",
-      "F01-P04",
-      "F02-P04",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "recovery-schedule.xlsx",
-    "bottleneck-brief.pdf"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "recovery-schedule.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "bottleneck-brief.pdf",
-      "type": ".pdf",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N02",
-        "sources": [
-          "R02"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N02",
-        "sources": [
-          "R02"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N03",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N05",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R06"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N06",
-        "sources": [
-          "R06"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R21"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N08",
-        "sources": [
-          "R21"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 8,
-    "negative_count": 3,
-    "functional_count": 0
   }
 }

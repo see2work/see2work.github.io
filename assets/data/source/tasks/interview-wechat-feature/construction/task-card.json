@@ -1,80 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "interview-wechat-feature",
+  "website_task_id": "interview-wechat-feature",
+  "display_metadata": {
+    "workflow": "Long-form interview adaptation, visual editing and WeChat publication handoff",
+    "occupation": "Technology features editor and multimedia producer",
+    "domain": "Media & communication",
+    "scenario_en": "Journalism & visual communication",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a technology features editor and multimedia producer at a simulated English-language technology publication. Prepare an interview-led WeChat feature and a local publication handoff for a commissioning editor and production operator. The readers follow technology but do not know Tian Keyu or the history around him. The source desk contains the full interview video at `inputs/interview/interview.mp4`, the complete original English episode page with its playable original audio at `inputs/interview/episode.html`, and related publisher pages in `inputs/desk/`. Work to an editorial cutoff of October 20, 2026. Develop your own supported angle and retain the distinction between a speaker's account and other attributed reporting. The accompanying method reference is `inputs/production-skill/SKILL.md`.\n\nYour work is for Commissioning editor and WeChat production operator at a simulated English technology publication.\n\n- Write an original English feature of about 1,400-1,900 words in `feature/index.html`. Choose a clear angle for readers unfamiliar with Tian Keyu, explain necessary technical terms, and connect his research and world-model ambitions with the relevant interview context. Preserve consequential qualifications, disagreements and follow-ups. Include a brief attributed update using the later publisher report, within the October 20, 2026 editorial cutoff; keep this an interview adaptation for editor review.\n- Create a cover image, at least three body stills and two motion selections of 10-25 seconds each from the supplied interview video. Draw the body media from at least three separated parts of the conversation. Use purposeful crops and captions, and let at least one motion selection preserve a speaker exchange or shot transition. Keep original speech in the clips and provide English subtitles or accompanying English dialogue captions. Check the actual frames, motion boundaries and subtitle collisions; explain each media item's editorial purpose in the handoff.\n- Keep the offline mobile preview and all reusable publication media inside `feature/`. Use stable filenames, readable captions and alt text. Identify the static article content for copying into the publishing editor, keep preview-only controls separate, and include a static fallback or placement cue for each motion item. The preview should open locally with relative dependencies and remain readable at phone and desktop widths.\n- Deliver `editorial-copy.docx` with editable article text that matches the final HTML facts, quotations and structure. Include media placement cues using the same asset identifiers, plus two alternative headlines and two concise summary options for the commissioning editor.\n- Deliver `publication-handoff.xlsx` as a usable source, media-placement and publication-check register. Map consequential claims and quotations to filenames and precise source locations, attribution and unresolved checks. For each media selection, record its source video interval or frame, exported filename, crop or trim information, caption and placement. Distinguish recording and publication timing, name the clock for each timecode, and record the actual source-use and clearance status for the editor before publication.\n\nUse English for working notes, intermediate work and deliverables; preserve the source clips' original Chinese speech. Expressions and gestures do not establish credibility or disputed events. Work offline within this task workspace using the supplied inputs, ordinary professional knowledge and installed tools. Source URLs are provenance. Keep scripts and intermediate files here and save the three final deliverables under `outputs/` using the requested paths. Actual account publication is outside this simulated commission. Record checks that require a publishing operator or rights holder in the handoff.\nDelivery settings for `editorial-copy.docx`: editable text required: True.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `feature/index.html`, `editorial-copy.docx`, `publication-handoff.xlsx`.\n",
+  "recipient": "Commissioning editor and WeChat production operator at a simulated English technology publication",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Present an original reader journey with a supported headline, lead, thematic structure and conclusion; explain necessary technical terms and distinguish interview claims from independently supported context.",
-        "Integrate purposeful source-derived stills and short motion selections with accurate captions and readable mobile layout; preserve exchange context and use editor-compatible article content.",
-        "Package cover/body media with stable filenames for operator reuse, keeping preview interactions separate from the article content intended for the publishing editor."
-      ],
-      "format": "other",
       "path": "feature/index.html",
-      "purpose": "WeChat-oriented article layout and offline mobile preview, with publication media inside feature/."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Match the article's final facts, quotations and structure, with media placement cues and concise headline/summary alternatives."
-      ],
-      "format": "docx",
       "path": "editorial-copy.docx",
-      "purpose": "Editable copy for commissioning-editor review."
+      "format": "docx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Map consequential claims and media selections to source locations, attribution, filenames and captions so the editor can verify and assemble the feature.",
-        "Identify recording/publication timing, unresolved checks and relevant source-use status for editorial decisions before publication."
-      ],
-      "format": "xlsx",
       "path": "publication-handoff.xlsx",
-      "purpose": "Supporting source, media-placement and publication-check register."
+      "format": "xlsx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Restructure a long conversation into a compelling feature while preserving qualifications, chronology and attribution. Integrate visual editing with source comparison and mobile production; a transcript-only summary cannot determine valid visual selections or their contextual placement.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Treat a guest's account and visible presentation as attributed source material; expressions or gestures do not establish credibility or disputed events.",
-    "Deliver a local publication handoff with consistent copy and media identifiers. Actual account publication is outside this commission."
+  "assessed_artifacts": [
+    "feature/index.html",
+    "editorial-copy.docx",
+    "publication-handoff.xlsx"
   ],
-  "flexible_preferences": [
-    "Prefer a complete substantive interview and add complementary recordings only when they materially improve context or visual storytelling."
-  ],
-  "id": "interview-wechat-feature",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Commission context for an interview-led feature and its intended readership; select the individual source and publication materials during task construction."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated technology publication, turn a substantive interview into an English-language WeChat feature for readers unfamiliar with the guest. Develop a clear editorial angle, preserve the interview's qualifications and disagreements, and combine original writing with purposeful visual selections in a publication-ready package.",
-  "occupation": "Technology features editor and multimedia producer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines the narrative structure, quotation boundaries and how to convey a speaker's account without turning it into an established fact.",
-      "description": "Extended exchanges retain questions, answers, follow-ups, revisions and visible interactions rather than isolated quotations.",
-      "id": "interview-context"
-    },
-    {
-      "decision_impact": "Determines accurate captions, crops, sequence boundaries and placement. Audio or a transcript cannot supply the commissioned visual edit.",
-      "description": "Actual interview framing, gestures, interactions and any on-screen material provide candidate stills and short motion sequences.",
-      "id": "visual-editorial-selections"
-    }
-  ],
-  "workflow": "Long-form interview adaptation, visual editing and WeChat publication handoff"
+  "excluded_artifacts": [],
+  "task_sha256": "81b9143dd6eb90d1cac99e358fbb73938823e2a77dc03b00317f8945fb5be416",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

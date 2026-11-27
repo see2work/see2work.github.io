@@ -1,4 +1,4 @@
-import {loadCatalog,loadTask} from './lib/data.js';
+import {loadCatalog,loadTask} from './lib/data.js?release=final-20261127';
 import {readState,writeState} from './lib/state.js';
 /**
  * See2Work: task inspection dialog.
@@ -16,10 +16,7 @@ import {readState,writeState} from './lib/state.js';
  */
 
 const DATA_SOURCE_BASE = 'assets/data/source/';
-const TASKS_URL = 'assets/data/source/tasks.json';
-const TRANSLATIONS_URL = 'assets/data/translations.json';
 const OPEN_EVENT = 'see2work:task-open';
-const PENDING_TRANSLATION = 'English text is being prepared';
 const LOG_PREFIX = '[task-detail]';
 
 const SOURCE_FILES = [
@@ -40,7 +37,6 @@ const TABS = [
 
 const PANEL_SOURCES = { card: 'task_card', instructions: 'instructions', inputs: 'input_manifest' };
 
-const CJK_RE = /[\u2E80-\u2FDF\u3000-\u303F\u3040-\u30FF\u3100-\u312F\u3190-\u31FF\u3400-\u4DBF\u4E00-\u9FFF\uAC00-\uD7AF\uF900-\uFAFF\uFE30-\uFE4F\uFF00-\uFFEF]/;
 
 const VIDEO_EXTENSIONS = new Set(['mp4', 'mov', 'm4v', 'webm', 'mkv', 'avi', 'mpg', 'mpeg', 'wmv', 'flv', '3gp', 'mts', 'm2ts']);
 
@@ -73,7 +69,6 @@ const intFormat = new Intl.NumberFormat('en-US');
 
 const responseCache = new Map();
 let basePromise = null;
-let translationsMap = Object.create(null);
 let inspectorPromise = null;
 let inspectorAttempts = 0;
 let ui = null;
@@ -104,8 +99,7 @@ window.addEventListener(OPEN_EVENT, (event) => {
   openTask(id);
 });
 
-// Load the original catalog/translations only when startTask opens a task.
-// The nine-guide studio does not require the full translation collection.
+// Load the final-candidate catalog only when a task is opened.
 
 /* --------------------------------------------------------------- utilities */
 
@@ -287,15 +281,7 @@ function fetchCached(url, type) {
 
 function loadBase() {
   if (!basePromise) {
-    const tasksPromise = loadCatalog().then(buildTaskIndex);
-    const translationsPromise = fetchCached(TRANSLATIONS_URL, 'json').then(
-      (raw) => ({ map: normalizeTranslations(raw), error: null }),
-      (error) => ({ map: Object.create(null), error }),
-    );
-    const promise = Promise.all([tasksPromise, translationsPromise]).then(([tasks, translations]) => {
-      translationsMap = translations.map;
-      return { tasks, translationsError: translations.error };
-    });
+    const promise = loadCatalog().then(buildTaskIndex).then(tasks => ({ tasks }));
     basePromise = promise;
     promise.catch(() => {
       if (basePromise === promise) basePromise = null;
@@ -343,28 +329,6 @@ function buildTaskIndex(raw) {
   return index;
 }
 
-function normalizeTranslations(raw) {
-  if (!isPlainObject(raw)) return Object.create(null);
-  for (const key of ['translations', 'strings', 'entries']) {
-    if (isPlainObject(raw[key])) return raw[key];
-  }
-  return raw;
-}
-
-function lookupTranslation(source) {
-  const map = translationsMap;
-  if (!map || !hasOwn(map, source)) return null;
-  const value = map[source];
-  if (typeof value === 'string') return value.trim() && value !== source ? value : null;
-  if (isPlainObject(value)) {
-    for (const key of ['en', 'english', 'text', 'translation', 'value']) {
-      const candidate = value[key];
-      if (typeof candidate === 'string' && candidate.trim() && candidate !== source) return candidate;
-    }
-  }
-  return null;
-}
-
 function safeDataPath(path) {
   if (typeof path !== 'string') return null;
   const trimmed = path.trim();
@@ -390,8 +354,8 @@ function importInspector() {
     const attempt = inspectorAttempts;
     inspectorAttempts += 1;
     const loading = attempt === 0
-      ? import('./rubric-inspector.js')
-      : import(`./rubric-inspector.js?retry=${attempt}`);
+      ? import('./rubric-inspector.js?release=final-20261127')
+      : import(`./rubric-inspector.js?release=final-20261127&retry=${attempt}`);
     const promise = loading.catch((err) => {
       if (inspectorPromise === promise) inspectorPromise = null;
       throw err;
@@ -811,92 +775,28 @@ function findTaskRow(tasks, id) {
 
 const MAX_DEPTH = 8;
 
-function lookupVariants(source) {
-  const text = String(source);
-  const candidates = [text, text.trim(), text.replace(/\s+/g, ' ').trim()];
-  for (const candidate of candidates) {
-    if (!candidate) continue;
-    const translated = lookupTranslation(candidate);
-    if (translated !== null) return translated;
-  }
-  return null;
-}
-
-function pendingEl() {
-  const node = el('span', 'td-pending', PENDING_TRANSLATION);
-  node.title = 'The original text is available in the downloadable source file.';
-  return node;
-}
-
-function translateSegments(text) {
-  const source = String(text);
-  if (!CJK_RE.test(source)) return [{ text: source, state: 'source' }];
-  const whole = lookupVariants(source);
-  if (whole !== null) return [{ text: whole, state: 'translated' }];
-  const lines = source.split('\n');
-  if (lines.length < 2) return [{ text: PENDING_TRANSLATION, state: 'pending' }];
-  const out = [];
-  for (const line of lines) {
-    let segment;
-    if (!CJK_RE.test(line)) {
-      segment = { text: line, state: 'source' };
-    } else {
-      const translated = lookupVariants(line);
-      segment = translated !== null
-        ? { text: translated, state: 'translated' }
-        : { text: PENDING_TRANSLATION, state: 'pending' };
-    }
-    const last = out[out.length - 1];
-    if (segment.state === 'pending' && last && last.state === 'pending') continue;
-    out.push(segment);
-  }
-  return out;
-}
-
-function appendSegments(parent, segments, rich) {
-  segments.forEach((segment, index) => {
+function appendTextLines(parent, text, rich = false) {
+  String(text).split('\n').forEach((line, index) => {
     if (index > 0) parent.append(el('br'));
-    if (segment.state === 'pending') {
-      parent.append(pendingEl());
-      return;
-    }
-    let target = parent;
-    if (segment.state === 'translated') {
-      target = el('span', 'td-translated');
-      target.lang = 'en';
-      parent.append(target);
-    }
-    segment.text.split('\n').forEach((line, lineIndex) => {
-      if (lineIndex > 0) target.append(el('br'));
-      if (rich) appendInline(target, line);
-      else target.append(line);
-    });
+    if (rich) appendInline(parent, line);
+    else parent.append(line);
   });
 }
 
 function renderPlainText(value) {
-  const segments = translateSegments(value);
-  const multi = segments.length > 1 || segments.some((s) => s.text.includes('\n'));
+  const source = String(value);
+  const multi = source.includes('\n');
   const container = el(multi ? 'div' : 'span', multi ? 'td-text td-text--block' : 'td-text');
-  appendSegments(container, segments, false);
+  appendTextLines(container, source);
   return container;
 }
 
 function codeText(value, extraClass) {
-  const str = value === null || value === undefined ? '' : String(value);
-  if (!CJK_RE.test(str)) return codeEl(str, extraClass);
-  const translated = lookupVariants(str);
-  if (translated === null) return pendingEl();
-  return codeEl(translated, extraClass ? `${extraClass} td-translated` : 'td-translated');
+  return codeEl(value, extraClass);
 }
 
 function displayLabel(key) {
-  const raw = String(key);
-  if (CJK_RE.test(raw)) {
-    const translated = lookupVariants(raw);
-    return translated !== null ? { text: translated, pending: false } : { text: PENDING_TRANSLATION, pending: true };
-  }
-  return { text: humanizeKey(raw), pending: false };
+  return { text: humanizeKey(String(key)), pending: false };
 }
 
 function pickText(obj, keys, skipKey) {
@@ -904,10 +804,7 @@ function pickText(obj, keys, skipKey) {
   for (const key of keys) {
     if (key === skipKey || !hasOwn(obj, key)) continue;
     const value = obj[key];
-    if (typeof value !== 'string' || !value.trim()) continue;
-    if (!CJK_RE.test(value)) return { key, text: value.trim() };
-    const translated = lookupVariants(value);
-    if (translated !== null && translated.trim()) return { key, text: translated.trim() };
+    if (typeof value === 'string' && value.trim()) return { key, text: value.trim() };
   }
   return null;
 }
@@ -997,7 +894,7 @@ function renderHeader(session, row) {
   const title = pickText(row, TITLE_KEYS);
   session.hasTitle = Boolean(title);
   view.title.textContent = row.workflow || (title ? title.text : `Task ${session.canonicalId}`);
-  const domains=['媒体与传播','医疗与照护','软件与交互','建筑与基础设施','商业与运营','法律与公共安全','教育与教练','科学、环境与地理','产品与制造'];
+  const domains=['Media & communication','Healthcare & care','Software & interaction','Architecture & infrastructure','Business & operations','Law & public safety','Education & coaching','Science, environment & geography','Product & manufacturing'];
   const colors=['#f59e3b','#4fd1a1','#6e9cff','#cdb08a','#ea7bc6','#a48bfa','#f2d057','#3bc4d6','#a6d45c'];
   view.sheet?.style.setProperty('--td-gel',colors[domains.indexOf(row.domain)]||'#ff5a36');
   view.dialog.style.setProperty('--td-gel',colors[domains.indexOf(row.domain)]||'#ff5a36');
@@ -1039,20 +936,6 @@ function renderNotices(session, row, base) {
   notice.replaceChildren();
   notice.setAttribute('role', 'note');
   const items = [];
-
-  if (base.translationsError) {
-    const item = el('p', 'td-notice-item');
-    item.append(`English translations could not be loaded, so untranslated text is shown as “${PENDING_TRANSLATION}”. `);
-    const retry = el('button', 'td-retry', 'Retry translations');
-    retry.type = 'button';
-    retry.addEventListener('click', () => {
-      if (!isCurrent(session)) return;
-      basePromise = null;
-      startTask(session.taskId, true);
-    });
-    item.append(retry);
-    items.push(item);
-  }
 
   if (row.card_id_matches_task_id === false && hasValue(row.card_internal_id)) {
     const item = el('p', 'td-notice-item');
@@ -1103,7 +986,7 @@ function renderSources(row) {
 }
 
 function renderRecord(row) {
-  const brief={objective:row.objective,occupation:row.occupation,scenario:row.scenario_en,difficulty:row.difficulty};
+  const brief={objective:row.objective,recipient:row.recipient,occupation:row.occupation,scenario:row.scenario_en,difficulty:row.difficulty};
   ui.panels.brief.content.replaceChildren(renderObject(brief,0));
   ui.panels.deliverables.content.replaceChildren(renderValue('deliverables',row.deliverables||[],0));
 
@@ -1216,14 +1099,7 @@ const MD_INLINE_RE = /`([^`\n]+)`|\*\*([^*\n]+?)\*\*|__([^_\n]+?)__|(!?)\[([^\]\
 
 function renderMarkdown(text) {
   const container = el('div', 'td-markdown');
-  let source = String(text);
-  if (CJK_RE.test(source)) {
-    const whole = lookupVariants(source);
-    if (whole !== null) {
-      source = whole;
-      container.classList.add('td-translated');
-    }
-  }
+  const source = String(text);
   appendBlocks(container, parseMarkdown(source), 0);
   return container;
 }
@@ -1391,13 +1267,8 @@ function stripBlockMarker(text) {
   return String(text).replace(/^\s{0,3}(?:#{1,6}[ \t]+|[-*+][ \t]+|\d{1,9}[.)][ \t]+|>[ \t]?)/, '');
 }
 
-function appendRich(parent, text, raw) {
-  let segments = translateSegments(text);
-  if (raw && raw !== text && segments.some((s) => s.state === 'pending')) {
-    const alternate = lookupVariants(raw);
-    if (alternate !== null) segments = [{ text: stripBlockMarker(alternate), state: 'translated' }];
-  }
-  appendSegments(parent, segments, true);
+function appendRich(parent, text) {
+  appendTextLines(parent, text, true);
 }
 
 function unescapeMarkdown(text) {
@@ -1429,18 +1300,7 @@ function appendInline(parent, text) {
 }
 
 function codeBlockText(text) {
-  if (!CJK_RE.test(text)) return text;
-  const whole = lookupVariants(text);
-  if (whole !== null) return whole;
-  return text
-    .split('\n')
-    .map((line) => {
-      if (!CJK_RE.test(line)) return line;
-      const indent = line.match(/^\s*/)[0];
-      const translated = lookupVariants(line);
-      return indent + (translated !== null ? translated : `[${PENDING_TRANSLATION}]`);
-    })
-    .join('\n');
+  return String(text);
 }
 
 function createMdList(item, nested) {
@@ -1643,7 +1503,7 @@ function fileKindLabel(file) {
 
 function renderInputs(manifest) {
   const wrap = el('div', 'td-inputs');
-  wrap.append(el('p', 'td-panel-note', 'Input files are listed as metadata only. They are not hosted on this site.'));
+  wrap.append(el('p', 'td-panel-note', 'Input files from the final release candidate are listed as metadata only. They are not hosted on this site.'));
 
   if (!Array.isArray(manifest) && !isPlainObject(manifest)) {
     wrap.append(renderValue('input_manifest', manifest, 0));
@@ -1810,7 +1670,7 @@ function ensureRubric(session) {
       if (!mount) throw stageError(new Error('The rubric viewer is unavailable.'), 'import');
       let result;
       try {
-        result = mount(ui.rubricRoot, { rubric, translations: translationsMap });
+        result = mount(ui.rubricRoot, { rubric });
       } catch (err) {
         throw stageError(err, 'mount');
       }

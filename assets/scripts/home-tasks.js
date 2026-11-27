@@ -1,4 +1,4 @@
-import { loadCatalog } from './lib/data.js';
+import { loadCatalog } from './lib/data.js?release=final-20261127';
 import { stations } from './studio/manifest.js';
 import { taskURL } from './lib/state.js';
 const root = document.getElementById('home-task-list');

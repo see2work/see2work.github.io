@@ -1,94 +1,51 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "dialogue-free-animation-storyboard",
+  "website_task_id": "dialogue-free-animation-storyboard",
+  "display_metadata": {
+    "workflow": "Visual storytelling, action and performance staging, animatic editing and animation handoff",
+    "occupation": "Animation storyboard artist and sequence director",
+    "domain": "Media & communication",
+    "scenario_en": "Film & storytelling",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an animation storyboard artist and sequence director. Prepare an original sequence for an animation director and the animation/editorial team. This is a simulated adaptation commission using a real published screenplay. Develop an original dialogue-free interpretation of the refinery night and next-morning passage in the complete WALL-E screenplay at inputs/script/wall-e-complete.pdf. The selected passage is on printed page 12 (PDF page 13): start at EXT. BNL REFINERY - NIGHT and finish after the pipes roll on Wally, immediately before SONG ENDS. Use the surrounding script for context, and preserve the passage's essential actions and payoff.\n\nMake Wally's intention, his attempts, the physical consequences and the emotional reversal readable through pose, action, framing and edit rhythm. Aim for a compact sequence of roughly one to two minutes, adjusting the running time to serve the action. Use original, economical drawings with consistent robot, prop and environment relationships. Convey the narrative without spoken dialogue, explanatory narration or explanatory intertitles.\n\nUse the two performance examples, Coffee Run and Spring, to compare movement, held reactions and recovery. Use the filmed box lift for physical preparation and weight transfer, and the published ball-contact study for contact and follow-through choices. The ball study contains rendered/reconstructed views, so treat it as an animation example rather than measured physical evidence. Wing It! is the connected visual-storytelling method example. Translate these references to the script's different bodies, setting and props. The Spring character and environment artworks are genuine references from another production, not WALL-E production designs or a refinery plan. Keep source identities and credits truthful while designing your own adaptation.\n\nDeliver animation-storyboard.png for the director, animation-board-project.zip for the animation team, animation-animatic.mp4 for editorial review and animation-edit.xml for the edit handoff. The overview needs original numbered panels, readable key poses, camera changes, continuity and timing notes. Put editable panel sources, timeline viewing images, local native Shotcut project and required media inside the ZIP. Include a concise README with opening/rendering instructions, frame rate, panel/shot identifiers, source credits and brief reference intervals that informed the performance choices.\n\nUse Shotcut's MLT XML dialect for animation-edit.xml and the native project. The XML must open in the installed offline Shotcut editor and reproduce the animatic edit with its image and audio resources resolved. Place animation-board-project as the ZIP's top-level folder, including project.mlt, README.md and media. The standalone XML will sit beside that extracted folder and must resolve its media there using relative paths. Use 24 fps throughout, a 1920 by 1080 MP4 with H.264 video and stereo AAC audio at 48 kHz, and an overview PNG at least 3840 pixels wide. Match shot order and frame durations between artwork identifiers, native project, movie and XML. Use the supplied original music as temporary sound with selective placement and intentional silence where useful; action comprehension must remain clear when muted.\n\nShotcut 26.9.27, its MLT runtime and FFmpeg are installed tools. Editable SVG panels with a documented source-editing route or a layered native art format are acceptable. The accompanying production method at inputs/production-skill/SKILL.md covers editable panels, original audio extraction, animatic production and MLT handoff checks. Preserve the source material's actual titles, authors and licence credits in the project package.\n\nYour work is for Animation director and editorial/animation leads in a simulated adaptation commission.\n\n- Create an original numbered overview board that covers the selected screenplay passage, communicates intention and payoff and uses the inspected performance and mechanics examples to support credible action.\n- Package editable panel art, required media and a native Shotcut project with stable panel/shot/timeline identifiers and instructions for offline revision and reproduction.\n- Deliver a timed dialogue-free animatic whose original staging, posing, timing and temporary sound communicate the script passage and show physical preparation, contact, weight or recovery where required.\n- Deliver a valid Shotcut MLT XML edit that resolves the delivered project media and reproduces the movie shot durations and audio placement in the available offline editor.\n\nWork offline in English for notes, intermediate work and deliverables.\nDelivery settings for `animation-storyboard.png`: min width: 3840.\nDelivery settings for `animation-board-project.zip`: required members: ['animation-board-project/README.md', 'animation-board-project/project.mlt'].\nDelivery settings for `animation-animatic.mp4`: width: 1920; height: 1080; sample rate: 48000; channels: 2.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `animation-storyboard.png`, `animation-board-project.zip`, `animation-animatic.mp4`, `animation-edit.xml`.\n",
+  "recipient": "Animation director and editorial/animation leads in a simulated adaptation commission",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Show original numbered panels covering the full selected passage, with readable intentions, key poses, action continuity, camera changes and timing notes.",
-        "Make the character's goal, successive attempts and payoff understandable from the panels; preserve consistent character, prop and environment relationships."
-      ],
-      "format": "other",
       "path": "animation-storyboard.png",
-      "purpose": "High-resolution overview board for the sequence director and animation leads."
+      "format": "png",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Include editable panels, the local timeline/project and required media, with a stable correspondence between panel, shot and timeline identifiers.",
-        "Allow a recipient to alter panel art or timing and reproduce the delivered animatic offline with the documented available tools."
-      ],
-      "format": "other",
       "path": "animation-board-project.zip",
-      "purpose": "Editable artwork and native animatic project for animation production."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Convey the script's essential intentions, action escalation and emotional payoff through staging, posing and timing, supported by appropriate temporary sound.",
-        "Demonstrate anticipation, contact, weight or recovery where the action requires them; match shot order and duration to the editable project."
-      ],
-      "format": "mp4",
       "path": "animation-animatic.mp4",
-      "purpose": "Timed dialogue-free sequence for performance and editorial review."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Use a named XML edit dialect supported by an available offline editor, with valid frame rate, shot durations, media references and audio placement.",
-        "Resolve media into the delivered project package and reproduce the animatic's edit; a generic XML list of shots does not constitute an interchange timeline."
-      ],
-      "format": "other",
       "path": "animation-edit.xml",
-      "purpose": "Interchange edit timeline for the animation/editorial handoff."
+      "format": "xml",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Integrate separate motion and performance references into a coherent new sequence, translate physical interactions into expressive key poses, and maintain visual causality and comic or emotional timing across editable boards, a movie and an importable timeline.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Preserve the selected script passage's essential actions and payoff. Communicate narrative comprehension without spoken dialogue, explanatory narration or explanatory intertitles.",
-    "Acquire genuine published script, design, sound and reference materials. Do not invent a source screenplay, motion study or production document.",
-    "Do not provide the target passage's completed storyboard, animatic or finished shot sequence as an input; method examples must concern other sequences."
+  "assessed_artifacts": [
+    "animation-storyboard.png",
+    "animation-animatic.mp4",
+    "animation-edit.xml"
   ],
-  "flexible_preferences": [
-    "Prefer a compact sequence of roughly one to two minutes with a small cast, escalating physical action and an observable prop interaction.",
-    "A robot-and-fragile-object premise is suitable if an authentic script supports it; select the actual story from available real screenplay materials.",
-    "Use expressive economical drawings rather than polished rendering that obscures action or makes revision impractical."
-  ],
-  "id": "dialogue-free-animation-storyboard",
-  "input_limits": {
-    "max_files": 12,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 12,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Five authentic reference videos: two complementary character-performance examples, one weight or locomotion demonstration, one relevant object-interaction recording and one connected visual-storytelling reference. Choose examples that constrain consequential actions in the selected script rather than generic animation showreels.",
-    "Seven non-video files in total: the complete published screenplay containing the selected passage, genuine character-design and scene-layout references, one applicable original sound/music resource, two distinct real animation-archive documents and one concise production SKILL.md for boards, animatics and timeline interchange.",
-    "Retain each reference's actual project, creator and version. Character, environment and sound examples from other productions are reference material for an original adaptation, not a fabricated source production package."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 480,
-  "min_width": 854,
-  "objective": "For an animation director, turn a selected dialogue-free passage from an authentic published screenplay into an original storyboard and animatic. Make a character's goal, escalating attempts, physical consequences and emotional payoff understandable through action, staging and edit rhythm, with editable artwork and an interchange timeline for the animation team.",
-  "occupation": "Animation storyboard artist and sequence director",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-07",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines credible key poses, action order, screen-space staging and beat duration that cannot be inferred reliably from the script or static character sheets.",
-      "description": "Continuous performance and interaction passages show preparation, contact, weight transfer, balance, pauses and recovery, including how physical effort changes character intention.",
-      "id": "physical-action-and-performance"
-    },
-    {
-      "decision_impact": "Informs original shot and timing choices that keep the commissioned action and payoff legible without an explanatory soundtrack.",
-      "description": "A connected reference sequence shows how framing, anticipation, reactions and held or accelerated beats convey goals and reversals without dialogue.",
-      "id": "visual-comprehension-and-rhythm"
+      "path": "animation-board-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Visual storytelling, action and performance staging, animatic editing and animation handoff"
+  "task_sha256": "c66a97cc0816ce01c94c8807b78bfc04642389eb360fe551c758b834860add84",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

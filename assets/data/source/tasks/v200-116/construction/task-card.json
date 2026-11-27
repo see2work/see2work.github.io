@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "interaction-accessibility-audit",
+  "website_task_id": "v200-116",
+  "display_metadata": {
+    "workflow": "Recorded interaction accessibility audit",
+    "occupation": "Digital accessibility auditor",
+    "domain": "Software & interaction",
+    "scenario_en": "Web & interaction design",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a digital accessibility auditor. Audit the real recorded hierarchy-control interaction, prioritize demonstrated accessibility work and hand off editable source-scoped repair and retest decisions.\n\nYour work is for the hierarchy-component accessibility team.\n\n- Identify and prioritize demonstrated hierarchy-control accessibility barriers and task impact using the actual visible focus, context and assistive output.\n- Keep direct observations, interpretation, generic guidance and proposed verification distinct with usable locators and version applicability.\n- Provide concise prioritized editable guidance aligned to actual audited findings, responsible roles and unresolved questions.\n- Specify discriminating task-based checks for contextual name, state, keyboard activation/focus and neighboring rows across disclosure states, with practical acceptance decisions and pending status.\n- Deliver locally readable editable workbook/document with clear linked findings, statuses and reusable retest fields.\n\nWork offline in English. Do not convert ambiguous naming into an invented total keyboard block or claim a full conformance audit. Preserve actual source-player observations and keep proposed NVDA/browser verification pending. Contextual naming alternatives are welcome if they support the same task and state relationships.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `accessibility-audit.xlsx`, `repair-priorities.docx`.\n",
+  "recipient": "the hierarchy-component accessibility team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Identify barriers demonstrable in the interaction and verify their impact on task completion. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "accessibility-audit.xlsx",
-      "purpose": "Primary video-based accessibility audit output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "docx",
       "path": "repair-priorities.docx",
-      "purpose": "Supporting, reviewable artifact for the video-based accessibility audit commission."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "accessibility-audit.xlsx",
+    "repair-priorities.docx"
   ],
-  "flexible_preferences": [],
-  "id": "v200-116",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A digital accessibility auditor is commissioned to audit genuine filmed keyboard, magnification or assistive-technology interaction, identify demonstrated barriers and task impact, and deliver an editable prioritized audit with practical repair guidance.",
-  "occupation": "Digital accessibility auditor",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Recorded interaction accessibility audit.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Recorded interaction accessibility audit"
+  "excluded_artifacts": [],
+  "task_sha256": "6610bef0ea6b0f1c9197bf73ed8cc5357f2ce34e311a70a70eef867d08d3c106",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

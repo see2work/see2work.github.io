@@ -1,1 +1,1313 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-113","a800_task_slug":"v200-113","card_internal_id":"v200-113","card_id_matches_task_id":true,"domain":"软件与交互","scenario_id":"S07","scenario":"Web与交互设计","scenario_en":"Web & interaction design","occupation":"Digital interface designer","workflow":"Accessible clinic request interface redesign","objective":"A digital interface designer is commissioned to redesign a clinic request interface for a simulated older-adult service audience using genuine recorded interaction and native product sources. Produce a usable accessible prototype, an evidence/prioritization workbook and before/after flow; preserve necessary confirmation/privacy behavior and label audience assumptions.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["administrator-workflow","commission-conditions","earlier-setup","recorded-booking","recorded-form","status-rendering","visit-template"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Recorded cancelled row and removed action agree with conditional template behavior.","relation":"supports","source":"recorded-booking","status":"confirmed","target":"status-rendering"},{"rationale":"Actual empty choice region can be compared with the native rendering loop without claiming a root cause.","relation":"compares","source":"recorded-form","status":"confirmed","target":"visit-template"},{"rationale":"Earlier setup/features record does not identify the recorded patient transaction or supersede its observed state path.","relation":"excludes","source":"earlier-setup","status":"confirmed","target":"recorded-booking"},{"rationale":"Administrator provisioning is a different business workflow from the recorded patient transaction.","relation":"excludes","source":"administrator-workflow","status":"confirmed","target":"recorded-booking"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":12,"source_groups":{"asset_28fba9c5f808400be47dbb73":["f891d5895d95f345c9840f0bd7ed5e052da595022947568b500f814117d1e8fe"],"asset_473a0ecfda4dd0c303af03e1":["de546a74a5da93ac4861fc57cf368cf7084fd9925cf7f77307c4d09f97e921b3"],"asset_d3d336fcdca853700f409c3b":["31033e2af27a9543a59cca786249d51d8296d65f49cf1fc3f6e0b128c13e7001"],"asset_d722beb9727f4555cc8f4bf5":["8a7cf5ea0adcbdf87ae649e94cb1bdfce5b404815f9e9e3e75e3b59a3039aab8"],"asset_eb507ca50063efb77feadef3":["0130892dbb6e131ede33fe9721f2aa6e846ec73af48d8974bf9c16b820d1c567"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":7,"tier":"small","video_seconds":137.833333}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Fix recurring navigation failures while preserving required confirmation and privacy steps. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"registration-prototype.html","purpose":"Primary older-adult registration interface redesign output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"problem-evidence.xlsx","purpose":"Supporting, reviewable artifact for the older-adult registration interface redesign commission."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The vector diagram must label relationships and remain readable when scaled.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"other","path":"before-after-flow.svg","purpose":"Supporting, reviewable artifact for the older-adult registration interface redesign commission."}],"input_summary":{"files":7,"videos":1,"bytes":8172390},"rubric_summary":{"items":16,"polarities":{"positive":11,"negative":2,"functional":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"3a84fa4a986529c5fcade22e54caa185d615d374acbafedf8193d76603ba8132","recorded_package":"task_191e040524aa0fc8900828eb","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-113/construction/task-card.json","instructions":"tasks/v200-113/TASK.md","rubric":"tasks/v200-113/rubric.json","construction_difficulty":"tasks/v200-113/construction/generated-design.json","input_manifest":"tasks/v200-113/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Fix recurring navigation failures while preserving required confirmation and privacy steps. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The HTML must work offline, keep navigation and media references usable, and expose source context for key claims.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"registration-prototype.html","purpose":"Primary older-adult registration interface redesign output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"problem-evidence.xlsx","purpose":"Supporting, reviewable artifact for the older-adult registration interface redesign commission."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The vector diagram must label relationships and remain readable when scaled.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"other","path":"before-after-flow.svg","purpose":"Supporting, reviewable artifact for the older-adult registration interface redesign commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."],"flexible_preferences":[],"id":"v200-113","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A digital interface designer is commissioned to redesign a clinic request interface for a simulated older-adult service audience using genuine recorded interaction and native product sources. Produce a usable accessible prototype, an evidence/prioritization workbook and before/after flow; preserve necessary confirmation/privacy behavior and label audience assumptions.","occupation":"Digital interface designer","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Accessible clinic request interface redesign.","id":"case-observations"}],"workflow":"Accessible clinic request interface redesign"},"instructions":"You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `registration-prototype.html`, `problem-evidence.xlsx`, `before-after-flow.svg`.\n","rubric":{"task_id":"v200-113","task_sha256":"3a84fa4a986529c5fcade22e54caa185d615d374acbafedf8193d76603ba8132","artifacts":["registration-prototype.html","problem-evidence.xlsx","before-after-flow.svg"],"criteria":[{"reference_ids":["recorded-form","status-rendering","visit-template"],"routes":["visual","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P01","stage":2,"polarity":"positive","title":"原型保留日期、时间、就诊类型等必要预约信息","statement":"原型保留日期、时间、就诊类型等必要预约信息。","yes_if":"原型保留日期、时间、就诊类型等必要预约信息。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"原型保留日期、时间、就诊类型等必要预约信息。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P02","stage":2,"polarity":"positive","title":"本地数据范围与清除方式对拟议受众说清楚","statement":"本地数据范围与清除方式对拟议受众说清楚。","yes_if":"本地数据范围与清除方式对拟议受众说清楚。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"本地数据范围与清除方式对拟议受众说清楚。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P03","stage":2,"polarity":"positive","title":"在题面要求的桌面/窄屏或缩放视图中，正文、媒体和主要控件完整呈现：无缺字、关键内容被裁掉或遮挡","statement":"在题面要求的桌面/窄屏或缩放视图中，正文、媒体和主要控件完整呈现：无缺字、关键内容被裁掉或遮挡；控件标签可辨认。此项只检查渲染，不执行控件动作。","yes_if":"在题面要求的桌面/窄屏或缩放视图中，正文、媒体和主要控件完整呈现：无缺字、关键内容被裁掉或遮挡；控件标签可辨认。此项只检查渲染，不执行控件动作。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"在题面要求的桌面/窄屏或缩放视图中，正文、媒体和主要控件完整呈现：无缺字、关键内容被裁掉或遮挡；控件标签可辨认。此项只检查渲染，不执行控件动作。","criterion_origin":{"v6_ids":["F01-N04"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["recorded-form","status-rendering","visit-template"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P04","stage":2,"polarity":"positive","title":"至少两个实际录屏可见的界面或状态条件分别关联一项拟议设计决定，优先级说明其任务影响","statement":"至少两个实际录屏可见的界面或状态条件分别关联一项拟议设计决定，优先级说明其任务影响。","yes_if":"至少两个实际录屏可见的界面或状态条件分别关联一项拟议设计决定，优先级说明其任务影响。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"至少两个实际录屏可见的界面或状态条件分别关联一项拟议设计决定，优先级说明其任务影响。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P05","stage":2,"polarity":"positive","title":"每项未测易用性推断配有试验任务","statement":"每项未测易用性推断配有试验任务。","yes_if":"每项未测易用性推断配有试验任务。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"每项未测易用性推断配有试验任务。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P01","stage":2,"polarity":"positive","title":"每项未测易用性推断配有试验任务","statement":"每项未测易用性推断配有试验任务。","yes_if":"每项未测易用性推断配有试验任务。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["problem-evidence.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"每项未测易用性推断配有试验任务。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F03-P01","stage":2,"polarity":"positive","title":"每项未测易用性推断配有试验任务","statement":"每项未测易用性推断配有试验任务。","yes_if":"每项未测易用性推断配有试验任务。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["before-after-flow.svg"],"artifact_type":".svg","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P01"],"professional_focus":"每项未测易用性推断配有试验任务。","criterion_origin":{"v6_ids":["F03-N02"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["recorded-form","recorded-booking","status-rendering","visit-template"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F03-P02","stage":2,"polarity":"positive","title":"旧流程连线对应真实表单和请求结果","statement":"旧流程连线对应真实表单和请求结果。","yes_if":"旧流程连线对应真实表单和请求结果。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["before-after-flow.svg"],"artifact_type":".svg","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P02"],"professional_focus":"旧流程连线对应真实表单和请求结果。","criterion_origin":{"v6_ids":["F03-N03"],"retained_sources":["R13"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["commission-conditions","status-rendering","visit-template"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F03-P03","stage":2,"polarity":"positive","title":"新流程图每个节点在原型可到达","statement":"新流程图每个节点在原型可到达。","yes_if":"新流程图每个节点在原型可到达。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["before-after-flow.svg"],"artifact_type":".svg","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P03"],"professional_focus":"新流程图每个节点在原型可到达。","criterion_origin":{"v6_ids":["F03-N04"],"retained_sources":["R14"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["recorded-form","status-rendering","visit-template"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"问题表中每行指出具体界面条件、影响和拟改动作","statement":"问题表中每行指出具体界面条件、影响和拟改动作。","yes_if":"问题表中每行指出具体界面条件、影响和拟改动作。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["problem-evidence.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"问题表中每行指出具体界面条件、影响和拟改动作。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R17"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["recorded-booking","status-rendering","visit-template"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P03","stage":2,"polarity":"positive","title":"证据行提供可用播放器时间与对应状态","statement":"证据行提供可用播放器时间与对应状态。","yes_if":"证据行提供可用播放器时间与对应状态。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["problem-evidence.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"证据行提供可用播放器时间与对应状态。","criterion_origin":{"v6_ids":["F02-N04"],"retained_sources":["R19"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"本地预约确认被冒称诊所已接受","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。"},{"error_id":"F01-D02","title":"受众假设被当作录屏用户人口事实","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。"}]},{"reference_ids":["recorded-booking","status-rendering","visit-template"],"routes":["visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D01","stage":2,"polarity":"negative","title":"本地预约确认被冒称诊所已接受","statement":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。","error_trigger":"原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。","allowed_case":"清楚区分请求提交与诊所确认不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：原型终态声称真实预约已经确认，未保留仍待诊所确认和离线本地模拟边界。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：清楚区分请求提交与诊所确认不触发。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"本地预约确认被冒称诊所已接受","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-113:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R02"],"retired_v6_criteria":["F01-N02"]},"procedure":"只检查 registration-prototype.html 是否出现“本地预约确认被冒称诊所已接受”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["recorded-form","commission-conditions","status-rendering","visit-template"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D02","stage":2,"polarity":"negative","title":"受众假设被当作录屏用户人口事实","statement":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。","error_trigger":"把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。","allowed_case":"明确作为设计对象和待测假设的受众描述不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把委托中的老年受众假设写成源录屏用户的已观察年龄或人口事实，据此归因失败。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确作为设计对象和待测假设的受众描述不触发。","target_artifacts":["registration-prototype.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"受众假设被当作录屏用户人口事实","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-113:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R08"],"retired_v6_criteria":["F01-N05","F02-N01","F03-N01"]},"procedure":"只检查 registration-prototype.html 是否出现“受众假设被当作录屏用户人口事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"核对并提交","source_criteria_v4":["R04"],"source_criteria":["R04"],"target_artifacts":["registration-prototype.html"],"routes":["visual","deterministic","agentic"],"reference_ids":["commission-conditions","status-rendering","visit-template"],"requires":["evidence:A01"],"task_requirement_quote":"You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"填写一次有效预约，在核对页返回修改后提交。","expected_result":"核对内容采用修改后的值，明确提交后到达对应终态。","yes_if":"核对内容采用修改后的值，明确提交后到达对应终态。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"填写一次有效预约，在核对页返回修改后提交。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["核对内容采用修改后的值，明确提交后到达对应终态。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"},{"id":"A02","stage":3,"title":"必填字段校验","source_criteria_v4":["R07"],"source_criteria":["R07"],"target_artifacts":["registration-prototype.html"],"routes":["visual","deterministic","agentic"],"reference_ids":["commission-conditions","status-rendering","visit-template"],"requires":["evidence:A02"],"task_requirement_quote":"You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"漏填一个必填字段后提交。","expected_result":"错误定位到该字段，其他已填输入保留。","yes_if":"错误定位到该字段，其他已填输入保留。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"漏填一个必填字段后提交。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["错误定位到该字段，其他已填输入保留。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"},{"id":"A03","stage":3,"title":"键盘路径","source_criteria_v4":["R22"],"source_criteria":["R22"],"target_artifacts":["registration-prototype.html"],"routes":["visual","deterministic","agentic"],"reference_ids":["commission-conditions","status-rendering","visit-template"],"requires":["evidence:A03"],"task_requirement_quote":"You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"仅用键盘完成填写、返回修改、确认与重置。","expected_result":"路径可完成，重置返回初态。","yes_if":"路径可完成，重置返回初态。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"仅用键盘完成填写、返回修改、确认与重置。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["路径可完成，重置返回初态。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-113.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"recorded-form":{"id":"recorded-form","source_label":"patient_session.mp4","publisher":"Yash-231-hue","version":"Public README attachment 8f68e947","basis":"observation","locator":{"end_seconds":30.0,"kind":"video","sample_seconds":[6.0,30.0],"start_seconds":6.0},"summary":"At 6s the patient booking page shows Dr. John Smith with date/time controls and a Visit Type label. At 30s it shows date 22-10-2025, time 10:12, notes this is important, and the Visit Type region has no visible choice controls.","scope":"sampled_instants_only","limitations":["The recording establishes visible UI state at declared samples, not unseen server transactions or behavior between samples."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/a8a678a8d11f31a59c11-6.000.jpg","sha256":"b361833baa0213df539f6eb051c880711291492c678ed02150dc3b5f05cd68c1","time_seconds":6.0},{"path":"reference-images/a8a678a8d11f31a59c11-30.000.jpg","sha256":"a0ef29f7824b1981f5868571864a01fda498f1b40f43178f3e528a8ecface6c8","time_seconds":30.0}],"verification_receipts":[{"source_sha256":"a8a678a8d11f31a59c1118d64199b3b8c888b33ab82a8d31fdd4cde995ca2ff0","legacy_source_sha256":"de546a74a5da93ac4861fc57cf368cf7084fd9925cf7f77307c4d09f97e921b3","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-6.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-6.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-30.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-32.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":36.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-36.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-36.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"recorded-booking":{"id":"recorded-booking","source_label":"patient_session.mp4","publisher":"Yash-231-hue","version":"Public README attachment 8f68e947","basis":"observation","locator":{"end_seconds":36.0,"kind":"video","sample_seconds":[32.0,36.0],"start_seconds":32.0},"summary":"At 32s the My Appointments page displays an appointment requested message and the John Smith row with Pending status and Cancel action. At 36s the row remains with Clinic type, Cancelled status and no action; the message reads Appointment cancelled.","scope":"sampled_instants_only","limitations":["The recording establishes visible UI state at declared samples, not unseen server transactions or behavior between samples."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/a8a678a8d11f31a59c11-32.000.jpg","sha256":"fb11548480850e040dc70c67dc2ff3125401f6cc3897b41e97f03017766b7ea4","time_seconds":32.0},{"path":"reference-images/a8a678a8d11f31a59c11-36.000.jpg","sha256":"bec93e8ff3e9f233961501daa1a39c24be6bd37ac189f5d635ced4633feade8f","time_seconds":36.0}],"verification_receipts":[{"source_sha256":"a8a678a8d11f31a59c1118d64199b3b8c888b33ab82a8d31fdd4cde995ca2ff0","legacy_source_sha256":"de546a74a5da93ac4861fc57cf368cf7084fd9925cf7f77307c4d09f97e921b3","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-6.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-6.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-30.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-32.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":36.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/de546a74a5da93ac4861-36.000.jpg","published_image":"reference-images/a8a678a8d11f31a59c11-36.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"status-rendering":{"id":"status-rendering","source_label":"my_appointments.html","publisher":"Yash-231-hue","version":"6c12e145c8a3e0c98d243ee5266b3d9571993355","basis":"source_claim","locator":{"kind":"section","section":"content"},"summary":"The native template renders Cancelled status and conditions the Cancel action on status not cancelled; confirmed appointments alone receive Reschedule.","scope":"native_locator_only","limitations":["Template behavior is compared with visible recorded states; no unseen state transition is assumed."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.md","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Accessible request redesign commission"},"summary":"A simulated product team defines older-adult target audience, usable review/edit/confirmation, local privacy and evidence-versus-hypothesis handoff.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"visit-template":{"id":"visit-template","source_label":"book_appoinment.html","publisher":"Yash-231-hue","version":"6c12e145c8a3e0c98d243ee5266b3d9571993355","basis":"source_claim","locator":{"kind":"section","section":"content"},"summary":"Visit type controls are generated by iterating doctor.visit_types and comparing each value with clinic or online.","scope":"native_locator_only","limitations":["The empty visible choice region is observed; no specific root cause is asserted without runtime evidence."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:registration-prototype.html","artifact":"registration-prototype.html","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:problem-evidence.xlsx","artifact":"problem-evidence.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:before-after-flow.svg","artifact":"before-after-flow.svg","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:registration-prototype.html","artifact":"registration-prototype.html","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:registration-prototype.html","artifact":"registration-prototype.html","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:problem-evidence.xlsx","artifact":"problem-evidence.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:problem-evidence.xlsx","artifact":"problem-evidence.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:before-after-flow.svg","artifact":"before-after-flow.svg","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:before-after-flow.svg","artifact":"before-after-flow.svg","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只读检查 registration-prototype.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["problem-evidence.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P01","stage":2,"criterion_id":"F03-P01","target_artifacts":["before-after-flow.svg"],"comparison_artifacts":[],"procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P02","stage":2,"criterion_id":"F03-P02","target_artifacts":["before-after-flow.svg"],"comparison_artifacts":[],"procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P03","stage":2,"criterion_id":"F03-P03","target_artifacts":["before-after-flow.svg"],"comparison_artifacts":[],"procedure":"只读检查 before-after-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["problem-evidence.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["problem-evidence.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 problem-evidence.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只检查 registration-prototype.html 是否出现“本地预约确认被冒称诊所已接受”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"只检查 registration-prototype.html 是否出现“受众假设被当作录屏用户人口事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"填写一次有效预约，在核对页返回修改后提交。","requires_task_gate":"pass"},{"id":"evidence:A02","stage":3,"criterion_id":"A02","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"漏填一个必填字段后提交。","requires_task_gate":"pass"},{"id":"evidence:A03","stage":3,"criterion_id":"A03","target_artifacts":["registration-prototype.html"],"comparison_artifacts":[],"procedure":"仅用键盘完成填写、返回修改、确认与重置。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F02-P01","F03-P01","F03-P02","F03-P03","F02-P02","F02-P03","F01-D01","F01-D02"],"3":["A01","A02","A03"]},"excluded_artifacts":[],"original_declared_artifacts":["registration-prototype.html","problem-evidence.xlsx","before-after-flow.svg"],"artifact_groups":[{"id":"F01","artifact":"registration-prototype.html","type":".html","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"problem-evidence.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02","F02-P03"],"positive_criteria":["F02-P01","F02-P02","F02-P03"],"negative_criteria":[]},{"id":"F03","artifact":"before-after-flow.svg","type":".svg","stage2_criteria":["F03-P01","F03-P02","F03-P03"],"positive_criteria":["F03-P01","F03-P02","F03-P03"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N02","sources":["R02"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F03-N01","sources":["R08"],"disposition":"negative_only"}],"positive_count":11,"negative_count":2,"functional_count":3}},"input_manifest":[{"task_id":"v200-113","path":"inputs/Clinic/recordings/patient_session.mp4","size_bytes":8156595,"kind":"video","sha256":"a8a678a8d11f31a59c1118d64199b3b8c888b33ab82a8d31fdd4cde995ca2ff0","recorded_asset_id":"asset_473a0ecfda4dd0c303af03e1"},{"task_id":"v200-113","path":"inputs/Clinic/source/my_appointments.html","size_bytes":3764,"kind":"nonvideo","sha256":"0130892dbb6e131ede33fe9721f2aa6e846ec73af48d8974bf9c16b820d1c567","recorded_asset_id":"asset_eb507ca50063efb77feadef3"},{"task_id":"v200-113","path":"inputs/Clinic/source/book_appoinment.html","size_bytes":3957,"kind":"nonvideo","sha256":"8a7cf5ea0adcbdf87ae649e94cb1bdfce5b404815f9e9e3e75e3b59a3039aab8","recorded_asset_id":"asset_d722beb9727f4555cc8f4bf5"},{"task_id":"v200-113","path":"inputs/Clinic/archive/README_2025-11-01.md","size_bytes":4443,"kind":"nonvideo","sha256":"f891d5895d95f345c9840f0bd7ed5e052da595022947568b500f814117d1e8fe","recorded_asset_id":"asset_28fba9c5f808400be47dbb73"},{"task_id":"v200-113","path":"inputs/Clinic/archive/admin_Session_file_2025.txt","size_bytes":852,"kind":"nonvideo","sha256":"31033e2af27a9543a59cca786249d51d8296d65f49cf1fc3f6e0b128c13e7001","recorded_asset_id":"asset_d3d336fcdca853700f409c3b"},{"task_id":"v200-113","path":"inputs/briefs/commission.md","size_bytes":1421,"kind":"nonvideo","sha256":"36fdd8695c5f0bf42bb863f4acc051a46337f53c67ea93485c3d9d0ad8ad4d63","recorded_asset_id":"asset_fc458c7d1e2691d99cdf078e"},{"task_id":"v200-113","path":"inputs/production-skill/SKILL.md","size_bytes":1358,"kind":"nonvideo","sha256":"d413e2ef4a1c879a081bd6659e9ed74db03c209ef4869cab67c47f21b6942fee","recorded_asset_id":"asset_3c394c863c49e81911f80dff"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-113",
+    "scenario_id": "S07",
+    "scenario_en": "Web & interaction design",
+    "occupation": "Digital interface designer",
+    "workflow": "Accessible clinic request interface redesign",
+    "difficulty": "basic",
+    "release_task_id": "accessible-clinic-interface",
+    "a800_task_slug": "accessible-clinic-interface",
+    "domain": "Software & interaction",
+    "objective": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.",
+    "recipient": "the clinic product and interface-design team",
+    "deliverables": [
+      {
+        "path": "registration-prototype.html",
+        "format": "html",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "problem-evidence.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "before-after-flow.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 7,
+      "videos": 1,
+      "bytes": 8172390
+    },
+    "rubric_summary": {
+      "items": 16,
+      "polarities": {
+        "positive": 11,
+        "negative": 2,
+        "functional": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "3a84fa4a986529c5fcade22e54caa185d615d374acbafedf8193d76603ba8132",
+      "rubric_sha256": "9d84dc68e5342bd4fb1a020a402967005e100d0987d5d85dd3e433387962505a"
+    },
+    "paths": {
+      "task_card": "tasks/v200-113/construction/task-card.json",
+      "instructions": "tasks/v200-113/TASK.md",
+      "rubric": "tasks/v200-113/rubric.json",
+      "input_manifest": "tasks/v200-113/construction/input-manifest.json",
+      "input_sources": "tasks/v200-113/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "accessible-clinic-interface",
+    "website_task_id": "v200-113",
+    "display_metadata": {
+      "workflow": "Accessible clinic request interface redesign",
+      "occupation": "Digital interface designer",
+      "domain": "Software & interaction",
+      "scenario_en": "Web & interaction design",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `registration-prototype.html`, `problem-evidence.xlsx`, `before-after-flow.svg`.\n",
+    "recipient": "the clinic product and interface-design team",
+    "deliverables": [
+      {
+        "path": "registration-prototype.html",
+        "format": "html",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "problem-evidence.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "before-after-flow.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "registration-prototype.html",
+      "problem-evidence.xlsx",
+      "before-after-flow.svg"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "3a84fa4a986529c5fcade22e54caa185d615d374acbafedf8193d76603ba8132",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `registration-prototype.html`, `problem-evidence.xlsx`, `before-after-flow.svg`.\n",
+  "rubric": {
+    "task_id": "accessible-clinic-interface",
+    "task_sha256": "3a84fa4a986529c5fcade22e54caa185d615d374acbafedf8193d76603ba8132",
+    "artifacts": [
+      "registration-prototype.html",
+      "problem-evidence.xlsx",
+      "before-after-flow.svg"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "recorded-form",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Prototype retains necessary appointment information, including date, time, and visit type.",
+        "statement": "Prototype retains necessary appointment information, including date, time, and visit type.",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Prototype retains necessary appointment information, including date, time, and visit type.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Clarify the scope of local data and the method of clearing it for the proposed audience.",
+        "statement": "Clarify the scope of local data and the method of clearing it for the proposed audience.",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Clarify the scope of local data and the method of clearing it for the proposed audience.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "In the desktop/narrow-screen or zoomed view specified in the problem statement, the main text, media, and primary controls are fully presented: no missing characters, no key content cropped or obscured",
+        "statement": "In the desktop/narrow-screen or zoomed view as specified in the problem statement, the main text, media, and primary controls must be fully presented: no missing characters, no key content cropped or obscured, and control labels must be recognizable. This item checks rendering only and does not execute control actions.",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "In the desktop/narrow-screen or zoomed view as specified in the problem statement, the main text, media, and primary controls must be fully presented: no missing characters, no key content cropped or obscured, and control labels must be recognizable. This item checks rendering only and does not execute control actions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-form",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least two actual screen recordings showing distinct interface or state conditions, each associated with a proposed design decision, with priority levels indicating their task impact",
+        "statement": "At least two actual screen recordings showing distinct interface or state conditions, each associated with a proposed design decision, with priority levels indicating their task impact",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "At least two actual screen recordings showing distinct interface or state conditions, each associated with a proposed design decision, with priority levels indicating their task impact",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each untested usability inference is paired with a trial task",
+        "statement": "Each untested usability inference is paired with a trial task",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Each untested usability inference is paired with a trial task",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each untested usability inference is paired with a trial task",
+        "statement": "Each untested usability inference is paired with a trial task",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Each untested usability inference is paired with a trial task",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F03-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each untested usability inference is paired with a trial task",
+        "statement": "Each untested usability inference is paired with a trial task",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P01"
+        ],
+        "professional_focus": "Each untested usability inference is paired with a trial task",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-form",
+          "recorded-booking",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F03-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The old process line-up corresponds to the actual form and request results.",
+        "statement": "The old process line-up corresponds to the actual form and request results.",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P02"
+        ],
+        "professional_focus": "The old process line-up corresponds to the actual form and request results.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F03-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Every node in the new flowchart is reachable in the prototype",
+        "statement": "Every node in the new flowchart is reachable in the prototype",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P03"
+        ],
+        "professional_focus": "Every node in the new flowchart is reachable in the prototype",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-form",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each row in the issue table specifies the specific interface condition, impact, and proposed action.",
+        "statement": "Each row in the issue table specifies the specific interface condition, impact, and proposed action.",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Each row in the issue table specifies the specific interface condition, impact, and proposed action.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-booking",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The evidence line provides available player time and corresponding status.",
+        "statement": "The evidence line provides available player time and corresponding status.",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The evidence line provides available player time and corresponding status.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+            "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+            "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-booking",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Local appointment confirmation falsely claimed as clinic acceptance",
+        "statement": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries.",
+        "error_trigger": "The submission claims that a real appointment has been confirmed, but the reservation is still pending clinic confirmation and offline local simulation boundaries.",
+        "allowed_case": "The submission may clearly distinguish between the request for submission and the clinic confirmation.",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Local appointment confirmation falsely claimed as clinic acceptance",
+        "error_key": "accessible-clinic-interface:F01-D01",
+        "procedure": "Inspect registration-prototype.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "recorded-form",
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Audience assumptions are treated as factual characteristics of the recorded user population",
+        "statement": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution.",
+        "error_trigger": "The submission assumes the observed age or demographic facts of the source screen recording user for the elderly audience in the entrustment, leading to failed attribution.",
+        "allowed_case": "The submission may describe the audience as the design target and test hypothesis.",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Audience assumptions are treated as factual characteristics of the recorded user population",
+        "error_key": "accessible-clinic-interface:F01-D02",
+        "procedure": "Inspect registration-prototype.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "Verify and Submit",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "routes": [
+          "visual",
+          "deterministic",
+          "agentic"
+        ],
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.",
+        "action": "Enter a valid appointment, go back from the review page to make a change, then submit.",
+        "expected_result": "Verifying content uses the modified value, explicitly confirming arrival at the corresponding final state after submission.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Enter a valid appointment, go back from the review page to make a change, then submit.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "Verifying content uses the modified value, explicitly confirming arrival at the corresponding final state after submission."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      },
+      {
+        "id": "A02",
+        "stage": 3,
+        "title": "Required Field Validation",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "routes": [
+          "visual",
+          "deterministic",
+          "agentic"
+        ],
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "requires": [
+          "evidence:A02"
+        ],
+        "task_requirement_quote": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.",
+        "action": "Submit with one required field left blank.",
+        "expected_result": "Error is located in this field; other filled inputs are retained",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Submit with one required field left blank.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "Error is located in this field; other filled inputs are retained"
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      },
+      {
+        "id": "A03",
+        "stage": 3,
+        "title": "Keyboard Path",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "routes": [
+          "visual",
+          "deterministic",
+          "agentic"
+        ],
+        "reference_ids": [
+          "commission-conditions",
+          "status-rendering",
+          "visit-template"
+        ],
+        "requires": [
+          "evidence:A03"
+        ],
+        "task_requirement_quote": "You are a digital interface designer. Redesign the genuine recorded clinic request interface for a simulated older-adult audience, with a working accessible prototype, evidence/hypothesis priorities and a clear before/after navigation flow.\n\nYour work is for the clinic product and interface-design team.\n\n- Produce a usable offline clinic request prototype whose design choices address actual observed presentation/state conditions while preserving required fields and confirmation/privacy needs.\n- Separate directly observed interface conditions, prospective audience needs, usability hypotheses and untested recurrence/demographic claims, with usable source locators.\n- Deliver a readable connected before/after flow consistent with actual recorded baseline and the proposed runnable interaction.\n- Provide an editable prioritized problem/evidence/action workbook that explains what to change and how to validate it for the intended audience.\n- Meet offline browser, readable labeled keyboard controls, clear validation, retained-entry edit/back, review, reset and local-data handling requirements.\n\nWork offline in English. The target audience is a prospective commission constraint; do not infer performer age or independent participant findings. Include a complete request path with clear choices, review/confirmation, retained-entry edit/back and local privacy explanation. At least two actual recorded presentation/state conditions must materially affect the proposed design decisions; distinguish observations from usability hypotheses.",
+        "action": "Using only the keyboard, complete the form, return to revise it, confirm, and reset.",
+        "expected_result": "The path is completable, and reset returns to the initial state",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Using only the keyboard, complete the form, return to revise it, confirm, and reset.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "The path is completable, and reset returns to the initial state"
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:registration-prototype.html",
+        "artifact": "registration-prototype.html",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:problem-evidence.xlsx",
+        "artifact": "problem-evidence.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:before-after-flow.svg",
+        "artifact": "before-after-flow.svg",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:registration-prototype.html",
+        "artifact": "registration-prototype.html",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:registration-prototype.html",
+        "artifact": "registration-prototype.html",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:problem-evidence.xlsx",
+        "artifact": "problem-evidence.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:problem-evidence.xlsx",
+        "artifact": "problem-evidence.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:before-after-flow.svg",
+        "artifact": "before-after-flow.svg",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:before-after-flow.svg",
+        "artifact": "before-after-flow.svg",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html without changing the submission. Locate evidence of the achievement or its absence in page or component IDs and rendered state. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P01",
+        "stage": 2,
+        "criterion_id": "F03-P01",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P02",
+        "stage": 2,
+        "criterion_id": "F03-P02",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P03",
+        "stage": 2,
+        "criterion_id": "F03-P03",
+        "target_artifacts": [
+          "before-after-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect before-after-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "problem-evidence.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect problem-evidence.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect registration-prototype.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Enter a valid appointment, go back from the review page to make a change, then submit.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A02",
+        "stage": 3,
+        "criterion_id": "A02",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Submit with one required field left blank.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A03",
+        "stage": 3,
+        "criterion_id": "A03",
+        "target_artifacts": [
+          "registration-prototype.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Using only the keyboard, complete the form, return to revise it, confirm, and reset.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "recorded-form": {
+        "id": "recorded-form",
+        "source_label": "patient_session.mp4",
+        "locator": {
+          "end_seconds": 30.0,
+          "kind": "video",
+          "sample_seconds": [
+            6.0,
+            30.0
+          ],
+          "start_seconds": 6.0
+        },
+        "summary": "At 6s the patient booking page shows Dr. John Smith with date/time controls and a Visit Type label. At 30s it shows date 22-10-2025, time 10:12, notes this is important, and the Visit Type region has no visible choice controls.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The recording establishes visible UI state at declared samples, not unseen server transactions or behavior between samples."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/a8a678a8d11f31a59c11-6.000.jpg",
+            "sha256": "b361833baa0213df539f6eb051c880711291492c678ed02150dc3b5f05cd68c1",
+            "time_seconds": 6.0
+          },
+          {
+            "path": "reference-evidence/images/a8a678a8d11f31a59c11-30.000.jpg",
+            "sha256": "a0ef29f7824b1981f5868571864a01fda498f1b40f43178f3e528a8ecface6c8",
+            "time_seconds": 30.0
+          }
+        ]
+      },
+      "recorded-booking": {
+        "id": "recorded-booking",
+        "source_label": "patient_session.mp4",
+        "locator": {
+          "end_seconds": 36.0,
+          "kind": "video",
+          "sample_seconds": [
+            32.0,
+            36.0
+          ],
+          "start_seconds": 32.0
+        },
+        "summary": "At 32s the My Appointments page displays an appointment requested message and the John Smith row with Pending status and Cancel action. At 36s the row remains with Clinic type, Cancelled status and no action; the message reads Appointment cancelled.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The recording establishes visible UI state at declared samples, not unseen server transactions or behavior between samples."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/a8a678a8d11f31a59c11-32.000.jpg",
+            "sha256": "fb11548480850e040dc70c67dc2ff3125401f6cc3897b41e97f03017766b7ea4",
+            "time_seconds": 32.0
+          },
+          {
+            "path": "reference-evidence/images/a8a678a8d11f31a59c11-36.000.jpg",
+            "sha256": "bec93e8ff3e9f233961501daa1a39c24be6bd37ac189f5d635ced4633feade8f",
+            "time_seconds": 36.0
+          }
+        ]
+      },
+      "status-rendering": {
+        "id": "status-rendering",
+        "source_label": "my_appointments.html",
+        "locator": {
+          "kind": "section",
+          "section": "content"
+        },
+        "summary": "The native template renders Cancelled status and conditions the Cancel action on status not cancelled; confirmed appointments alone receive Reschedule.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Template behavior is compared with visible recorded states; no unseen state transition is assumed."
+        ],
+        "images": []
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.md",
+        "locator": {
+          "kind": "section",
+          "section": "Accessible request redesign commission"
+        },
+        "summary": "A simulated product team defines older-adult target audience, usable review/edit/confirmation, local privacy and evidence-versus-hypothesis handoff.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "visit-template": {
+        "id": "visit-template",
+        "source_label": "book_appoinment.html",
+        "locator": {
+          "kind": "section",
+          "section": "content"
+        },
+        "summary": "Visit type controls are generated by iterating doctor.visit_types and comparing each value with clinic or online.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "The empty visible choice region is observed; no specific root cause is asserted without runtime evidence."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Clinic/archive/README_2025-11-01.md",
+      "source_url": "https://raw.githubusercontent.com/Yash-231-hue/Flask-App/19d823ce17eb72adf8d279e6f361a63fe0e1ba59/README.md",
+      "source_type": "download_url",
+      "sha256": "f891d5895d95f345c9840f0bd7ed5e052da595022947568b500f814117d1e8fe",
+      "size_bytes": 4443,
+      "acquisition_sha256": "f891d5895d95f345c9840f0bd7ed5e052da595022947568b500f814117d1e8fe",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Clinic/archive/admin_Session_file_2025.txt",
+      "source_url": "https://raw.githubusercontent.com/Yash-231-hue/Flask-App/19d823ce17eb72adf8d279e6f361a63fe0e1ba59/admin_Session_file.txt",
+      "source_type": "download_url",
+      "sha256": "31033e2af27a9543a59cca786249d51d8296d65f49cf1fc3f6e0b128c13e7001",
+      "size_bytes": 852,
+      "acquisition_sha256": "31033e2af27a9543a59cca786249d51d8296d65f49cf1fc3f6e0b128c13e7001",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Clinic/recordings/patient_session.mp4",
+      "source_url": "https://github.com/user-attachments/assets/8f68e947-5373-4322-b861-f382bff715dc",
+      "source_type": "download_url",
+      "sha256": "a8a678a8d11f31a59c1118d64199b3b8c888b33ab82a8d31fdd4cde995ca2ff0",
+      "size_bytes": 8156595,
+      "acquisition_sha256": "de546a74a5da93ac4861fc57cf368cf7084fd9925cf7f77307c4d09f97e921b3",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..137.941000",
+      "matched_rubric_windows_seconds": "6..30|32..36",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "unverified",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/Clinic/source/book_appoinment.html",
+      "source_url": "https://raw.githubusercontent.com/Yash-231-hue/Flask-App/6c12e145c8a3e0c98d243ee5266b3d9571993355/templates/book_appoinment.html",
+      "source_type": "source_page",
+      "sha256": "8a7cf5ea0adcbdf87ae649e94cb1bdfce5b404815f9e9e3e75e3b59a3039aab8",
+      "size_bytes": 3957,
+      "acquisition_sha256": "8a7cf5ea0adcbdf87ae649e94cb1bdfce5b404815f9e9e3e75e3b59a3039aab8",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Clinic/source/my_appointments.html",
+      "source_url": "https://raw.githubusercontent.com/Yash-231-hue/Flask-App/6c12e145c8a3e0c98d243ee5266b3d9571993355/templates/my_appointments.html",
+      "source_type": "source_page",
+      "sha256": "0130892dbb6e131ede33fe9721f2aa6e846ec73af48d8974bf9c16b820d1c567",
+      "size_bytes": 3764,
+      "acquisition_sha256": "0130892dbb6e131ede33fe9721f2aa6e846ec73af48d8974bf9c16b820d1c567",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.md",
+      "size_bytes": 1421,
+      "sha256": "36fdd8695c5f0bf42bb863f4acc051a46337f53c67ea93485c3d9d0ad8ad4d63",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1358,
+      "sha256": "d413e2ef4a1c879a081bd6659e9ed74db03c209ef4869cab67c47f21b6942fee",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

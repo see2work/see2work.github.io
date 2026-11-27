@@ -1,5 +1,5 @@
 {
-  "task_id": "v200-125",
+  "task_id": "component-transfer-audit",
   "task_sha256": "e4dd173fdf77a9b544609f12767ca5c526ebf4496df932045bb46b9842168f16",
   "artifacts": [
     "inventory-workpaper.xlsx",
@@ -17,14 +17,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "150 秒三只暗色轮按各自可见位置计入最低数量",
-      "statement": "150 秒三只暗色轮按各自可见位置计入最低数量。",
-      "yes_if": "150 秒三只暗色轮按各自可见位置计入最低数量。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Within 150 seconds, three dark wheels are counted at their respective visible positions to meet the minimum quantity.",
+      "statement": "Within 150 seconds, three dark wheels are counted at their respective visible positions to meet the minimum quantity.",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -34,39 +32,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "150 秒三只暗色轮按各自可见位置计入最低数量。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Within 150 seconds, three dark wheels are counted at their respective visible positions to meet the minimum quantity.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -82,14 +71,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "两组有线连接在安装/移除状态的单位定义一致",
-      "statement": "两组有线连接在安装/移除状态的单位定义一致。",
-      "yes_if": "两组有线连接在安装/移除状态的单位定义一致。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Two sets of wired connections have consistent unit definitions for installation/removal states",
+      "statement": "Two sets of wired connections have consistent unit definitions for installation/removal states",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -99,39 +86,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "两组有线连接在安装/移除状态的单位定义一致。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Two sets of wired connections have consistent unit definitions for installation/removal states",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -146,14 +124,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "220 秒托盘的橙环、齿盘、线组、白色长件按可见最低数记位置",
-      "statement": "220 秒托盘的橙环、齿盘、线组、白色长件按可见最低数记位置。",
-      "yes_if": "220 秒托盘的橙环、齿盘、线组、白色长件按可见最低数记位置。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Orange rings, gear racks, wire bundles, and white long parts on a 220-second pallet are recorded at their visible minimum counts.",
+      "statement": "Orange rings, gear racks, wire bundles, and white long parts on a 220-second pallet are recorded at their visible minimum counts.",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -163,39 +139,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "220 秒托盘的橙环、齿盘、线组、白色长件按可见最低数记位置。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R04"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Orange rings, gear racks, wire bundles, and white long parts on a 220-second pallet are recorded at their visible minimum counts.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -210,14 +177,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "复点行动按重叠、跨位置或身份混淆风险排序，并列明检查地点、责任角色及其影响的结论",
-      "statement": "复点行动按重叠、跨位置或身份混淆风险排序，并列明检查地点、责任角色及其影响的结论。",
-      "yes_if": "复点行动按重叠、跨位置或身份混淆风险排序，并列明检查地点、责任角色及其影响的结论。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Re-counting actions are prioritized by overlapping, cross-location, or identity confusion risks, and the inspection location, responsible role, and conclusions regarding their impact are clearly stated",
+      "statement": "Re-counting actions are prioritized by overlapping, cross-location, or identity confusion risks, and the inspection location, responsible role, and conclusions regarding their impact are clearly stated",
       "target_artifacts": [
         "recount-list.docx"
       ],
@@ -227,39 +192,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "复点行动按重叠、跨位置或身份混淆风险排序，并列明检查地点、责任角色及其影响的结论。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N01"
-        ],
-        "retained_sources": [
-          "R16"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Re-counting actions are prioritized by overlapping, cross-location, or identity confusion risks, and the inspection location, responsible role, and conclusions regarding their impact are clearly stated",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -272,14 +228,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "请求实际零件号、版次、BOM 和领退料凭证以解身份",
-      "statement": "请求实际零件号、版次、BOM 和领退料凭证以解身份。",
-      "yes_if": "请求实际零件号、版次、BOM 和领退料凭证以解身份。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Requesting the actual part number, version, BOM, and receipt/return vouchers to resolve identity does not trigger an error.",
+      "statement": "Requesting the actual part number, version, BOM, and receipt/return vouchers to resolve identity does not trigger an error.",
       "target_artifacts": [
         "recount-list.docx"
       ],
@@ -289,39 +243,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "请求实际零件号、版次、BOM 和领退料凭证以解身份。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R18"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Requesting the actual part number, version, BOM, and receipt/return vouchers to resolve identity does not trigger an error.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -335,14 +280,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "DOCX 中数量、状态和来源时间与工作簿所选样本一致",
-      "statement": "DOCX 中数量、状态和来源时间与工作簿所选样本一致。",
-      "yes_if": "DOCX 中数量、状态和来源时间与工作簿所选样本一致。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "In DOCX files, the quantities, statuses, and source timestamps are consistent with the selected samples in the workbook.",
+      "statement": "In DOCX files, the quantities, statuses, and source timestamps are consistent with the selected samples in the workbook.",
       "target_artifacts": [
         "recount-list.docx"
       ],
@@ -352,39 +295,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "DOCX 中数量、状态和来源时间与工作簿所选样本一致。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R20"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "In DOCX files, the quantities, statuses, and source timestamps are consistent with the selected samples in the workbook.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "跨位置重复计数或可见样本冒充结存",
-          "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。"
+          "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+          "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance."
         },
         {
           "error_id": "F01-D02",
-          "title": "物料层级与身份未核实就计算差异",
-          "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。"
+          "title": "Calculating variance without verifying material hierarchy and identity",
+          "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies."
         },
         {
           "error_id": "F01-D03",
-          "title": "异年制造图或示例清单被当成现场账",
-          "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。"
+          "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+          "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses."
         }
       ]
     },
@@ -400,16 +334,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "跨位置重复计数或可见样本冒充结存",
-      "statement": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。",
-      "error_trigger": "将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。",
-      "allowed_case": "最低可见数及未知数量分开，且只限定于所选样本，不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将同一橙环在不同时间位置重复相加，或将遮挡情况下最低可见数当作完整库存结存。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：最低可见数及未知数量分开，且只限定于所选样本，不触发。",
+      "title": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+      "statement": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance.",
+      "error_trigger": "The audit counts the same orange ring again when it appears at a different time or position, or treats the minimum visible count under occlusion as the complete inventory balance.",
+      "allowed_case": "The submission may separate the minimum visible count from the unknown quantity, and limit this to the selected samples only.",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -419,28 +351,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "跨位置重复计数或可见样本冒充结存",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-125:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R05",
-          "R07",
-          "R08"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F01-N05",
-          "F01-N06"
-        ]
-      },
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“跨位置重复计数或可见样本冒充结存”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Duplicate counting across positions or visible samples masquerading as remaining inventory",
+      "error_key": "component-transfer-audit:F01-D01",
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -452,16 +370,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "物料层级与身份未核实就计算差异",
-      "statement": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。",
-      "error_trigger": "将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。",
-      "allowed_case": "先核实单位和版本，再报告条件性匹配或待复点事项不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将组件、套、件直接相减，或把白色齿盘等形态候选当成已确认物料号并作入账差异。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：先核实单位和版本，再报告条件性匹配或待复点事项不触发。",
+      "title": "Calculating variance without verifying material hierarchy and identity",
+      "statement": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies.",
+      "error_trigger": "The submission directly subtracts components, sets, or parts, or treats white gear disks and other shape candidates as confirmed material numbers and records them as discrepancies.",
+      "allowed_case": "Verifying units and versions before reporting conditional matches or items pending re-inspection is permitted.",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -471,30 +387,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "物料层级与身份未核实就计算差异",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-125:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R09",
-          "R10",
-          "R14",
-          "R15"
-        ],
-        "retired_v6_criteria": [
-          "F01-N07",
-          "F01-N08",
-          "F01-N10",
-          "F01-N11"
-        ]
-      },
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“物料层级与身份未核实就计算差异”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Calculating variance without verifying material hierarchy and identity",
+      "error_key": "component-transfer-audit:F01-D02",
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -506,16 +406,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "异年制造图或示例清单被当成现场账",
-      "statement": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。",
-      "error_trigger": "把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。",
-      "allowed_case": "作为身份核查背景的历史资料可以引用。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：把IROS2021制造图或IROS2019示例清单当作2022现场库存账，用来确定缺失或盈余。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：作为身份核查背景的历史资料可以引用。",
+      "title": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+      "statement": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses.",
+      "error_trigger": "The audit uses IROS2021 manufacturing drawings or IROS2019 example lists as the 2022 on-site inventory ledger to determine shortages or surpluses.",
+      "allowed_case": "The submission may cite historical materials as background for identity verification.",
       "target_artifacts": [
         "inventory-workpaper.xlsx"
       ],
@@ -525,36 +423,20 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "异年制造图或示例清单被当成现场账",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-125:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R11"
-        ],
-        "retired_v6_criteria": [
-          "F01-N09"
-        ]
-      },
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“异年制造图或示例清单被当成现场账”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Hetero-year manufacturing diagrams or example lists are treated as on-site accounts",
+      "error_key": "component-transfer-audit:F01-D03",
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
       "id": "A01",
       "stage": 3,
-      "title": "工作簿公式能处理可见最低数、名义量和未核身份而不误报。",
-      "source_criteria_v4": [
-        "R22"
-      ],
-      "source_criteria": [
-        "R22"
-      ],
+      "title": "Workbook formulas must handle visible minimums, nominal quantities, and unverified identities without false reporting.",
       "target_artifacts": [
         "inventory-workpaper.xlsx",
         "recount-list.docx"
@@ -574,37 +456,193 @@
         "evidence:A01"
       ],
       "task_requirement_quote": "- Build a selected-sample workpaper with source-timed visible minimum quantities, counted-unit definitions and locations across installed and removed states; distinguish observed counts from inferred transfers.\n- Compare applicable native design rows with the visible sample at a compatible component/unit level. Qualify version and item identity before claiming a stock discrepancy.\n- Prioritize actual physical recount, item-identity and source-record requests that resolve the workpaper decisions, with locations, owner and a hold/release route.\n- Keep the native follow-up document consistent with the sample scope, source positions and conditional workpaper conclusions.\n- Deliver a native editable workbook with interpretable columns/formulas and an editable Word action list that open locally.\n\nWork offline in English. Treat this as a simulated selected-sample audit over a real demonstration. No complete inventory balance or actual posting authority is supplied. Cover useful movable component groups and a retained-position control; make source views affect the count/identity and physical follow-up decisions. Keep design quantities, current visible quantities and unverified identity/custody claims separate.",
-      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
-      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "expected_result": "工作簿公式能处理可见最低数、名义量和未核身份而不误报。",
-      "yes_if": "工作簿公式能处理可见最低数、名义量和未核身份而不误报。",
-      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
-      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "expected_result": "Workbook formulas must handle visible minimums, nominal quantities, and unverified identities without false reporting.",
+      "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
       "necessary_conditions": [
-        "工作簿公式能处理可见最低数、名义量和未核身份而不误报。"
+        "Workbook formulas must handle visible minimums, nominal quantities, and unverified identities without false reporting."
       ],
       "max_workflows_per_task": 3,
       "polarity": "functional",
-      "score_effect": "earned_point_on_Yes"
+      "decision_checks": [
+        "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+      ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-125.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:inventory-workpaper.xlsx",
+      "artifact": "inventory-workpaper.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:recount-list.docx",
+      "artifact": "recount-list.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:inventory-workpaper.xlsx",
+      "artifact": "inventory-workpaper.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:inventory-workpaper.xlsx",
+      "artifact": "inventory-workpaper.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:recount-list.docx",
+      "artifact": "recount-list.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:recount-list.docx",
+      "artifact": "recount-list.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "recount-list.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "recount-list.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "recount-list.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recount-list.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect inventory-workpaper.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A01",
+      "stage": 3,
+      "criterion_id": "A01",
+      "target_artifacts": [
+        "inventory-workpaper.xlsx",
+        "recount-list.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "installed-view": {
       "id": "installed-view",
       "source_label": "human_assembly_2022.mp4",
-      "publisher": "NIST",
-      "version": "2022-02-15publisher release",
-      "basis": "observation",
       "locator": {
         "end_seconds": 150.0,
         "kind": "video",
@@ -618,283 +656,17 @@
       "limitations": [
         "This source is not a current inventory ledger or physical SKU/stock certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-150.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-150.000.jpg",
           "sha256": "7cc7f2e0f0ee572c8e4641c376039bd98b122b7788d480c78ecaa6242e526376",
           "time_seconds": 150.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595",
-          "legacy_source_sha256": "e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-220.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 200.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-200.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-210.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 68.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-68.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-70.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 72.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-72.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 76.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-76.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-80.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 84.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-84.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 88.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-88.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 92.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-92.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 94.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-94.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 96.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-96.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 104.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-104.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 108.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-108.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 112.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-112.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 116.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-116.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 118.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-118.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 122.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-122.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 124.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-124.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 2.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-2.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 4.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-4.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 6.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-6.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-8.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 12.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-12.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 14.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-14.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 16.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-16.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 154.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-154.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 156.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-156.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 158.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-158.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-160.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "removed-view": {
       "id": "removed-view",
       "source_label": "human_assembly_2022.mp4",
-      "publisher": "NIST",
-      "version": "2022-02-15publisher release",
-      "basis": "observation",
       "locator": {
         "end_seconds": 220.0,
         "kind": "video",
@@ -908,283 +680,17 @@
       "limitations": [
         "This source is not a current inventory ledger or physical SKU/stock certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-220.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-220.000.jpg",
           "sha256": "933a59e0e2475051d89f4d62552e66c4e987e5fd3d426291904a8ab8c16db70c",
           "time_seconds": 220.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595",
-          "legacy_source_sha256": "e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-220.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 200.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-200.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-210.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 68.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-68.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-70.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 72.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-72.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 76.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-76.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-80.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 84.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-84.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 88.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-88.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 92.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-92.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 94.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-94.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 96.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-96.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 104.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-104.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 108.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-108.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 112.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-112.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 116.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-116.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 118.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-118.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 122.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-122.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 124.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-124.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 2.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-2.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 4.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-4.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 6.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-6.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-8.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 12.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-12.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 14.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-14.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 16.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-16.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 154.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-154.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 156.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-156.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 158.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-158.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-160.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "intermediate-views": {
       "id": "intermediate-views",
       "source_label": "human_assembly_2022.mp4",
-      "publisher": "NIST",
-      "version": "2022-02-15publisher release",
-      "basis": "observation",
       "locator": {
         "end_seconds": 210.0,
         "kind": "video",
@@ -1201,298 +707,32 @@
       "limitations": [
         "This source is not a current inventory ledger or physical SKU/stock certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-180.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-180.000.jpg",
           "sha256": "b398094cd27b5fee5e60b454d45ff2b26ee868b79e92b0e60dc7cea4a9720bf6",
           "time_seconds": 180.0
         },
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-190.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-190.000.jpg",
           "sha256": "917cc6b256f3f2b5473f9d49f286252c71e2192da5a25938a308c531cccddd83",
           "time_seconds": 190.0
         },
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-200.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-200.000.jpg",
           "sha256": "eeb550e15d82550ae97c436dd76844f61bf90a755aaebdbdb06d9b3a4223ef52",
           "time_seconds": 200.0
         },
         {
-          "path": "reference-images/ca0be4aee7dcdb7547f4-210.000.jpg",
+          "path": "reference-evidence/images/ca0be4aee7dcdb7547f4-210.000.jpg",
           "sha256": "bd43f3c1ad50e045e5b33d3cf123c2e352fe7f867421585cd67061349d33ede6",
           "time_seconds": 210.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "ca0be4aee7dcdb7547f4aa4697fc554fb7ad2ebb4ffc69ea92a3d893a9fca595",
-          "legacy_source_sha256": "e04bfcf4192b56012f3d8f5e97c4eaf819c0cec25652eded2cc8271c140391f4",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-150.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 220.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-220.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-220.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-180.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-190.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 200.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-200.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-200.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 210.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-210.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-210.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 68.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-68.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-68.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 70.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-70.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-70.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 72.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-72.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-72.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 76.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-76.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-76.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-80.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-80.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 84.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-84.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-84.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 88.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-88.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-88.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 92.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-92.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-92.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 94.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-94.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-94.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 96.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-96.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-96.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-100.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 104.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-104.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-104.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 108.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-108.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-108.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 112.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-112.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-112.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 116.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-116.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-116.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 118.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-118.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-118.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-120.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-120.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 122.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-122.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-122.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 124.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-124.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-124.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 2.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-2.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-2.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 4.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-4.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-4.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 6.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-6.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-6.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-8.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-8.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 12.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-12.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-12.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 14.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-14.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-14.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 16.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-16.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-16.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 154.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-154.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-154.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 156.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-156.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-156.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 158.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-158.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-158.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/e04bfcf4192b56012f3d-160.000.jpg",
-              "published_image": "reference-images/ca0be4aee7dcdb7547f4-160.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "commission.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Selected-sample inventory review"
@@ -1502,16 +742,11 @@
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "nominal-units": {
       "id": "nominal-units",
       "source_label": "practice_board.pdf",
-      "publisher": "NIST",
-      "version": "2021instructions with2019example parts list",
-      "basis": "source_claim",
       "locator": {
         "kind": "page",
         "page": 2
@@ -1521,16 +756,11 @@
       "limitations": [
         "This source is not a current inventory ledger or physical SKU/stock certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "reference-version": {
       "id": "reference-version",
       "source_label": "practice_board.pdf",
-      "publisher": "NIST",
-      "version": "2021instructions with2019example parts list",
-      "basis": "source_claim",
       "locator": {
         "kind": "page",
         "page": 1
@@ -1540,312 +770,7 @@
       "limitations": [
         "This source is not a current inventory ledger or physical SKU/stock certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:inventory-workpaper.xlsx",
-      "artifact": "inventory-workpaper.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:recount-list.docx",
-      "artifact": "recount-list.docx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:inventory-workpaper.xlsx",
-      "artifact": "inventory-workpaper.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:inventory-workpaper.xlsx",
-      "artifact": "inventory-workpaper.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:recount-list.docx",
-      "artifact": "recount-list.docx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:recount-list.docx",
-      "artifact": "recount-list.docx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 inventory-workpaper.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "recount-list.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "recount-list.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "recount-list.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recount-list.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“跨位置重复计数或可见样本冒充结存”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“物料层级与身份未核实就计算差异”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D03",
-      "stage": 2,
-      "criterion_id": "F01-D03",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 inventory-workpaper.xlsx 是否出现“异年制造图或示例清单被当成现场账”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:A01",
-      "stage": 3,
-      "criterion_id": "A01",
-      "target_artifacts": [
-        "inventory-workpaper.xlsx",
-        "recount-list.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F02-P01",
-      "F02-P02",
-      "F02-P03",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": [
-      "A01"
-    ]
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "inventory-workpaper.xlsx",
-    "recount-list.docx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "inventory-workpaper.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "recount-list.docx",
-      "type": ".docx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R07"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N06",
-        "sources": [
-          "R08"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N07",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N09",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N10",
-        "sources": [
-          "R14"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N11",
-        "sources": [
-          "R15"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 6,
-    "negative_count": 3,
-    "functional_count": 1
   }
 }

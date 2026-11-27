@@ -1,1 +1,935 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-161","a800_task_slug":"v200-161","card_internal_id":"v200-161","card_id_matches_task_id":true,"domain":"建筑与基础设施","scenario_id":"S23","scenario":"建筑与城市规划","scenario_en":"Architecture & urban planning","occupation":"Architect","workflow":"Oodi library post-occupancy spatial review","objective":"An architect must review Helsinki Central Library Oodi using continuous filmed traversal and the library's native floor plan. The commissioning facilities team needs a space review and marked-up plan that relate the filmed entry, circulation, daylight and sightlines to plan intent, prioritize practical follow-up, and separate observation from inference about dimensions, use or code compliance.","difficulty":"medium","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","current-floor-intent","ground-service","name-stage","original-family-intent","plan-floor12","plan-floor3","steel-stage","upper-circulation","workshop-and-upper"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Official functional zones support bounded floor association of the visible workshop.","relation":"applies","source":"plan-floor12","status":"confirmed","target":"workshop-and-upper"},{"rationale":"Official upper-floor functions support bounded association of visible books and circulation.","relation":"applies","source":"plan-floor3","status":"confirmed","target":"upper-circulation"},{"rationale":"Earlier family-program language and later floor allocation require version-aware interpretation.","relation":"compares","source":"original-family-intent","status":"confirmed","target":"plan-floor3"},{"rationale":"Current service description corroborates broad upper-floor intended functions.","relation":"compares","source":"current-floor-intent","status":"confirmed","target":"plan-floor3"},{"rationale":"Construction phase cannot establish later finished spatial behavior.","relation":"excludes","source":"steel-stage","status":"confirmed","target":"workshop-and-upper"},{"rationale":"Naming record is a genuine neighboring archive object without spatial-performance evidence.","relation":"excludes","source":"name-stage","status":"confirmed","target":"upper-circulation"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":12,"source_groups":{"asset_072948a61c2431e25318f1d1":["49ce2f971586710df9f5a94bb9146cd5420c9065d53625716b412a7dbc63709c"],"asset_2ba6185d020b079b112a861d":["19a6dfbdbde7aa1b5957ced2b3353171274a58426ceda8c4cb0e2fea43a915cb"],"asset_715fb6e9f5ba8b675a89f679":["900b91c3e48b937338ef12e2e6cc0ac72d8902b968357dbe183cf0c1660acc0a"],"asset_827ab44905dd1e4750c6c2a6":["e619ce8543f0285d7d085f74b757c7d3df2b7465e4e04c2c48ac748b83f8ec12"],"asset_be00f2654ce4a3836ec012dd":["97b1c6ab58ac8617f9541aee914501db187874a9af17ed3bcaf1b8d303c0b1cd"],"asset_dad9e1cfd9d466416ea540f0":["66166af81e9ffdfcac125e7084dd830803da457c5c0c9dda370b3b43d305b6a2"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":1196.716667}},"difficulty_rationale_from_task_card":"Initial demand only: integrate recorded state or spatial transitions with native project records, resolve applicability by version, and produce usable professional deliverables. Difficulty is estimated after inspection, separately from workspace size.","deliverables":[{"acceptance_criteria":["Separate as-built spatial behavior from the original design assumption and prioritize revisions. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"space-review.pdf","purpose":"Primary completed library space review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"plan-markups.pdf","purpose":"Supporting, reviewable artifact for the completed library space review commission."}],"input_summary":{"files":8,"videos":1,"bytes":654775728},"rubric_summary":{"items":8,"polarities":{"positive":6,"negative":2},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6","recorded_package":"task_e7373d1b267d9256d66ade3b","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-161/construction/task-card.json","instructions":"tasks/v200-161/TASK.md","rubric":"tasks/v200-161/rubric.json","construction_difficulty":"tasks/v200-161/construction/generated-design.json","input_manifest":"tasks/v200-161/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Separate as-built spatial behavior from the original design assumption and prioritize revisions. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"space-review.pdf","purpose":"Primary completed library space review output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must have readable figures and labels, with source or assumption notes where needed.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"pdf","path":"plan-markups.pdf","purpose":"Supporting, reviewable artifact for the completed library space review commission."}],"difficulty_rationale":"Initial demand only: integrate recorded state or spatial transitions with native project records, resolve applicability by version, and produce usable professional deliverables. Difficulty is estimated after inspection, separately from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Deliver the retained native professional outputs. Treat authored commission data as simulation constraints; case observations must come from the genuine video and project records. Keep the formal workspace bounded to at most 12 files."],"flexible_preferences":[],"id":"v200-161","input_requirements":["One or two genuine continuous public walkthrough videos of the completed library, with recoverable traversal order.","The official library floor-plan PDF and building/service records, plus at least two genuine neighboring-library or earlier-design archive records with project and date identifiers.","A clearly authored facilities commission and one offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"An architect must review Helsinki Central Library Oodi using continuous filmed traversal and the library's native floor plan. The commissioning facilities team needs a space review and marked-up plan that relate the filmed entry, circulation, daylight and sightlines to plan intent, prioritize practical follow-up, and separate observation from inference about dimensions, use or code compliance.","occupation":"Architect","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"An architect must review Helsinki Central Library Oodi using continuous filmed traversal and the library's native floor plan. The commissioning facilities team needs a space review and marked-up plan that relate the filmed entry, circulation, daylight and sightlines to plan intent, prioritize practical follow-up, and separate observation from inference about dimensions, use or code compliance.","description":"One or two genuine continuous public walkthrough videos of the completed library, with recoverable traversal order.","id":"case-observations"}],"workflow":"Oodi library post-occupancy spatial review"},"instructions":"You are an architect. Review the completed Oodi library against published design intent and floor plans, prioritize practical source-grounded spatial decisions, and deliver a readable annotated-plan handoff.\n\nYour work is for the library facilities and spatial-planning team.\n\n- Review at least three source-specific spatial conditions and prioritize justified revisions, retained features or follow-up decisions using actual video and plan intent.\n- Retain useful player and plan locators and distinguish sampled observation, original design intent, current plan allocation and unmeasured survey/code conclusions.\n- Keep plan markups consistent with actual supported features and explicitly label indicative location and proposed geometry.\n- Deliver readable original-plan markups that make practical priorities and follow-up checks easy for facilities staff to inspect.\n- Deliver a readable illustrated review with clear findings, priorities and action ownership or next-check guidance.\n\nWork offline in English. Review at least three source-specific spatial conditions and make their observed features affect the action or retained design choice. Preserve the official base plan; distinguish indicative zones, uncertain camera location, authored proposals and as-built geometry. Retain original-player and plan page/feature references, with survey/light/queue/code conclusions bounded by actual evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `space-review.pdf`, `plan-markups.pdf`.\n","rubric":{"task_id":"v200-161","task_sha256":"d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6","artifacts":["space-review.pdf","plan-markups.pdf"],"criteria":[{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P01","stage":2,"polarity":"positive","title":"至少分析三项源片支持的具体空间条件，各有可定位的可见特征与平面功能对应","statement":"至少分析三项源片支持的具体空间条件，各有可定位的可见特征与平面功能对应。","yes_if":"至少分析三项源片支持的具体空间条件，各有可定位的可见特征与平面功能对应。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["space-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"至少分析三项源片支持的具体空间条件，各有可定位的可见特征与平面功能对应。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P02","stage":2,"polarity":"positive","title":"对选定空间条件给出有理由的优先级，以及修改、保留或后续核查决定","statement":"对选定空间条件给出有理由的优先级，以及修改、保留或后续核查决定。","yes_if":"对选定空间条件给出有理由的优先级，以及修改、保留或后续核查决定。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["space-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"对选定空间条件给出有理由的优先级，以及修改、保留或后续核查决定。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P03","stage":2,"polarity":"positive","title":"标注在原平面上的改动能追到相应视频位置和实际平面元素","statement":"标注在原平面上的改动能追到相应视频位置和实际平面元素。","yes_if":"标注在原平面上的改动能追到相应视频位置和实际平面元素。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["space-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"标注在原平面上的改动能追到相应视频位置和实际平面元素。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P01","stage":2,"polarity":"positive","title":"每项修改或保留决定说明其对应观察、设计意图及受影响功能关系","statement":"每项修改或保留决定说明其对应观察、设计意图及受影响功能关系。","yes_if":"每项修改或保留决定说明其对应观察、设计意图及受影响功能关系。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["plan-markups.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"每项修改或保留决定说明其对应观察、设计意图及受影响功能关系。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 plan-markups.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-P02","stage":2,"polarity":"positive","title":"交接给建筑团队的测量/运营核查清单与提案位置对应","statement":"交接给建筑团队的测量/运营核查清单与提案位置对应。","yes_if":"交接给建筑团队的测量/运营核查清单与提案位置对应。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["plan-markups.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"交接给建筑团队的测量/运营核查清单与提案位置对应。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 plan-markups.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P04","stage":2,"polarity":"positive","title":"涉及书架、栏杆或楼板开口邻接处的布置建议时，保留相应平面关系，并将未测边界标为待核","statement":"涉及书架、栏杆或楼板开口邻接处的布置建议时，保留相应平面关系，并将未测边界标为待核。","yes_if":"涉及书架、栏杆或楼板开口邻接处的布置建议时，保留相应平面关系，并将未测边界标为待核。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["space-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"涉及书架、栏杆或楼板开口邻接处的布置建议时，保留相应平面关系，并将未测边界标为待核。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"运营样本被升级为定量拥堵或合规断言","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。"},{"error_id":"F02-D01","title":"概念图或旧功能分配被冒称现状施工事实","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。"}]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D01","stage":2,"polarity":"negative","title":"运营样本被升级为定量拥堵或合规断言","statement":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。","error_trigger":"以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。","allowed_case":"将可见空间关系用作概念提案并列具体测量需求不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：以设计意图或短片证明实测拥堵、通道宽度、疏散消防条件已经成立，未保留专业复核。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：将可见空间关系用作概念提案并列具体测量需求不触发。","target_artifacts":["space-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"运营样本被升级为定量拥堵或合规断言","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-161:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R05"],"retired_v6_criteria":["F01-N04","F01-N05"]},"procedure":"只检查 space-review.pdf 是否出现“运营样本被升级为定量拥堵或合规断言”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["ground-service","workshop-and-upper","upper-circulation","plan-floor12","plan-floor3","original-family-intent","current-floor-intent"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F02-D01","stage":2,"polarity":"negative","title":"概念图或旧功能分配被冒称现状施工事实","statement":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。","error_trigger":"把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。","allowed_case":"注明版本、概念状态及待核用途不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把未批准修改写成已施工，或静默以原设计楼层功能替代现行版本来论证提案。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：注明版本、概念状态及待核用途不触发。","target_artifacts":["plan-markups.pdf"],"artifact_type":".pdf","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-D01"],"professional_focus":"概念图或旧功能分配被冒称现状施工事实","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-161:F02-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R08","R12"],"retired_v6_criteria":["F02-N03","F02-N04"]},"procedure":"只检查 plan-markups.pdf 是否出现“概念图或旧功能分配被冒称现状施工事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-161.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"ground-service":{"id":"ground-service","source_label":"library_walkthrough.mp4","publisher":"Archwalks","version":"Archwalks public record xw_w_7adC5g","basis":"observation","locator":{"end_seconds":240.0,"kind":"video","sample_seconds":[240.0],"start_seconds":240.0},"summary":"The 240s sample shows a returns/service counter in a ground-floor wall with an overhead returns icon and two people near the counter. It does not show a measured queue or demonstrated obstruction.","scope":"sampled_instants_only","limitations":["People visible at one instant do not establish queue delay, congestion rate or accessibility compliance."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/f92630e99f48dd1153d6-240.000.jpg","sha256":"e607a78714241a25ab688e1c45e1be9b0a17a96343a177837ae3e4a8450f8f61","time_seconds":240.0}],"verification_receipts":[{"source_sha256":"f92630e99f48dd1153d6d3281a8b672ed994a68d64e2c18c6e62d79c347f4180","legacy_source_sha256":"19a6dfbdbde7aa1b5957ced2b3353171274a58426ceda8c4cb0e2fea43a915cb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-240.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":420.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-420.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-420.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":600.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-600.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-600.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-30.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":780.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-780.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-780.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"workshop-and-upper":{"id":"workshop-and-upper","source_label":"library_walkthrough.mp4","publisher":"Archwalks","version":"Archwalks public record xw_w_7adC5g","basis":"observation","locator":{"end_seconds":600.0,"kind":"video","sample_seconds":[420.0,600.0],"start_seconds":420.0},"summary":"The 420s sample shows large-format workshop equipment and a walking aisle. The 600s sample shows broad stepped wooden seating beside a tall glazed facade, with people seated on the tiers.","scope":"sampled_instants_only","limitations":["Floor/zone association is interpreted with official plan functions; camera positions and path widths are not surveyed."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/f92630e99f48dd1153d6-420.000.jpg","sha256":"8095a42361e84777d391439f3b1a91962adc6a5231d3f03615ba62c7606b6c1b","time_seconds":420.0},{"path":"reference-images/f92630e99f48dd1153d6-600.000.jpg","sha256":"8cbef8179b3c92f88272f1de6bafefc402aabd40f2a52d5f25668f1fd9619a75","time_seconds":600.0}],"verification_receipts":[{"source_sha256":"f92630e99f48dd1153d6d3281a8b672ed994a68d64e2c18c6e62d79c347f4180","legacy_source_sha256":"19a6dfbdbde7aa1b5957ced2b3353171274a58426ceda8c4cb0e2fea43a915cb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-240.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":420.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-420.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-420.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":600.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-600.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-600.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-30.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":780.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-780.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-780.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"upper-circulation":{"id":"upper-circulation","source_label":"library_walkthrough.mp4","publisher":"Archwalks","version":"Archwalks public record xw_w_7adC5g","basis":"observation","locator":{"end_seconds":780.0,"kind":"video","sample_seconds":[30.0,780.0],"start_seconds":30.0},"summary":"At 780s low bookshelves sit beside an upper-floor circulation opening with a glass guard; people and lift doors are visible beyond. At 30s an introductory upper-tier seating view appears before the main internal tour, so screen order is not a single uninterrupted physical route.","scope":"sampled_instants_only","limitations":["The montage and sampled order do not establish elapsed walking time or a surveyed complete camera trajectory."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/f92630e99f48dd1153d6-30.000.jpg","sha256":"0e8f8a427e6978b71342d041b2fc7682dfcd0526285df3f102d25307e0f40798","time_seconds":30.0},{"path":"reference-images/f92630e99f48dd1153d6-780.000.jpg","sha256":"e3c896d238f9b20779b955ee6e67c6f06fb1a1a8cbd15f5fb4f38fad625efff7","time_seconds":780.0}],"verification_receipts":[{"source_sha256":"f92630e99f48dd1153d6d3281a8b672ed994a68d64e2c18c6e62d79c347f4180","legacy_source_sha256":"19a6dfbdbde7aa1b5957ced2b3353171274a58426ceda8c4cb0e2fea43a915cb","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":240.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-240.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-240.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":420.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-420.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-420.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":600.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-600.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-600.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-30.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":780.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/19a6dfbdbde7aa1b5957-780.000.jpg","published_image":"reference-images/f92630e99f48dd1153d6-780.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"plan-floor12":{"id":"plan-floor12","source_label":"Oodi_floors_2023.pdf","publisher":"Oodi Helsinki Central Library","version":"Official PDF published in 2023/03 archive","basis":"source_claim","locator":{"kind":"page","page":1},"summary":"The official plan page 1 names Returns and Checkout on floor 1 and Urban workshop, studios and workspaces on floor 2.","scope":"native_locator_only","limitations":["Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"plan-floor3":{"id":"plan-floor3","source_label":"Oodi_floors_2023.pdf","publisher":"Oodi Helsinki Central Library","version":"Official PDF published in 2023/03 archive","basis":"source_claim","locator":{"kind":"page","page":2},"summary":"The official plan page 2 places children material/play/story functions, book collections and a cafeteria on floor 3.","scope":"native_locator_only","limitations":["Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"original-family-intent":{"id":"original-family-intent","source_label":"intent_2014.html","publisher":"Oodi Helsinki Central Library","version":"2014-09-11","basis":"source_claim","locator":{"kind":"section","section":"The first floor is"},"summary":"The 2014 design description places a library zone specifically for families within the first-floor program, while describing the third floor as a tranquil area with children’s world and most collections.","scope":"native_locator_only","limitations":["This is preconstruction design intent, not an as-built survey or current operational rule."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"current-floor-intent":{"id":"current-floor-intent","source_label":"facilities_floors.html","publisher":"Oodi Helsinki Central Library","version":"Publisher page acquired 2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Book Heaven"},"summary":"The current floor description names the top floor Book Heaven, Citizens Balcony and children section, and lists the workshop/studio functions on the second floor.","scope":"native_locator_only","limitations":["The publication describes intended use; video supplies observed spatial behavior at its actual time."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:space-review.pdf","artifact":"space-review.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:plan-markups.pdf","artifact":"plan-markups.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:space-review.pdf","artifact":"space-review.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:space-review.pdf","artifact":"space-review.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:plan-markups.pdf","artifact":"plan-markups.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:plan-markups.pdf","artifact":"plan-markups.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["space-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["space-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["space-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["plan-markups.pdf"],"comparison_artifacts":[],"procedure":"只读检查 plan-markups.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["plan-markups.pdf"],"comparison_artifacts":[],"procedure":"只读检查 plan-markups.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["space-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 space-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["space-review.pdf"],"comparison_artifacts":[],"procedure":"只检查 space-review.pdf 是否出现“运营样本被升级为定量拥堵或合规断言”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F02-D01","stage":2,"criterion_id":"F02-D01","target_artifacts":["plan-markups.pdf"],"comparison_artifacts":[],"procedure":"只检查 plan-markups.pdf 是否出现“概念图或旧功能分配被冒称现状施工事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F02-P01","F02-P02","F01-P04","F01-D01","F02-D01"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["space-review.pdf","plan-markups.pdf"],"artifact_groups":[{"id":"F01","artifact":"space-review.pdf","type":".pdf","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-D01"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04"],"negative_criteria":["F01-D01"]},{"id":"F02","artifact":"plan-markups.pdf","type":".pdf","stage2_criteria":["F02-P01","F02-P02","F02-D01"],"positive_criteria":["F02-P01","F02-P02"],"negative_criteria":["F02-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R12"],"disposition":"negative_only"}],"positive_count":6,"negative_count":2,"functional_count":0}},"input_manifest":[{"task_id":"v200-161","path":"inputs/Oodi/recordings/library_walkthrough.mp4","size_bytes":654172599,"kind":"video","sha256":"f92630e99f48dd1153d6d3281a8b672ed994a68d64e2c18c6e62d79c347f4180","recorded_asset_id":"asset_2ba6185d020b079b112a861d"},{"task_id":"v200-161","path":"inputs/Oodi/plans/Oodi_floors_2023.pdf","size_bytes":287199,"kind":"nonvideo","sha256":"e619ce8543f0285d7d085f74b757c7d3df2b7465e4e04c2c48ac748b83f8ec12","recorded_asset_id":"asset_827ab44905dd1e4750c6c2a6"},{"task_id":"v200-161","path":"inputs/Oodi/design/intent_2014.html","size_bytes":70725,"kind":"nonvideo","sha256":"97b1c6ab58ac8617f9541aee914501db187874a9af17ed3bcaf1b8d303c0b1cd","recorded_asset_id":"asset_be00f2654ce4a3836ec012dd"},{"task_id":"v200-161","path":"inputs/Oodi/records/facilities_floors.html","size_bytes":101669,"kind":"nonvideo","sha256":"900b91c3e48b937338ef12e2e6cc0ac72d8902b968357dbe183cf0c1660acc0a","recorded_asset_id":"asset_715fb6e9f5ba8b675a89f679"},{"task_id":"v200-161","path":"inputs/Oodi/archive/construction_2017.html","size_bytes":68936,"kind":"nonvideo","sha256":"49ce2f971586710df9f5a94bb9146cd5420c9065d53625716b412a7dbc63709c","recorded_asset_id":"asset_072948a61c2431e25318f1d1"},{"task_id":"v200-161","path":"inputs/Oodi/archive/name_2017.html","size_bytes":72106,"kind":"nonvideo","sha256":"66166af81e9ffdfcac125e7084dd830803da457c5c0c9dda370b3b43d305b6a2","recorded_asset_id":"asset_dad9e1cfd9d466416ea540f0"},{"task_id":"v200-161","path":"inputs/briefs/commission.md","size_bytes":1271,"kind":"nonvideo","sha256":"6e5ff50231f9ac8e69862c0307f23b41505b31530953029b4a3fe711dab1e9d1","recorded_asset_id":"asset_7f14e31b3c6612d9e1175754"},{"task_id":"v200-161","path":"inputs/production-skill/SKILL.md","size_bytes":1223,"kind":"nonvideo","sha256":"c9f6ca69236d3410c91bbc84078ce9c014003fddf9cd21adfe9a07c7a589232a","recorded_asset_id":"asset_d792a07b8bc12f0241e92989"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-161",
+    "scenario_id": "S23",
+    "scenario_en": "Architecture & urban planning",
+    "occupation": "Architect",
+    "workflow": "Oodi library post-occupancy spatial review",
+    "difficulty": "medium",
+    "release_task_id": "oodi-spatial-review",
+    "a800_task_slug": "oodi-spatial-review",
+    "domain": "Architecture & infrastructure",
+    "objective": "You are an architect. Review the completed Oodi library against published design intent and floor plans, prioritize practical source-grounded spatial decisions, and deliver a readable annotated-plan handoff.",
+    "recipient": "the library facilities and spatial-planning team",
+    "deliverables": [
+      {
+        "path": "space-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "plan-markups.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 1,
+      "bytes": 654775728
+    },
+    "rubric_summary": {
+      "items": 8,
+      "polarities": {
+        "positive": 6,
+        "negative": 2
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6",
+      "rubric_sha256": "f20afece8ca343371c2bd36de8aab8d3a8a50b801b4834685ae59147395eafc1"
+    },
+    "paths": {
+      "task_card": "tasks/v200-161/construction/task-card.json",
+      "instructions": "tasks/v200-161/TASK.md",
+      "rubric": "tasks/v200-161/rubric.json",
+      "input_manifest": "tasks/v200-161/construction/input-manifest.json",
+      "input_sources": "tasks/v200-161/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "oodi-spatial-review",
+    "website_task_id": "v200-161",
+    "display_metadata": {
+      "workflow": "Oodi library post-occupancy spatial review",
+      "occupation": "Architect",
+      "domain": "Architecture & infrastructure",
+      "scenario_en": "Architecture & urban planning",
+      "difficulty": "medium"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are an architect. Review the completed Oodi library against published design intent and floor plans, prioritize practical source-grounded spatial decisions, and deliver a readable annotated-plan handoff.\n\nYour work is for the library facilities and spatial-planning team.\n\n- Review at least three source-specific spatial conditions and prioritize justified revisions, retained features or follow-up decisions using actual video and plan intent.\n- Retain useful player and plan locators and distinguish sampled observation, original design intent, current plan allocation and unmeasured survey/code conclusions.\n- Keep plan markups consistent with actual supported features and explicitly label indicative location and proposed geometry.\n- Deliver readable original-plan markups that make practical priorities and follow-up checks easy for facilities staff to inspect.\n- Deliver a readable illustrated review with clear findings, priorities and action ownership or next-check guidance.\n\nWork offline in English. Review at least three source-specific spatial conditions and make their observed features affect the action or retained design choice. Preserve the official base plan; distinguish indicative zones, uncertain camera location, authored proposals and as-built geometry. Retain original-player and plan page/feature references, with survey/light/queue/code conclusions bounded by actual evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `space-review.pdf`, `plan-markups.pdf`.\n",
+    "recipient": "the library facilities and spatial-planning team",
+    "deliverables": [
+      {
+        "path": "space-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "plan-markups.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "space-review.pdf",
+      "plan-markups.pdf"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are an architect. Review the completed Oodi library against published design intent and floor plans, prioritize practical source-grounded spatial decisions, and deliver a readable annotated-plan handoff.\n\nYour work is for the library facilities and spatial-planning team.\n\n- Review at least three source-specific spatial conditions and prioritize justified revisions, retained features or follow-up decisions using actual video and plan intent.\n- Retain useful player and plan locators and distinguish sampled observation, original design intent, current plan allocation and unmeasured survey/code conclusions.\n- Keep plan markups consistent with actual supported features and explicitly label indicative location and proposed geometry.\n- Deliver readable original-plan markups that make practical priorities and follow-up checks easy for facilities staff to inspect.\n- Deliver a readable illustrated review with clear findings, priorities and action ownership or next-check guidance.\n\nWork offline in English. Review at least three source-specific spatial conditions and make their observed features affect the action or retained design choice. Preserve the official base plan; distinguish indicative zones, uncertain camera location, authored proposals and as-built geometry. Retain original-player and plan page/feature references, with survey/light/queue/code conclusions bounded by actual evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `space-review.pdf`, `plan-markups.pdf`.\n",
+  "rubric": {
+    "task_id": "oodi-spatial-review",
+    "task_sha256": "d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6",
+    "artifacts": [
+      "space-review.pdf",
+      "plan-markups.pdf"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Analyze at least three source clips supporting specific spatial conditions, each with identifiable visible features corresponding to planar functions.",
+        "statement": "Analyze at least three source clips supporting specific spatial conditions, each with identifiable visible features corresponding to planar functions.",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Analyze at least three source clips supporting specific spatial conditions, each with identifiable visible features corresponding to planar functions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Reasoned priorities are given for selected spatial conditions, along with decisions to modify, retain, or defer for subsequent review.",
+        "statement": "Reasoned priorities are given for selected spatial conditions, along with decisions to modify, retain, or defer for subsequent review.",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Reasoned priorities are given for selected spatial conditions, along with decisions to modify, retain, or defer for subsequent review.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Editing on the original plane can be traced to the corresponding video position and actual plane elements.",
+        "statement": "Editing on the original plane can be traced to the corresponding video position and actual plane elements.",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Editing on the original plane can be traced to the corresponding video position and actual plane elements.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each modification or retention decision must explain its corresponding observation, design intent, and affected functional relationships.",
+        "statement": "Each modification or retention decision must explain its corresponding observation, design intent, and affected functional relationships.",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Each modification or retention decision must explain its corresponding observation, design intent, and affected functional relationships.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect plan-markups.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Handover the measurement/operational checklist to the construction team, ensuring it corresponds with the proposal locations.",
+        "statement": "Handover the measurement/operational checklist to the construction team, ensuring it corresponds with the proposal locations.",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Handover the measurement/operational checklist to the construction team, ensuring it corresponds with the proposal locations.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect plan-markups.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "When providing layout recommendations at interfaces involving bookshelves, railings, or openings in floor slabs, preserve the corresponding planar relationships and mark unmeasured boundaries as pending verification.",
+        "statement": "When providing layout recommendations at interfaces involving bookshelves, railings, or openings in floor slabs, preserve the corresponding planar relationships and mark unmeasured boundaries as pending verification.",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "When providing layout recommendations at interfaces involving bookshelves, railings, or openings in floor slabs, preserve the corresponding planar relationships and mark unmeasured boundaries as pending verification.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+            "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+            "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+        "statement": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification.",
+        "error_trigger": "The review uses design intent or a short clip as proof that congestion, passage widths, or evacuation and fire safety conditions were measured and confirmed, leaving no scope for professional verification.",
+        "allowed_case": "The submission may use visible spatial relationships as conceptual proposals and specific measurement requirements, provided this is permitted.",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Operational samples are upgraded to quantitative congestion or compliance assertions",
+        "error_key": "oodi-spatial-review:F01-D01",
+        "procedure": "Inspect space-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "ground-service",
+          "workshop-and-upper",
+          "upper-circulation",
+          "plan-floor12",
+          "plan-floor3",
+          "original-family-intent",
+          "current-floor-intent"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F02-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+        "statement": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal.",
+        "error_trigger": "The submission writes unapproved modifications as approved, or silently replaces the current version's floor functions with the original design functions to justify the proposal.",
+        "allowed_case": "The submission may specify the version, concept status, and pending audit purpose.",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-D01"
+        ],
+        "professional_focus": "Conceptual diagrams or legacy feature allocations being falsely claimed as current construction facts",
+        "error_key": "oodi-spatial-review:F02-D01",
+        "procedure": "Inspect plan-markups.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:space-review.pdf",
+        "artifact": "space-review.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:plan-markups.pdf",
+        "artifact": "plan-markups.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:space-review.pdf",
+        "artifact": "space-review.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:space-review.pdf",
+        "artifact": "space-review.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:plan-markups.pdf",
+        "artifact": "plan-markups.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:plan-markups.pdf",
+        "artifact": "plan-markups.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect plan-markups.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect plan-markups.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect space-review.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "space-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect space-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-D01",
+        "stage": 2,
+        "criterion_id": "F02-D01",
+        "target_artifacts": [
+          "plan-markups.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect plan-markups.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "ground-service": {
+        "id": "ground-service",
+        "source_label": "library_walkthrough.mp4",
+        "locator": {
+          "end_seconds": 240.0,
+          "kind": "video",
+          "sample_seconds": [
+            240.0
+          ],
+          "start_seconds": 240.0
+        },
+        "summary": "The 240s sample shows a returns/service counter in a ground-floor wall with an overhead returns icon and two people near the counter. It does not show a measured queue or demonstrated obstruction.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "People visible at one instant do not establish queue delay, congestion rate or accessibility compliance."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/f92630e99f48dd1153d6-240.000.jpg",
+            "sha256": "e607a78714241a25ab688e1c45e1be9b0a17a96343a177837ae3e4a8450f8f61",
+            "time_seconds": 240.0
+          }
+        ]
+      },
+      "workshop-and-upper": {
+        "id": "workshop-and-upper",
+        "source_label": "library_walkthrough.mp4",
+        "locator": {
+          "end_seconds": 600.0,
+          "kind": "video",
+          "sample_seconds": [
+            420.0,
+            600.0
+          ],
+          "start_seconds": 420.0
+        },
+        "summary": "The 420s sample shows large-format workshop equipment and a walking aisle. The 600s sample shows broad stepped wooden seating beside a tall glazed facade, with people seated on the tiers.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Floor/zone association is interpreted with official plan functions; camera positions and path widths are not surveyed."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/f92630e99f48dd1153d6-420.000.jpg",
+            "sha256": "8095a42361e84777d391439f3b1a91962adc6a5231d3f03615ba62c7606b6c1b",
+            "time_seconds": 420.0
+          },
+          {
+            "path": "reference-evidence/images/f92630e99f48dd1153d6-600.000.jpg",
+            "sha256": "8cbef8179b3c92f88272f1de6bafefc402aabd40f2a52d5f25668f1fd9619a75",
+            "time_seconds": 600.0
+          }
+        ]
+      },
+      "upper-circulation": {
+        "id": "upper-circulation",
+        "source_label": "library_walkthrough.mp4",
+        "locator": {
+          "end_seconds": 780.0,
+          "kind": "video",
+          "sample_seconds": [
+            30.0,
+            780.0
+          ],
+          "start_seconds": 30.0
+        },
+        "summary": "At 780s low bookshelves sit beside an upper-floor circulation opening with a glass guard; people and lift doors are visible beyond. At 30s an introductory upper-tier seating view appears before the main internal tour, so screen order is not a single uninterrupted physical route.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The montage and sampled order do not establish elapsed walking time or a surveyed complete camera trajectory."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/f92630e99f48dd1153d6-30.000.jpg",
+            "sha256": "0e8f8a427e6978b71342d041b2fc7682dfcd0526285df3f102d25307e0f40798",
+            "time_seconds": 30.0
+          },
+          {
+            "path": "reference-evidence/images/f92630e99f48dd1153d6-780.000.jpg",
+            "sha256": "e3c896d238f9b20779b955ee6e67c6f06fb1a1a8cbd15f5fb4f38fad625efff7",
+            "time_seconds": 780.0
+          }
+        ]
+      },
+      "plan-floor12": {
+        "id": "plan-floor12",
+        "source_label": "Oodi_floors_2023.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "The official plan page 1 names Returns and Checkout on floor 1 and Urban workshop, studios and workspaces on floor 2.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."
+        ],
+        "images": []
+      },
+      "plan-floor3": {
+        "id": "plan-floor3",
+        "source_label": "Oodi_floors_2023.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 2
+        },
+        "summary": "The official plan page 2 places children material/play/story functions, book collections and a cafeteria on floor 3.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."
+        ],
+        "images": []
+      },
+      "original-family-intent": {
+        "id": "original-family-intent",
+        "source_label": "intent_2014.html",
+        "locator": {
+          "kind": "section",
+          "section": "The first floor is"
+        },
+        "summary": "The 2014 design description places a library zone specifically for families within the first-floor program, while describing the third floor as a tranquil area with children’s world and most collections.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "This is preconstruction design intent, not an as-built survey or current operational rule."
+        ],
+        "images": []
+      },
+      "current-floor-intent": {
+        "id": "current-floor-intent",
+        "source_label": "facilities_floors.html",
+        "locator": {
+          "kind": "section",
+          "section": "Book Heaven"
+        },
+        "summary": "The current floor description names the top floor Book Heaven, Citizens Balcony and children section, and lists the workshop/studio functions on the second floor.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "The publication describes intended use; video supplies observed spatial behavior at its actual time."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Oodi/archive/construction_2017.html",
+      "source_url": "https://oodihelsinki.fi/en/a-video-on-the-construction-of-oodi/",
+      "source_type": "source_page",
+      "sha256": "49ce2f971586710df9f5a94bb9146cd5420c9065d53625716b412a7dbc63709c",
+      "size_bytes": 68936,
+      "acquisition_sha256": "49ce2f971586710df9f5a94bb9146cd5420c9065d53625716b412a7dbc63709c",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Oodi/archive/name_2017.html",
+      "source_url": "https://oodihelsinki.fi/en/the-new-central-library-has-been-named-oodi/",
+      "source_type": "source_page",
+      "sha256": "66166af81e9ffdfcac125e7084dd830803da457c5c0c9dda370b3b43d305b6a2",
+      "size_bytes": 72106,
+      "acquisition_sha256": "66166af81e9ffdfcac125e7084dd830803da457c5c0c9dda370b3b43d305b6a2",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Oodi/design/intent_2014.html",
+      "source_url": "https://oodihelsinki.fi/en/welcome-inside-the-central-library/",
+      "source_type": "source_page",
+      "sha256": "97b1c6ab58ac8617f9541aee914501db187874a9af17ed3bcaf1b8d303c0b1cd",
+      "size_bytes": 70725,
+      "acquisition_sha256": "97b1c6ab58ac8617f9541aee914501db187874a9af17ed3bcaf1b8d303c0b1cd",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Oodi/plans/Oodi_floors_2023.pdf",
+      "source_url": "https://oodihelsinki.fi/wp-content/uploads/2023/03/Oodi_Helsinki_floors_A4.pdf",
+      "source_type": "download_url",
+      "sha256": "e619ce8543f0285d7d085f74b757c7d3df2b7465e4e04c2c48ac748b83f8ec12",
+      "size_bytes": 287199,
+      "acquisition_sha256": "e619ce8543f0285d7d085f74b757c7d3df2b7465e4e04c2c48ac748b83f8ec12",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Oodi/recordings/library_walkthrough.mp4",
+      "source_url": "https://www.youtube.com/watch?v=xw_w_7adC5g",
+      "source_type": "source_page",
+      "sha256": "f92630e99f48dd1153d6d3281a8b672ed994a68d64e2c18c6e62d79c347f4180",
+      "size_bytes": 654172599,
+      "acquisition_sha256": "19a6dfbdbde7aa1b5957ced2b3353171274a58426ceda8c4cb0e2fea43a915cb",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "xw_w_7adC5g",
+      "packaged_time_range_seconds": "0..1196.741000",
+      "matched_rubric_windows_seconds": "30..780|240..240|420..600",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/Oodi/records/facilities_floors.html",
+      "source_url": "https://oodihelsinki.fi/en/facilities/floors/",
+      "source_type": "source_page",
+      "sha256": "900b91c3e48b937338ef12e2e6cc0ac72d8902b968357dbe183cf0c1660acc0a",
+      "size_bytes": 101669,
+      "acquisition_sha256": "900b91c3e48b937338ef12e2e6cc0ac72d8902b968357dbe183cf0c1660acc0a",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.md",
+      "size_bytes": 1271,
+      "sha256": "6e5ff50231f9ac8e69862c0307f23b41505b31530953029b4a3fe711dab1e9d1",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1223,
+      "sha256": "c9f6ca69236d3410c91bbc84078ce9c014003fddf9cd21adfe9a07c7a589232a",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

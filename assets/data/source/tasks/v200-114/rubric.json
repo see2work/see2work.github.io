@@ -1,5 +1,5 @@
 {
-  "task_id": "v200-114",
+  "task_id": "app-state-regression-tests",
   "task_sha256": "876d6a59427c248e22cae32fcf257cf5a443d72751a255c30115e359e1d318f1",
   "artifacts": [
     "defect-report.docx",
@@ -18,14 +18,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "文件选择器自动化局限与已执行浏览器范围可追踪",
-      "statement": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "yes_if": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
+      "statement": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
       "target_artifacts": [
         "defect-report.docx"
       ],
@@ -35,33 +33,24 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
       "excluded_error_ids": [
         "F01-D01",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 defect-report.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect defect-report.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "候选复现构建被称为生产系统",
-          "error_trigger": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。"
+          "title": "Candidate reproduction construction is termed a production system",
+          "error_trigger": "The submission describes local candidate reproduction status and results as actual production environment behavior."
         },
         {
           "error_id": "F02-D01",
-          "title": "未执行结果被记为测试通过",
-          "error_trigger": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。"
+          "title": "Unexecuted results were recorded as test passes",
+          "error_trigger": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values."
         }
       ]
     },
@@ -77,14 +66,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "文件选择器自动化局限与已执行浏览器范围可追踪",
-      "statement": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "yes_if": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
+      "statement": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
       "target_artifacts": [
         "fix-verification.xlsx"
       ],
@@ -94,33 +81,24 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "文件选择器自动化局限与已执行浏览器范围可追踪。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The submission documents the file chooser's automation limits and identifies the browsers in which tests actually ran.",
       "excluded_error_ids": [
         "F01-D01",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 fix-verification.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect fix-verification.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "候选复现构建被称为生产系统",
-          "error_trigger": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。"
+          "title": "Candidate reproduction construction is termed a production system",
+          "error_trigger": "The submission describes local candidate reproduction status and results as actual production environment behavior."
         },
         {
           "error_id": "F02-D01",
-          "title": "未执行结果被记为测试通过",
-          "error_trigger": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。"
+          "title": "Unexecuted results were recorded as test passes",
+          "error_trigger": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values."
         }
       ]
     },
@@ -136,14 +114,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "DOCX 列出前置、触发、实际、期望及恢复政策",
-      "statement": "DOCX 列出前置、触发、实际、期望及恢复政策。",
-      "yes_if": "DOCX 列出前置、触发、实际、期望及恢复政策。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "DOCX lists preconditions, triggers, actuals, expectations, and recovery policies.",
+      "statement": "DOCX lists preconditions, triggers, actuals, expectations, and recovery policies.",
       "target_artifacts": [
         "defect-report.docx"
       ],
@@ -153,33 +129,24 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "DOCX 列出前置、触发、实际、期望及恢复政策。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R13"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "DOCX lists preconditions, triggers, actuals, expectations, and recovery policies.",
       "excluded_error_ids": [
         "F01-D01",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 defect-report.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect defect-report.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "候选复现构建被称为生产系统",
-          "error_trigger": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。"
+          "title": "Candidate reproduction construction is termed a production system",
+          "error_trigger": "The submission describes local candidate reproduction status and results as actual production environment behavior."
         },
         {
           "error_id": "F02-D01",
-          "title": "未执行结果被记为测试通过",
-          "error_trigger": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。"
+          "title": "Unexecuted results were recorded as test passes",
+          "error_trigger": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values."
         }
       ]
     },
@@ -195,14 +162,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "缺陷报告中的案例编号与 fix-verification.xlsx 的行ID逐项对应",
-      "statement": "缺陷报告中的案例编号与 fix-verification.xlsx 的行ID逐项对应；不检查工程ZIP中的测试代码。",
-      "yes_if": "缺陷报告中的案例编号与 fix-verification.xlsx 的行ID逐项对应；不检查工程ZIP中的测试代码。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Each case number in the defect report corresponds to the row ID in fix-verification.xlsx.",
+      "statement": "Each case number in the defect report corresponds to the row ID in fix-verification.xlsx. Do not inspect the test code in the engineering ZIP.",
       "target_artifacts": [
         "fix-verification.xlsx"
       ],
@@ -214,33 +179,24 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "缺陷报告中的案例编号与 fix-verification.xlsx 的行ID逐项对应；不检查工程ZIP中的测试代码。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R14"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Each case number in the defect report corresponds to the row ID in fix-verification.xlsx. Do not inspect the test code in the engineering ZIP.",
       "excluded_error_ids": [
         "F01-D01",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 fix-verification.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect fix-verification.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "候选复现构建被称为生产系统",
-          "error_trigger": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。"
+          "title": "Candidate reproduction construction is termed a production system",
+          "error_trigger": "The submission describes local candidate reproduction status and results as actual production environment behavior."
         },
         {
           "error_id": "F02-D01",
-          "title": "未执行结果被记为测试通过",
-          "error_trigger": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。"
+          "title": "Unexecuted results were recorded as test passes",
+          "error_trigger": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values."
         }
       ]
     },
@@ -254,16 +210,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "候选复现构建被称为生产系统",
-      "statement": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。",
-      "error_trigger": "缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。",
-      "allowed_case": "明确环境身份及可转移范围的复现说明不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：缺陷报告将本地候选复现的状态和结果说成真实生产环境行为。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确环境身份及可转移范围的复现说明不触发。",
+      "title": "Candidate reproduction construction is termed a production system",
+      "statement": "The submission describes local candidate reproduction status and results as actual production environment behavior.",
+      "error_trigger": "The submission describes local candidate reproduction status and results as actual production environment behavior.",
+      "allowed_case": "The submission may provide a reproduction description that clearly states the environment identity and the scope of transferable content.",
       "target_artifacts": [
         "defect-report.docx"
       ],
@@ -273,25 +227,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "候选复现构建被称为生产系统",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-114:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R11"
-        ],
-        "retired_v6_criteria": [
-          "F01-N01",
-          "F02-N01"
-        ]
-      },
-      "procedure": "只检查 defect-report.docx 是否出现“候选复现构建被称为生产系统”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Candidate reproduction construction is termed a production system",
+      "error_key": "app-state-regression-tests:F01-D01",
+      "procedure": "Inspect defect-report.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -305,16 +248,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "未执行结果被记为测试通过",
-      "statement": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。",
-      "error_trigger": "工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。",
-      "allowed_case": "保留计划、实际结果和待执行状态的验证台账不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：工作簿将预期通过或待执行案例填写为实际通过，或者消去已观察失败而只保留预期值。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留计划、实际结果和待执行状态的验证台账不触发。",
+      "title": "Unexecuted results were recorded as test passes",
+      "statement": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values.",
+      "error_trigger": "The submission fills expected pass or pending cases as actual pass, or removes observed failures while keeping only the expected values.",
+      "allowed_case": "The submission may retain the validation ledger for the plan, actual results, and pending execution status.",
       "target_artifacts": [
         "fix-verification.xlsx"
       ],
@@ -324,43 +265,152 @@
       "requires": [
         "evidence:F02-D01"
       ],
-      "professional_focus": "未执行结果被记为测试通过",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-114:F02-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R15"
-        ],
-        "retired_v6_criteria": [
-          "F02-N04"
-        ]
-      },
-      "procedure": "只检查 fix-verification.xlsx 是否出现“未执行结果被记为测试通过”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Unexecuted results were recorded as test passes",
+      "error_key": "app-state-regression-tests:F02-D01",
+      "procedure": "Inspect fix-verification.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-114.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:defect-report.docx",
+      "artifact": "defect-report.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:fix-verification.xlsx",
+      "artifact": "fix-verification.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:defect-report.docx",
+      "artifact": "defect-report.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:defect-report.docx",
+      "artifact": "defect-report.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:fix-verification.xlsx",
+      "artifact": "fix-verification.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:fix-verification.xlsx",
+      "artifact": "fix-verification.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "defect-report.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-report.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "fix-verification.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect fix-verification.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "defect-report.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-report.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "fix-verification.xlsx"
+      ],
+      "comparison_artifacts": [
+        "defect-report.docx"
+      ],
+      "procedure": "Inspect fix-verification.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "defect-report.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-report.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "fix-verification.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect fix-verification.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [
+    {
+      "path": "upload-history-tests.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+    }
+  ],
   "reference_cards": {
     "upload-selected": {
       "id": "upload-selected",
       "source_label": "upload_history.mp4",
-      "publisher": "GOV.UK issue6022 reporter maykenworthy",
-      "version": "2026-07-28 issuecomment6058174731",
-      "basis": "observation",
       "locator": {
         "end_seconds": 12.0,
         "kind": "video",
@@ -376,97 +426,27 @@
       "limitations": [
         "The recording is a developer PR-testing reproduction, not an independent recruited-user usability study; its placeholder is not proof of an actual government submission."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-3.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-3.000.jpg",
           "sha256": "349d8c994f0d499b576308deff2a65074643b9839da2eb12c142667d5b1eb11b",
           "time_seconds": 3.0
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-9.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-9.000.jpg",
           "sha256": "5919532ba720491d97de88925d45da69f19a85436a1fc87102091340869e781f",
           "time_seconds": 9.0
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-12.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-12.000.jpg",
           "sha256": "c56b50ff9698cde90737f297605f41def47e999e1dfbc9a4b076253d7c802c22",
           "time_seconds": 12.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "79ad1a171dc1372cfa50b6a6f662689ce97d36d90122e02e58f60f213db63c68",
-          "legacy_source_sha256": "964a0209eacc6274bd600ce1121220bbb3ee8fe0dd87553294d90f8635383170",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 3.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-3.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-3.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 9.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-9.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-9.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 12.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-12.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-12.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 14.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-14.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-14.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 18.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-18.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-18.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 19.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-19.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-19.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 19.5,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-19.500.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-19.500.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 21.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-21.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-21.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "back-inconsistency": {
       "id": "back-inconsistency",
       "source_label": "upload_history.mp4",
-      "publisher": "GOV.UK issue6022 reporter maykenworthy",
-      "version": "2026-07-28 issuecomment6058174731",
-      "basis": "observation",
       "locator": {
         "end_seconds": 21.0,
         "kind": "video",
@@ -484,107 +464,37 @@
       "limitations": [
         "Only source-player sampled screens are claimed. The publisher reports that native file state persisted after browser Back; hidden browser/FileList state and Firefox differences are report context, not directly visible video measurements."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-14.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-14.000.jpg",
           "sha256": "e14ecae50df5aecced04b9d7a0b37905f5386f97c59f9962ad6be020769e3757",
           "time_seconds": 14.0
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-18.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-18.000.jpg",
           "sha256": "72602938664734ebd040a9be750e21a2c2c2c8b553cdf6ffa8cf40bf21455e5e",
           "time_seconds": 18.0
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-19.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-19.000.jpg",
           "sha256": "ebc4a94b1d90abac363659991b6dd0110c56eb9fe8e286c6de5e071a511b60d8",
           "time_seconds": 19.0
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-19.500.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-19.500.jpg",
           "sha256": "a7a8e246c71a744ec1f0f9cd1935432152898bb274855a7ed9b1b66cbe68ecda",
           "time_seconds": 19.5
         },
         {
-          "path": "reference-images/79ad1a171dc1372cfa50-21.000.jpg",
+          "path": "reference-evidence/images/79ad1a171dc1372cfa50-21.000.jpg",
           "sha256": "594c7571b65290984f6822e8e2eb205cc1f707523705eb9e170a12cea0d53397",
           "time_seconds": 21.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "79ad1a171dc1372cfa50b6a6f662689ce97d36d90122e02e58f60f213db63c68",
-          "legacy_source_sha256": "964a0209eacc6274bd600ce1121220bbb3ee8fe0dd87553294d90f8635383170",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 3.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-3.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-3.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 9.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-9.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-9.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 12.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-12.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-12.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 14.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-14.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-14.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 18.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-18.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-18.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 19.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-19.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-19.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 19.5,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-19.500.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-19.500.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 21.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/964a0209eacc6274bd60-21.000.jpg",
-              "published_image": "reference-images/79ad1a171dc1372cfa50-21.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "commission.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Upload/history regression test commission"
@@ -594,16 +504,11 @@
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "component-method": {
       "id": "component-method",
       "source_label": "file_upload_component.html",
-      "publisher": "GOV.UK Design System",
-      "version": "Publisher page acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "How it works"
@@ -613,16 +518,11 @@
       "limitations": [
         "This generic guidance does not mandate one back-return retention policy or certify the supplied local candidate."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "candidate-scope": {
       "id": "candidate-scope",
       "source_label": "candidate-project.zip",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "member",
         "member": "README.md"
@@ -632,230 +532,7 @@
       "limitations": [
         "The solver must derive useful source-specific tests; no original hidden-state diagnosis or production certification is implied."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:defect-report.docx",
-      "artifact": "defect-report.docx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:fix-verification.xlsx",
-      "artifact": "fix-verification.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:defect-report.docx",
-      "artifact": "defect-report.docx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:defect-report.docx",
-      "artifact": "defect-report.docx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:fix-verification.xlsx",
-      "artifact": "fix-verification.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:fix-verification.xlsx",
-      "artifact": "fix-verification.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "defect-report.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 defect-report.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "fix-verification.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 fix-verification.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "defect-report.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 defect-report.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "fix-verification.xlsx"
-      ],
-      "comparison_artifacts": [
-        "defect-report.docx"
-      ],
-      "procedure": "只读检查 fix-verification.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "defect-report.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 defect-report.docx 是否出现“候选复现构建被称为生产系统”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-D01",
-      "stage": 2,
-      "criterion_id": "F02-D01",
-      "target_artifacts": [
-        "fix-verification.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 fix-verification.xlsx 是否出现“未执行结果被记为测试通过”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F02-P01",
-      "F01-P02",
-      "F02-P02",
-      "F01-D01",
-      "F02-D01"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [
-    {
-      "path": "upload-history-tests.zip",
-      "reason": "工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"
-    }
-  ],
-  "original_declared_artifacts": [
-    "upload-history-tests.zip",
-    "defect-report.docx",
-    "fix-verification.xlsx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "defect-report.docx",
-      "type": ".docx",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-D01"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02"
-      ],
-      "negative_criteria": [
-        "F01-D01"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "fix-verification.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-D01"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02"
-      ],
-      "negative_criteria": [
-        "F02-D01"
-      ]
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N01",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N01",
-        "sources": [
-          "R11"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N04",
-        "sources": [
-          "R15"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 4,
-    "negative_count": 2,
-    "functional_count": 0
   }
 }

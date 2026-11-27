@@ -1,7 +1,7 @@
 import {domainLeadersChart} from './research/domain-leaders.js';
 import {mountEvidence} from './research/evidence-desk.js';
 import {mountDemand} from './research/demand-compass.js';
-import {loadBenchmark,loadLeaderboard,loadTask} from './lib/data.js';
+import {loadBenchmark,loadLeaderboard,loadTask} from './lib/data.js?release=final-20261127';
 import {tweenNumber} from './lib/motion.js';
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

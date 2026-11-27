@@ -1,75 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "recovery-source-clock-review",
+  "website_task_id": "v100-030",
+  "display_metadata": {
+    "workflow": "Recovery state and source-clock reconciliation",
+    "occupation": "Visual records analyst",
+    "domain": "Media & communication",
+    "scenario_en": "Media curation & archives",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a visual records analyst. Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it.\n\nYour work is for the recovery collection production lead.\n\n- Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.\n- Retain useful original player/source references and distinguish direct visible observations, attributed source identities, prospective production choices and material uncertainty.\n- Keep the secondary professional handoff aligned with the actual source selections, supported visual relationships and relevant uncertainty.\n- Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.\n- Meet the public native format, audience/record scope and practical editability or readability conditions.\n\nWork offline in English. Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock. Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff. Retain source-specific credits and local editable dependencies. This is a new production commission, not a historical record of original mission work.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `state-reconciliation.xlsx`, `records-briefing.pptx`.\n",
+  "recipient": "the recovery collection production lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.",
-        "Provide useful editable structures and local dependencies appropriate to the recipient.",
-        "Retain actual source/time identity, decision rationale and material support limits."
-      ],
-      "format": "xlsx",
       "path": "state-reconciliation.xlsx",
-      "purpose": "Editable source-state register, meaningful state transitions, distinct clock/date types and verification dispositions."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff.",
-        "Provide useful editable structures and local dependencies appropriate to the recipient.",
-        "Retain actual source/time identity, decision rationale and material support limits."
-      ],
-      "format": "pptx",
       "path": "records-briefing.pptx",
-      "purpose": "Six to eight editable widescreen briefing slides with source comparisons and a clear account of supported state changes and their limits."
+      "format": "pptx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial intended work combines dispersed visual comparisons, source-type/phase distinctions and role-specific production tradeoffs. Final difficulty must use the actual evidence subgraph; it is not measured by file counts or duration.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use at least six actual source views and explain at least three supported state/comparison relationships without treating edited player positions as a real elapsed-event clock.",
-    "Keep recorded visible states, planned geographic markers, publication dates and unknown internal/site details separate in a useful records-team handoff."
+  "assessed_artifacts": [
+    "state-reconciliation.xlsx",
+    "records-briefing.pptx"
   ],
-  "flexible_preferences": [
-    "Different supported view choices, descriptions, layouts and production allocations are acceptable."
-  ],
-  "id": "v100-030",
-  "input_limits": {
-    "max_files": 8,
-    "max_images": 1,
-    "max_records": 6,
-    "min_files": 6,
-    "min_images": 0,
-    "min_records": 4
-  },
-  "input_requirements": [
-    "The original recorded NASA recovery source and separately published pre-event geographic visualization.",
-    "Original publication records and two genuine mission-library records with distinguishable event/phase scope.",
-    "An authored recipient commission and focused generic terminal production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Build a practical briefing on the state changes the recording actually supports and how separately published geographic planning imagery should be used alongside it. This is an explicitly authored professional commission using the current externally acquired OSIRIS-REx 2023 recovery collection.",
-  "occupation": "Visual records analyst",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "Publication prose cannot determine the picture-specific description, composition, access representation, work estimate or supported visible state.",
-      "description": "Actual visible subjects, spatial relationships, readable graphics and source-specific uncertainty determine the professional decisions.",
-      "id": "visual-relationships"
-    },
-    {
-      "decision_impact": "The professional result needs multiple source-specific comparisons rather than a generic mission summary or an assumed continuous process.",
-      "description": "Compare actual recorded views and separate planning imagery across their source positions.",
-      "id": "source-state-comparison"
-    }
-  ],
-  "workflow": "Recovery state and source-clock reconciliation"
+  "excluded_artifacts": [],
+  "task_sha256": "75fd40e4a322326fcb064d1b172a3bfc32bf20e09768b088bbb5e23fffa80538",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

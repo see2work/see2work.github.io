@@ -5,7 +5,7 @@
  * searchable and filterable list of criterion cards.
  *
  * - Use: import { mountRubricInspector } from './rubric-inspector.js';
- *        const inspector = mountRubricInspector(rootElement, { rubric, translations });
+ *        const inspector = mountRubricInspector(rootElement, { rubric });
  *        inspector.destroy();
  * - Network, style injection and innerHTML are never used. All data is written
  *   with textContent or text nodes.
@@ -19,8 +19,8 @@
 const CJK_PATTERN =
   /[\u2E80-\u2FFF\u3000-\u303F\u3040-\u30FF\u3100-\u31FF\u3200-\u33FF\u3400-\u4DBF\u4E00-\u9FFF\uA960-\uA97F\uAC00-\uD7FF\uF900-\uFAFF\uFE30-\uFE4F\uFF00-\uFFEF\u{1B000}-\u{1B16F}\u{20000}-\u{3134F}]/u;
 
-const PENDING_TEXT = 'English text is being prepared.';
-const PENDING_LABEL = 'English label is being prepared';
+const PENDING_TEXT = 'Text unavailable.';
+const PENDING_LABEL = 'Label unavailable';
 const MAX_DEPTH = 24;
 const SEARCH_DELAY_MS = 150;
 
@@ -148,42 +148,12 @@ function attachTo(root, node) {
 }
 
 /* ------------------------------------------------------------------ */
-/* Translation                                                         */
+/* Source text                                                         */
 /* ------------------------------------------------------------------ */
 
-function createLookup(translations) {
-  if (translations instanceof Map) {
-    return (key) => (translations.has(key) ? translations.get(key) : undefined);
-  }
-  if (translations && typeof translations === 'object') {
-    return (key) => (hasOwn(translations, key) ? translations[key] : undefined);
-  }
-  return () => undefined;
-}
-
-function translate(ctx, source) {
-  const candidates = [source];
-  const trimmed = source.trim();
-  if (trimmed && trimmed !== source) candidates.push(trimmed);
-  for (const candidate of candidates) {
-    const value = ctx.lookup(candidate);
-    if (typeof value === 'string' && value.trim() !== '' && !hasCJK(value)) return value;
-  }
-  return null;
-}
-
-/**
- * English source values pass through unchanged. Values that contain CJK
- * characters need an exact translation. A value without a translation is
- * recorded as pending, and the module never shows its CJK text.
- */
+// Render the final English source directly, including literal filenames and citations.
 function resolveText(ctx, raw) {
-  const source = String(raw);
-  if (!hasCJK(source)) return { text: source, pending: false, translated: false };
-  const english = translate(ctx, source);
-  if (english !== null) return { text: english, pending: false, translated: true };
-  ctx.pending.add(source);
-  return { text: '', pending: true, translated: false };
+  return { text: String(raw), pending: false, translated: false };
 }
 
 function textElement(ctx, tag, className, raw, { code = false } = {}) {
@@ -392,10 +362,6 @@ function normalizePolarity(ctx, raw) {
   const trimmed = raw.trim();
   if (trimmed.startsWith('\u6b63')) return 'positive';
   if (trimmed.startsWith('\u8d1f') || trimmed.startsWith('\u8ca0')) return 'negative';
-  if (hasCJK(raw)) {
-    const english = translate(ctx, raw);
-    if (english) return classifyPolarityText(english);
-  }
   return 'other';
 }
 
@@ -520,7 +486,7 @@ function renderReferenceIds(ctx, value, originLabel) {
       if (originLabel) link.dataset.originLabel = originLabel;
       if (shown === null) {
         link.append(pendingNode());
-        link.setAttribute('aria-label', 'Open reference card (English text is being prepared)');
+        link.setAttribute('aria-label', 'Open reference card');
       } else {
         link.append(el('code', 'ri-code', shown));
         link.setAttribute('aria-label', `Open reference card ${shown}`);
@@ -767,7 +733,7 @@ function buildCriterionEntry(ctx, criterion, position, fallbackKey) {
 /* Mount                                                               */
 /* ------------------------------------------------------------------ */
 
-export function mountRubricInspector(root, { rubric, translations = {} } = {}) {
+export function mountRubricInspector(root, { rubric } = {}) {
   if (!root || typeof root.appendChild !== 'function') {
     throw new TypeError('mountRubricInspector: a root element is required.');
   }
@@ -782,7 +748,6 @@ export function mountRubricInspector(root, { rubric, translations = {} } = {}) {
   };
 
   const ctx = {
-    lookup: createLookup(translations),
     pending: new Set(),
     prefix,
     refTargets: new Map(),
@@ -821,7 +786,7 @@ export function mountRubricInspector(root, { rubric, translations = {} } = {}) {
     const count = ctx.pending.size;
     notice.hidden = count === 0;
     notice.textContent = count
-      ? `${count} source text ${count === 1 ? 'value is' : 'values are'} still being translated into English and marked \u201c${PENDING_TEXT}\u201d The criterion structure and counts are complete.`
+      ? `${count} source text ${count === 1 ? 'value is' : 'values are'} unavailable and marked \u201c${PENDING_TEXT}\u201d The criterion structure and counts are complete.`
       : '';
   }
 

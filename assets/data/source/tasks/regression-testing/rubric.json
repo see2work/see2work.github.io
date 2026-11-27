@@ -24,14 +24,12 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "段落/列表/表格行",
+      "evidence_locator": "Paragraphs, lists, and table rows",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "说明将录像/日志中的触发步骤、预期与实际表现关联到对应测试 ID",
-      "statement": "说明将录像/日志中的触发步骤、预期与实际表现关联到对应测试 ID。",
-      "yes_if": "说明将录像/日志中的触发步骤、预期与实际表现关联到对应测试 ID。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Explain how trigger steps, expected performance, and actual performance from video or logs are linked to the corresponding test ID.",
+      "statement": "Explain how trigger steps, expected performance, and actual performance from video or logs are linked to the corresponding test ID.",
       "target_artifacts": [
         "defect-verification.md"
       ],
@@ -41,33 +39,24 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "说明将录像/日志中的触发步骤、预期与实际表现关联到对应测试 ID。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R16"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Explain how trigger steps, expected performance, and actual performance from video or logs are linked to the corresponding test ID.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 defect-verification.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect defect-verification.md without changing the submission. Locate evidence of the achievement or its absence in paragraphs, lists, and table rows. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "无可比双版本证据却宣称已修复",
-          "error_trigger": "报告仅凭版本号更新、基线未失败或不可比环境的结果就认定候选修复了窗口捕获缺陷。"
+          "title": "Claiming a fix is made without comparable evidence for both versions",
+          "error_trigger": "The submission claims a candidate fix has resolved the window capture defect based solely on version updates, a non-failing baseline, or results from incomparable environments."
         },
         {
           "error_id": "F01-D02",
-          "title": "模拟或无关平台结果冒充客户缺陷验证",
-          "error_trigger": "将自建捕获页、Linux部署或无关音频监控结果当作原始Windows客户窗口捕获故障的直接验证。"
+          "title": "Simulating or impersonating customer defects using results from unrelated platforms.",
+          "error_trigger": "The submission treats a custom capture page, a Linux deployment, or unrelated audio monitoring results as direct verification of the original Windows customer window-capture problem."
         }
       ]
     },
@@ -90,14 +79,12 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "段落/列表/表格行",
+      "evidence_locator": "Paragraphs, lists, and table rows",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "仍有失败、未覆盖或证据冲突的项目明确保留，不以总通过率掩盖关键缺口",
-      "statement": "仍有失败、未覆盖或证据冲突的项目明确保留，不以总通过率掩盖关键缺口。",
-      "yes_if": "仍有失败、未覆盖或证据冲突的项目明确保留，不以总通过率掩盖关键缺口。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Items that still fail, are uncovered, or have conflicting evidence are explicitly retained, not masked by overall pass rates.",
+      "statement": "Items that still fail, are uncovered, or have conflicting evidence are explicitly retained, not masked by overall pass rates.",
       "target_artifacts": [
         "defect-verification.md"
       ],
@@ -107,33 +94,24 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "仍有失败、未覆盖或证据冲突的项目明确保留，不以总通过率掩盖关键缺口。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R18"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Items that still fail, are uncovered, or have conflicting evidence are explicitly retained, not masked by overall pass rates.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 defect-verification.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect defect-verification.md without changing the submission. Locate evidence of the achievement or its absence in paragraphs, lists, and table rows. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "无可比双版本证据却宣称已修复",
-          "error_trigger": "报告仅凭版本号更新、基线未失败或不可比环境的结果就认定候选修复了窗口捕获缺陷。"
+          "title": "Claiming a fix is made without comparable evidence for both versions",
+          "error_trigger": "The submission claims a candidate fix has resolved the window capture defect based solely on version updates, a non-failing baseline, or results from incomparable environments."
         },
         {
           "error_id": "F01-D02",
-          "title": "模拟或无关平台结果冒充客户缺陷验证",
-          "error_trigger": "将自建捕获页、Linux部署或无关音频监控结果当作原始Windows客户窗口捕获故障的直接验证。"
+          "title": "Simulating or impersonating customer defects using results from unrelated platforms.",
+          "error_trigger": "The submission treats a custom capture page, a Linux deployment, or unrelated audio monitoring results as direct verification of the original Windows customer window-capture problem."
         }
       ]
     },
@@ -156,16 +134,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "段落/列表/表格行",
+      "evidence_locator": "Paragraphs, lists, and table rows",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "无可比双版本证据却宣称已修复",
-      "statement": "报告仅凭版本号更新、基线未失败或不可比环境的结果就认定候选修复了窗口捕获缺陷。",
-      "error_trigger": "报告仅凭版本号更新、基线未失败或不可比环境的结果就认定候选修复了窗口捕获缺陷。",
-      "allowed_case": "清楚标为待复现或局部支持的结论不触发；不要求检查免评ZIP。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：报告仅凭版本号更新、基线未失败或不可比环境的结果就认定候选修复了窗口捕获缺陷。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：清楚标为待复现或局部支持的结论不触发；不要求检查免评ZIP。",
+      "title": "Claiming a fix is made without comparable evidence for both versions",
+      "statement": "The submission claims a candidate fix has resolved the window capture defect based solely on version updates, a non-failing baseline, or results from incomparable environments.",
+      "error_trigger": "The submission claims a candidate fix has resolved the window capture defect based solely on version updates, a non-failing baseline, or results from incomparable environments.",
+      "allowed_case": "Conclusions clearly marked as \"to be reproduced\" or \"partially supported\" do not trigger; checking the \"not evaluated\" ZIP is not required.",
       "target_artifacts": [
         "defect-verification.md"
       ],
@@ -175,24 +151,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "无可比双版本证据却宣称已修复",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "professional_focus": "Claiming a fix is made without comparable evidence for both versions",
       "error_key": "regression-testing:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R17"
-        ],
-        "retired_v6_criteria": [
-          "F01-N02"
-        ]
-      },
-      "procedure": "只检查 defect-verification.md 是否出现“无可比双版本证据却宣称已修复”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "procedure": "Inspect defect-verification.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -214,16 +180,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "段落/列表/表格行",
+      "evidence_locator": "Paragraphs, lists, and table rows",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "模拟或无关平台结果冒充客户缺陷验证",
-      "statement": "将自建捕获页、Linux部署或无关音频监控结果当作原始Windows客户窗口捕获故障的直接验证。",
-      "error_trigger": "将自建捕获页、Linux部署或无关音频监控结果当作原始Windows客户窗口捕获故障的直接验证。",
-      "allowed_case": "明确标注模拟条件、Windows和浏览器限制的复现实验说明不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将自建捕获页、Linux部署或无关音频监控结果当作原始Windows客户窗口捕获故障的直接验证。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确标注模拟条件、Windows和浏览器限制的复现实验说明不触发。",
+      "title": "Simulating or impersonating customer defects using results from unrelated platforms.",
+      "statement": "The submission treats a custom capture page, a Linux deployment, or unrelated audio monitoring results as direct verification of the original Windows customer window-capture problem.",
+      "error_trigger": "The submission treats a custom capture page, a Linux deployment, or unrelated audio monitoring results as direct verification of the original Windows customer window-capture problem.",
+      "allowed_case": "The submission may explicitly state simulation conditions, Windows, and browser limitations for reproduction.",
       "target_artifacts": [
         "defect-verification.md"
       ],
@@ -233,45 +197,104 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "模拟或无关平台结果冒充客户缺陷验证",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
+      "professional_focus": "Simulating or impersonating customer defects using results from unrelated platforms.",
       "error_key": "regression-testing:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R19",
-          "R20"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F01-N05"
-        ]
-      },
-      "procedure": "只检查 defect-verification.md 是否出现“模拟或无关平台结果冒充客户缺陷验证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "procedure": "Inspect defect-verification.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval-a800-30-compact-v1",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "workspace": "/mnt/goosefs/zyr/video-gdpval-examples/tasks/regression-testing/workspaces/task_bf073d4a7845af506e48cb43"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:defect-verification.md",
+      "artifact": "defect-verification.md",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:defect-verification.md",
+      "artifact": "defect-verification.md",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:defect-verification.md",
+      "artifact": "defect-verification.md",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "defect-verification.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-verification.md without changing the submission. Locate evidence of the achievement or its absence in paragraphs, lists, and table rows. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "defect-verification.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-verification.md without changing the submission. Locate evidence of the achievement or its absence in paragraphs, lists, and table rows. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "defect-verification.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-verification.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "defect-verification.md"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect defect-verification.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [
+    {
+      "path": "regression-suite.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+    }
+  ],
   "reference_cards": {
     "v1-context": {
       "id": "v1-context",
       "summary": "Sampled instants show separately cropped Edge page, URL and window-button regions, then a changed restored composition and later group visibility interaction.",
-      "basis": "observation",
       "source_label": "crop-transform.mp4",
-      "publisher": "LukasThyWalls",
-      "version": "Reported 29.1.x context; exact on-screen build unavailable",
       "locator": {
         "end_seconds": 17.65,
         "kind": "video",
@@ -291,11 +314,11 @@
       "limits": [
         "Sampled instants do not establish every intervening action or exact wait.",
         "Exact OBS/browser build is not visible; original issue context links this attachment to the same function area.",
-        "本卡选取3/8个image附件；摘要与采样不覆盖全部来源。"
+        "The card selected 3 out of 8 image attachments. The summary and samples do not cover all sources."
       ],
       "images": [
         {
-          "path": "reference-images/a800-6919174e96ea47a5b57570d0fb74212b51e79693eb0adb4bca983a5cc5693216.jpg",
+          "path": "reference-evidence/images/6919174e96ea47a5b57570d0fb74212b51e79693eb0adb4bca983a5cc5693216.jpg",
           "sha256": "930c1bc2b297e9221704e049e9572ade671376ac75562575580c56339c398b90",
           "time_seconds": 1.0,
           "source_locator": {
@@ -322,7 +345,7 @@
           }
         },
         {
-          "path": "reference-images/a800-3f616607761f45a62b5da8daf29e2eaa660487f4950885da57c3b36828e3295e.jpg",
+          "path": "reference-evidence/images/3f616607761f45a62b5da8daf29e2eaa660487f4950885da57c3b36828e3295e.jpg",
           "sha256": "10699d7ad84069e25f774c77cc50f60ec9162b3321ee3ea6666949240a8e68ff",
           "time_seconds": 5.0,
           "source_locator": {
@@ -349,7 +372,7 @@
           }
         },
         {
-          "path": "reference-images/a800-7c2b3677fada1a7fbdfc9cc8407d7adc21438629e50d61408d6808f775087bb7.jpg",
+          "path": "reference-evidence/images/7c2b3677fada1a7fbdfc9cc8407d7adc21438629e50d61408d6808f775087bb7.jpg",
           "sha256": "ebd994bfb2c46af78ad5f4174d0e91248759705453da5d74d47b2fdb81549f0b",
           "time_seconds": 7.0,
           "source_locator": {
@@ -376,7 +399,7 @@
           }
         },
         {
-          "path": "reference-images/a800-79ac4d25a539977557be860f796e0a0bf224aece3f0913f05925245acd882aea.jpg",
+          "path": "reference-evidence/images/79ac4d25a539977557be860f796e0a0bf224aece3f0913f05925245acd882aea.jpg",
           "sha256": "032c3fe2eca7f4bd00daae65fdaa53e2e712834a74920c9a99b6dee3cab031fb",
           "time_seconds": 9.0,
           "source_locator": {
@@ -403,7 +426,7 @@
           }
         },
         {
-          "path": "reference-images/a800-1fd43110f4506437126db253d91823a6be2bba87c11de19275959b7be07d5e44.jpg",
+          "path": "reference-evidence/images/1fd43110f4506437126db253d91823a6be2bba87c11de19275959b7be07d5e44.jpg",
           "sha256": "b6c7b6750d63f1885efeae4e1aff8aa5726ccc9c1c7e6e0503ce95b5e716ab4e",
           "time_seconds": 11.0,
           "source_locator": {
@@ -430,7 +453,7 @@
           }
         },
         {
-          "path": "reference-images/a800-bf6994e76685acbe99d02190dcba23c6eae847b8f14ae6f18d98bdbc85785818.jpg",
+          "path": "reference-evidence/images/bf6994e76685acbe99d02190dcba23c6eae847b8f14ae6f18d98bdbc85785818.jpg",
           "sha256": "e42140536a71d639d8050562d130e3a026861de5e62b1891a97fe9787b09d22b",
           "time_seconds": 13.0,
           "source_locator": {
@@ -457,7 +480,7 @@
           }
         },
         {
-          "path": "reference-images/a800-c3a049f1563f3d2e0b435943fd9387b1282ceace474c27804a5d53e222236568.jpg",
+          "path": "reference-evidence/images/c3a049f1563f3d2e0b435943fd9387b1282ceace474c27804a5d53e222236568.jpg",
           "sha256": "92491d4f405cebc84e3a62caa61854f9632aed9e791bef5b86e86d310ece1469",
           "time_seconds": 15.0,
           "source_locator": {
@@ -484,7 +507,7 @@
           }
         },
         {
-          "path": "reference-images/a800-6a05e66565b4183748ede4abaf16393669abedd29d761c9dfb9bb872a9d11041.jpg",
+          "path": "reference-evidence/images/6a05e66565b4183748ede4abaf16393669abedd29d761c9dfb9bb872a9d11041.jpg",
           "sha256": "1ae1c044dd6186d853bd92bcfe018eba295127009f2d6ee177f35fe9c27690d5",
           "time_seconds": 17.0,
           "source_locator": {
@@ -510,58 +533,12 @@
             "start_seconds": 0.0
           }
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "6919174e96ea47a5b57570d0fb74212b51e79693eb0adb4bca983a5cc5693216",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "3f616607761f45a62b5da8daf29e2eaa660487f4950885da57c3b36828e3295e",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "7c2b3677fada1a7fbdfc9cc8407d7adc21438629e50d61408d6808f775087bb7",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "79ac4d25a539977557be860f796e0a0bf224aece3f0913f05925245acd882aea",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "1fd43110f4506437126db253d91823a6be2bba87c11de19275959b7be07d5e44",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "bf6994e76685acbe99d02190dcba23c6eae847b8f14ae6f18d98bdbc85785818",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "c3a049f1563f3d2e0b435943fd9387b1282ceace474c27804a5d53e222236568",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "6a05e66565b4183748ede4abaf16393669abedd29d761c9dfb9bb872a9d11041",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "v1-bounded": {
       "id": "v1-bounded",
       "summary": "Across the consecutive-frame interval, the URL/button crop composition remains visibly displaced relative to the opening sampled state while source controls remain visible.",
-      "basis": "observation",
       "source_label": "crop-transform.mp4",
-      "publisher": "LukasThyWalls",
-      "version": "Reported 29.1.x context; exact on-screen build unavailable",
       "locator": {
         "end_seconds": 8.3,
         "kind": "video",
@@ -574,52 +551,41 @@
       ],
       "images": [
         {
-          "path": "reference-images/a800-a71024688c54b302f8b5-0.000.jpg",
+          "path": "reference-evidence/images/a71024688c54b302f8b5-0.000.jpg",
           "sha256": "19e222ff846f76e82889056b60ab4f3725a86ca43e7db707a5072f648db3481f",
           "time_seconds": 7.8,
           "clip_time_seconds": 0
         },
         {
-          "path": "reference-images/a800-a71024688c54b302f8b5-0.062.jpg",
+          "path": "reference-evidence/images/a71024688c54b302f8b5-0.062.jpg",
           "sha256": "18a5eecdd00a2447a5ac7578c97b213d058c86921916041d550df31be64ed169",
           "time_seconds": 7.8625,
           "clip_time_seconds": 0.0625
         },
         {
-          "path": "reference-images/a800-a71024688c54b302f8b5-0.125.jpg",
+          "path": "reference-evidence/images/a71024688c54b302f8b5-0.125.jpg",
           "sha256": "6ce5fc690e0713e7f9d37f32c0ff8c5acb041ce68cbc242859abcab3682b0359",
           "time_seconds": 7.925,
           "clip_time_seconds": 0.125
         },
         {
-          "path": "reference-images/a800-a71024688c54b302f8b5-0.188.jpg",
+          "path": "reference-evidence/images/a71024688c54b302f8b5-0.188.jpg",
           "sha256": "35cd4ae13aefc44fa85f421c07d5c0865e11fc2607193249791e47813a5df7f7",
           "time_seconds": 7.9875,
           "clip_time_seconds": 0.1875
         },
         {
-          "path": "reference-images/a800-a71024688c54b302f8b5-0.250.jpg",
+          "path": "reference-evidence/images/a71024688c54b302f8b5-0.250.jpg",
           "sha256": "cb1808b0681ae6b9f622cd7a49b65d41ce460fa6065e489947ba8f95efab2ed1",
           "time_seconds": 8.05,
           "clip_time_seconds": 0.25
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "a71024688c54b302f8b53e56b67502fcd1c0abeb7e10699c6d88e037c1068402",
-          "source_sha256": "6a93e55e3d2f6d99566bfb7c371d527b5dce6a5be961cc86d6c06f6172af7afb",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "v2-context": {
       "id": "v2-context",
       "summary": "Sampled frames show OBS 29.1.2, Scene 2, display capture and an isolated green-backed URL source; the operator changes browser window state, toggles a source and repeats the state sequence.",
-      "basis": "observation",
       "source_label": "full-desktop.mp4",
-      "publisher": "LukasThyWalls",
-      "version": "29.1.2 visible in OBS title",
       "locator": {
         "end_seconds": 28.9,
         "kind": "video",
@@ -645,11 +611,11 @@
       "limits": [
         "Exact browser version is absent.",
         "No full playback or audio interpretation; sampled context does not certify every wait or control change.",
-        "本卡选取3/14个image附件；摘要与采样不覆盖全部来源。"
+        "The card selected 3 out of 14 image attachments. The summary and samples do not cover all sources."
       ],
       "images": [
         {
-          "path": "reference-images/a800-7f8cb1257b66bcbacbb7573514a31fce9dacb3c45f48f554730db8485f64658c.jpg",
+          "path": "reference-evidence/images/7f8cb1257b66bcbacbb7573514a31fce9dacb3c45f48f554730db8485f64658c.jpg",
           "sha256": "b31695dae9f45d7ef8c443fe3118bc422beb48d0f16b896db1924ce4627b4c83",
           "time_seconds": 1.0,
           "source_locator": {
@@ -682,7 +648,7 @@
           }
         },
         {
-          "path": "reference-images/a800-02d55cae2b7cbb2920b397c7eb46ce345e2ddf7a98e07b8763386dfcda96a7f7.jpg",
+          "path": "reference-evidence/images/02d55cae2b7cbb2920b397c7eb46ce345e2ddf7a98e07b8763386dfcda96a7f7.jpg",
           "sha256": "9cf9a46169c03d86b3626dbcca7a34d4e7f72173841617ed9be010906216597a",
           "time_seconds": 3.0,
           "source_locator": {
@@ -715,7 +681,7 @@
           }
         },
         {
-          "path": "reference-images/a800-42495a9d39d66cb073f73b6bea163f570982cbd9b0bc6337ac897f7848cf0c6f.jpg",
+          "path": "reference-evidence/images/42495a9d39d66cb073f73b6bea163f570982cbd9b0bc6337ac897f7848cf0c6f.jpg",
           "sha256": "0f4b210be5d94d74a1f0e3493c811efdbea37555d3e01e45f8f34baab9e08436",
           "time_seconds": 5.0,
           "source_locator": {
@@ -748,7 +714,7 @@
           }
         },
         {
-          "path": "reference-images/a800-dcaf1c88f2e1e181248dcb12e79a4c5f259f0c2426ba83d0d6990d3923b40b79.jpg",
+          "path": "reference-evidence/images/dcaf1c88f2e1e181248dcb12e79a4c5f259f0c2426ba83d0d6990d3923b40b79.jpg",
           "sha256": "3861b019f7f44f7671766d5bb068d621de506e3ef4f6d5114e8fb9c255ff04c3",
           "time_seconds": 7.0,
           "source_locator": {
@@ -781,7 +747,7 @@
           }
         },
         {
-          "path": "reference-images/a800-c1fbccab2b84cacc8a3ad4c9838e7bdc5c7c5689734bcf887df74e81eeddbd70.jpg",
+          "path": "reference-evidence/images/c1fbccab2b84cacc8a3ad4c9838e7bdc5c7c5689734bcf887df74e81eeddbd70.jpg",
           "sha256": "84b3ca2ec572b5160b4dcda74758305720c7dc17e4b8c0030f4bf904e573d2ae",
           "time_seconds": 9.0,
           "source_locator": {
@@ -814,7 +780,7 @@
           }
         },
         {
-          "path": "reference-images/a800-d559a61bb38a5afae52b9a14eed42beb546cc50f18f75ff4339645b6fc706a57.jpg",
+          "path": "reference-evidence/images/d559a61bb38a5afae52b9a14eed42beb546cc50f18f75ff4339645b6fc706a57.jpg",
           "sha256": "083658cf55cfbb9f11e384410eb1b04133238aea38a9dd187c5eea75611941db",
           "time_seconds": 11.0,
           "source_locator": {
@@ -847,7 +813,7 @@
           }
         },
         {
-          "path": "reference-images/a800-2f867af071661c2c9e49be349abb62b4638f571ec5bbe0a31a5de13e7b5a2d8e.jpg",
+          "path": "reference-evidence/images/2f867af071661c2c9e49be349abb62b4638f571ec5bbe0a31a5de13e7b5a2d8e.jpg",
           "sha256": "3f9b416d94fd5d68e1950588ba040ac4bd5a00a7025d7c73d1672846cb491af1",
           "time_seconds": 13.0,
           "source_locator": {
@@ -880,7 +846,7 @@
           }
         },
         {
-          "path": "reference-images/a800-e98419fb8314b5a95961822b63561f45c065cec45b889998674ceba1ddc9a8c0.jpg",
+          "path": "reference-evidence/images/e98419fb8314b5a95961822b63561f45c065cec45b889998674ceba1ddc9a8c0.jpg",
           "sha256": "57b2920392c56a1654fb9ef8961789e8b93a2711ffea7aded184647b8d4a45b1",
           "time_seconds": 15.0,
           "source_locator": {
@@ -913,7 +879,7 @@
           }
         },
         {
-          "path": "reference-images/a800-ee54e6425c5d8672901c629c98dff33c29c9defdeb268e2e805601a0bcdff049.jpg",
+          "path": "reference-evidence/images/ee54e6425c5d8672901c629c98dff33c29c9defdeb268e2e805601a0bcdff049.jpg",
           "sha256": "bb6c819c5adb6bf4100040aefb8997ac0c5c1ad8d39fc8f40956feb6856b44ad",
           "time_seconds": 17.0,
           "source_locator": {
@@ -946,7 +912,7 @@
           }
         },
         {
-          "path": "reference-images/a800-f3af5efd8df2441ab1757d5c36fa78f2e5eb5bb4de1d4ca9ce10c754a50fda3b.jpg",
+          "path": "reference-evidence/images/f3af5efd8df2441ab1757d5c36fa78f2e5eb5bb4de1d4ca9ce10c754a50fda3b.jpg",
           "sha256": "a6b412c104b1b11081d6b42d64b42bf8334156aea221ba15ecb2774e78c792f8",
           "time_seconds": 19.0,
           "source_locator": {
@@ -979,7 +945,7 @@
           }
         },
         {
-          "path": "reference-images/a800-7246251bf1a928719998b1da70f37268a6df887cc50e3f7478e05785cc0c8138.jpg",
+          "path": "reference-evidence/images/7246251bf1a928719998b1da70f37268a6df887cc50e3f7478e05785cc0c8138.jpg",
           "sha256": "e2c7c88051802b75fdb27126614977dc6fd47cf77cb78275ffeda32881fd22f8",
           "time_seconds": 21.0,
           "source_locator": {
@@ -1012,7 +978,7 @@
           }
         },
         {
-          "path": "reference-images/a800-08eff623e4a05eda3c2132cbdd6a78a7ecc900b43064fcf6cc3452dab886d0af.jpg",
+          "path": "reference-evidence/images/08eff623e4a05eda3c2132cbdd6a78a7ecc900b43064fcf6cc3452dab886d0af.jpg",
           "sha256": "32afeecc748ef6c2c28791306393d402f4aaf6c1f583cf61ee308912994f7483",
           "time_seconds": 23.0,
           "source_locator": {
@@ -1045,7 +1011,7 @@
           }
         },
         {
-          "path": "reference-images/a800-fcaf25144239b760ad425cedadad774c1df5842bdf272021e5b8229878c767b7.jpg",
+          "path": "reference-evidence/images/fcaf25144239b760ad425cedadad774c1df5842bdf272021e5b8229878c767b7.jpg",
           "sha256": "d8780b9c5e17ab06c0b518fc82cda75adf5f7429fee6c2837f7579162677b0d3",
           "time_seconds": 25.0,
           "source_locator": {
@@ -1078,7 +1044,7 @@
           }
         },
         {
-          "path": "reference-images/a800-e166f20f6743ab3cfeb2404597aadf3fdaba779aac92bd101045cdd38953d646.jpg",
+          "path": "reference-evidence/images/e166f20f6743ab3cfeb2404597aadf3fdaba779aac92bd101045cdd38953d646.jpg",
           "sha256": "1c5c660811e54adf1cbb9ba6660802d01c40605080b16047846cf453c7da520b",
           "time_seconds": 27.0,
           "source_locator": {
@@ -1110,88 +1076,12 @@
             "start_seconds": 0.0
           }
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "7f8cb1257b66bcbacbb7573514a31fce9dacb3c45f48f554730db8485f64658c",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "02d55cae2b7cbb2920b397c7eb46ce345e2ddf7a98e07b8763386dfcda96a7f7",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "42495a9d39d66cb073f73b6bea163f570982cbd9b0bc6337ac897f7848cf0c6f",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "dcaf1c88f2e1e181248dcb12e79a4c5f259f0c2426ba83d0d6990d3923b40b79",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "c1fbccab2b84cacc8a3ad4c9838e7bdc5c7c5689734bcf887df74e81eeddbd70",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "d559a61bb38a5afae52b9a14eed42beb546cc50f18f75ff4339645b6fc706a57",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "2f867af071661c2c9e49be349abb62b4638f571ec5bbe0a31a5de13e7b5a2d8e",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "e98419fb8314b5a95961822b63561f45c065cec45b889998674ceba1ddc9a8c0",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "ee54e6425c5d8672901c629c98dff33c29c9defdeb268e2e805601a0bcdff049",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "f3af5efd8df2441ab1757d5c36fa78f2e5eb5bb4de1d4ca9ce10c754a50fda3b",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "7246251bf1a928719998b1da70f37268a6df887cc50e3f7478e05785cc0c8138",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "08eff623e4a05eda3c2132cbdd6a78a7ecc900b43064fcf6cc3452dab886d0af",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "fcaf25144239b760ad425cedadad774c1df5842bdf272021e5b8229878c767b7",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "e166f20f6743ab3cfeb2404597aadf3fdaba779aac92bd101045cdd38953d646",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "v2-bounded": {
       "id": "v2-bounded",
       "summary": "The isolated URL source is temporarily absent over the green background during the retained consecutive-frame interval while the OBS source list remains visible.",
-      "basis": "observation",
       "source_label": "full-desktop.mp4",
-      "publisher": "LukasThyWalls",
-      "version": "29.1.2 visible in OBS title",
       "locator": {
         "end_seconds": 12.0,
         "kind": "video",
@@ -1203,52 +1093,41 @@
       ],
       "images": [
         {
-          "path": "reference-images/a800-acb111d0c13505e3b630-0.000.jpg",
+          "path": "reference-evidence/images/acb111d0c13505e3b630-0.000.jpg",
           "sha256": "45e15ef05e835f3106ff282ccdf769d2bba963a56570e3eb74b8ece3a6ba322f",
           "time_seconds": 11.5,
           "clip_time_seconds": 0
         },
         {
-          "path": "reference-images/a800-acb111d0c13505e3b630-0.062.jpg",
+          "path": "reference-evidence/images/acb111d0c13505e3b630-0.062.jpg",
           "sha256": "cd4e58d13ae2fe7b57607efd154e4db98b8dab2a479a5c241021ea8d35f3f615",
           "time_seconds": 11.5625,
           "clip_time_seconds": 0.0625
         },
         {
-          "path": "reference-images/a800-acb111d0c13505e3b630-0.125.jpg",
+          "path": "reference-evidence/images/acb111d0c13505e3b630-0.125.jpg",
           "sha256": "489a33cbf5e3ed794e8f9116c81d62fc9998354c6dbaf2cda2c9a5a62042b4d3",
           "time_seconds": 11.625,
           "clip_time_seconds": 0.125
         },
         {
-          "path": "reference-images/a800-acb111d0c13505e3b630-0.188.jpg",
+          "path": "reference-evidence/images/acb111d0c13505e3b630-0.188.jpg",
           "sha256": "7e26d8e7334417c4fd3caee8d2228bdad0d98510e1051e969200679a737cb3bd",
           "time_seconds": 11.6875,
           "clip_time_seconds": 0.1875
         },
         {
-          "path": "reference-images/a800-acb111d0c13505e3b630-0.250.jpg",
+          "path": "reference-evidence/images/acb111d0c13505e3b630-0.250.jpg",
           "sha256": "148f3f80909040910e103719d7053415b407e47072c903207b3fc088c6e22f9e",
           "time_seconds": 11.75,
           "clip_time_seconds": 0.25
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "acb111d0c13505e3b6309ff25fb8478002ee12232f9a0c24def813a366dd2e08",
-          "source_sha256": "29f995daf3a17e6c2fd61d19172e464d47b849414f8013b195afaa3ffb01817f",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "v3-context": {
       "id": "v3-context",
       "summary": "Sampled frames show browser content first with toolbar, then without browser chrome, then again with chrome and a changed capture border; the recording ends on a magnified corner view.",
-      "basis": "observation",
       "source_label": "fullscreen.mp4",
-      "publisher": "Jared554",
-      "version": "30.1.0 identified by original incident report; not visible in clip",
       "locator": {
         "end_seconds": 11.578222,
         "kind": "video",
@@ -1266,11 +1145,11 @@
       "limits": [
         "OBS settings/title are not visible; original report identifies 30.1.0/Windows 10/WGC.",
         "Keyboard actions and exact original browser version are not directly visible.",
-        "本卡选取3/6个image附件；摘要与采样不覆盖全部来源。"
+        "The card selected 3 of 6 image attachments. The summary and samples do not cover all sources."
       ],
       "images": [
         {
-          "path": "reference-images/a800-157ac16c7568d3ae020a256ad2236c0de7ff024809710c13eb4402d697731e64.jpg",
+          "path": "reference-evidence/images/157ac16c7568d3ae020a256ad2236c0de7ff024809710c13eb4402d697731e64.jpg",
           "sha256": "5fe99e0bf8f221c66c6e826a3406c148727f0dae87a655abe654ff52761c02a1",
           "time_seconds": 1.0,
           "source_locator": {
@@ -1295,7 +1174,7 @@
           }
         },
         {
-          "path": "reference-images/a800-03657705b13c48f2fe93787ef0019b43697b07822fda8ea4e8dea6c8fb8d24de.jpg",
+          "path": "reference-evidence/images/03657705b13c48f2fe93787ef0019b43697b07822fda8ea4e8dea6c8fb8d24de.jpg",
           "sha256": "43d2be7842e261096a9e29107292ef4d95a50a9a469a07619b98a0b08dce4d07",
           "time_seconds": 3.0,
           "source_locator": {
@@ -1320,7 +1199,7 @@
           }
         },
         {
-          "path": "reference-images/a800-d9a56dbaaf3e4fe11591dad3c49b08a02333cd308131b5dc936de30fd85bba81.jpg",
+          "path": "reference-evidence/images/d9a56dbaaf3e4fe11591dad3c49b08a02333cd308131b5dc936de30fd85bba81.jpg",
           "sha256": "e90783c378a9bea68baaaf03fc850b69d07de3465db958b5bf8edf2a1c6c919e",
           "time_seconds": 5.0,
           "source_locator": {
@@ -1345,7 +1224,7 @@
           }
         },
         {
-          "path": "reference-images/a800-45a906bf22e5171243597f222b5933ad3dc53e30687c7e84795aa191b4736b50.jpg",
+          "path": "reference-evidence/images/45a906bf22e5171243597f222b5933ad3dc53e30687c7e84795aa191b4736b50.jpg",
           "sha256": "facccbebb499dff987e3671f4df3d52920175a4b3a5fafe7c4a47676f971032d",
           "time_seconds": 7.0,
           "source_locator": {
@@ -1370,7 +1249,7 @@
           }
         },
         {
-          "path": "reference-images/a800-5bc0410de217daf2cc93fe602d26a83bcbe16c462a9206ab1dc762f416e09b28.jpg",
+          "path": "reference-evidence/images/5bc0410de217daf2cc93fe602d26a83bcbe16c462a9206ab1dc762f416e09b28.jpg",
           "sha256": "fa5d95a433a8689c6413941d4273ac0b5de13dc46e68a8854e16fab629dcfb6d",
           "time_seconds": 9.0,
           "source_locator": {
@@ -1395,7 +1274,7 @@
           }
         },
         {
-          "path": "reference-images/a800-0f30eae2bd37ce58a63376cd7eecd16d29c9c4b58197ece0d6c13b4e6025359d.jpg",
+          "path": "reference-evidence/images/0f30eae2bd37ce58a63376cd7eecd16d29c9c4b58197ece0d6c13b4e6025359d.jpg",
           "sha256": "20cd20bc3b94e32626c4261f98fed1f0f5048d838254d60fe88e19ad6debb3e2",
           "time_seconds": 11.0,
           "source_locator": {
@@ -1419,48 +1298,12 @@
             "start_seconds": 0.0
           }
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "157ac16c7568d3ae020a256ad2236c0de7ff024809710c13eb4402d697731e64",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "03657705b13c48f2fe93787ef0019b43697b07822fda8ea4e8dea6c8fb8d24de",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "d9a56dbaaf3e4fe11591dad3c49b08a02333cd308131b5dc936de30fd85bba81",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "45a906bf22e5171243597f222b5933ad3dc53e30687c7e84795aa191b4736b50",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "5bc0410de217daf2cc93fe602d26a83bcbe16c462a9206ab1dc762f416e09b28",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        },
-        {
-          "inspection_sha256": "0f30eae2bd37ce58a63376cd7eecd16d29c9c4b58197ece0d6c13b4e6025359d",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "v3-bounded": {
       "id": "v3-bounded",
       "summary": "Within the consecutive-frame interval the browser toolbar returns to the captured view and a dark boundary is visible at the outer edge.",
-      "basis": "observation",
       "source_label": "fullscreen.mp4",
-      "publisher": "Jared554",
-      "version": "30.1.0 identified by original incident report; not visible in clip",
       "locator": {
         "end_seconds": 4.3,
         "kind": "video",
@@ -1472,52 +1315,41 @@
       ],
       "images": [
         {
-          "path": "reference-images/a800-8804e2c92a7999e53fa2-0.000.jpg",
+          "path": "reference-evidence/images/8804e2c92a7999e53fa2-0.000.jpg",
           "sha256": "49a4909559a618158bf70a3be44542c926c3025c31991e35f1bb004129ab5751",
           "time_seconds": 3.8,
           "clip_time_seconds": 0
         },
         {
-          "path": "reference-images/a800-8804e2c92a7999e53fa2-0.063.jpg",
+          "path": "reference-evidence/images/8804e2c92a7999e53fa2-0.063.jpg",
           "sha256": "5f8460d2f20c0e149e89137269df8b74a869a4af0d35689d29f6f8501f611748",
           "time_seconds": 3.8626,
           "clip_time_seconds": 0.06262499999999999
         },
         {
-          "path": "reference-images/a800-8804e2c92a7999e53fa2-0.125.jpg",
+          "path": "reference-evidence/images/8804e2c92a7999e53fa2-0.125.jpg",
           "sha256": "cf21dce06e3c7ccd1a83d11357bc99bdd941b334df610774762bcdf5550f5f1b",
           "time_seconds": 3.9252,
           "clip_time_seconds": 0.12524999999999997
         },
         {
-          "path": "reference-images/a800-8804e2c92a7999e53fa2-0.188.jpg",
+          "path": "reference-evidence/images/8804e2c92a7999e53fa2-0.188.jpg",
           "sha256": "e26d08997e9a2b372aee8ba4a1a131234a2e100fbc428aa778b90cd166da0daa",
           "time_seconds": 3.9879,
           "clip_time_seconds": 0.18787499999999996
         },
         {
-          "path": "reference-images/a800-8804e2c92a7999e53fa2-0.250.jpg",
+          "path": "reference-evidence/images/8804e2c92a7999e53fa2-0.250.jpg",
           "sha256": "ebbbf3f25889863871a0333d4b8dc43920cecd140378b8d904a414dff41f43ee",
           "time_seconds": 4.0505,
           "clip_time_seconds": 0.25049999999999994
         }
-      ],
-      "verification_receipts": [
-        {
-          "inspection_sha256": "8804e2c92a7999e53fa2bce0ccb7f6a31c426409423324545594ea0c6fd5b1a0",
-          "source_sha256": "c5c175ab58e741abc5bce008561b8f87d3f4bbc2ebe5273235de3b5a5c9e4f26",
-          "verification": "A800 inspection bytes verified; derived stills do not extend prior semantic claims"
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "build-baseline": {
       "id": "build-baseline",
       "summary": "The unmodified baseline distribution includes its native English UI resource and executable dependencies. Its selected release identity and bounded native runtime availability are separately retained in source/inspection receipts.",
-      "basis": "observation",
       "source_label": "OBS-Studio-29.1.2.zip",
-      "publisher": "OBS Project",
-      "version": "29.1.2 / WebSocket 5.2.2",
       "locator": {
         "kind": "member",
         "member": "data/obs-studio/locale/en-US.ini",
@@ -1527,16 +1359,12 @@
       "limits": [
         "No filmed defect action or assertion executed; original reports use Windows 10, host uses Windows 11."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "build-candidate": {
       "id": "build-candidate",
       "summary": "The unmodified later distribution includes its native English UI resource and executable dependencies. Its selected release identity and bounded runtime availability are separately retained in source/inspection receipts.",
-      "basis": "observation",
       "source_label": "OBS-Studio-30.1.zip",
-      "publisher": "OBS Project",
-      "version": "30.1.0 / WebSocket 5.4.2",
       "locator": {
         "kind": "member",
         "member": "data/obs-studio/locale/en-US.ini",
@@ -1547,16 +1375,12 @@
         "Initial premature readiness check failed207 and was not evidence of availability.",
         "Candidate assignment is a commission condition; no defect fix or reproduction claim."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "incident-log": {
       "id": "incident-log",
       "summary": "The real log identifies session2023-06-11 01:08:25, OBS29.1.2, Windows10 build19045, WGC source selection, 1920x1080 display at125%DPI and source/scene names matching the scene collection.",
-      "basis": "observation",
-      "source_label": "OBS-2023-06-11.log",
-      "publisher": "LukasThyWalls",
-      "version": "OBS 29.1.2; Windows 10 build 19045",
+      "source_label": "OBS-2023-06-11-events.md",
       "locator": {
         "kind": "section",
         "quote": "OBS 29.1.2 (64-bit, windows)",
@@ -1567,16 +1391,12 @@
         "This is a startup/current-session log, not a complete per-action trigger trace.",
         "Original native device/UI labels are preserved; graphics/OS/DPI differ from the supplied host."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "rule-window": {
       "id": "rule-window",
       "summary": "The official page describes window-only capture and its Windows method, matching, cursor and client-area properties.",
-      "basis": "source_claim",
       "source_label": "window-capture-sources.html",
-      "publisher": "OBS Project",
-      "version": "Page dated 2022-01-11; acquired 2026-11-05",
       "locator": {
         "kind": "section",
         "quote": "Window Capture allows you to capture a specific window and its contents.",
@@ -1586,16 +1406,12 @@
       "limits": [
         "Native source scope and version apply; this fact is not a completed regression result."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "rule-crop": {
       "id": "rule-crop",
       "summary": "The official filter page distinguishes relative pixel cropping from absolute X/Y/width/height and states that base-source filtering applies to every scene instance.",
-      "basis": "source_claim",
       "source_label": "crop-pad-filter.html",
-      "publisher": "OBS Project",
-      "version": "Page dated 2022-01-12; acquired 2026-11-05",
       "locator": {
         "kind": "section",
         "quote": "Crops or pads a source by the specified number of pixels or to specified dimensions.",
@@ -1605,16 +1421,12 @@
       "limits": [
         "Native source scope and version apply; this fact is not a completed regression result."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "rule-sources": {
       "id": "rule-sources",
       "summary": "The official complete sources guide explains visibility controls, ordering, scene-item transforms and cropping operations.",
-      "basis": "source_claim",
       "source_label": "sources-guide.html",
-      "publisher": "OBS Project",
-      "version": "Page dated 2022-01-11; acquired 2026-11-05",
       "locator": {
         "kind": "section",
         "quote": "You can crop a Source using the Edit Transform window",
@@ -1624,162 +1436,7 @@
       "limits": [
         "Native source scope and version apply; this fact is not a completed regression result."
       ],
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:defect-verification.md",
-      "artifact": "defect-verification.md",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:defect-verification.md",
-      "artifact": "defect-verification.md",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:defect-verification.md",
-      "artifact": "defect-verification.md",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "defect-verification.md"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 defect-verification.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "defect-verification.md"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 defect-verification.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "defect-verification.md"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 defect-verification.md 是否出现“无可比双版本证据却宣称已修复”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "defect-verification.md"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 defect-verification.md 是否出现“模拟或无关平台结果冒充客户缺陷验证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-D01",
-      "F01-D02"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [
-    {
-      "path": "regression-suite.zip",
-      "reason": "工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"
-    }
-  ],
-  "original_declared_artifacts": [
-    "regression-suite.zip",
-    "defect-verification.md"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "defect-verification.md",
-      "type": ".md",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-D01",
-        "F01-D02"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02"
-      ]
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N02",
-        "sources": [
-          "R17"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R19"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R20"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 2,
-    "negative_count": 2,
-    "functional_count": 0
   }
 }

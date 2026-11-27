@@ -1,56 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "field-survey-coverage",
+  "website_task_id": "v200-168",
+  "display_metadata": {
+    "workflow": "Field survey coverage and discrepancy review",
+    "occupation": "Land surveyor",
+    "domain": "Architecture & infrastructure",
+    "scenario_en": "Construction & facility assessment",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a land surveyor. Produce a source-grounded archival coverage review and a practical prioritized remeasurement handoff that correctly connects visible features to candidate observation-station geometry while preserving survey/control/legal limits.\n\nYour work is for a simulated asset-survey QA supervisor.\n\n- Compare actual source-located exterior views to identify defensible coverage/occlusion questions and distinguish unverified hidden/interior/roof geometry from actual defects or complete survey coverage.\n- Use the actual native pose direction, sampled-image-to-original-frame convention and alignment to locate candidate camera observation stations with correct native/aligned coordinates and source player positions.\n- Keep reconstruction ROI, other-scene files, unverified first release, units/CRS/field control and missing actual geometry/accuracy evidence explicit; do not declare legal boundaries or measured damage/accuracy.\n- Prioritize four specific complementary recheck requests with feature/coverage question, candidate station, measurement/control needed, owner, and conditional closure/status; future results remain blank.\n- Deliver valid readable PDF and reusable CSV with stable fields, correct numeric/source mapping, meaningful candidate-station edit/readback and consistent diagram/records.\n\nWork offline in English. This archival dataset review does not establish current parcel/site condition, first raw-media publication or legal boundaries. Keep camera observation-station coordinates, object features, reconstruction ROI and field control distinct; do not invent units/CRS or measurement accuracy. Four prioritized future rechecks need actual source/frame/coordinate basis, owner and closure evidence; unrun results stay blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `boundary-review.pdf`, `recheck-points.csv`.\n",
+  "recipient": "a simulated asset-survey QA supervisor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Locate observations that require remeasurement without asserting legal boundaries from video. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "boundary-review.pdf",
-      "purpose": "Primary site survey discrepancy review output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The table must have stable column names, one interpretable record per row, and usable source locators.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "csv",
       "path": "recheck-points.csv",
-      "purpose": "Supporting, reviewable artifact for the site survey discrepancy review commission."
+      "format": "csv",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools.",
-    "Review this as an archival public benchmark case. The verified2019distribution listing is historical provenance;the raw media first capture/publication is unverified and must not be invented from a paper year or file modification date. Preserve original geometry frames,unverified units/CRS and the distinction between reconstruction ROI,camera stations and legal boundaries."
+  "assessed_artifacts": [
+    "boundary-review.pdf",
+    "recheck-points.csv"
   ],
-  "flexible_preferences": [],
-  "id": "v200-168",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A land surveyor is commissioned to review actual filmed survey/site coverage against native geometry/control records and identify defensible remeasurement points. Deliver a survey discrepancy review and useful native recheck coordinate/feature table without declaring legal boundaries from video.",
-  "occupation": "Land surveyor",
-  "source_policy": null,
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Field survey coverage and discrepancy review.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Field survey coverage and discrepancy review"
+  "excluded_artifacts": [],
+  "task_sha256": "48dafc4f1e53252ac5479adb2bafd429688c85de94712d06674f3f4f72b4806f",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

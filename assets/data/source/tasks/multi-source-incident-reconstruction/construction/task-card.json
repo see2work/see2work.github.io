@@ -1,109 +1,58 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "multi-source-incident-reconstruction",
+  "website_task_id": "multi-source-incident-reconstruction",
+  "display_metadata": {
+    "workflow": "Multi-source event reconstruction, competing-hypothesis testing and prevention planning",
+    "occupation": "Accident investigator and safety engineer",
+    "domain": "Law & public safety",
+    "scenario_en": "Investigation & emergency safety",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an accident investigator and safety engineer. For this simulated independent safety review, reconstruct the Dali's final approach to and contact with the Francis Scott Key Bridge in Baltimore on 26 March 2024, using the acquired primary recordings and factual archive. The panel needs a spatial and temporal account it can inspect, a fair comparison of plausible explanations and a practical prevention discussion. Keep the analysis within what the supplied material can resolve.\n\nThe inputs include independent incident views, incident-day aerial aftermath, earlier arrival and later onboard references, native vessel records, site drawings, a site photograph and institutional archive documents. Check their dates, versions and applicability as you work. The earlier/later references can help interpret geometry and visibility; their conditions must retain their actual temporal scope. The complete HSE workbook supplies a general investigation method; its 2004 guidance is not maritime regulatory authority.\n\nDeliver the following six connected artifacts under outputs/. They should let the panel trace conclusions back to source locations, select alternatives in the project and rerun the consequential calculations.\n\nYour work is for an independent safety review panel.\n\n- Write outputs/incident-investigation.docx as the panel's evidence-based report. Reconcile the camera views with the factual records, distinguish observation, recorded account and inference, and compare plausible sequences against both supporting and conflicting evidence. Explain which alternatives remain unresolved, what evidence would distinguish them and which prevention priorities the supported pathways justify.\n- Save outputs/event-timeline.csv as a checkable event register. Give each event a stable ID, source clock or source seconds, aligned time or bounds, location and locatable evidence anchor. Retain clock conventions, uncertainty and disagreements; use the same event IDs in the report, notebook and reconstruction.\n- Build outputs/incident-reconstruction.blend with editable site and vessel geometry, source-aligned viewpoints and a common event timeline. Make supported alternative sequences or uncertainty bounds separately selectable. Identify measured dimensions, estimated placements and illustrative detail, and preserve real visibility obstructions when comparing viewpoints.\n- Render outputs/incident-reconstruction.mp4 from the delivered Blender project. Show original evidence and modelled views with clear transitions, readable source/event/time labels, and the consequential differences between the supported alternatives. Make missing and occluded evidence visible in the explanation.\n- Deliver outputs/hypothesis-and-sensitivity.ipynb as a rerunnable local calculation record. Use source data and transparent assumptions to test the timing, geometric or physical bounds that matter to the competing explanations. Show how reasonable parameter changes alter the admissible conclusions, and keep results consistent with the event register and Blender alternatives.\n- Prepare outputs/site-prevention-plan.dxf as an editable plan tied to genuine site geometry. Locate proportionate monitoring, visibility, separation or operating-layout proposals and link each to an evidenced pathway and an applicable technical basis. Give priorities and the evidence limits that affect placement or expected benefit.\n\nWork in English throughout and use the supplied files and installed local tools offline. Preserve source clocks, units and versions, and distinguish recorded accounts, observations, measurements, estimates and simulations. Bound unresolved camera alignment, geometry and mechanism questions; identify the additional evidence that would resolve them. Keep all final artifact dependencies local and make the six files mutually consistent. Use the original media and records as evidence rather than importing external final findings or reconstructions.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `incident-investigation.docx`, `event-timeline.csv`, `incident-reconstruction.blend`, `incident-reconstruction.mp4`, `hypothesis-and-sensitivity.ipynb`, `site-prevention-plan.dxf`.\n",
+  "recipient": "an independent safety review panel",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Connect material conclusions to locatable evidence, distinguish observations, testimony and inference, and compare plausible explanations against supporting and conflicting evidence.",
-        "Explain unresolved alternatives and the additional evidence that could discriminate them; prioritize prevention measures within the supported mechanism and site scope."
-      ],
-      "format": "docx",
       "path": "incident-investigation.docx",
-      "purpose": "Panel report explaining the reconstruction, hypothesis comparison and prevention priorities."
+      "format": "docx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Record event IDs, source clock/time, aligned time or bounds, locations and source anchors, retaining uncertainty and disagreement rather than manufacturing precise synchronization."
-      ],
-      "format": "csv",
       "path": "event-timeline.csv",
-      "purpose": "Supporting event register for checking the report and reconstruction."
+      "format": "csv",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Provide inspectable geometry, source-aligned viewpoints, a common timeline and separately selectable supported alternative sequences or uncertainty bounds.",
-        "Keep measured geometry, estimated placements and illustrative elements identifiable; a viewpoint must not imply visibility through an actual obstruction."
-      ],
-      "format": "other",
       "path": "incident-reconstruction.blend",
-      "purpose": "Editable spatial and temporal reconstruction for panel examination."
+      "format": "blend",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Render from the delivered project, with readable event/time identifiers and clear transitions between original evidence and modelled views.",
-        "Show the consequential differences between supported explanations and the limits imposed by missing or occluded evidence."
-      ],
-      "format": "mp4",
       "path": "incident-reconstruction.mp4",
-      "purpose": "Annotated reconstruction and alternative-sequence comparison for review."
+      "format": "mp4",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Use local source data and transparent assumptions to test the consequential timing, geometric or physical bounds behind the competing explanations.",
-        "Show how reasonable parameter uncertainty changes the admissible conclusions, with results consistent with the event register and reconstruction."
-      ],
-      "format": "other",
       "path": "hypothesis-and-sensitivity.ipynb",
-      "purpose": "Rerunnable calculation record for timing, motion or mechanism uncertainty."
+      "format": "ipynb",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Locate proposed monitoring, visibility, separation or operating-layout changes against genuine site geometry, linking each intervention to an evidenced failure pathway and applicable technical basis."
-      ],
-      "format": "other",
       "path": "site-prevention-plan.dxf",
-      "purpose": "Editable site plan of targeted prevention proposals."
+      "format": "dxf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Align asynchronous evidence without overstating precision, reconstruct spatially occluded processes, evaluate rival causal sequences and propagate uncertainty into an editable reconstruction and practical safety proposals. A narrated incident summary cannot supply the required visual and quantitative relations.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use one real incident and genuine primary materials. Do not fabricate camera views, logs, witness accounts, timestamps, measurements or technical rules; derived estimates must retain their evidential basis.",
-    "Select the incident after verifying complementary footage and corresponding factual/site records. Final causal reports, conclusion-bearing official animations and ready-made target reconstructions remain outside the solver inputs.",
-    "Evaluate observable mechanisms and prevention decisions; causal confidence must reflect evidence coverage and uncertainty."
+  "assessed_artifacts": [
+    "incident-investigation.docx",
+    "event-timeline.csv",
+    "incident-reconstruction.blend",
+    "incident-reconstruction.mp4",
+    "hypothesis-and-sensitivity.ipynb",
+    "site-prevention-plan.dxf"
   ],
-  "flexible_preferences": [
-    "Prefer public factual dockets or institutional archives with multiple usable recordings and native records, rather than news compilations repeating one camera view.",
-    "Choose a bounded mechanism and reconstruction detail that the footage and available geometry support. Photorealism is secondary to inspectable reasoning and temporal/spatial consistency."
-  ],
-  "id": "multi-source-incident-reconstruction",
-  "input_limits": {
-    "max_files": 20,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 16,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Six to eight genuine videos, including at least four complementary primary recordings of the same incident or its connected phases. Remaining recordings may document the real site, equipment or an applicable method; distinguish them from contemporaneous incident evidence.",
-    "Ten to twelve non-video files covering original factual investigation records, available event/instrument logs or statements, site geometry, photographs, equipment documentation and applicable investigation methods. Preserve original timestamps, units, versions and distinctions between testimony, measurements and analyst interpretation.",
-    "Include two distinct real investigation-archive documents and one concise reconstruction/notebook/CAD production SKILL.md within the non-video total. Select factual materials that permit analysis without supplying the target incident's final causal findings or completed reconstruction."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 480,
-  "min_width": 854,
-  "objective": "For an independent safety review panel, reconstruct a documented transport or industrial incident from original video evidence and factual records. Reconcile clocks, viewpoints, occlusions and equipment states, compare plausible explanations, and deliver an editable spatial reconstruction with a reproducible uncertainty analysis and targeted prevention proposals.",
-  "occupation": "Accident investigator and safety engineer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-07",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 8,
-  "video_count_min": 6,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines defensible clock offsets, event order, motion bounds and visibility limits; timestamps and written accounts alone cannot establish these relations.",
-      "description": "Primary recordings reveal overlapping landmarks, event transitions, changing visibility and relative movement across differently timed or edited views.",
-      "id": "time-and-viewpoint-reconciliation"
-    },
-    {
-      "decision_impact": "Determines which proposed sequences remain compatible with the evidence and where uncertainty prevents selecting a single explanation.",
-      "description": "Connected visual evidence shows which actions, equipment states and propagation paths are observable before, during and after the incident.",
-      "id": "hypothesis-discrimination"
-    }
-  ],
-  "workflow": "Multi-source event reconstruction, competing-hypothesis testing and prevention planning"
+  "excluded_artifacts": [],
+  "task_sha256": "71514e67f4f4ddba316c59a531baa42717856ae897fa94ac87bd50c700e30969",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

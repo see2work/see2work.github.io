@@ -29,4 +29,4 @@ Delivery settings for `audio-brief.wav`: min duration seconds: 45.0; max duratio
 Delivery settings for `social-cards.svg`: editable text required: True.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
-Write the following deliverables under outputs/: `news-brief.docx`, `news-short.mp4`, `audio-brief.wav`, `social-cards.svg`.
+Write the following deliverables under outputs/: `news-brief.docx`, `news-short.mp4`, `audio-brief.wav`, `social-cards.svg`, `social-cards/card-01.png`, `social-cards/card-02.png`, `social-cards/card-03.png`, `social-cards/card-04.png`.

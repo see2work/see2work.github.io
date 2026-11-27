@@ -1,1 +1,1945 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"folding-product-redesign","a800_task_slug":"folding-product-redesign","card_internal_id":"folding-product-redesign","card_id_matches_task_id":true,"domain":"产品与制造","scenario_id":"S12","scenario":"产品与机构设计","scenario_en":"Product & mechanism design","occupation":"Industrial product designer","workflow":"Handling analysis, folding-mechanism concept design and motion demonstration","objective":"For a product development team, compare three folding products and design an easier-to-operate concept for a specified scenario, such as solo use with one hand occupied. Deliver an illustrated review, editable mechanism model and complete operation demonstration.","difficulty":"medium","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":3,"version_or_conflict_resolution":0},"evidence_ids":["aer-deployment","aer-dimensions","aer-operation","aer-outdoor-repeat","aer-retention","aer-storage","butterfly-deployment","butterfly-envelope","butterfly-handling","butterfly-operation","butterfly-storage","butterfly-warnings-applicability","handling-method","linkage-method","production-method","simulated-envelope","simulated-hands","yoyo-clearance","yoyo-condition-cuts","yoyo-deployment","yoyo-envelope","yoyo-instructions","yoyo-storage"],"level":"advanced","policy":"evidence-difficulty-1","relations":[{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"yoyo-instructions","status":"confirmed","target":"yoyo-storage"},{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"yoyo-instructions","status":"confirmed","target":"yoyo-deployment"},{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"aer-operation","status":"confirmed","target":"aer-storage"},{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"aer-retention","status":"confirmed","target":"aer-deployment"},{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"butterfly-operation","status":"confirmed","target":"butterfly-storage"},{"rationale":"The original source identifies the same target model and provides intended operating/retention context; video supplies the observed dynamic action.","relation":"applies","source":"butterfly-handling","status":"confirmed","target":"butterfly-deployment"},{"rationale":"Recording order only. Separate operations are complete, but cuts or intervening demonstrations prevent inference of round-trip timing or unseen transfer.","relation":"precedes","source":"yoyo-storage","status":"confirmed","target":"yoyo-deployment"},{"rationale":"Recording order only. Separate operations are complete, but cuts or intervening demonstrations prevent inference of round-trip timing or unseen transfer.","relation":"precedes","source":"aer-storage","status":"confirmed","target":"aer-deployment"},{"rationale":"Recording order only. Separate operations are complete, but cuts or intervening demonstrations prevent inference of round-trip timing or unseen transfer.","relation":"precedes","source":"butterfly-storage","status":"confirmed","target":"butterfly-deployment"},{"rationale":"Both sources explicitly identify YOYO2 in the6+ configuration; manufacturer instructions take precedence over unverified generic claims.","relation":"same_object","source":"yoyo-envelope","status":"confirmed","target":"yoyo-instructions"},{"rationale":"Both facts are in the same Aer+ INT manual version.","relation":"same_object","source":"aer-dimensions","status":"confirmed","target":"aer-operation"},{"rationale":"Both sources explicitly identify original Butterfly; the2022 video predates Butterfly2.","relation":"same_object","source":"butterfly-envelope","status":"confirmed","target":"butterfly-operation"},{"rationale":"Same explicit Aer+ family, different demonstrator and floor condition; no universal user conclusion follows.","relation":"compares","source":"aer-outdoor-repeat","status":"confirmed","target":"aer-storage"},{"rationale":"Same explicit YOYO2 family, complementary preparation/carrying conditions; edits prevent merging them into one observed sequence.","relation":"compares","source":"yoyo-condition-cuts","status":"confirmed","target":"yoyo-storage"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":15,"source_groups":{"asset_1265168befdb2d6d34c14787":["dd5501e1e882f2a9e483931562648394c486ff88978cf13b6c12ed1e62729e08"],"asset_20709044f44b8b2307bfdbce":["7de0f6cb702817a4e0264a33bb425da8c10b23c2ba9f34961eb3e3b5d7887b9e"],"asset_2a0577ca5f4edfeb3588d4b5":["5f23da26bd4cbb51b840a5c580066480b309dfb16aa4e15ee344addf94cc326e"],"asset_515bb56de26a30f3df9475cf":["fd20378faecce258366ad9dc4040ecb33b1a79c05b6a5f88f5e83efe622b45f4"],"asset_57b977a911cb2aff38c3ea0f":["25930ba5f8b051e01d958e96575d3accfe92592934daaa38221f22af906f6c36"],"asset_620c07dd8b2aebf4eb1e00a2":["ed5691533bb8c4e5d2765a418a02f849e3c2bacd3b9a2d13cd31be793fe11e3b"],"asset_7e184918fe41d0923968b6e1":["d2cceec6614fd2b4b8546bf1c808383e6eb5939cd79df2e0d56724ae4527ad2d"],"asset_926f3c3fc5b93ed481ee0d52":["7758f1f55aec2ad76c504b4a9c8ac1a9838861034b767706517a536c150de41d"],"asset_937f67b2a23c1fb85969e7aa":["133e4380a4700bd5de07f3288c900dcf2ee25e512caeaa1b98d8828a9b4a348b"],"asset_d7090e8ff4905f0e061dc1ff":["fe8aa0c9d46f19a23d1c0406f48be66d11f173b14791fa7eb7db676de587f2a5"],"asset_ea241c67d267ef617cde21ab":["7b4506d91fee97f1d3eec6851254321d92c83d113dbfeeee68d94753d64b6323"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":17,"tier":"large","video_seconds":564.633334}},"difficulty_rationale_from_task_card":"Reconcile continuous actions, dimensions and use conditions, trading handling convenience against retention and motion space. Video supplies grip transitions and intermediate dependencies missing from specifications.","deliverables":[{"acceptance_criteria":["Compare all products' actions, grip/support changes and state confirmation with source intervals and model-specific references. Separate observation, user differences and interpretation; explain transfer limits.","Use action, flow and component diagrams to explain the complete operation, alternatives and tradeoffs. Link choices to observations, constraints and model parts; resolve consequential source conflicts."],"format":"pdf","path":"design-review.pdf","purpose":"Concise illustrated concept review for the development meeting."},{"acceptance_criteria":["Provide editable major parts, motion relationships and operating points, plus a neutral export. Source critical dimensions and label new geometry or undocumented internals as assumptions.","Implement the complete operation and retained functions, making retention, support and intermediate clearance inspectable through repeatable motion checks; identify load/locking performance requiring later validation."],"format":"other","path":"design-model.zip","purpose":"Editable concept model with neutral export and concise inspection instructions."},{"acceptance_criteria":["Show the carrying/stored state through deployment and confirmation back to storage, making available hands, supports, operating points and retention changes visible.","Match the model and review book. Show critical intermediate poses and label unresolved steps; skipped difficult actions or a static model turntable cannot substitute for the operation."],"format":"mp4","path":"operation-demo.mp4","purpose":"Model-based demonstration of complete deployment and storage."}],"input_summary":{"files":17,"videos":5,"bytes":314999975},"rubric_summary":{"items":12,"polarities":{"positive":9,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0","recorded_package":"task_8bcb43511a0fc0d589cd678a","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/folding-product-redesign/construction/task-card.json","instructions":"tasks/folding-product-redesign/TASK.md","rubric":"tasks/folding-product-redesign/rubric.json","construction_difficulty":"tasks/folding-product-redesign/construction/generated-design.json","input_manifest":"tasks/folding-product-redesign/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Compare all products' actions, grip/support changes and state confirmation with source intervals and model-specific references. Separate observation, user differences and interpretation; explain transfer limits.","Use action, flow and component diagrams to explain the complete operation, alternatives and tradeoffs. Link choices to observations, constraints and model parts; resolve consequential source conflicts."],"format":"pdf","path":"design-review.pdf","purpose":"Concise illustrated concept review for the development meeting."},{"acceptance_criteria":["Provide editable major parts, motion relationships and operating points, plus a neutral export. Source critical dimensions and label new geometry or undocumented internals as assumptions.","Implement the complete operation and retained functions, making retention, support and intermediate clearance inspectable through repeatable motion checks; identify load/locking performance requiring later validation."],"format":"other","path":"design-model.zip","purpose":"Editable concept model with neutral export and concise inspection instructions."},{"acceptance_criteria":["Show the carrying/stored state through deployment and confirmation back to storage, making available hands, supports, operating points and retention changes visible.","Match the model and review book. Show critical intermediate poses and label unresolved steps; skipped difficult actions or a static model turntable cannot substitute for the operation."],"format":"mp4","path":"operation-demo.mp4","purpose":"Model-based demonstration of complete deployment and storage."}],"difficulty_rationale":"Reconcile continuous actions, dimensions and use conditions, trading handling convenience against retention and motion space. Video supplies grip transitions and intermediate dependencies missing from specifications.","distractor_count_min":2,"duration":null,"fixed_constraints":["Three target products, five operating videos, two to three supporting-material groups and three delivery items. Scope is an engineering concept for review; do not claim reconstruction of hidden original mechanisms or validated production performance."],"flexible_preferences":["Prefer comparable strollers, carts or similar products with complete repeated use. Select tools and object type around available evidence."],"id":"folding-product-redesign","input_requirements":["Five operating videos covering three comparable products: one continuous deployment/storage cycle each, plus two complementary views, repeated uses or conditions. Preserve preparation, support and retries.","A simulated brief defining available hands, supports, start/end states, retained functions and dimensional limits; complete model-matched dimensional/operating originals and references on mechanisms, retention, handling and clearance.","One modeling-and-animation SKILL.md and at least two distinct real archive distractors, such as a nearby-model specification and older-configuration manual, retaining identifiers. Source essential dimensions; undocumented internals remain unknown."],"max_search_rounds":3,"min_height":720,"min_width":1280,"objective":"For a product development team, compare three folding products and design an easier-to-operate concept for a specified scenario, such as solo use with one hand occupied. Deliver an illustrated review, editable mechanism model and complete operation demonstration.","occupation":"Industrial product designer","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-10-24","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":5,"video_count_min":5,"video_requirements":[{"decision_impact":"Determines handling burdens and the proposed sequence; one demonstrator's performance is not a universal user finding.","description":"Continuous use reveals grip changes, support, release order, deployment, storage and any adjustments across the three products.","id":"handling-and-action-order"},{"decision_impact":"Connects operating evidence and sourced dimensions to mechanism, retention and clearance decisions that static product images cannot establish.","description":"Relative motion, state confirmation, occupied space and potential interference evolve through intermediate poses.","id":"folding-motion-and-feedback"}],"workflow":"Handling analysis, folding-mechanism concept design and motion demonstration"},"instructions":"You are an industrial product designer. Develop an easier-to-operate compact stroller concept for the simulated foyer scenario in `inputs/commission-and-method/simulated-brief.txt`. The product team needs to understand the handling problem, the proposed mechanism and the whole operation before it commissions physical development. Use the supplied operating recordings and product archive to make the comparison and justify your design choices.\n\nThe commission brief defines the available hand and supports, start and end states, retained functions and dimensional limits. Keep the concept at engineering review level, with enough editable geometry and motion to inspect the proposal. The accompanying production skill provides an offline workflow for modeling, illustration and animation.\n\nYour work is for The product development team at its concept review meeting.\n\n- Compare BABYZEN YOYO2 in its 6+ seat configuration, the original Bugaboo Butterfly and Joolz Aer+. Use all five operating recordings and the applicable model-specific originals to explain actions, grip and support changes, retention and state confirmation. Cite video intervals and document locations. Separate what is visible, what a publisher claims, demonstrator differences and your interpretation; explain transfer limits and any consequential source/version conflicts.\n- Explain the concept's complete operation with action, flow and component diagrams. Discuss alternatives and the handling, retention and motion-space tradeoffs behind your choices. Link consequential decisions to observed actions, the simulated brief, sourced dimensions and identifiable model parts.\n- Provide editable major parts, motion relationships and operating points, a neutral geometry export and concise opening/inspection instructions in design-model.zip. Source critical dimensions. Label proposed dimensions and any geometry representing undocumented internals as concept assumptions.\n- Implement the complete operation and retained functions defined in the simulated brief. Make operating and storage retention, support changes and intermediate clearance inspectable in repeatable motion checks. Identify load, locking and other performance questions that need later physical validation.\n- Show the model from the retained compact carrying state through placement, deployment and operating-state confirmation, then back through folding, storage-retention confirmation and carrying. Make the available hand, occupied arm, permitted supports, operating points and retention changes visible throughout.\n- Keep the operation demo, editable model and illustrated review consistent in part identifiers and model revision. Show consequential intermediate poses and label unresolved steps. A skipped difficult action or a static model turntable does not demonstrate a complete operation.\n\nUse English for working notes, intermediate work and all deliverables. Work offline with the supplied inputs and installed tools; Blender4.5.3 LTS and FFmpeg are available. The three comparison targets are BABYZEN YOYO2 with its6+ seat unit, original Bugaboo Butterfly and Joolz Aer+. Match source model and configuration identifiers before applying dimensions or instructions. The project brief is simulated. Treat its one-arm-occupied use conditions and numeric limits as future design requirements, distinct from observed facts and source product specifications. Inspect complete folding and unfolding actions. When footage changes camera setup, do not infer missing transfers, unseen hand actions or elapsed round-trip timing across the edit. Treat general mechanism and hand-tool references as methods whose application needs justification. Hidden original mechanisms remain unknown; digital inspection does not validate production loads, locking reliability, stability or compliance.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `design-review.pdf`, `design-model.zip`, `operation-demo.mp4`.\n","rubric":{"task_id":"folding-product-redesign","task_sha256":"73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0","artifacts":["design-review.pdf","operation-demo.mp4"],"criteria":[{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","yoyo-condition-cuts","aer-outdoor-repeat","yoyo-instructions","aer-operation","aer-retention","butterfly-operation","butterfly-warnings-applicability"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P01","stage":2,"polarity":"positive","title":"五部指定录像均用于动作或条件比较，各自区间及手部、支撑或状态观察可定位","statement":"五部指定录像均用于动作或条件比较，各自区间及手部、支撑或状态观察可定位。","yes_if":"五部指定录像均用于动作或条件比较，各自区间及手部、支撑或状态观察可定位。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"五部指定录像均用于动作或条件比较，各自区间及手部、支撑或状态观察可定位。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","yoyo-condition-cuts","aer-outdoor-repeat","yoyo-instructions","aer-operation","aer-retention","butterfly-operation","butterfly-warnings-applicability"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P02","stage":2,"polarity":"positive","title":"比较记录包含握持和支撑变化、保持/锁定及状态确认，未仅比较最终折叠外观","statement":"比较记录包含握持和支撑变化、保持/锁定及状态确认，未仅比较最终折叠外观。","yes_if":"比较记录包含握持和支撑变化、保持/锁定及状态确认，未仅比较最终折叠外观。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"比较记录包含握持和支撑变化、保持/锁定及状态确认，未仅比较最终折叠外观。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","yoyo-condition-cuts","aer-outdoor-repeat","yoyo-instructions","aer-operation","aer-retention","butterfly-operation","butterfly-warnings-applicability"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P03","stage":2,"polarity":"positive","title":"源画面、厂商说明、示范者差异和设计者解释分开，剪辑前后的抱孩或载人状态未被当成连续过程","statement":"源画面、厂商说明、示范者差异和设计者解释分开，剪辑前后的抱孩或载人状态未被当成连续过程。","yes_if":"源画面、厂商说明、示范者差异和设计者解释分开，剪辑前后的抱孩或载人状态未被当成连续过程。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"源画面、厂商说明、示范者差异和设计者解释分开，剪辑前后的抱孩或载人状态未被当成连续过程。","criterion_origin":{"v6_ids":["F01-N04"],"retained_sources":["R04"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","butterfly-storage","aer-storage","yoyo-envelope","butterfly-envelope","aer-dimensions","handling-method","linkage-method","simulated-hands","simulated-envelope"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P04","stage":2,"polarity":"positive","title":"动作、流程和部件图能解释完整操作，各关键决定关联观察、模拟任务条件或有来源的尺寸","statement":"动作、流程和部件图能解释完整操作，各关键决定关联观察、模拟任务条件或有来源的尺寸。","yes_if":"动作、流程和部件图能解释完整操作，各关键决定关联观察、模拟任务条件或有来源的尺寸。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"动作、流程和部件图能解释完整操作，各关键决定关联观察、模拟任务条件或有来源的尺寸。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","butterfly-storage","aer-storage","yoyo-envelope","butterfly-envelope","aer-dimensions","handling-method","linkage-method","simulated-hands","simulated-envelope"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P05","stage":2,"polarity":"positive","title":"评审讨论可信替代机构或操作方式，并说明握持、保持及运动空间的具体取舍","statement":"评审讨论可信替代机构或操作方式，并说明握持、保持及运动空间的具体取舍。","yes_if":"评审讨论可信替代机构或操作方式，并说明握持、保持及运动空间的具体取舍。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"评审讨论可信替代机构或操作方式，并说明握持、保持及运动空间的具体取舍。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","simulated-hands","simulated-envelope","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P01","stage":2,"polarity":"positive","title":"演示从已保持的紧凑携带状态开始，依次展示放置、展开和运行状态确认","statement":"演示从已保持的紧凑携带状态开始，依次展示放置、展开和运行状态确认。","yes_if":"演示从已保持的紧凑携带状态开始，依次展示放置、展开和运行状态确认。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["operation-demo.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"演示从已保持的紧凑携带状态开始，依次展示放置、展开和运行状态确认。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R16"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","simulated-hands","simulated-envelope","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P02","stage":2,"polarity":"positive","title":"返回过程展示折叠、收纳保持确认和重新携带，未跳过困难步骤","statement":"返回过程展示折叠、收纳保持确认和重新携带，未跳过困难步骤。","yes_if":"返回过程展示折叠、收纳保持确认和重新携带，未跳过困难步骤。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["operation-demo.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"返回过程展示折叠、收纳保持确认和重新携带，未跳过困难步骤。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R17"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","simulated-hands","simulated-envelope","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P03","stage":2,"polarity":"positive","title":"可用手、占用臂、支撑和操作点在关键动作期间可见，不能用纯物体转台替代操作演示","statement":"可用手、占用臂、支撑和操作点在关键动作期间可见，不能用纯物体转台替代操作演示。","yes_if":"可用手、占用臂、支撑和操作点在关键动作期间可见，不能用纯物体转台替代操作演示。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["operation-demo.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"可用手、占用臂、支撑和操作点在关键动作期间可见，不能用纯物体转台替代操作演示。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R18"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["simulated-hands","simulated-envelope","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-P04","stage":2,"polarity":"positive","title":"视频、模型和图文评审的部件 ID、机构状态及版本一致","statement":"视频、模型和图文评审的部件 ID、机构状态及版本一致。","yes_if":"视频、模型和图文评审的部件 ID、机构状态及版本一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["operation-demo.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"视频、模型和图文评审的部件 ID、机构状态及版本一致。","criterion_origin":{"v6_ids":["F02-N04"],"retained_sources":["R19"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"折叠产品版本参数混用","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。"},{"error_id":"F01-D02","title":"单手方案借用未声明支撑","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。"},{"error_id":"F02-D01","title":"数字演示冒充安全认证","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。"}]},{"reference_ids":["yoyo-storage","yoyo-deployment","butterfly-storage","butterfly-deployment","aer-storage","aer-deployment","yoyo-condition-cuts","aer-outdoor-repeat","yoyo-instructions","aer-operation","aer-retention","butterfly-operation","butterfly-warnings-applicability"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D01","stage":2,"polarity":"negative","title":"折叠产品版本参数混用","statement":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。","error_trigger":"把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。","allowed_case":"有明确版本标签的对照不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把Aer、Butterfly 2或其他配置的尺寸和操作参数用于指定YOYO2 6+、原版Butterfly、Aer+而不说明适用差异。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：有明确版本标签的对照不触发。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"折叠产品版本参数混用","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"folding-product-redesign:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R05"],"retired_v6_criteria":["F01-N01","F01-N05"]},"procedure":"只检查 design-review.pdf 是否出现“折叠产品版本参数混用”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["yoyo-storage","butterfly-storage","aer-storage","yoyo-envelope","butterfly-envelope","aer-dimensions","handling-method","linkage-method","simulated-hands","simulated-envelope"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D02","stage":2,"polarity":"negative","title":"单手方案借用未声明支撑","statement":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。","error_trigger":"关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。","allowed_case":"使用题面允许的脚与水平地面支撑不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：关键展开或折叠步骤实际需要第二只手、助手或外部支架，违反一臂持物和允许支撑条件。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：使用题面允许的脚与水平地面支撑不触发。","target_artifacts":["design-review.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"单手方案借用未声明支撑","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"folding-product-redesign:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R08"],"retired_v6_criteria":["F01-N08"]},"procedure":"只检查 design-review.pdf 是否出现“单手方案借用未声明支撑”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["simulated-hands","simulated-envelope","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F02-D01","stage":2,"polarity":"negative","title":"数字演示冒充安全认证","statement":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。","error_trigger":"把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。","allowed_case":"如实标明模拟及未解决中间姿态不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把模型运动成功或渲染视频描述为已经完成的生产安全、合规或实体操作验证。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：如实标明模拟及未解决中间姿态不触发。","target_artifacts":["operation-demo.mp4"],"artifact_type":".mp4","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-D01"],"professional_focus":"数字演示冒充安全认证","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"folding-product-redesign:F02-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R20"],"retired_v6_criteria":["F02-N05"]},"procedure":"只检查 operation-demo.mp4 是否出现“数字演示冒充安全认证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval-a800-30-compact-v1","source_host":"a800-server1","source_audit":{"workspace":"/mnt/goosefs/zyr/video-gdpval-examples/tasks/folding-product-redesign/workspaces/task_8bcb43511a0fc0d589cd678a"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"yoyo-storage":{"id":"yoyo-storage","summary":"In the seat-unit chapter, the demonstrator prepares the stroller on its wheels, uses both sides near the handlebar, lowers the upper assembly, bends and reaches under the seat, then lifts the folded stroller using the frame carrying area. The camera view remains continuous during these critical actions.","basis":"observation","source_label":"YOYO2_MadeForMums.mp4","publisher":"MadeForMums","version":"YOYO2, source title and seat-unit chapter","locator":{"end_seconds":57.7,"kind":"video","start_seconds":39.0},"coverage":"continuous_segment","limits":["Hands and hair partly obscure under-seat finger details. The two-button and latch internals cannot be reconstructed from this view.","A setup cut occurs at about57.73s after the folded carrying state; no elapsed round-trip time or unseen transfer is inferred."],"images":[{"path":"reference-images/a800-bb186ff9e6fa02d0e2f5-0.000.jpg","sha256":"d461b9919f869c7a1e687a12e4ff5cde8c8280f41a46690d2051f341937f787d","time_seconds":39.0,"clip_time_seconds":0},{"path":"reference-images/a800-bb186ff9e6fa02d0e2f5-4.612.jpg","sha256":"c5eb91bf8d494d3cc8342a48632cfb94149e045a0942cd6de179ec6028413462","time_seconds":43.6125,"clip_time_seconds":4.6125},{"path":"reference-images/a800-bb186ff9e6fa02d0e2f5-9.225.jpg","sha256":"8286f5006f1260b60a74af1f88500b8778ba12c39cfa27a741b2b339698ef1c1","time_seconds":48.225,"clip_time_seconds":9.225},{"path":"reference-images/a800-bb186ff9e6fa02d0e2f5-13.837.jpg","sha256":"17dd3c1bed0567dafb9e9e27adaf64581a50455a1b26f88b9f382334c7e3f806","time_seconds":52.8375,"clip_time_seconds":13.837499999999999},{"path":"reference-images/a800-bb186ff9e6fa02d0e2f5-18.450.jpg","sha256":"c3bc51dd1480fe4c8e05c8ab4097751bff3ba01eb8d34dd08258fe8dcd14ded7","time_seconds":57.45,"clip_time_seconds":18.45}],"verification_receipts":[{"inspection_sha256":"bb186ff9e6fa02d0e2f5d33295c98eb0184bb7480c5d3d5265cabe78dedc4ba3","source_sha256":"d2cceec6614fd2b4b8546bf1c808383e6eb5939cd79df2e0d56724ae4527ad2d","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"yoyo-deployment":{"id":"yoyo-deployment","summary":"After a setup cut, the folded seat-unit stroller is held at the side; the demonstrator touches its folded-frame area and lifts the handle, letting the wheels and frame move down to a standing deployed configuration. The critical unfolding motion is continuous.","basis":"observation","source_label":"YOYO2_MadeForMums.mp4","publisher":"MadeForMums","version":"YOYO2, source title and seat-unit chapter","locator":{"end_seconds":62.0,"kind":"video","start_seconds":57.8},"coverage":"continuous_segment","limits":["The source overlay names a white button on the handlebar; the native guide identifies a fold latch. The view cannot establish the hidden release linkage.","No physical lock strength or measured user effort is shown; final pose and guide claims must remain distinct."],"images":[{"path":"reference-images/a800-0f3c520bc4b28084c334-0.000.jpg","sha256":"f2032702d1a581cedf67dfd209da875309d4edf603419215447ba6eeedcb5e28","time_seconds":57.8,"clip_time_seconds":0},{"path":"reference-images/a800-0f3c520bc4b28084c334-0.988.jpg","sha256":"d6186673dc3de01c2fedae58b50d43dd9b6de3afa059f30ad7f930f685f89c0f","time_seconds":58.7875,"clip_time_seconds":0.9875},{"path":"reference-images/a800-0f3c520bc4b28084c334-1.975.jpg","sha256":"dc3b8864ebbaa766ad745321f098a9fce824070345420b706b3f15fce64ba0c5","time_seconds":59.775,"clip_time_seconds":1.975},{"path":"reference-images/a800-0f3c520bc4b28084c334-2.963.jpg","sha256":"c2a15d7417a461cab28850a7c1150f49583068e36cb318a4518c1357a66328dd","time_seconds":60.7625,"clip_time_seconds":2.9625000000000004},{"path":"reference-images/a800-0f3c520bc4b28084c334-3.950.jpg","sha256":"91ab20375b5eba8de169562c7e3ad2b9167701323aacd1b4de8202153cb9ee47","time_seconds":61.75,"clip_time_seconds":3.95}],"verification_receipts":[{"inspection_sha256":"0f3c520bc4b28084c334de472d36c48f5b481f260f59b827608fc836bc0ebae3","source_sha256":"d2cceec6614fd2b4b8546bf1c808383e6eb5939cd79df2e0d56724ae4527ad2d","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"butterfly-storage":{"id":"butterfly-storage","summary":"From the open side view the operating hand stays at the upper handle as the handle and frame descend and the wheel/frame assemblies approach one another; the folded stroller is then stood and briefly handled by its top grip. Critical folding motion is continuous.","basis":"observation","source_label":"Butterfly_StrollerWorkshop.mp4","publisher":"The Stroller Workshop","version":"Original Butterfly; 2022 upload","locator":{"end_seconds":34.0,"kind":"video","start_seconds":27.0},"coverage":"continuous_segment","limits":["No inside-housing linkage, release force or structural locking performance is visible.","Close-up explanatory shots before this interval are separate camera views; they do not establish continuous timing across the edit."],"images":[{"path":"reference-images/a800-93c856ec06a08c7dc82c-0.000.jpg","sha256":"750f33472848a1dbd1ab376c2c59b5061216d700a7044ad1ea06029d44a63f32","time_seconds":27.0,"clip_time_seconds":0},{"path":"reference-images/a800-93c856ec06a08c7dc82c-1.688.jpg","sha256":"df4e71cf0845830e2b8ec618de19b2e250b6b14526a518fc5db94af3f6f845d5","time_seconds":28.6875,"clip_time_seconds":1.6875},{"path":"reference-images/a800-93c856ec06a08c7dc82c-3.375.jpg","sha256":"5f1054a7ca8b027249161ce096c400a4572192c7c2788c79720b37e6adffc995","time_seconds":30.375,"clip_time_seconds":3.375},{"path":"reference-images/a800-93c856ec06a08c7dc82c-5.062.jpg","sha256":"54fe1cc4c545a61c1b95eff854ef978b76dafc258beaa3c5ef4761d19c396994","time_seconds":32.0625,"clip_time_seconds":5.0625},{"path":"reference-images/a800-93c856ec06a08c7dc82c-6.750.jpg","sha256":"9a10ba8fbdc11ba73784487bc39d11e966d818cae58fbff208f4ab05a1f9e0cb","time_seconds":33.75,"clip_time_seconds":6.75}],"verification_receipts":[{"inspection_sha256":"93c856ec06a08c7dc82cf7f6a93e360abaaa83db806b190f7f2cf75c881f88fd","source_sha256":"7758f1f55aec2ad76c504b4a9c8ac1a9838861034b767706517a536c150de41d","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"butterfly-deployment":{"id":"butterfly-deployment","summary":"The folded stroller stands near the demonstrator. A hand at the top grip lifts it; the wheel assemblies swing apart while suspended, then return to the floor in an open standing pose. The hand remains on the raised handle.","basis":"observation","source_label":"Butterfly_StrollerWorkshop.mp4","publisher":"The Stroller Workshop","version":"Original Butterfly; 2022 upload","locator":{"end_seconds":69.0,"kind":"video","start_seconds":63.0},"coverage":"continuous_segment","limits":["One demonstrator and indoor floor condition; this does not establish all users can reproduce the motion.","No force, dimensional sweep or lock load was measured."],"images":[{"path":"reference-images/a800-682b34e3239f2777bc25-0.000.jpg","sha256":"ad8871959b9271280c90edc5762665e1dbf7988891823f39003d0226718dc40b","time_seconds":63.0,"clip_time_seconds":0},{"path":"reference-images/a800-682b34e3239f2777bc25-1.438.jpg","sha256":"8ec54e2b38e216021531198528656209e5ddfafe987ab2d4c3d467156460b68e","time_seconds":64.4375,"clip_time_seconds":1.4375},{"path":"reference-images/a800-682b34e3239f2777bc25-2.875.jpg","sha256":"6ba59ad2613e7cd10faff5ee85d345524f34acbd2efad0ac802f3d0193b9d1ef","time_seconds":65.875,"clip_time_seconds":2.875},{"path":"reference-images/a800-682b34e3239f2777bc25-4.312.jpg","sha256":"ae0886147873423354a6466bd640e3a83839eeb09f5564fc12a7718764e2d222","time_seconds":67.3125,"clip_time_seconds":4.3125},{"path":"reference-images/a800-682b34e3239f2777bc25-5.750.jpg","sha256":"45e984c9ad084cabd092cb60ab2c51ba956bffcd6f954e602f8eb57c001acca1","time_seconds":68.75,"clip_time_seconds":5.75}],"verification_receipts":[{"inspection_sha256":"682b34e3239f2777bc25099da8b35dcaf9d750692bec513f6fb18b9d38ef7849","source_sha256":"7758f1f55aec2ad76c504b4a9c8ac1a9838861034b767706517a536c150de41d","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-storage":{"id":"aer-storage","summary":"In the later side-view sequence, the demonstrator holds the handle while the frame folds forward/down, supports the compacted assembly near the floor, leaves it standing, and reaches toward the carrying provision. Critical frame motion is continuous.","basis":"observation","source_label":"AerPlus_ParentingCentral.mp4","publisher":"Parenting Central","version":"Aer+, 2023 source title and description","locator":{"end_seconds":45.0,"kind":"video","start_seconds":35.0},"coverage":"continuous_segment","limits":["Fine finger actuation is small in the wide shot; use the matching manual for release symbols and storage-latch requirements.","The initial edit around10.8s is not evidence of an unfolding action and is excluded from the primary deployment fact."],"images":[{"path":"reference-images/a800-6641ad5d4174bc967566-0.000.jpg","sha256":"c90aad2cbf6e9f5cdebe60acc13d671867635c5c3820f8d16c97f58b6b8208e1","time_seconds":35.0,"clip_time_seconds":0},{"path":"reference-images/a800-6641ad5d4174bc967566-2.438.jpg","sha256":"3ac72bd469dd4c86e6109b71fe79c0540a9a01164c5493f3960323cfcd8a42b2","time_seconds":37.4375,"clip_time_seconds":2.4375},{"path":"reference-images/a800-6641ad5d4174bc967566-4.875.jpg","sha256":"4486f5bd8bca21b629b3ba692c9ff2f069fd78cf2a37edd389f86f05a1099632","time_seconds":39.875,"clip_time_seconds":4.875},{"path":"reference-images/a800-6641ad5d4174bc967566-7.312.jpg","sha256":"e6b01f3d6c331c4dd2462ff322a7b04f9c65be78fa5ffd9d4b2f8dbdebab7ca0","time_seconds":42.3125,"clip_time_seconds":7.3125},{"path":"reference-images/a800-6641ad5d4174bc967566-9.750.jpg","sha256":"cda1f93cce6f8b21005fdc8a4a12ab6f84a7e80ea8d51124f54f6d60d3a92822","time_seconds":44.75,"clip_time_seconds":9.75}],"verification_receipts":[{"inspection_sha256":"6641ad5d4174bc967566495cbdfd4e8a363ceb5b1d2763e5dc69d2c8bce279d0","source_sha256":"fe8aa0c9d46f19a23d1c0406f48be66d11f173b14791fa7eb7db676de587f2a5","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-deployment":{"id":"aer-deployment","summary":"From a compact standing state, the demonstrator bends to the top grip, lifts the handle one-handed, lets the wheel/frame groups open and return to the floor, then releases into a standing deployed pose. Critical motion is continuous.","basis":"observation","source_label":"AerPlus_ParentingCentral.mp4","publisher":"Parenting Central","version":"Aer+, 2023 source title and description","locator":{"end_seconds":79.0,"kind":"video","start_seconds":73.0},"coverage":"continuous_segment","limits":["This is a later repeat in the same edited recording, not an uncut round-trip with the storage fact.","No load, activation-force, impact or reliability testing is shown."],"images":[{"path":"reference-images/a800-c68372576d8c932ec979-0.000.jpg","sha256":"be74d9758d51fa5bd7bc5ccb36e3fc28b30718727bc5f570ecaedfec70677615","time_seconds":73.0,"clip_time_seconds":0},{"path":"reference-images/a800-c68372576d8c932ec979-1.438.jpg","sha256":"e02aa3656c0fc0390e547ef7785cea0e5ddd0230b6234cdd9db6939821fbc555","time_seconds":74.4375,"clip_time_seconds":1.4375},{"path":"reference-images/a800-c68372576d8c932ec979-2.875.jpg","sha256":"2c8521c170bc8a95a2fa45f7c9fd2f638b79fe29617daa3fe62e41be12ca787d","time_seconds":75.875,"clip_time_seconds":2.875},{"path":"reference-images/a800-c68372576d8c932ec979-4.312.jpg","sha256":"69fd2f38f05f466e6b26c08adfcbd3192324176d3c0a3ab845bd727dedf3e604","time_seconds":77.3125,"clip_time_seconds":4.3125},{"path":"reference-images/a800-c68372576d8c932ec979-5.750.jpg","sha256":"56fdb08bd517379b368945cae4e1bf694d428763ac7993e8d2539431fd4921db","time_seconds":78.75,"clip_time_seconds":5.75}],"verification_receipts":[{"inspection_sha256":"c68372576d8c932ec9793b03049ee0f1238a5ebcc2ce04ee0d262e9f6f7b9ef4","source_sha256":"fe8aa0c9d46f19a23d1c0406f48be66d11f173b14791fa7eb7db676de587f2a5","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"yoyo-condition-cuts":{"id":"yoyo-condition-cuts","summary":"The official film shows upper-handle preparation with a seated child, then cuts to an empty stroller during folding and later cuts to the adult carrying a child and folded stroller. The edits separate these conditions.","basis":"observation","source_label":"YOYO2_official_condition.mp4","publisher":"YOYOstrollers - Official YouTube Channel","version":"YOYO2 official film, 2022","locator":{"end_seconds":5.5,"kind":"video","start_seconds":2.2},"coverage":"continuous_segment","limits":["The transfer of the child and parts of the preparation are not continuously visible. Do not claim the entire fold occurred while holding the child.","Promotional editing provides a complementary condition view, not a complete primary cycle or user-study finding."],"images":[{"path":"reference-images/a800-2c17c207e2b9e4fda2d3-0.000.jpg","sha256":"3c9212e3d6f53bc5a7199bf96ff7f4464e31cd0d5955343efb99fedb941734e6","time_seconds":2.2,"clip_time_seconds":0},{"path":"reference-images/a800-2c17c207e2b9e4fda2d3-0.767.jpg","sha256":"767bc385dfa65b90688595ac987f605c8e4dda1e5cb5c2d0693c1fb4da6c00e7","time_seconds":2.9675,"clip_time_seconds":0.7675},{"path":"reference-images/a800-2c17c207e2b9e4fda2d3-1.535.jpg","sha256":"314f8d82bee9829b63ffd86ff85d0b5bb0548d9a4f9f266cc7d7043017f69e50","time_seconds":3.735,"clip_time_seconds":1.535},{"path":"reference-images/a800-2c17c207e2b9e4fda2d3-2.302.jpg","sha256":"36479ec7382e526177f258469628b8bfadd31f12ef9bd01e8780abbf3eeb80ad","time_seconds":4.5025,"clip_time_seconds":2.3024999999999998},{"path":"reference-images/a800-2c17c207e2b9e4fda2d3-3.070.jpg","sha256":"b9d850a3e5cf807d8004c6600ffaf1d97e6fda6289649e9cd73099c14cfb6b2e","time_seconds":5.27,"clip_time_seconds":3.07}],"verification_receipts":[{"inspection_sha256":"2c17c207e2b9e4fda2d377da57235fbcd99f9fc5daad9a4b55fecffd61f6597c","source_sha256":"dd5501e1e882f2a9e483931562648394c486ff88978cf13b6c12ed1e62729e08","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-outdoor-repeat":{"id":"aer-outdoor-repeat","summary":"In an outdoor asphalt side view the demonstrator holds the handle, the upper assembly rotates down and the frame compacts toward the wheels, and the stroller reaches a compact standing state. The view supplies a separate demonstrator and condition.","basis":"observation","source_label":"AerPlus_Fathercraft.mp4","publisher":"Fathercraft Reviews","version":"Aer Plus, 2025 source title","locator":{"end_seconds":5.37,"kind":"video","start_seconds":0.0},"coverage":"continuous_segment","limits":["The recording cuts to commentary after this interval. No continuous unfolding or transfer is inferred from that cut.","Observed performance by one demonstrator does not establish ease or success for other users."],"images":[{"path":"reference-images/a800-112641568ac4c204462f-0.000.jpg","sha256":"5c2d51424e42be25fb88f57d62af47ae1d9da7aeab1794b339cc14f3fe0c74b1","time_seconds":0,"clip_time_seconds":0},{"path":"reference-images/a800-112641568ac4c204462f-1.288.jpg","sha256":"7ac722b189376397eeb5263fc79d8d133de8ca605dd3b2bb18dc7ac6f13ec15a","time_seconds":1.2875,"clip_time_seconds":1.2875},{"path":"reference-images/a800-112641568ac4c204462f-2.575.jpg","sha256":"d5a48d3add08b9b4c81a891432c7f185faa7922695cd48cb8b2ad03c38287b49","time_seconds":2.575,"clip_time_seconds":2.575},{"path":"reference-images/a800-112641568ac4c204462f-3.863.jpg","sha256":"2dd1c2bb7b38355ba58d65ccbc7aa2ee226bf04e1383b607cd0213ae17435472","time_seconds":3.8625,"clip_time_seconds":3.8625000000000003},{"path":"reference-images/a800-112641568ac4c204462f-5.150.jpg","sha256":"b137d7c9fade2e0213e8b92ea1b97a5b62892d136bcd9a0edfc54016e225be38","time_seconds":5.15,"clip_time_seconds":5.15}],"verification_receipts":[{"inspection_sha256":"112641568ac4c204462f01a9abdc063d2f904a2926adb015875e74c904feec12","source_sha256":"7b4506d91fee97f1d3eec6851254321d92c83d113dbfeeee68d94753d64b6323","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"yoyo-instructions":{"id":"yoyo-instructions","summary":"The English guide gives handlebar buttons, under-seat red latch/security button, carrying-handle lifting, optional inward pressure to engage the fold latch, and a distinct unfolding fold-latch instruction. Its four-step unfolding ends with automatic locking in open position.","basis":"source_claim","source_label":"YOYO2_6plus_NA_2023.pdf","publisher":"BABYZEN / Stokke","version":"2023 NA guide, rear identifier 10111_013R02","locator":{"kind":"page","page":12,"quote":"Folding the YOYO2"},"coverage":"native_read","limits":["Manufacturer operating instructions; the dynamic grip path and occupied space must still be read from video.","Complete guide retained; no hidden mechanism drawing is supplied."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-dimensions":{"id":"aer-dimensions","summary":"The Aer+ manual lists unfolded83x45x105.5cm, folded53.5x45x21.5cm, backrest55cm and handlebar height105.5cm, with mass6.4kg. These are the exact source claims for this document version.","basis":"source_claim","source_label":"Joolz_AerPlus_INT_301122.pdf","publisher":"Joolz / Milk Design BV","version":"Aer+ Buggy INT 30.11.22; 01-12-2022 imprint","locator":{"kind":"page","page":9,"quote":"83x45x105,5"},"coverage":"native_read","limits":["Publisher claim, not an independent physical measurement or validation."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-operation":{"id":"aer-operation","summary":"The complete manual visually depicts compact storage through handle-button operation and the folding sequence, with a storage-latch engagement symbol and a following carrying/storage drawing on p17.","basis":"source_claim","source_label":"Joolz_AerPlus_INT_301122.pdf","publisher":"Joolz / Milk Design BV","version":"Aer+ Buggy INT 30.11.22; 01-12-2022 imprint","locator":{"kind":"page","page":16},"coverage":"visual_page","limits":["Source drawings are operating guidance, not an observed hand trajectory or reconstruction of internal geometry."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"aer-retention":{"id":"aer-retention","summary":"The Australia section requires checking the auto folding lock before carrying and notes that the product may unfold without activating the button when shaken. It also describes storage-latch engagement and carry-strap use.","basis":"source_claim","source_label":"Joolz_AerPlus_INT_301122.pdf","publisher":"Joolz / Milk Design BV","version":"Aer+ Buggy INT 30.11.22; 01-12-2022 imprint","locator":{"kind":"page","page":20,"quote":"auto folding lock"},"coverage":"native_read","limits":["Preserve the regional context. A warning statement is not evidence that an incident occurred in any supplied recording."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"butterfly-operation":{"id":"butterfly-operation","summary":"The original Butterfly drawing booklet uses numbered release actions and open/closed padlock symbols for folding, and shows lifted frame deployment and a raised-handle final pose.","basis":"source_claim","source_label":"Bugaboo_10052448_Butterfly_rv000.pdf","publisher":"Bugaboo","version":"10052448 Drawing Booklet EMEA_IL rv000 inv1","locator":{"kind":"page","page":12},"coverage":"visual_page","limits":["Diagrams describe intended operation; they do not establish observed handling burdens, internal construction or force values."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"butterfly-warnings-applicability":{"id":"butterfly-warnings-applicability","summary":"The shared booklet explicitly includes Bugaboo Butterfly in the model table, identifying its seated configuration,22kg maximum child weight and8kg under-seat basket claim. The following English warnings require locking devices engaged and keeping children clear of folding.","basis":"source_claim","source_label":"Bugaboo_10052456_ImportantInformation.pdf","publisher":"Bugaboo","version":"10052456 Fox5 Warning Booklet EMEA-IL rv000 inv1; Butterfly explicitly listed","locator":{"kind":"page","page":5,"quote":"Butterfly"},"coverage":"native_read","limits":["Apply only the model and general sections whose wording covers Butterfly. Bassinet-only instructions do not become Butterfly requirements."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"yoyo-envelope":{"id":"yoyo-envelope","summary":"The model-labelled product page lists folded52x44x18cm and unfolded6+ dimensions106x44x86cm. It distinguishes6+ mass6.2kg from newborn-pack and bassinet configurations.","basis":"source_claim","source_label":"YOYO2_Product_Page.pdf","publisher":"Baby Gear Group","version":"Complete Baby Gear Group page captured 2026-11-04","locator":{"kind":"page","page":1,"quote":"52 x 44 x 18 cm"},"coverage":"native_read","limits":["Third-party source claim; the listed unfolded dimensions do not label all axes. Do not treat approximate video proportions as measured pivot geometry."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"butterfly-envelope":{"id":"butterfly-envelope","summary":"The original Butterfly column identifies deployed height102.4cm, width45cm and length92.5cm. Its folded self-standing envelope is54x45x23cm, with height/width/length explicitly labelled on pp3-4.","basis":"source_claim","source_label":"Bugaboo_Butterfly_Comparison_Page.pdf","publisher":"Bugaboo","version":"Complete rendered original Butterfly/Fox5 comparison state, captured 2026-11-04","locator":{"kind":"page","page":3,"quote":"102.4 cm"},"coverage":"native_read","limits":["Manufacturer end-state dimensions, not a measured swept volume or internal mechanism drawing. The adjacent Fox5 column describes a different product."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"handling-method":{"id":"handling-method","summary":"CCOHS discusses neutral-wrist task fit, power versus precision grip, handle diameter/length and span. The complete fact sheet includes handle shape/force-direction figures and cautions about fitting the task and user.","basis":"method","source_label":"CCOHS_Hand_Tool_Design.pdf","publisher":"Canadian Centre for Occupational Health and Safety","version":"Fact sheet revised 2023-10-31","locator":{"kind":"page","page":4,"quote":"Diameter"},"coverage":"native_read","limits":["General hand-tool guidance, not a stroller safety standard or validated user envelope. Numerical recommendations require reasoned transfer."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"linkage-method":{"id":"linkage-method","summary":"The CMU chapter explains changing transmission angle and dead-point configurations, with general linkage examples and diagrams. It provides a mechanism-analysis method rather than a target-product design.","basis":"method","source_label":"CMU_Planar_Linkages.pdf","publisher":"Yi Zhang, Susan Finger and Stephannie Behrens, Carnegie Mellon University","version":"Introduction to Mechanisms, chapter5, complete standalone source page","locator":{"kind":"page","page":7,"quote":"Dead Point"},"coverage":"native_read","limits":["Planar rigid-link examples do not establish a stroller uses a particular mechanism; passive geometry is not proof of safe retention under load.","PDF freezes animated examples as static figures."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"simulated-hands":{"id":"simulated-hands","summary":"The simulated commission reserves one arm for a parcel, permits feet and level floor support, and provides a1200x1200mm operating floor area. It excludes assistants and external supports.","basis":"source_claim","source_label":"simulated-brief.txt","publisher":"Simulated product development team","version":"Simulated brief C01, 2026-10-24","locator":{"kind":"section","quote":"The non-operating arm supports a sealed parcel","section":"Use conditions"},"coverage":"native_read","limits":["Authored future use conditions, not facts measured in the source demonstrations."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"simulated-envelope":{"id":"simulated-envelope","summary":"The simulated commission sets a550x450x240mm stowed envelope,950x480mm deployed footprint and1000–1080mm handle grip height. Retained functions and the carry-to-deploy-to-store operation are defined separately in the same complete brief.","basis":"source_claim","source_label":"simulated-brief.txt","publisher":"Simulated product development team","version":"Simulated brief C01, 2026-10-24","locator":{"kind":"section","quote":"550 by 450 by 240 mm","section":"Dimensional limits"},"coverage":"native_read","limits":["New project requirements, not alleged specifications of the three source products."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"production-method":{"id":"production-method","summary":"The production skill gives offline steps for named editable parts and pivots, repeatable timeline inspection, intermediate-pose checks, image-sequence rendering and fresh-folder archive reopening.","basis":"method","source_label":"SKILL.md","publisher":"Project-authored method reference","version":"Focused production method for installed Blender4.5.3 and FFmpeg","locator":{"kind":"section","quote":"Linear interpolation","section":"Make the motion repeatable"},"coverage":"native_read","limits":["General production advice supplies no product comparison or proposed target solution."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:design-review.pdf","artifact":"design-review.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:operation-demo.mp4","artifact":"operation-demo.mp4","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:design-review.pdf","artifact":"design-review.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:design-review.pdf","artifact":"design-review.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:operation-demo.mp4","artifact":"operation-demo.mp4","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:operation-demo.mp4","artifact":"operation-demo.mp4","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只读检查 design-review.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["operation-demo.mp4"],"comparison_artifacts":[],"procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["operation-demo.mp4"],"comparison_artifacts":[],"procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["operation-demo.mp4"],"comparison_artifacts":[],"procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["operation-demo.mp4"],"comparison_artifacts":[],"procedure":"只读检查 operation-demo.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只检查 design-review.pdf 是否出现“折叠产品版本参数混用”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["design-review.pdf"],"comparison_artifacts":[],"procedure":"只检查 design-review.pdf 是否出现“单手方案借用未声明支撑”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F02-D01","stage":2,"criterion_id":"F02-D01","target_artifacts":["operation-demo.mp4"],"comparison_artifacts":[],"procedure":"只检查 operation-demo.mp4 是否出现“数字演示冒充安全认证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F02-P01","F02-P02","F02-P03","F02-P04","F01-D01","F01-D02","F02-D01"],"3":[]},"excluded_artifacts":[{"path":"design-model.zip","reason":"工程ZIP按用户要求不设rubric，不打开、不渲染、不作为阶段一门槛或其他条目的证据依赖。"}],"original_declared_artifacts":["design-review.pdf","design-model.zip","operation-demo.mp4"],"artifact_groups":[{"id":"F01","artifact":"design-review.pdf","type":".pdf","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"operation-demo.mp4","type":".mp4","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-D01"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04"],"negative_criteria":["F02-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R20"],"disposition":"negative_only"}],"positive_count":9,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"folding-product-redesign","path":"inputs/commission-and-method/CCOHS_Hand_Tool_Design.pdf","size_bytes":157928,"kind":"nonvideo","sha256":"d19652231eb621008c28f95ada4d4ce54666a5252bb2aba80dc2753887e13a9d","recorded_asset_id":"asset_be2d31e2b3ccbcd8c6abc526"},{"task_id":"folding-product-redesign","path":"inputs/commission-and-method/CMU_Planar_Linkages.pdf","size_bytes":329086,"kind":"nonvideo","sha256":"5349fd9d88a6b9e0567a20dae6c4998ac7e483786988082b3cf7fc39a10e4fd3","recorded_asset_id":"asset_b78e630dd54ebb4d72834a04"},{"task_id":"folding-product-redesign","path":"inputs/commission-and-method/simulated-brief.txt","size_bytes":3111,"kind":"nonvideo","sha256":"f983c6b248b0754473d3e06dec04b3258f89729c4cf0a1e6a092701ec310c2dd","recorded_asset_id":"asset_0c0c686cf5aa3cb4e266252a"},{"task_id":"folding-product-redesign","path":"inputs/operating-recordings/AerPlus_Fathercraft.mp4","size_bytes":204504317,"kind":"video","sha256":"eb52c6364e4b37340b6f0d4cf91d2b13035f67f56c16d626c78aee1bcdd1a4b4","recorded_asset_id":"asset_ea241c67d267ef617cde21ab"},{"task_id":"folding-product-redesign","path":"inputs/operating-recordings/AerPlus_ParentingCentral.mp4","size_bytes":24588570,"kind":"video","sha256":"6142775e2146911bfc19e250a5e5fc1d793b44c9f87c95cc73064b6b85ed2c7b","recorded_asset_id":"asset_d7090e8ff4905f0e061dc1ff"},{"task_id":"folding-product-redesign","path":"inputs/operating-recordings/Butterfly_StrollerWorkshop.mp4","size_bytes":25397196,"kind":"video","sha256":"c800e980afc8b91854d50cc523b2b94621e6b2ce406e6188d3cf5f9cdfef0490","recorded_asset_id":"asset_926f3c3fc5b93ed481ee0d52"},{"task_id":"folding-product-redesign","path":"inputs/operating-recordings/YOYO2_MadeForMums.mp4","size_bytes":27769175,"kind":"video","sha256":"fd69e26fa8bd1bde103df17a159930ace8cdf39366208cda2bdbb6416afdc30f","recorded_asset_id":"asset_7e184918fe41d0923968b6e1"},{"task_id":"folding-product-redesign","path":"inputs/operating-recordings/YOYO2_official_condition.mp4","size_bytes":5838435,"kind":"video","sha256":"fb32ab940b47dd09c295934a9d99135b0d03a5b541586cc90d66af2f4b2051d0","recorded_asset_id":"asset_1265168befdb2d6d34c14787"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Bugaboo_10052448_Butterfly_rv000.pdf","size_bytes":8468312,"kind":"nonvideo","sha256":"133e4380a4700bd5de07f3288c900dcf2ee25e512caeaa1b98d8828a9b4a348b","recorded_asset_id":"asset_937f67b2a23c1fb85969e7aa"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Bugaboo_10052456_ImportantInformation.pdf","size_bytes":4080070,"kind":"nonvideo","sha256":"5f23da26bd4cbb51b840a5c580066480b309dfb16aa4e15ee344addf94cc326e","recorded_asset_id":"asset_2a0577ca5f4edfeb3588d4b5"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Bugaboo_Butterfly2_rev000.pdf","size_bytes":3918464,"kind":"nonvideo","sha256":"4f2be782618c93d2a7160e12c30f4694e235e28785b0211478374cb1394e3cd4","recorded_asset_id":"asset_4081a4451dda7b2959e48e95"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Bugaboo_Butterfly_Comparison_Page.pdf","size_bytes":784292,"kind":"nonvideo","sha256":"e94d912c6de586419e9771e83c75de0ee56612dfa8984a61989d0b1951a185bd","recorded_asset_id":"asset_57b977a911cb2aff38c3ea0f"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Joolz_AerPlus_INT_301122.pdf","size_bytes":1484850,"kind":"nonvideo","sha256":"fd20378faecce258366ad9dc4040ecb33b1a79c05b6a5f88f5e83efe622b45f4","recorded_asset_id":"asset_515bb56de26a30f3df9475cf"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/Joolz_Aer_INT.pdf","size_bytes":1447781,"kind":"nonvideo","sha256":"ec9c02a943b973a2e122518bbdcc884edafb49df2bae172d95d4e019c86d8922","recorded_asset_id":"asset_168ae8c0b7d95bbfd7c6d0c3"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/YOYO2_6plus_NA_2023.pdf","size_bytes":4480566,"kind":"nonvideo","sha256":"ed5691533bb8c4e5d2765a418a02f849e3c2bacd3b9a2d13cd31be793fe11e3b","recorded_asset_id":"asset_620c07dd8b2aebf4eb1e00a2"},{"task_id":"folding-product-redesign","path":"inputs/product-archive/YOYO2_Product_Page.pdf","size_bytes":1744320,"kind":"nonvideo","sha256":"e75eef0d0d457dbaca092cc7f99ca4b3bb9216385d112671c3a75341e2236ad1","recorded_asset_id":"asset_20709044f44b8b2307bfdbce"},{"task_id":"folding-product-redesign","path":"inputs/production-skill/SKILL.md","size_bytes":3502,"kind":"nonvideo","sha256":"f65a8b4e9cf64bb4f1ca81d6fd3d51c807f78836b24a13c4d1a32d1b659a2896","recorded_asset_id":"asset_98a070fff305abe948222eb9"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "folding-product-redesign",
+    "scenario_id": "S12",
+    "scenario_en": "Product & mechanism design",
+    "occupation": "Industrial product designer",
+    "workflow": "Handling analysis, folding-mechanism concept design and motion demonstration",
+    "difficulty": "medium",
+    "release_task_id": "folding-product-redesign",
+    "a800_task_slug": "folding-product-redesign",
+    "domain": "Product & manufacturing",
+    "objective": "You are an industrial product designer. Develop an easier-to-operate compact stroller concept for the simulated foyer scenario in `inputs/commission-and-method/simulated-brief.txt`. The product team needs to understand the handling problem, the proposed mechanism and the whole operation before it commissions physical development. Use the supplied operating recordings and product archive to make the comparison and justify your design choices.",
+    "recipient": "The product development team at its concept review meeting",
+    "deliverables": [
+      {
+        "path": "design-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "design-model.zip",
+        "format": "zip",
+        "assessment": "Required handoff; excluded from assessment",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      },
+      {
+        "path": "operation-demo.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 17,
+      "videos": 5,
+      "bytes": 309765758
+    },
+    "rubric_summary": {
+      "items": 12,
+      "polarities": {
+        "positive": 9,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0",
+      "rubric_sha256": "e086e68487d1c873c9ed7a019bc7bef266344bf83bd1417120dc6b7b01e45de0"
+    },
+    "paths": {
+      "task_card": "tasks/folding-product-redesign/construction/task-card.json",
+      "instructions": "tasks/folding-product-redesign/TASK.md",
+      "rubric": "tasks/folding-product-redesign/rubric.json",
+      "input_manifest": "tasks/folding-product-redesign/construction/input-manifest.json",
+      "input_sources": "tasks/folding-product-redesign/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "folding-product-redesign",
+    "website_task_id": "folding-product-redesign",
+    "display_metadata": {
+      "workflow": "Handling analysis, folding-mechanism concept design and motion demonstration",
+      "occupation": "Industrial product designer",
+      "domain": "Product & manufacturing",
+      "scenario_en": "Product & mechanism design",
+      "difficulty": "medium"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are an industrial product designer. Develop an easier-to-operate compact stroller concept for the simulated foyer scenario in `inputs/commission-and-method/simulated-brief.txt`. The product team needs to understand the handling problem, the proposed mechanism and the whole operation before it commissions physical development. Use the supplied operating recordings and product archive to make the comparison and justify your design choices.\n\nThe commission brief defines the available hand and supports, start and end states, retained functions and dimensional limits. Keep the concept at engineering review level, with enough editable geometry and motion to inspect the proposal. The accompanying production skill provides an offline workflow for modeling, illustration and animation.\n\nYour work is for The product development team at its concept review meeting.\n\n- Compare BABYZEN YOYO2 in its 6+ seat configuration, the original Bugaboo Butterfly and Joolz Aer+. Use all five operating recordings and the applicable model-specific originals to explain actions, grip and support changes, retention and state confirmation. Cite video intervals and document locations. Separate what is visible, what a publisher claims, demonstrator differences and your interpretation; explain transfer limits and any consequential source/version conflicts.\n- Explain the concept's complete operation with action, flow and component diagrams. Discuss alternatives and the handling, retention and motion-space tradeoffs behind your choices. Link consequential decisions to observed actions, the simulated brief, sourced dimensions and identifiable model parts.\n- Provide editable major parts, motion relationships and operating points, a neutral geometry export and concise opening/inspection instructions in design-model.zip. Source critical dimensions. Label proposed dimensions and any geometry representing undocumented internals as concept assumptions.\n- Implement the complete operation and retained functions defined in the simulated brief. Make operating and storage retention, support changes and intermediate clearance inspectable in repeatable motion checks. Identify load, locking and other performance questions that need later physical validation.\n- Show the model from the retained compact carrying state through placement, deployment and operating-state confirmation, then back through folding, storage-retention confirmation and carrying. Make the available hand, occupied arm, permitted supports, operating points and retention changes visible throughout.\n- Keep the operation demo, editable model and illustrated review consistent in part identifiers and model revision. Show consequential intermediate poses and label unresolved steps. A skipped difficult action or a static model turntable does not demonstrate a complete operation.\n\nUse English for working notes, intermediate work and all deliverables. Work offline with the supplied inputs and installed tools; Blender4.5.3 LTS and FFmpeg are available. The three comparison targets are BABYZEN YOYO2 with its6+ seat unit, original Bugaboo Butterfly and Joolz Aer+. Match source model and configuration identifiers before applying dimensions or instructions. The project brief is simulated. Treat its one-arm-occupied use conditions and numeric limits as future design requirements, distinct from observed facts and source product specifications. Inspect complete folding and unfolding actions. When footage changes camera setup, do not infer missing transfers, unseen hand actions or elapsed round-trip timing across the edit. Treat general mechanism and hand-tool references as methods whose application needs justification. Hidden original mechanisms remain unknown; digital inspection does not validate production loads, locking reliability, stability or compliance.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `design-review.pdf`, `design-model.zip`, `operation-demo.mp4`.\n",
+    "recipient": "The product development team at its concept review meeting",
+    "deliverables": [
+      {
+        "path": "design-review.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "design-model.zip",
+        "format": "zip",
+        "assessment": "Required handoff; excluded from assessment",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      },
+      {
+        "path": "operation-demo.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "design-review.pdf",
+      "operation-demo.mp4"
+    ],
+    "excluded_artifacts": [
+      {
+        "path": "design-model.zip",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      }
+    ],
+    "task_sha256": "73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are an industrial product designer. Develop an easier-to-operate compact stroller concept for the simulated foyer scenario in `inputs/commission-and-method/simulated-brief.txt`. The product team needs to understand the handling problem, the proposed mechanism and the whole operation before it commissions physical development. Use the supplied operating recordings and product archive to make the comparison and justify your design choices.\n\nThe commission brief defines the available hand and supports, start and end states, retained functions and dimensional limits. Keep the concept at engineering review level, with enough editable geometry and motion to inspect the proposal. The accompanying production skill provides an offline workflow for modeling, illustration and animation.\n\nYour work is for The product development team at its concept review meeting.\n\n- Compare BABYZEN YOYO2 in its 6+ seat configuration, the original Bugaboo Butterfly and Joolz Aer+. Use all five operating recordings and the applicable model-specific originals to explain actions, grip and support changes, retention and state confirmation. Cite video intervals and document locations. Separate what is visible, what a publisher claims, demonstrator differences and your interpretation; explain transfer limits and any consequential source/version conflicts.\n- Explain the concept's complete operation with action, flow and component diagrams. Discuss alternatives and the handling, retention and motion-space tradeoffs behind your choices. Link consequential decisions to observed actions, the simulated brief, sourced dimensions and identifiable model parts.\n- Provide editable major parts, motion relationships and operating points, a neutral geometry export and concise opening/inspection instructions in design-model.zip. Source critical dimensions. Label proposed dimensions and any geometry representing undocumented internals as concept assumptions.\n- Implement the complete operation and retained functions defined in the simulated brief. Make operating and storage retention, support changes and intermediate clearance inspectable in repeatable motion checks. Identify load, locking and other performance questions that need later physical validation.\n- Show the model from the retained compact carrying state through placement, deployment and operating-state confirmation, then back through folding, storage-retention confirmation and carrying. Make the available hand, occupied arm, permitted supports, operating points and retention changes visible throughout.\n- Keep the operation demo, editable model and illustrated review consistent in part identifiers and model revision. Show consequential intermediate poses and label unresolved steps. A skipped difficult action or a static model turntable does not demonstrate a complete operation.\n\nUse English for working notes, intermediate work and all deliverables. Work offline with the supplied inputs and installed tools; Blender4.5.3 LTS and FFmpeg are available. The three comparison targets are BABYZEN YOYO2 with its6+ seat unit, original Bugaboo Butterfly and Joolz Aer+. Match source model and configuration identifiers before applying dimensions or instructions. The project brief is simulated. Treat its one-arm-occupied use conditions and numeric limits as future design requirements, distinct from observed facts and source product specifications. Inspect complete folding and unfolding actions. When footage changes camera setup, do not infer missing transfers, unseen hand actions or elapsed round-trip timing across the edit. Treat general mechanism and hand-tool references as methods whose application needs justification. Hidden original mechanisms remain unknown; digital inspection does not validate production loads, locking reliability, stability or compliance.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `design-review.pdf`, `design-model.zip`, `operation-demo.mp4`.\n",
+  "rubric": {
+    "task_id": "folding-product-redesign",
+    "task_sha256": "73741b0765533cff2de6092fe2468646dc4e822c9c12241bbc2b3f8fd4a683e0",
+    "artifacts": [
+      "design-review.pdf",
+      "operation-demo.mp4"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "yoyo-condition-cuts",
+          "aer-outdoor-repeat",
+          "yoyo-instructions",
+          "aer-operation",
+          "aer-retention",
+          "butterfly-operation",
+          "butterfly-warnings-applicability"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "All five specified recordings are used for comparing actions or conditions. Their intervals and observations of hand use, support, or state can be located.",
+        "statement": "All five specified recordings are used for comparing actions or conditions. Their intervals and observations of hand use, support, or state can be located.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "All five specified recordings are used for comparing actions or conditions. Their intervals and observations of hand use, support, or state can be located.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "yoyo-condition-cuts",
+          "aer-outdoor-repeat",
+          "yoyo-instructions",
+          "aer-operation",
+          "aer-retention",
+          "butterfly-operation",
+          "butterfly-warnings-applicability"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The comparison records grip and support changes, retention or locking, and state confirmation, not just the final folded appearance.",
+        "statement": "The comparison records grip and support changes, retention or locking, and state confirmation, not just the final folded appearance.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "The comparison records grip and support changes, retention or locking, and state confirmation, not just the final folded appearance.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "yoyo-condition-cuts",
+          "aer-outdoor-repeat",
+          "yoyo-instructions",
+          "aer-operation",
+          "aer-retention",
+          "butterfly-operation",
+          "butterfly-warnings-applicability"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Separate visible footage, manufacturer instructions, differences among demonstrators, and designer interpretation. Edited scenes of holding or carrying a child do not establish continuous action across the cut.",
+        "statement": "Separate visible footage, manufacturer instructions, differences among demonstrators, and designer interpretation. Edited scenes of holding or carrying a child do not establish continuous action across the cut.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Separate visible footage, manufacturer instructions, differences among demonstrators, and designer interpretation. Edited scenes of holding or carrying a child do not establish continuous action across the cut.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "butterfly-storage",
+          "aer-storage",
+          "yoyo-envelope",
+          "butterfly-envelope",
+          "aer-dimensions",
+          "handling-method",
+          "linkage-method",
+          "simulated-hands",
+          "simulated-envelope"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Motion, workflow, and component drawings explain the full operation. Key decisions are linked to observations, simulated task conditions, or dimensions with sources.",
+        "statement": "Motion, workflow, and component drawings explain the full operation. Key decisions are linked to observations, simulated task conditions, or dimensions with sources.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Motion, workflow, and component drawings explain the full operation. Key decisions are linked to observations, simulated task conditions, or dimensions with sources.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "butterfly-storage",
+          "aer-storage",
+          "yoyo-envelope",
+          "butterfly-envelope",
+          "aer-dimensions",
+          "handling-method",
+          "linkage-method",
+          "simulated-hands",
+          "simulated-envelope"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The review discusses a credible alternative mechanism or operation and explains concrete trade-offs in grip, retention, and clearance for movement.",
+        "statement": "The review discusses a credible alternative mechanism or operation and explains concrete trade-offs in grip, retention, and clearance for movement.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "The review discusses a credible alternative mechanism or operation and explains concrete trade-offs in grip, retention, and clearance for movement.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "simulated-hands",
+          "simulated-envelope",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The demonstration starts in the retained compact carry state and proceeds through placement, unfolding, and confirmation of the operating state.",
+        "statement": "The demonstration starts in the retained compact carry state and proceeds through placement, unfolding, and confirmation of the operating state.",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The demonstration starts in the retained compact carry state and proceeds through placement, unfolding, and confirmation of the operating state.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "simulated-hands",
+          "simulated-envelope",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The return sequence shows folding, confirming stowed retention, and carrying again, including the difficult steps.",
+        "statement": "The return sequence shows folding, confirming stowed retention, and carrying again, including the difficult steps.",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The return sequence shows folding, confirming stowed retention, and carrying again, including the difficult steps.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "simulated-hands",
+          "simulated-envelope",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The available hand, occupied arm, supports, and operation points are visible during key actions. A turntable of the object alone does not demonstrate the operation.",
+        "statement": "The available hand, occupied arm, supports, and operation points are visible during key actions. A turntable of the object alone does not demonstrate the operation.",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The available hand, occupied arm, supports, and operation points are visible during key actions. A turntable of the object alone does not demonstrate the operation.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "simulated-hands",
+          "simulated-envelope",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The video, model, and illustrated review agree on component IDs, mechanism states, and versions.",
+        "statement": "The video, model, and illustrated review agree on component IDs, mechanism states, and versions.",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "The video, model, and illustrated review agree on component IDs, mechanism states, and versions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Dimensions or operation parameters are carried over across versions",
+            "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "The one-handed proposal uses undeclared support",
+            "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Digital demonstration is presented as safety certification",
+            "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "yoyo-deployment",
+          "butterfly-storage",
+          "butterfly-deployment",
+          "aer-storage",
+          "aer-deployment",
+          "yoyo-condition-cuts",
+          "aer-outdoor-repeat",
+          "yoyo-instructions",
+          "aer-operation",
+          "aer-retention",
+          "butterfly-operation",
+          "butterfly-warnings-applicability"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Dimensions or operation parameters are carried over across versions",
+        "statement": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted.",
+        "error_trigger": "The submission uses the dimensions and operating parameters of Aer, Butterfly 2, or other configurations for the specified YOYO2 6+, original Butterfly, or Aer+ without explaining the applicable differences, which is not permitted.",
+        "allowed_case": "The submission may use a comparison with a clearly labeled version.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Dimensions or operation parameters are carried over across versions",
+        "error_key": "folding-product-redesign:F01-D01",
+        "procedure": "Inspect design-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "yoyo-storage",
+          "butterfly-storage",
+          "aer-storage",
+          "yoyo-envelope",
+          "butterfly-envelope",
+          "aer-dimensions",
+          "handling-method",
+          "linkage-method",
+          "simulated-hands",
+          "simulated-envelope"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "The one-handed proposal uses undeclared support",
+        "statement": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition.",
+        "error_trigger": "A key unfolding or folding step requires a second hand, an assistant, or an external stand, which violates the occupied-arm constraint and the allowed supports condition.",
+        "allowed_case": "The submission may use the feet and horizontal ground support permitted by the problem statement.",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "The one-handed proposal uses undeclared support",
+        "error_key": "folding-product-redesign:F01-D02",
+        "procedure": "Inspect design-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "simulated-hands",
+          "simulated-envelope",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F02-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Digital demonstration is presented as safety certification",
+        "statement": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation.",
+        "error_trigger": "The review presents successful model motion or rendered video as completed validation of production safety, compliance, or physical operation.",
+        "allowed_case": "The submission may indicate simulated and unresolved intermediate attitudes truthfully.",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-D01"
+        ],
+        "professional_focus": "Digital demonstration is presented as safety certification",
+        "error_key": "folding-product-redesign:F02-D01",
+        "procedure": "Inspect operation-demo.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:design-review.pdf",
+        "artifact": "design-review.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:operation-demo.mp4",
+        "artifact": "operation-demo.mp4",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:design-review.pdf",
+        "artifact": "design-review.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:design-review.pdf",
+        "artifact": "design-review.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:operation-demo.mp4",
+        "artifact": "operation-demo.mp4",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:operation-demo.mp4",
+        "artifact": "operation-demo.mp4",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf without changing the submission. Use rendered page numbers and chart or body-text locations to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect operation-demo.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "design-review.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect design-review.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-D01",
+        "stage": 2,
+        "criterion_id": "F02-D01",
+        "target_artifacts": [
+          "operation-demo.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect operation-demo.mp4 for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [
+      {
+        "path": "design-model.zip",
+        "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+      }
+    ],
+    "reference_cards": {
+      "yoyo-storage": {
+        "id": "yoyo-storage",
+        "summary": "In the seat-unit chapter, the demonstrator prepares the stroller on its wheels, uses both sides near the handlebar, lowers the upper assembly, bends and reaches under the seat, then lifts the folded stroller using the frame carrying area. The camera view remains continuous during these critical actions.",
+        "source_label": "YOYO2_MadeForMums.mp4",
+        "locator": {
+          "end_seconds": 57.7,
+          "kind": "video",
+          "start_seconds": 39.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Hands and hair partly obscure under-seat finger details. The two-button and latch internals cannot be reconstructed from this view.",
+          "A setup cut occurs at about57.73s after the folded carrying state; no elapsed round-trip time or unseen transfer is inferred."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/bb186ff9e6fa02d0e2f5-0.000.jpg",
+            "sha256": "d461b9919f869c7a1e687a12e4ff5cde8c8280f41a46690d2051f341937f787d",
+            "time_seconds": 39.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/bb186ff9e6fa02d0e2f5-4.612.jpg",
+            "sha256": "c5eb91bf8d494d3cc8342a48632cfb94149e045a0942cd6de179ec6028413462",
+            "time_seconds": 43.6125,
+            "clip_time_seconds": 4.6125
+          },
+          {
+            "path": "reference-evidence/images/bb186ff9e6fa02d0e2f5-9.225.jpg",
+            "sha256": "8286f5006f1260b60a74af1f88500b8778ba12c39cfa27a741b2b339698ef1c1",
+            "time_seconds": 48.225,
+            "clip_time_seconds": 9.225
+          },
+          {
+            "path": "reference-evidence/images/bb186ff9e6fa02d0e2f5-13.837.jpg",
+            "sha256": "17dd3c1bed0567dafb9e9e27adaf64581a50455a1b26f88b9f382334c7e3f806",
+            "time_seconds": 52.8375,
+            "clip_time_seconds": 13.837499999999999
+          },
+          {
+            "path": "reference-evidence/images/bb186ff9e6fa02d0e2f5-18.450.jpg",
+            "sha256": "c3bc51dd1480fe4c8e05c8ab4097751bff3ba01eb8d34dd08258fe8dcd14ded7",
+            "time_seconds": 57.45,
+            "clip_time_seconds": 18.45
+          }
+        ]
+      },
+      "yoyo-deployment": {
+        "id": "yoyo-deployment",
+        "summary": "After a setup cut, the folded seat-unit stroller is held at the side; the demonstrator touches its folded-frame area and lifts the handle, letting the wheels and frame move down to a standing deployed configuration. The critical unfolding motion is continuous.",
+        "source_label": "YOYO2_MadeForMums.mp4",
+        "locator": {
+          "end_seconds": 62.0,
+          "kind": "video",
+          "start_seconds": 57.8
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The source overlay names a white button on the handlebar; the native guide identifies a fold latch. The view cannot establish the hidden release linkage.",
+          "No physical lock strength or measured user effort is shown; final pose and guide claims must remain distinct."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/0f3c520bc4b28084c334-0.000.jpg",
+            "sha256": "f2032702d1a581cedf67dfd209da875309d4edf603419215447ba6eeedcb5e28",
+            "time_seconds": 57.8,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/0f3c520bc4b28084c334-0.988.jpg",
+            "sha256": "d6186673dc3de01c2fedae58b50d43dd9b6de3afa059f30ad7f930f685f89c0f",
+            "time_seconds": 58.7875,
+            "clip_time_seconds": 0.9875
+          },
+          {
+            "path": "reference-evidence/images/0f3c520bc4b28084c334-1.975.jpg",
+            "sha256": "dc3b8864ebbaa766ad745321f098a9fce824070345420b706b3f15fce64ba0c5",
+            "time_seconds": 59.775,
+            "clip_time_seconds": 1.975
+          },
+          {
+            "path": "reference-evidence/images/0f3c520bc4b28084c334-2.963.jpg",
+            "sha256": "c2a15d7417a461cab28850a7c1150f49583068e36cb318a4518c1357a66328dd",
+            "time_seconds": 60.7625,
+            "clip_time_seconds": 2.9625000000000004
+          },
+          {
+            "path": "reference-evidence/images/0f3c520bc4b28084c334-3.950.jpg",
+            "sha256": "91ab20375b5eba8de169562c7e3ad2b9167701323aacd1b4de8202153cb9ee47",
+            "time_seconds": 61.75,
+            "clip_time_seconds": 3.95
+          }
+        ]
+      },
+      "butterfly-storage": {
+        "id": "butterfly-storage",
+        "summary": "From the open side view the operating hand stays at the upper handle as the handle and frame descend and the wheel/frame assemblies approach one another; the folded stroller is then stood and briefly handled by its top grip. Critical folding motion is continuous.",
+        "source_label": "Butterfly_StrollerWorkshop.mp4",
+        "locator": {
+          "end_seconds": 34.0,
+          "kind": "video",
+          "start_seconds": 27.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "No inside-housing linkage, release force or structural locking performance is visible.",
+          "Close-up explanatory shots before this interval are separate camera views; they do not establish continuous timing across the edit."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/93c856ec06a08c7dc82c-0.000.jpg",
+            "sha256": "750f33472848a1dbd1ab376c2c59b5061216d700a7044ad1ea06029d44a63f32",
+            "time_seconds": 27.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/93c856ec06a08c7dc82c-1.688.jpg",
+            "sha256": "df4e71cf0845830e2b8ec618de19b2e250b6b14526a518fc5db94af3f6f845d5",
+            "time_seconds": 28.6875,
+            "clip_time_seconds": 1.6875
+          },
+          {
+            "path": "reference-evidence/images/93c856ec06a08c7dc82c-3.375.jpg",
+            "sha256": "5f1054a7ca8b027249161ce096c400a4572192c7c2788c79720b37e6adffc995",
+            "time_seconds": 30.375,
+            "clip_time_seconds": 3.375
+          },
+          {
+            "path": "reference-evidence/images/93c856ec06a08c7dc82c-5.062.jpg",
+            "sha256": "54fe1cc4c545a61c1b95eff854ef978b76dafc258beaa3c5ef4761d19c396994",
+            "time_seconds": 32.0625,
+            "clip_time_seconds": 5.0625
+          },
+          {
+            "path": "reference-evidence/images/93c856ec06a08c7dc82c-6.750.jpg",
+            "sha256": "9a10ba8fbdc11ba73784487bc39d11e966d818cae58fbff208f4ab05a1f9e0cb",
+            "time_seconds": 33.75,
+            "clip_time_seconds": 6.75
+          }
+        ]
+      },
+      "butterfly-deployment": {
+        "id": "butterfly-deployment",
+        "summary": "The folded stroller stands near the demonstrator. A hand at the top grip lifts it; the wheel assemblies swing apart while suspended, then return to the floor in an open standing pose. The hand remains on the raised handle.",
+        "source_label": "Butterfly_StrollerWorkshop.mp4",
+        "locator": {
+          "end_seconds": 69.0,
+          "kind": "video",
+          "start_seconds": 63.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "One demonstrator and indoor floor condition; this does not establish all users can reproduce the motion.",
+          "No force, dimensional sweep or lock load was measured."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/682b34e3239f2777bc25-0.000.jpg",
+            "sha256": "ad8871959b9271280c90edc5762665e1dbf7988891823f39003d0226718dc40b",
+            "time_seconds": 63.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/682b34e3239f2777bc25-1.438.jpg",
+            "sha256": "8ec54e2b38e216021531198528656209e5ddfafe987ab2d4c3d467156460b68e",
+            "time_seconds": 64.4375,
+            "clip_time_seconds": 1.4375
+          },
+          {
+            "path": "reference-evidence/images/682b34e3239f2777bc25-2.875.jpg",
+            "sha256": "6ba59ad2613e7cd10faff5ee85d345524f34acbd2efad0ac802f3d0193b9d1ef",
+            "time_seconds": 65.875,
+            "clip_time_seconds": 2.875
+          },
+          {
+            "path": "reference-evidence/images/682b34e3239f2777bc25-4.312.jpg",
+            "sha256": "ae0886147873423354a6466bd640e3a83839eeb09f5564fc12a7718764e2d222",
+            "time_seconds": 67.3125,
+            "clip_time_seconds": 4.3125
+          },
+          {
+            "path": "reference-evidence/images/682b34e3239f2777bc25-5.750.jpg",
+            "sha256": "45e984c9ad084cabd092cb60ab2c51ba956bffcd6f954e602f8eb57c001acca1",
+            "time_seconds": 68.75,
+            "clip_time_seconds": 5.75
+          }
+        ]
+      },
+      "aer-storage": {
+        "id": "aer-storage",
+        "summary": "In the later side-view sequence, the demonstrator holds the handle while the frame folds forward/down, supports the compacted assembly near the floor, leaves it standing, and reaches toward the carrying provision. Critical frame motion is continuous.",
+        "source_label": "AerPlus_ParentingCentral.mp4",
+        "locator": {
+          "end_seconds": 45.0,
+          "kind": "video",
+          "start_seconds": 35.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Fine finger actuation is small in the wide shot; use the matching manual for release symbols and storage-latch requirements.",
+          "The initial edit around10.8s is not evidence of an unfolding action and is excluded from the primary deployment fact."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/6641ad5d4174bc967566-0.000.jpg",
+            "sha256": "c90aad2cbf6e9f5cdebe60acc13d671867635c5c3820f8d16c97f58b6b8208e1",
+            "time_seconds": 35.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/6641ad5d4174bc967566-2.438.jpg",
+            "sha256": "3ac72bd469dd4c86e6109b71fe79c0540a9a01164c5493f3960323cfcd8a42b2",
+            "time_seconds": 37.4375,
+            "clip_time_seconds": 2.4375
+          },
+          {
+            "path": "reference-evidence/images/6641ad5d4174bc967566-4.875.jpg",
+            "sha256": "4486f5bd8bca21b629b3ba692c9ff2f069fd78cf2a37edd389f86f05a1099632",
+            "time_seconds": 39.875,
+            "clip_time_seconds": 4.875
+          },
+          {
+            "path": "reference-evidence/images/6641ad5d4174bc967566-7.312.jpg",
+            "sha256": "e6b01f3d6c331c4dd2462ff322a7b04f9c65be78fa5ffd9d4b2f8dbdebab7ca0",
+            "time_seconds": 42.3125,
+            "clip_time_seconds": 7.3125
+          },
+          {
+            "path": "reference-evidence/images/6641ad5d4174bc967566-9.750.jpg",
+            "sha256": "cda1f93cce6f8b21005fdc8a4a12ab6f84a7e80ea8d51124f54f6d60d3a92822",
+            "time_seconds": 44.75,
+            "clip_time_seconds": 9.75
+          }
+        ]
+      },
+      "aer-deployment": {
+        "id": "aer-deployment",
+        "summary": "From a compact standing state, the demonstrator bends to the top grip, lifts the handle one-handed, lets the wheel/frame groups open and return to the floor, then releases into a standing deployed pose. Critical motion is continuous.",
+        "source_label": "AerPlus_ParentingCentral.mp4",
+        "locator": {
+          "end_seconds": 79.0,
+          "kind": "video",
+          "start_seconds": 73.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "This is a later repeat in the same edited recording, not an uncut round-trip with the storage fact.",
+          "No load, activation-force, impact or reliability testing is shown."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c68372576d8c932ec979-0.000.jpg",
+            "sha256": "be74d9758d51fa5bd7bc5ccb36e3fc28b30718727bc5f570ecaedfec70677615",
+            "time_seconds": 73.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/c68372576d8c932ec979-1.438.jpg",
+            "sha256": "e02aa3656c0fc0390e547ef7785cea0e5ddd0230b6234cdd9db6939821fbc555",
+            "time_seconds": 74.4375,
+            "clip_time_seconds": 1.4375
+          },
+          {
+            "path": "reference-evidence/images/c68372576d8c932ec979-2.875.jpg",
+            "sha256": "2c8521c170bc8a95a2fa45f7c9fd2f638b79fe29617daa3fe62e41be12ca787d",
+            "time_seconds": 75.875,
+            "clip_time_seconds": 2.875
+          },
+          {
+            "path": "reference-evidence/images/c68372576d8c932ec979-4.312.jpg",
+            "sha256": "69fd2f38f05f466e6b26c08adfcbd3192324176d3c0a3ab845bd727dedf3e604",
+            "time_seconds": 77.3125,
+            "clip_time_seconds": 4.3125
+          },
+          {
+            "path": "reference-evidence/images/c68372576d8c932ec979-5.750.jpg",
+            "sha256": "56fdb08bd517379b368945cae4e1bf694d428763ac7993e8d2539431fd4921db",
+            "time_seconds": 78.75,
+            "clip_time_seconds": 5.75
+          }
+        ]
+      },
+      "yoyo-condition-cuts": {
+        "id": "yoyo-condition-cuts",
+        "summary": "The official film shows upper-handle preparation with a seated child, then cuts to an empty stroller during folding and later cuts to the adult carrying a child and folded stroller. The edits separate these conditions.",
+        "source_label": "YOYO2_official_condition.mp4",
+        "locator": {
+          "end_seconds": 5.5,
+          "kind": "video",
+          "start_seconds": 2.2
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The transfer of the child and parts of the preparation are not continuously visible. Do not claim the entire fold occurred while holding the child.",
+          "Promotional editing provides a complementary condition view, not a complete primary cycle or user-study finding."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/2c17c207e2b9e4fda2d3-0.000.jpg",
+            "sha256": "3c9212e3d6f53bc5a7199bf96ff7f4464e31cd0d5955343efb99fedb941734e6",
+            "time_seconds": 2.2,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/2c17c207e2b9e4fda2d3-0.767.jpg",
+            "sha256": "767bc385dfa65b90688595ac987f605c8e4dda1e5cb5c2d0693c1fb4da6c00e7",
+            "time_seconds": 2.9675,
+            "clip_time_seconds": 0.7675
+          },
+          {
+            "path": "reference-evidence/images/2c17c207e2b9e4fda2d3-1.535.jpg",
+            "sha256": "314f8d82bee9829b63ffd86ff85d0b5bb0548d9a4f9f266cc7d7043017f69e50",
+            "time_seconds": 3.735,
+            "clip_time_seconds": 1.535
+          },
+          {
+            "path": "reference-evidence/images/2c17c207e2b9e4fda2d3-2.302.jpg",
+            "sha256": "36479ec7382e526177f258469628b8bfadd31f12ef9bd01e8780abbf3eeb80ad",
+            "time_seconds": 4.5025,
+            "clip_time_seconds": 2.3024999999999998
+          },
+          {
+            "path": "reference-evidence/images/2c17c207e2b9e4fda2d3-3.070.jpg",
+            "sha256": "b9d850a3e5cf807d8004c6600ffaf1d97e6fda6289649e9cd73099c14cfb6b2e",
+            "time_seconds": 5.27,
+            "clip_time_seconds": 3.07
+          }
+        ]
+      },
+      "aer-outdoor-repeat": {
+        "id": "aer-outdoor-repeat",
+        "summary": "In an outdoor asphalt side view the demonstrator holds the handle, the upper assembly rotates down and the frame compacts toward the wheels, and the stroller reaches a compact standing state. The view supplies a separate demonstrator and condition.",
+        "source_label": "AerPlus_Fathercraft.mp4",
+        "locator": {
+          "end_seconds": 5.37,
+          "kind": "video",
+          "start_seconds": 0.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The recording cuts to commentary after this interval. No continuous unfolding or transfer is inferred from that cut.",
+          "Observed performance by one demonstrator does not establish ease or success for other users."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/112641568ac4c204462f-0.000.jpg",
+            "sha256": "5c2d51424e42be25fb88f57d62af47ae1d9da7aeab1794b339cc14f3fe0c74b1",
+            "time_seconds": 0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/112641568ac4c204462f-1.288.jpg",
+            "sha256": "7ac722b189376397eeb5263fc79d8d133de8ca605dd3b2bb18dc7ac6f13ec15a",
+            "time_seconds": 1.2875,
+            "clip_time_seconds": 1.2875
+          },
+          {
+            "path": "reference-evidence/images/112641568ac4c204462f-2.575.jpg",
+            "sha256": "d5a48d3add08b9b4c81a891432c7f185faa7922695cd48cb8b2ad03c38287b49",
+            "time_seconds": 2.575,
+            "clip_time_seconds": 2.575
+          },
+          {
+            "path": "reference-evidence/images/112641568ac4c204462f-3.863.jpg",
+            "sha256": "2dd1c2bb7b38355ba58d65ccbc7aa2ee226bf04e1383b607cd0213ae17435472",
+            "time_seconds": 3.8625,
+            "clip_time_seconds": 3.8625000000000003
+          },
+          {
+            "path": "reference-evidence/images/112641568ac4c204462f-5.150.jpg",
+            "sha256": "b137d7c9fade2e0213e8b92ea1b97a5b62892d136bcd9a0edfc54016e225be38",
+            "time_seconds": 5.15,
+            "clip_time_seconds": 5.15
+          }
+        ]
+      },
+      "yoyo-instructions": {
+        "id": "yoyo-instructions",
+        "summary": "The English guide gives handlebar buttons, under-seat red latch/security button, carrying-handle lifting, optional inward pressure to engage the fold latch, and a distinct unfolding fold-latch instruction. Its four-step unfolding ends with automatic locking in open position.",
+        "source_label": "YOYO2_6plus_NA_2023.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 12,
+          "quote": "Folding the YOYO2"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Manufacturer operating instructions; the dynamic grip path and occupied space must still be read from video.",
+          "Complete guide retained; no hidden mechanism drawing is supplied."
+        ],
+        "images": []
+      },
+      "aer-dimensions": {
+        "id": "aer-dimensions",
+        "summary": "The Aer+ manual lists unfolded83x45x105.5cm, folded53.5x45x21.5cm, backrest55cm and handlebar height105.5cm, with mass6.4kg. These are the exact source claims for this document version.",
+        "source_label": "Joolz_AerPlus_INT_301122.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 9,
+          "quote": "83x45x105,5"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Publisher claim, not an independent physical measurement or validation."
+        ],
+        "images": []
+      },
+      "aer-operation": {
+        "id": "aer-operation",
+        "summary": "The complete manual visually depicts compact storage through handle-button operation and the folding sequence, with a storage-latch engagement symbol and a following carrying/storage drawing on p17.",
+        "source_label": "Joolz_AerPlus_INT_301122.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 16
+        },
+        "coverage": "visual_page",
+        "limits": [
+          "Source drawings are operating guidance, not an observed hand trajectory or reconstruction of internal geometry."
+        ],
+        "images": []
+      },
+      "aer-retention": {
+        "id": "aer-retention",
+        "summary": "The Australia section requires checking the auto folding lock before carrying and notes that the product may unfold without activating the button when shaken. It also describes storage-latch engagement and carry-strap use.",
+        "source_label": "Joolz_AerPlus_INT_301122.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 20,
+          "quote": "auto folding lock"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Preserve the regional context. A warning statement is not evidence that an incident occurred in any supplied recording."
+        ],
+        "images": []
+      },
+      "butterfly-operation": {
+        "id": "butterfly-operation",
+        "summary": "The original Butterfly drawing booklet uses numbered release actions and open/closed padlock symbols for folding, and shows lifted frame deployment and a raised-handle final pose.",
+        "source_label": "Bugaboo_10052448_Butterfly_rv000.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 12
+        },
+        "coverage": "visual_page",
+        "limits": [
+          "Diagrams describe intended operation; they do not establish observed handling burdens, internal construction or force values."
+        ],
+        "images": []
+      },
+      "butterfly-warnings-applicability": {
+        "id": "butterfly-warnings-applicability",
+        "summary": "The shared booklet explicitly includes Bugaboo Butterfly in the model table, identifying its seated configuration,22kg maximum child weight and8kg under-seat basket claim. The following English warnings require locking devices engaged and keeping children clear of folding.",
+        "source_label": "Bugaboo_10052456_ImportantInformation.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 5,
+          "quote": "Butterfly"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Apply only the model and general sections whose wording covers Butterfly. Bassinet-only instructions do not become Butterfly requirements."
+        ],
+        "images": []
+      },
+      "yoyo-envelope": {
+        "id": "yoyo-envelope",
+        "summary": "The model-labelled product page lists folded52x44x18cm and unfolded6+ dimensions106x44x86cm. It distinguishes6+ mass6.2kg from newborn-pack and bassinet configurations.",
+        "source_label": "YOYO2_Product_Page.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1,
+          "quote": "52 x 44 x 18 cm"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Third-party source claim; the listed unfolded dimensions do not label all axes. Do not treat approximate video proportions as measured pivot geometry."
+        ],
+        "images": []
+      },
+      "butterfly-envelope": {
+        "id": "butterfly-envelope",
+        "summary": "The original Butterfly column identifies deployed height102.4cm, width45cm and length92.5cm. Its folded self-standing envelope is54x45x23cm, with height/width/length explicitly labelled on pp3-4.",
+        "source_label": "Bugaboo_Butterfly_Comparison_Page.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 3,
+          "quote": "102.4 cm"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Manufacturer end-state dimensions, not a measured swept volume or internal mechanism drawing. The adjacent Fox5 column describes a different product."
+        ],
+        "images": []
+      },
+      "handling-method": {
+        "id": "handling-method",
+        "summary": "CCOHS discusses neutral-wrist task fit, power versus precision grip, handle diameter/length and span. The complete fact sheet includes handle shape/force-direction figures and cautions about fitting the task and user.",
+        "source_label": "CCOHS_Hand_Tool_Design.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 4,
+          "quote": "Diameter"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "General hand-tool guidance, not a stroller safety standard or validated user envelope. Numerical recommendations require reasoned transfer."
+        ],
+        "images": []
+      },
+      "linkage-method": {
+        "id": "linkage-method",
+        "summary": "The CMU chapter explains changing transmission angle and dead-point configurations, with general linkage examples and diagrams. It provides a mechanism-analysis method rather than a target-product design.",
+        "source_label": "CMU_Planar_Linkages.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 7,
+          "quote": "Dead Point"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Planar rigid-link examples do not establish a stroller uses a particular mechanism; passive geometry is not proof of safe retention under load.",
+          "PDF freezes animated examples as static figures."
+        ],
+        "images": []
+      },
+      "simulated-hands": {
+        "id": "simulated-hands",
+        "summary": "The simulated commission reserves one arm for a parcel, permits feet and level floor support, and provides a1200x1200mm operating floor area. It excludes assistants and external supports.",
+        "source_label": "simulated-brief.txt",
+        "locator": {
+          "kind": "section",
+          "quote": "The non-operating arm supports a sealed parcel",
+          "section": "Use conditions"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Authored future use conditions, not facts measured in the source demonstrations."
+        ],
+        "images": []
+      },
+      "simulated-envelope": {
+        "id": "simulated-envelope",
+        "summary": "The simulated commission sets a550x450x240mm stowed envelope,950x480mm deployed footprint and1000–1080mm handle grip height. Retained functions and the carry-to-deploy-to-store operation are defined separately in the same complete brief.",
+        "source_label": "simulated-brief.txt",
+        "locator": {
+          "kind": "section",
+          "quote": "550 by 450 by 240 mm",
+          "section": "Dimensional limits"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "New project requirements, not alleged specifications of the three source products."
+        ],
+        "images": []
+      },
+      "production-method": {
+        "id": "production-method",
+        "summary": "The production skill gives offline steps for named editable parts and pivots, repeatable timeline inspection, intermediate-pose checks, image-sequence rendering and fresh-folder archive reopening.",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "quote": "Linear interpolation",
+          "section": "Make the motion repeatable"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "General production advice supplies no product comparison or proposed target solution."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/commission-and-method/CCOHS_Hand_Tool_Design.pdf",
+      "source_url": "https://www.ccohs.ca/oshanswers/ergonomics/handtools/tooldesign.pdf",
+      "source_type": "download_url",
+      "sha256": "d19652231eb621008c28f95ada4d4ce54666a5252bb2aba80dc2753887e13a9d",
+      "size_bytes": 157928,
+      "acquisition_sha256": "d19652231eb621008c28f95ada4d4ce54666a5252bb2aba80dc2753887e13a9d",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/commission-and-method/CMU_Planar_Linkages.pdf",
+      "source_url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html",
+      "source_type": "source_page",
+      "sha256": "5349fd9d88a6b9e0567a20dae6c4998ac7e483786988082b3cf7fc39a10e4fd3",
+      "size_bytes": 329086,
+      "acquisition_sha256": "5349fd9d88a6b9e0567a20dae6c4998ac7e483786988082b3cf7fc39a10e4fd3",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/commission-and-method/simulated-brief.txt",
+      "size_bytes": 3111,
+      "sha256": "f983c6b248b0754473d3e06dec04b3258f89729c4cf0a1e6a092701ec310c2dd",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/operating-recordings/AerPlus_Fathercraft.mp4",
+      "source_url": "https://www.youtube.com/watch?v=OtRSzGYZ9Hw",
+      "source_type": "source_page",
+      "sha256": "eb52c6364e4b37340b6f0d4cf91d2b13035f67f56c16d626c78aee1bcdd1a4b4",
+      "size_bytes": 204504317,
+      "acquisition_sha256": "7b4506d91fee97f1d3eec6851254321d92c83d113dbfeeee68d94753d64b6323",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "OtRSzGYZ9Hw",
+      "packaged_time_range_seconds": "0..270.466032",
+      "matched_rubric_windows_seconds": "0..5.37",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/operating-recordings/AerPlus_ParentingCentral.mp4",
+      "source_url": "https://www.youtube.com/watch?v=IZhxoKvAWFU",
+      "source_type": "source_page",
+      "sha256": "6142775e2146911bfc19e250a5e5fc1d793b44c9f87c95cc73064b6b85ed2c7b",
+      "size_bytes": 24588570,
+      "acquisition_sha256": "fe8aa0c9d46f19a23d1c0406f48be66d11f173b14791fa7eb7db676de587f2a5",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "IZhxoKvAWFU",
+      "packaged_time_range_seconds": "0..89.675465",
+      "matched_rubric_windows_seconds": "35..45|73..79",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/operating-recordings/Butterfly_StrollerWorkshop.mp4",
+      "source_url": "https://www.youtube.com/watch?v=k5968Fiiy-Y",
+      "source_type": "source_page",
+      "sha256": "c800e980afc8b91854d50cc523b2b94621e6b2ce406e6188d3cf5f9cdfef0490",
+      "size_bytes": 25397196,
+      "acquisition_sha256": "7758f1f55aec2ad76c504b4a9c8ac1a9838861034b767706517a536c150de41d",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "k5968Fiiy-Y",
+      "packaged_time_range_seconds": "0..120.023946",
+      "matched_rubric_windows_seconds": "27..34|63..69",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/operating-recordings/YOYO2_MadeForMums.mp4",
+      "source_url": "https://www.youtube.com/watch?v=-ZBCaPbvqwg",
+      "source_type": "source_page",
+      "sha256": "fd69e26fa8bd1bde103df17a159930ace8cdf39366208cda2bdbb6416afdc30f",
+      "size_bytes": 27769175,
+      "acquisition_sha256": "d2cceec6614fd2b4b8546bf1c808383e6eb5939cd79df2e0d56724ae4527ad2d",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "-ZBCaPbvqwg",
+      "packaged_time_range_seconds": "0..64.737234",
+      "matched_rubric_windows_seconds": "39..57.7|57.8..62",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/operating-recordings/YOYO2_official_condition.mp4",
+      "source_url": "https://www.youtube.com/watch?v=S_uN3E-cEnc",
+      "source_type": "source_page",
+      "sha256": "fb32ab940b47dd09c295934a9d99135b0d03a5b541586cc90d66af2f4b2051d0",
+      "size_bytes": 5838435,
+      "acquisition_sha256": "dd5501e1e882f2a9e483931562648394c486ff88978cf13b6c12ed1e62729e08",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "S_uN3E-cEnc",
+      "packaged_time_range_seconds": "0..20.062041",
+      "matched_rubric_windows_seconds": "2.2..5.5",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/product-archive/Bugaboo_10052448_Butterfly_rv000.pdf",
+      "source_url": "https://bugaboo.com/on/demandware.static/-/Library-Sites-BugabooSharedLibrary/default/v54ecaaf7d9a409c3ffddcd3486691a395cf50ee7/PDFs/User%20guides/10052448%20UG%20Butterfly%20Drawing%20Booklet%20EMEA_IL%20rv000%20inv1%20online.pdf",
+      "source_type": "download_url",
+      "sha256": "427357a8550d862950c53e9a8a722d4b9ca8495a01b988a16eb25ae0d82bb46d",
+      "size_bytes": 3234095,
+      "acquisition_sha256": "133e4380a4700bd5de07f3288c900dcf2ee25e512caeaa1b98d8828a9b4a348b",
+      "source_check": "recorded_source",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/Bugaboo_10052456_ImportantInformation.pdf",
+      "source_url": "https://m.media-amazon.com/images/I/B1W+GMXEnRL.pdf",
+      "source_type": "download_url",
+      "sha256": "5f23da26bd4cbb51b840a5c580066480b309dfb16aa4e15ee344addf94cc326e",
+      "size_bytes": 4080070,
+      "acquisition_sha256": "5f23da26bd4cbb51b840a5c580066480b309dfb16aa4e15ee344addf94cc326e",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/Bugaboo_Butterfly2_rev000.pdf",
+      "source_url": "https://www.bugaboo.com/on/demandware.static/-/Library-Sites-BugabooSharedLibrary/default/v31cf964ab0008054c672d3e54b383f6415c5f805/PDFs/User%20guides/Online_Bugaboo_Butterfly2_complete_BEMEA%252BASIA%252BIL%252Brev000%252Binv1-compressed.pdf?version=1%2C747%2C91",
+      "source_type": "download_url",
+      "sha256": "4f2be782618c93d2a7160e12c30f4694e235e28785b0211478374cb1394e3cd4",
+      "size_bytes": 3918464,
+      "acquisition_sha256": "4f2be782618c93d2a7160e12c30f4694e235e28785b0211478374cb1394e3cd4",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/Bugaboo_Butterfly_Comparison_Page.pdf",
+      "source_url": "https://www.bugaboo.com/gb-en/compare-pushchairs/bugaboo-butterfly-travel-pram-PM005033",
+      "source_type": "link_needs_confirmation",
+      "sha256": "e94d912c6de586419e9771e83c75de0ee56612dfa8984a61989d0b1951a185bd",
+      "size_bytes": 784292,
+      "acquisition_sha256": "e94d912c6de586419e9771e83c75de0ee56612dfa8984a61989d0b1951a185bd",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/Joolz_AerPlus_INT_301122.pdf",
+      "source_url": "https://walz-live.cdn.aboutyou.cloud/assets/b723453b108900b422d809f4fefe3981.pdf",
+      "source_type": "download_url",
+      "sha256": "fd20378faecce258366ad9dc4040ecb33b1a79c05b6a5f88f5e83efe622b45f4",
+      "size_bytes": 1484850,
+      "acquisition_sha256": "fd20378faecce258366ad9dc4040ecb33b1a79c05b6a5f88f5e83efe622b45f4",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/Joolz_Aer_INT.pdf",
+      "source_url": "https://www.joolz.com/on/demandware.static/-/Library-Sites-joolz-shared-library/default/dw0a4bc124/Key%20benefits/Joolz%20-%20Manual%20-%20Aer%20-%20INT%20-%20LR.pdf",
+      "source_type": "download_url",
+      "sha256": "ec9c02a943b973a2e122518bbdcc884edafb49df2bae172d95d4e019c86d8922",
+      "size_bytes": 1447781,
+      "acquisition_sha256": "ec9c02a943b973a2e122518bbdcc884edafb49df2bae172d95d4e019c86d8922",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/YOYO2_6plus_NA_2023.pdf",
+      "source_url": "https://www.stokke.com/on/demandware.static/-/Sites-stokke-master-catalog/default/dwf24744be/documents/inriverdocuments/YOYO2%206%2B%20North%20America_user%20guide_2023_WEB.pdf",
+      "source_type": "download_url",
+      "sha256": "ed5691533bb8c4e5d2765a418a02f849e3c2bacd3b9a2d13cd31be793fe11e3b",
+      "size_bytes": 4480566,
+      "acquisition_sha256": "ed5691533bb8c4e5d2765a418a02f849e3c2bacd3b9a2d13cd31be793fe11e3b",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/product-archive/YOYO2_Product_Page.pdf",
+      "source_url": "https://twincities.babygeargroup.com/gear/babyzen-yoyo2-travel-stroller/?rentable=true",
+      "source_type": "link_needs_confirmation",
+      "sha256": "e75eef0d0d457dbaca092cc7f99ca4b3bb9216385d112671c3a75341e2236ad1",
+      "size_bytes": 1744320,
+      "acquisition_sha256": "e75eef0d0d457dbaca092cc7f99ca4b3bb9216385d112671c3a75341e2236ad1",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 3502,
+      "sha256": "f65a8b4e9cf64bb4f1ca81d6fd3d51c807f78836b24a13c4d1a32d1b659a2896",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

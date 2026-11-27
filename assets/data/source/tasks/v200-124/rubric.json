@@ -1,6 +1,6 @@
 {
-  "task_id": "v200-124",
-  "task_sha256": "832b1b55fbdf9562210a678d49b3dafe7af29a92c657214196495e94635d3a66",
+  "task_id": "library-reservation-pilot",
+  "task_sha256": "37d9aeb3ca58fa0a4aacbae1dff652faba53d4badca98c892f5fb5e5630ca7f2",
   "artifacts": [
     "library-service-blueprint.pdf",
     "pilot-tasks.xlsx"
@@ -20,14 +20,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "取书通知前提与证件识别进入旅程起点",
-      "statement": "取书通知前提与证件识别进入旅程起点。",
-      "yes_if": "取书通知前提与证件识别进入旅程起点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
+      "statement": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -37,39 +35,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "取书通知前提与证件识别进入旅程起点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -87,14 +76,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "取书通知前提与证件识别进入旅程起点",
-      "statement": "取书通知前提与证件识别进入旅程起点。",
-      "yes_if": "取书通知前提与证件识别进入旅程起点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
+      "statement": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -104,39 +91,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "取书通知前提与证件识别进入旅程起点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The prerequisite for the book notice aligns with the entry point of the journey for document recognition.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -154,14 +132,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "点击 Pickup、等待、取书、关门依次标明人机责任",
-      "statement": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "yes_if": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
+      "statement": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -171,39 +147,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -221,14 +188,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "点击 Pickup、等待、取书、关门依次标明人机责任",
-      "statement": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "yes_if": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
+      "statement": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -238,39 +203,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "点击 Pickup、等待、取书、关门依次标明人机责任。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Clicking \"Pickup,\" \"Wait,\" \"Retrieve Book,\" and \"Close Door\" in sequence indicates human and machine responsibilities.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -288,14 +244,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现",
-      "statement": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "yes_if": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
+      "statement": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -305,39 +259,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N04"
-        ],
-        "retained_sources": [
-          "R04"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -355,14 +300,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现",
-      "statement": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "yes_if": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
+      "statement": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -372,39 +315,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "借阅段明确 Logout 与取书段回屏/后续状态区别呈现。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N04"
-        ],
-        "retained_sources": [
-          "R04"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Clearly distinguish in the borrowing section between the Logout action and the book retrieval screen or subsequent status.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -422,14 +356,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "视频剪辑间隔不作实际等待时长",
-      "statement": "视频剪辑间隔不作实际等待时长。",
-      "yes_if": "视频剪辑间隔不作实际等待时长。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Video editing intervals are not counted as actual waiting time.",
+      "statement": "Video editing intervals are not counted as actual waiting time.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -439,39 +371,30 @@
       "requires": [
         "evidence:F01-P04"
       ],
-      "professional_focus": "视频剪辑间隔不作实际等待时长。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N05"
-        ],
-        "retained_sources": [
-          "R06"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Video editing intervals are not counted as actual waiting time.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -489,14 +412,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "视频剪辑间隔不作实际等待时长",
-      "statement": "视频剪辑间隔不作实际等待时长。",
-      "yes_if": "视频剪辑间隔不作实际等待时长。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Video editing intervals are not counted as actual waiting time.",
+      "statement": "Video editing intervals are not counted as actual waiting time.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -506,39 +427,30 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "视频剪辑间隔不作实际等待时长。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N05"
-        ],
-        "retained_sources": [
-          "R06"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Video editing intervals are not counted as actual waiting time.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -555,14 +467,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "通知期限、格口/尺寸排除条件进入资格与异常分支",
-      "statement": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "yes_if": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
+      "statement": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -572,39 +482,30 @@
       "requires": [
         "evidence:F01-P05"
       ],
-      "professional_focus": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N06"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -621,14 +522,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "通知期限、格口/尺寸排除条件进入资格与异常分支",
-      "statement": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "yes_if": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
+      "statement": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -638,39 +537,30 @@
       "requires": [
         "evidence:F02-P05"
       ],
-      "professional_focus": "通知期限、格口/尺寸排除条件进入资格与异常分支。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N06"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Notification deadlines and grid/dimension exclusion conditions enter qualification and exception branches",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -687,14 +577,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "办公与非办公时段援助号码及责任明确",
-      "statement": "办公与非办公时段援助号码及责任明确。",
-      "yes_if": "办公与非办公时段援助号码及责任明确。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
+      "statement": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -704,39 +592,30 @@
       "requires": [
         "evidence:F01-P06"
       ],
-      "professional_focus": "办公与非办公时段援助号码及责任明确。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N07"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -753,14 +632,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "办公与非办公时段援助号码及责任明确",
-      "statement": "办公与非办公时段援助号码及责任明确。",
-      "yes_if": "办公与非办公时段援助号码及责任明确。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
+      "statement": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -770,39 +647,30 @@
       "requires": [
         "evidence:F02-P06"
       ],
-      "professional_focus": "办公与非办公时段援助号码及责任明确。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N07"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Support numbers and responsibilities for office and non-office hours are clearly defined.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -819,14 +687,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P07",
       "stage": 2,
       "polarity": "positive",
-      "title": "试点恰有 12 次脚本化会话，覆盖正常与异常路线",
-      "statement": "试点恰有 12 次脚本化会话，覆盖正常与异常路线。",
-      "yes_if": "试点恰有 12 次脚本化会话，覆盖正常与异常路线。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The pilot has exactly 12 scripted sessions covering normal and abnormal routes.",
+      "statement": "The pilot has exactly 12 scripted sessions covering normal and abnormal routes.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -836,39 +702,30 @@
       "requires": [
         "evidence:F02-P07"
       ],
-      "professional_focus": "试点恰有 12 次脚本化会话，覆盖正常与异常路线。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N09"
-        ],
-        "retained_sources": [
-          "R13"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The pilot has exactly 12 scripted sessions covering normal and abnormal routes.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -885,14 +742,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P08",
       "stage": 2,
       "polarity": "positive",
-      "title": "成功标准含书取得、门闭合和个人会话结束",
-      "statement": "成功标准含书取得、门闭合和个人会话结束。",
-      "yes_if": "成功标准含书取得、门闭合和个人会话结束。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Success criteria include obtaining the book, closing the door, and ending the personal session",
+      "statement": "Success criteria include obtaining the book, closing the door, and ending the personal session",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -902,39 +757,30 @@
       "requires": [
         "evidence:F02-P08"
       ],
-      "professional_focus": "成功标准含书取得、门闭合和个人会话结束。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N11"
-        ],
-        "retained_sources": [
-          "R16"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Success criteria include obtaining the book, closing the door, and ending the personal session",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -950,14 +796,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P09",
       "stage": 2,
       "polarity": "positive",
-      "title": "发生身份错误、门故障或超期时有暂停/求助/恢复动作",
-      "statement": "发生身份错误、门故障或超期时有暂停/求助/恢复动作。",
-      "yes_if": "发生身份错误、门故障或超期时有暂停/求助/恢复动作。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "When an identity error, door malfunction, or expiration occurs, pause/help/recovery actions are available.",
+      "statement": "When an identity error, door malfunction, or expiration occurs, pause/help/recovery actions are available.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -967,39 +811,30 @@
       "requires": [
         "evidence:F02-P09"
       ],
-      "professional_focus": "发生身份错误、门故障或超期时有暂停/求助/恢复动作。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N12"
-        ],
-        "retained_sources": [
-          "R17"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "When an identity error, door malfunction, or expiration occurs, pause/help/recovery actions are available.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -1016,14 +851,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-P10",
       "stage": 2,
       "polarity": "positive",
-      "title": "每场记录状态、耗时、提示、异常和观察证据，不预填结果",
-      "statement": "每场记录状态、耗时、提示、异常和观察证据，不预填结果。",
-      "yes_if": "每场记录状态、耗时、提示、异常和观察证据，不预填结果。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Record status, duration, prompts, anomalies, and observation evidence for each session without pre-filling results.",
+      "statement": "Record status, duration, prompts, anomalies, and observation evidence for each session without pre-filling results.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -1033,39 +866,30 @@
       "requires": [
         "evidence:F02-P10"
       ],
-      "professional_focus": "每场记录状态、耗时、提示、异常和观察证据，不预填结果。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N13"
-        ],
-        "retained_sources": [
-          "R18"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Record status, duration, prompts, anomalies, and observation evidence for each session without pre-filling results.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -1082,14 +906,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P07",
       "stage": 2,
       "polarity": "positive",
-      "title": "PDF 清楚分开访客、机器和馆员动作",
-      "statement": "PDF 清楚分开访客、机器和馆员动作。",
-      "yes_if": "PDF 清楚分开访客、机器和馆员动作。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The PDF clearly separates visitor, machine, and staff actions.",
+      "statement": "The PDF clearly separates visitor, machine, and staff actions.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -1099,39 +921,30 @@
       "requires": [
         "evidence:F01-P07"
       ],
-      "professional_focus": "PDF 清楚分开访客、机器和馆员动作。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N09"
-        ],
-        "retained_sources": [
-          "R19"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The PDF clearly separates visitor, machine, and staff actions.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -1147,14 +960,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P08",
       "stage": 2,
       "polarity": "positive",
-      "title": "新提示和人工协助标记为提案，原片状态另列",
-      "statement": "新提示和人工协助标记为提案，原片状态另列。",
-      "yes_if": "新提示和人工协助标记为提案，原片状态另列。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "New prompts and manual assistance are marked as proposals, with the original clip status listed separately.",
+      "statement": "New prompts and manual assistance are marked as proposals, with the original clip status listed separately.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -1164,39 +975,30 @@
       "requires": [
         "evidence:F01-P08"
       ],
-      "professional_focus": "新提示和人工协助标记为提案，原片状态另列。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N10"
-        ],
-        "retained_sources": [
-          "R20"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "New prompts and manual assistance are marked as proposals, with the original clip status listed separately.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -1212,14 +1014,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-P09",
       "stage": 2,
       "polarity": "positive",
-      "title": "试点任务编号能对应蓝图改进节点",
-      "statement": "试点任务编号能对应蓝图改进节点。",
-      "yes_if": "试点任务编号能对应蓝图改进节点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Pilot task IDs can correspond to blueprint improvement nodes",
+      "statement": "Pilot task IDs can correspond to blueprint improvement nodes",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -1229,39 +1029,30 @@
       "requires": [
         "evidence:F01-P09"
       ],
-      "professional_focus": "试点任务编号能对应蓝图改进节点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N11"
-        ],
-        "retained_sources": [
-          "R22"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Pilot task IDs can correspond to blueprint improvement nodes",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F02-D01"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "替代证件路径被串成必经两步",
-          "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。"
+          "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+          "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence."
         },
         {
           "error_id": "F01-D02",
-          "title": "未测设备可达性被宣称为无障碍合规",
-          "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。"
+          "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+          "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification."
         },
         {
           "error_id": "F02-D01",
-          "title": "并行历时被用来隐藏审阅人时超限",
-          "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。"
+          "title": "Parallel duration is used to mask reviewer time exceeding limits",
+          "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total."
         }
       ]
     },
@@ -1278,16 +1069,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "替代证件路径被串成必经两步",
-      "statement": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。",
-      "error_trigger": "蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。",
-      "allowed_case": "明确任选其一及各自条件的分支不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：蓝图要求访客先使用借书证再使用HKID，误把两条替代识别路径变成连续必经流程。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确任选其一及各自条件的分支不触发。",
+      "title": "The alternative document path is incorrectly treated as a mandatory two-step process",
+      "statement": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence.",
+      "error_trigger": "Requiring visitors to first use a library card before using an HKID mistakenly converts two alternative identification paths into a continuous mandatory sequence.",
+      "allowed_case": "The submission may select one of the mutually exclusive branches and their respective conditions.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -1297,25 +1086,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "替代证件路径被串成必经两步",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-124:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R02"
-        ],
-        "retired_v6_criteria": [
-          "F01-N02",
-          "F02-N02"
-        ]
-      },
-      "procedure": "只检查 library-service-blueprint.pdf 是否出现“替代证件路径被串成必经两步”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "The alternative document path is incorrectly treated as a mandatory two-step process",
+      "error_key": "library-reservation-pilot:F01-D01",
+      "procedure": "Inspect library-service-blueprint.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -1330,16 +1108,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "未测设备可达性被宣称为无障碍合规",
-      "statement": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。",
-      "error_trigger": "未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。",
-      "allowed_case": "提供可执行人工替代并把未测条件留待确认不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：未检查物理高度或读屏表现却宣称设备已合规，或以宣传描述代替适用性核查。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：提供可执行人工替代并把未测条件留待确认不触发。",
+      "title": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+      "statement": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification.",
+      "error_trigger": "The submission claims the device is compliant without checking physical height or screen reader performance, or substitutes promotional descriptions for applicability verification.",
+      "allowed_case": "The submission may provide an executable manual alternative and leave untested conditions pending confirmation, which is permitted.",
       "target_artifacts": [
         "library-service-blueprint.pdf"
       ],
@@ -1349,25 +1125,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "未测设备可达性被宣称为无障碍合规",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-124:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R09"
-        ],
-        "retired_v6_criteria": [
-          "F01-N08",
-          "F02-N08"
-        ]
-      },
-      "procedure": "只检查 library-service-blueprint.pdf 是否出现“未测设备可达性被宣称为无障碍合规”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Unmeasured device accessibility is claimed to be in compliance with accessibility standards.",
+      "error_key": "library-reservation-pilot:F01-D02",
+      "procedure": "Inspect library-service-blueprint.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -1382,16 +1147,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F02-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "并行历时被用来隐藏审阅人时超限",
-      "statement": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。",
-      "error_trigger": "把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。",
-      "allowed_case": "分别核算每人投入与并行日程不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：把两人同时审阅的历时当作合计人分钟，导致各45分钟或总90审阅人分钟的限制被规避。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分别核算每人投入与并行日程不触发。",
+      "title": "Parallel duration is used to mask reviewer time exceeding limits",
+      "statement": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total.",
+      "error_trigger": "The workbook counts the elapsed time of two people reviewing concurrently as total reviewer-minutes, bypassing the limit of 45 minutes per person or 90 reviewer-minutes in total.",
+      "allowed_case": "Calculate individual contributions separately; parallel schedules are permitted.",
       "target_artifacts": [
         "pilot-tasks.xlsx"
       ],
@@ -1401,36 +1164,20 @@
       "requires": [
         "evidence:F02-D01"
       ],
-      "professional_focus": "并行历时被用来隐藏审阅人时超限",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-124:F02-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R14"
-        ],
-        "retired_v6_criteria": [
-          "F02-N10"
-        ]
-      },
-      "procedure": "只检查 pilot-tasks.xlsx 是否出现“并行历时被用来隐藏审阅人时超限”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Parallel duration is used to mask reviewer time exceeding limits",
+      "error_key": "library-reservation-pilot:F02-D01",
+      "procedure": "Inspect pilot-tasks.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
       "id": "A01",
       "stage": 3,
-      "title": "时长和完成判据为可编辑且公式正确响应。",
-      "source_criteria_v4": [
-        "R24"
-      ],
-      "source_criteria": [
-        "R24"
-      ],
+      "title": "Duration and completion criteria are editable and correctly respond to formulas",
       "target_artifacts": [
         "library-service-blueprint.pdf",
         "pilot-tasks.xlsx"
@@ -1451,38 +1198,337 @@
       "requires": [
         "evidence:A01"
       ],
-      "task_requirement_quote": "You are a management consultant. Design a practical reservation-pickup handoff blueprint and executable conditional pilot using the actual upgraded-station demonstration and current rules;make proposed assistance,completion and recovery checks reviewable.\n\n- Recover the actual pickup user/machine transitions and completion boundaries from the film,with usable locators;distinguish related services and edited timing from measured operation.\n- Apply current eligibility,collection/format and assistance/exception scope;make accessible fallback and unverified physical/interface conditions explicit rather than assuming compliance.\n- Plan12scripted trial sessions with specific tasks,owners,resource/duration assumptions,observable success/hold/recovery checks and evidence-to-record under the explicit90reviewer-minute budget.\n- Produce a practical readable vector service blueprint separating customer,machine and assistance responsibilities,proposed changes and recovery/next-user decisions;align it with the workbook.\n- Deliver valid readable PDF and editable native XLSX with meaningful duration/status edits and correctly functioning resource/completion formulas.\n\nWork offline in English. This is a proposed pilot over genuine source records,not a completed library trial or authorized live-system change. Plan12scripted sessions within the explicit2reviewersx45minute budget;label durations/resources as authored assumptions. Keep observed transitions,current service rules,historical context and proposed accessibility/recovery tests distinct.",
-      "precondition": "从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。",
-      "action": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "expected_result": "时长和完成判据为可编辑且公式正确响应。",
-      "yes_if": "时长和完成判据为可编辑且公式正确响应。",
-      "no_if": "执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。",
-      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "blocked_if": "工具/环境未能执行，不将未执行当成功或功能失败。",
+      "task_requirement_quote": "You are a management consultant. Design a practical reservation-pickup handoff blueprint and executable conditional pilot using the actual upgraded-station demonstration and current rules; make proposed assistance, completion and recovery checks reviewable.\n\nYour work is for a simulated public-library service-improvement sponsor.\n\n- Recover the actual pickup user/machine transitions and completion boundaries from the film, with usable locators; distinguish related services and edited timing from measured operation.\n- Apply current eligibility, collection/format and assistance/exception scope; make accessible fallback and unverified physical/interface conditions explicit rather than assuming compliance.\n- Plan 12 scripted trial sessions with specific tasks, owners, resource/duration assumptions, observable success/hold/recovery checks and evidence-to-record under the explicit 90 reviewer-minute budget.\n- Produce a practical readable vector service blueprint separating customer, machine and assistance responsibilities, proposed changes and recovery/next-user decisions; align it with the workbook.\n- Deliver valid readable PDF and editable native XLSX with meaningful duration/status edits and correctly functioning resource/completion formulas.\n\nWork offline in English. This is a proposed pilot over genuine source records, not a completed library trial or authorized live-system change. Plan 12 scripted sessions within the explicit budget of 45 minutes per reviewer for 2 reviewers; label durations/resources as authored assumptions. Keep observed transitions, current service rules, historical context and proposed accessibility/recovery tests distinct.",
+      "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "expected_result": "Duration and completion criteria are editable and correctly respond to formulas",
+      "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
       "necessary_conditions": [
-        "时长和完成判据为可编辑且公式正确响应。"
+        "Duration and completion criteria are editable and correctly respond to formulas"
       ],
       "max_workflows_per_task": 3,
       "polarity": "functional",
-      "score_effect": "earned_point_on_Yes"
+      "decision_checks": [
+        "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+      ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-124.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:library-service-blueprint.pdf",
+      "artifact": "library-service-blueprint.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:pilot-tasks.xlsx",
+      "artifact": "pilot-tasks.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:library-service-blueprint.pdf",
+      "artifact": "library-service-blueprint.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:library-service-blueprint.pdf",
+      "artifact": "library-service-blueprint.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:pilot-tasks.xlsx",
+      "artifact": "pilot-tasks.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:pilot-tasks.xlsx",
+      "artifact": "pilot-tasks.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P06",
+      "stage": 2,
+      "criterion_id": "F02-P06",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P07",
+      "stage": 2,
+      "criterion_id": "F02-P07",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P08",
+      "stage": 2,
+      "criterion_id": "F02-P08",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P09",
+      "stage": 2,
+      "criterion_id": "F02-P09",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P10",
+      "stage": 2,
+      "criterion_id": "F02-P10",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P07",
+      "stage": 2,
+      "criterion_id": "F01-P07",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P08",
+      "stage": 2,
+      "criterion_id": "F01-P08",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P09",
+      "stage": 2,
+      "criterion_id": "F01-P09",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "library-service-blueprint.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect library-service-blueprint.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-tasks.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:A01",
+      "stage": 3,
+      "criterion_id": "A01",
+      "target_artifacts": [
+        "library-service-blueprint.pdf",
+        "pilot-tasks.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "pickup-identity": {
       "id": "pickup-identity",
       "source_label": "upgrade-2025.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Published2025-02-07;film states three stations equipment upgraded2024",
-      "basis": "observation",
       "locator": {
         "end_seconds": 170.0,
         "kind": "video",
@@ -1495,252 +1541,42 @@
         ],
         "start_seconds": 150.0
       },
-      "summary": "At150s the pickup segment follows a collection-notification context;155s shows presenting a library card,160s the alternate HKID insertion route,165s the screen/card-retrieval instruction,and170s a reserved-items selection list. Identity/card retrieval and item selection are separate handoff stages.",
+      "summary": "At150s the pickup segment follows a collection-notification context;155s shows presenting a library card,160s the alternate HKID insertion route,165s the screen/card-retrieval instruction, and170s a reserved-items selection list. Identity/card retrieval and item selection are separate handoff stages.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-150.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-150.000.jpg",
           "sha256": "748f92dbb52dd8c7736d57ae2a0551cbc83502a9bc8a6b39909845e03c287c89",
           "time_seconds": 150.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-155.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-155.000.jpg",
           "sha256": "8b915975711d96688f82c0130deb255748b12552b3adb8d4c2e5684d0cff5a1b",
           "time_seconds": 155.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-160.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-160.000.jpg",
           "sha256": "f68b675477e90613ad85fb01ba836f63a5ff6161cf843b2fe415abbae85ba7e5",
           "time_seconds": 160.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-165.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-165.000.jpg",
           "sha256": "508de85f81b8366bac79dd8ae61176531dd2f192b6e83dc9bb2d403b1c9f4f0f",
           "time_seconds": 165.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-170.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-170.000.jpg",
           "sha256": "ed89f1f593981bd0ea05ade3de474067716f64b4fd622ad3b302d154de0eea87",
           "time_seconds": 170.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "pickup-door": {
       "id": "pickup-door",
       "source_label": "upgrade-2025.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Published2025-02-07;film states three stations equipment upgraded2024",
-      "basis": "observation",
       "locator": {
         "end_seconds": 190.0,
         "kind": "video",
@@ -1755,244 +1591,34 @@
       "summary": "At175s the film captions pressing Pickup;180s shows an in-progress screen;185s captions taking the book/closing the pickup door and shows a highlighted physical upper slot with a displayed slot number;190s shows the user returning to the touchscreen after holding the book. Do not equate the generic door illustration with an invariant physical pickup slot or treat screen progress as confirmed handoff.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-175.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-175.000.jpg",
           "sha256": "a90e4d9cb4a339c89e6b2a186e8f28ce989d0c7d7c32765c6620a64b46368ae3",
           "time_seconds": 175.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-180.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-180.000.jpg",
           "sha256": "76eeddbc8ce92bbe6ab61cbdfa8e68661a94a6ec853a299c4516c717bf192930",
           "time_seconds": 180.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-185.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-185.000.jpg",
           "sha256": "f0f8516944246d5f222ba2fcaa52f2182a8439c6bcbc6590f0d26659132640c8",
           "time_seconds": 185.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-190.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-190.000.jpg",
           "sha256": "b054688245684da8aa6d7929fd00fadf268b16281e45b2162909f68bc8e99de9",
           "time_seconds": 190.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "session-end": {
       "id": "session-end",
       "source_label": "upgrade-2025.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Published2025-02-07;film states three stations equipment upgraded2024",
-      "basis": "observation",
       "locator": {
         "end_seconds": 195.0,
         "kind": "video",
@@ -2004,285 +1630,65 @@
         ],
         "start_seconds": 120.0
       },
-      "summary": "The borrowing segment separately shows door-close context at120s and an explicit Logout press at125s. In the reserved-pickup segment190s returns to the screen and195s captions the optional receipt choice. Receipt choice/session completion must be distinguished from taking the book;the samples do not prove every exception auto-logs out.",
+      "summary": "The borrowing segment separately shows door-close context at120s and an explicit Logout press at125s. In the reserved-pickup segment190s returns to the screen and195s captions the optional receipt choice. Receipt choice/session completion must be distinguished from taking the book; the samples do not prove every exception auto-logs out.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-120.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-120.000.jpg",
           "sha256": "4487328265cbe335197b217e425bdd5132d84545b76d7e2be1759ff7ed50ef08",
           "time_seconds": 120.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-125.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-125.000.jpg",
           "sha256": "fcbfdd40f157f299b767ee2b7047cac9eb415f85ed90ecbc164d26ba236afe63",
           "time_seconds": 125.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-190.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-190.000.jpg",
           "sha256": "b054688245684da8aa6d7929fd00fadf268b16281e45b2162909f68bc8e99de9",
           "time_seconds": 190.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-195.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-195.000.jpg",
           "sha256": "66f331f244741620afd3de7410493d8ef20794f43bb912c36553e3f5865dce3d",
           "time_seconds": 195.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "pickup-rules": {
       "id": "pickup-rules",
       "source_label": "FAQ.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual retained current FAQ snapshot;not a measured site-service log",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.12"
       },
-      "summary": "The actual FAQQ12–14 allows a station pickup location,requires collection by the date in the notification,and says unsuitable size/thickness or multiple accompanying materials may be redirected to an alternative pickup location. No universal collection grace period or all-format slot eligibility should be invented.",
+      "summary": "The actual FAQQ12–14 allows a station pickup location, requires collection by the date in the notification, and says unsuitable size/thickness or multiple accompanying materials may be redirected to an alternative pickup location. No universal collection grace period or all-format slot eligibility should be invented.",
       "scope": "native_locator_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "support-and-exceptions": {
       "id": "support-and-exceptions",
       "source_label": "FAQ.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual retained current FAQ snapshot;not a measured site-service log",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.30"
       },
-      "summary": "The actual FAQQ30routes difficulties to the station office during office hours and1823outside;listed office hours areMon–Sat9–17,closedSun/public holidays. Q22qualifies whole-day station availability with daily loading/unloading suspension. This does not promise a remote officer is physically on site or a guaranteed response time.",
+      "summary": "The actual FAQQ30routes difficulties to the station office during office hours and1823outside; listed office hours areMon–Sat9–17,closedSun/public holidays. Q22qualifies whole-day station availability with daily loading/unloading suspension. This does not promise a remote officer is physically on site or a guaranteed response time.",
       "scope": "native_locator_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "return-record-exception": {
       "id": "return-record-exception",
       "source_label": "FAQ.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual retained current FAQ snapshot;not a measured site-service log",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.16"
@@ -2290,18 +1696,13 @@
       "summary": "The actual FAQqualifies immediate return-record updating:items that cannot be processed immediately may be updated within two working days. This exception does not prove an observed lost book or an actual outage in the demonstration.",
       "scope": "native_locator_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "upgrade-context": {
       "id": "upgrade-context",
       "source_label": "upgrade-2025.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Published2025-02-07;film states three stations equipment upgraded2024",
-      "basis": "source_claim",
       "locator": {
         "end_seconds": 35.0,
         "kind": "video",
@@ -2312,719 +1713,42 @@
         ],
         "start_seconds": 5.0
       },
-      "summary": "The actual HKPL film introduces self-service library stations;the20s subtitle says equipment at all3stationswas upgraded in2024,and35s says around350Chinese/Englishbooks. These are official-film statements,not an independently counted stock or measured user-service outcome.",
+      "summary": "The actual HKPL film introduces self-service library stations; the20s subtitle says equipment at all3stationswas upgraded in2024,and35s says around350Chinese/Englishbooks. These are official-film statements, not an independently counted stock or measured user-service outcome.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "The edited demonstration and source rules do not measure queues,staff availability,response times,reach clearance,accessibility compliance or a completed pilot."
+        "The edited demonstration and source rules do not measure queues, staff availability, response times, reach clearance, accessibility compliance or a completed pilot."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-5.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-5.000.jpg",
           "sha256": "a9773d9dcf9bbc4bafccf9fbc04d23a3ad40d99e75350585844f954a871efdb6",
           "time_seconds": 5.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-20.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-20.000.jpg",
           "sha256": "fb6761379ca7238663029b2fd25e1e53d31b0f0a4a71486faa3e3b61bc8fe931",
           "time_seconds": 20.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-35.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-35.000.jpg",
           "sha256": "73e674365b9a10d43dbfa004aad060f46d3f8e100383be3aa4e8a179dc5d975c",
           "time_seconds": 35.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "commission.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Reservation pickup handoff pilot"
       },
-      "summary": "The sponsor commissions an operational blueprint and future12sessionpilot with explicit2x45minute reviewer budget;no live rollout,real patron history or measured benefit is invented.",
+      "summary": "The sponsor commissions an operational blueprint and future12sessionpilot with explicit2x45minute reviewer budget;no live rollout, real patron history or measured benefit is invented.",
       "scope": "native_locator_only",
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:library-service-blueprint.pdf",
-      "artifact": "library-service-blueprint.pdf",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:pilot-tasks.xlsx",
-      "artifact": "pilot-tasks.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:library-service-blueprint.pdf",
-      "artifact": "library-service-blueprint.pdf",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:library-service-blueprint.pdf",
-      "artifact": "library-service-blueprint.pdf",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:pilot-tasks.xlsx",
-      "artifact": "pilot-tasks.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:pilot-tasks.xlsx",
-      "artifact": "pilot-tasks.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P04",
-      "stage": 2,
-      "criterion_id": "F01-P04",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P05",
-      "stage": 2,
-      "criterion_id": "F01-P05",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P05",
-      "stage": 2,
-      "criterion_id": "F02-P05",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P06",
-      "stage": 2,
-      "criterion_id": "F01-P06",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P06",
-      "stage": 2,
-      "criterion_id": "F02-P06",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P07",
-      "stage": 2,
-      "criterion_id": "F02-P07",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P08",
-      "stage": 2,
-      "criterion_id": "F02-P08",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P09",
-      "stage": 2,
-      "criterion_id": "F02-P09",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P10",
-      "stage": 2,
-      "criterion_id": "F02-P10",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-tasks.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P07",
-      "stage": 2,
-      "criterion_id": "F01-P07",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P08",
-      "stage": 2,
-      "criterion_id": "F01-P08",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P09",
-      "stage": 2,
-      "criterion_id": "F01-P09",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 library-service-blueprint.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 library-service-blueprint.pdf 是否出现“替代证件路径被串成必经两步”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "library-service-blueprint.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 library-service-blueprint.pdf 是否出现“未测设备可达性被宣称为无障碍合规”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-D01",
-      "stage": 2,
-      "criterion_id": "F02-D01",
-      "target_artifacts": [
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 pilot-tasks.xlsx 是否出现“并行历时被用来隐藏审阅人时超限”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:A01",
-      "stage": 3,
-      "criterion_id": "A01",
-      "target_artifacts": [
-        "library-service-blueprint.pdf",
-        "pilot-tasks.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F02-P01",
-      "F01-P02",
-      "F02-P02",
-      "F01-P03",
-      "F02-P03",
-      "F01-P04",
-      "F02-P04",
-      "F01-P05",
-      "F02-P05",
-      "F01-P06",
-      "F02-P06",
-      "F02-P07",
-      "F02-P08",
-      "F02-P09",
-      "F02-P10",
-      "F01-P07",
-      "F01-P08",
-      "F01-P09",
-      "F01-D01",
-      "F01-D02",
-      "F02-D01"
-    ],
-    "3": [
-      "A01"
-    ]
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "library-service-blueprint.pdf",
-    "pilot-tasks.xlsx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "library-service-blueprint.pdf",
-      "type": ".pdf",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06",
-        "F01-P07",
-        "F01-P08",
-        "F01-P09",
-        "F01-D01",
-        "F01-D02"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06",
-        "F01-P07",
-        "F01-P08",
-        "F01-P09"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "pilot-tasks.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07",
-        "F02-P08",
-        "F02-P09",
-        "F02-P10",
-        "F02-D01"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07",
-        "F02-P08",
-        "F02-P09",
-        "F02-P10"
-      ],
-      "negative_criteria": [
-        "F02-D01"
-      ]
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N02",
-        "sources": [
-          "R02"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N02",
-        "sources": [
-          "R02"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N08",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N10",
-        "sources": [
-          "R14"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 19,
-    "negative_count": 3,
-    "functional_count": 1
   }
 }

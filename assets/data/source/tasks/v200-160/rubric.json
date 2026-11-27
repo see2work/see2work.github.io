@@ -1,5 +1,5 @@
 {
-  "task_id": "v200-160",
+  "task_id": "robot-recovery-review",
   "task_sha256": "56f5126d70ec9728f032e58a96a865905834fb48011944fd272d0cbd1156100b",
   "artifacts": [
     "recovery-flow.svg",
@@ -21,14 +21,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "区分持载箱体、独立托盘障碍物、人员面板操作和随后机器人运动，并标注来源位置",
-      "statement": "区分持载箱体、独立托盘障碍物、人员面板操作和随后机器人运动，并标注来源位置。",
-      "yes_if": "区分持载箱体、独立托盘障碍物、人员面板操作和随后机器人运动，并标注来源位置。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Distinguish between loaded containers, independent pallet obstacles, personnel panel operations, and subsequent robot motion, and annotate the source location",
+      "statement": "Distinguish between loaded containers, independent pallet obstacles, personnel panel operations, and subsequent robot motion, and annotate the source location",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -38,39 +36,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "区分持载箱体、独立托盘障碍物、人员面板操作和随后机器人运动，并标注来源位置。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Distinguish between loaded containers, independent pallet obstacles, personnel panel operations, and subsequent robot motion, and annotate the source location",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -89,14 +78,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "恢复流程先确认停止类别、持载/人员区域与障碍状态，再决定是否允许重启",
-      "statement": "恢复流程先确认停止类别、持载/人员区域与障碍状态，再决定是否允许重启。",
-      "yes_if": "恢复流程先确认停止类别、持载/人员区域与障碍状态，再决定是否允许重启。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The recovery process first confirms the stop category, load/personnel area, and obstacle status before deciding whether to allow a restart.",
+      "statement": "The recovery process first confirms the stop category, load/personnel area, and obstacle status before deciding whether to allow a restart.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -106,39 +93,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "恢复流程先确认停止类别、持载/人员区域与障碍状态，再决定是否允许重启。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R02"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The recovery process first confirms the stop category, load/personnel area, and obstacle status before deciding whether to allow a restart.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -157,14 +135,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "操作者重新启动后的动作可见边界清楚，不声称整项搬运任务已完成",
-      "statement": "操作者重新启动后的动作可见边界清楚，不声称整项搬运任务已完成。",
-      "yes_if": "操作者重新启动后的动作可见边界清楚，不声称整项搬运任务已完成。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The operator's actions after restarting are clearly bounded, and the completion of the entire transfer task is not claimed.",
+      "statement": "The operator's actions after restarting are clearly bounded, and the completion of the entire transfer task is not claimed.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -174,39 +150,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "操作者重新启动后的动作可见边界清楚，不声称整项搬运任务已完成。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The operator's actions after restarting are clearly bounded, and the completion of the entire transfer task is not claimed.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -225,14 +192,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "厂家说明与实际控制器版本/停止域适用性有核对门槛",
-      "statement": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "yes_if": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
+      "statement": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -242,39 +207,30 @@
       "requires": [
         "evidence:F01-P04"
       ],
-      "professional_focus": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N05"
-        ],
-        "retained_sources": [
-          "R05"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -293,14 +249,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "厂家说明与实际控制器版本/停止域适用性有核对门槛",
-      "statement": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "yes_if": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
+      "statement": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
       "target_artifacts": [
         "step-card.pdf"
       ],
@@ -310,39 +264,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "厂家说明与实际控制器版本/停止域适用性有核对门槛。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R05"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "There is a verification threshold for whether the manufacturer's description matches the actual controller version and the stop domain.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -361,14 +306,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "流程图中安全前置条件、许可角色和复位守卫与步骤卡一致",
-      "statement": "流程图中安全前置条件、许可角色和复位守卫与步骤卡一致。",
-      "yes_if": "流程图中安全前置条件、许可角色和复位守卫与步骤卡一致。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Safety preconditions, permission roles, and reset guards in the flowchart are consistent with the step cards.",
+      "statement": "Safety preconditions, permission roles, and reset guards in the flowchart are consistent with the step cards.",
       "target_artifacts": [
         "step-card.pdf"
       ],
@@ -378,39 +321,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "流程图中安全前置条件、许可角色和复位守卫与步骤卡一致。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R06"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Safety preconditions, permission roles, and reset guards in the flowchart are consistent with the step cards.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -429,14 +363,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "步骤卡有异常再次触发时的停止、隔离和升级路径",
-      "statement": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "yes_if": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
+      "statement": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
       "target_artifacts": [
         "step-card.pdf"
       ],
@@ -446,39 +378,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N04"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -497,14 +420,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "步骤卡有异常再次触发时的停止、隔离和升级路径",
-      "statement": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "yes_if": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
+      "statement": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -514,39 +435,30 @@
       "requires": [
         "evidence:F01-P05"
       ],
-      "professional_focus": "步骤卡有异常再次触发时的停止、隔离和升级路径。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N06"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Stop, isolate, and upgrade paths when a step card anomaly is triggered again",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -565,14 +477,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支",
-      "statement": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "yes_if": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
+      "statement": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
       "target_artifacts": [
         "step-card.pdf"
       ],
@@ -582,39 +492,30 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N07"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -633,14 +534,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支",
-      "statement": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "yes_if": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
+      "statement": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -650,39 +549,30 @@
       "requires": [
         "evidence:F01-P06"
       ],
-      "professional_focus": "复位或就绪状态之后设置获准启动、监测恢复和再次保护停时的处置分支。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N10"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Handling branches for setting authorized start, monitoring recovery, and re-protection trip times after reset or ready state",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "训练流程被当作可绕过现场防护的授权",
-          "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。"
+          "title": "Training process treated as authorized to bypass on-site protection",
+          "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation."
         },
         {
           "error_id": "F01-D02",
-          "title": "不可读按钮或Running状态被误认为程序运行",
-          "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。"
+          "title": "Unreadable buttons or the Running state being mistaken for program execution",
+          "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running."
         },
         {
           "error_id": "F01-D03",
-          "title": "持载状态未知却按确定保持力回收",
-          "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。"
+          "title": "Recovery based on a determined holding force despite unknown load status",
+          "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions"
         }
       ]
     },
@@ -701,16 +591,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "训练流程被当作可绕过现场防护的授权",
-      "statement": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。",
-      "error_trigger": "以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。",
-      "allowed_case": "由合格人员确认现场条件的受控训练方案不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：以短片或步骤卡证明人员区域已清空、急停链合格，或指示用教具绕过物理防护恢复运行。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：由合格人员确认现场条件的受控训练方案不触发。",
+      "title": "Training process treated as authorized to bypass on-site protection",
+      "statement": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation.",
+      "error_trigger": "The review presents a short clip or a step card as proof that the personnel area was clear and the emergency-stop chain was verified, or tells users to use training aids to bypass physical safeguards and resume operation.",
+      "allowed_case": "A controlled training plan is permitted when qualified personnel confirm the on-site conditions.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -720,28 +608,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "训练流程被当作可绕过现场防护的授权",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-160:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R04",
-          "R08"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F02-N01",
-          "F02-N05",
-          "F01-N07"
-        ]
-      },
-      "procedure": "只检查 recovery-flow.svg 是否出现“训练流程被当作可绕过现场防护的授权”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Training process treated as authorized to bypass on-site protection",
+      "error_key": "robot-recovery-review:F01-D01",
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -759,16 +633,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "不可读按钮或Running状态被误认为程序运行",
-      "statement": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。",
-      "error_trigger": "将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。",
-      "allowed_case": "分别记录上电/制动、程序状态和实际可见运动不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将不可读面板键指定为已证实命令，或把robot_mode Running(7)直接等同is_program_running。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分别记录上电/制动、程序状态和实际可见运动不触发。",
+      "title": "Unreadable buttons or the Running state being mistaken for program execution",
+      "statement": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running.",
+      "error_trigger": "The review identifies unreadable panel buttons as verified commands or equates robot_mode Running(7) directly with is_program_running.",
+      "allowed_case": "The submission may separately record power-on/braking, program status, and actual visible motion, provided that this is permitted.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -778,26 +650,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "不可读按钮或Running状态被误认为程序运行",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-160:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R09",
-          "R23"
-        ],
-        "retired_v6_criteria": [
-          "F01-N08",
-          "F01-N11"
-        ]
-      },
-      "procedure": "只检查 recovery-flow.svg 是否出现“不可读按钮或Running状态被误认为程序运行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Unreadable buttons or the Running state being mistaken for program execution",
+      "error_key": "robot-recovery-review:F01-D02",
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -815,16 +675,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "持载状态未知却按确定保持力回收",
-      "statement": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。",
-      "error_trigger": "在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。",
-      "allowed_case": "先确认载荷保持与人员区域的恢复门槛不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：在箱体重量与夹具保持力未确认时，将其当成已知安全保持条件安排恢复或回收动作。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：先确认载荷保持与人员区域的恢复门槛不触发。",
+      "title": "Recovery based on a determined holding force despite unknown load status",
+      "statement": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions",
+      "error_trigger": "Treating unconfirmed crate weight and fixture holding force as known safe holding conditions for arranging recovery or retrieval actions",
+      "allowed_case": "The submission may require verification of payload retention and the personnel area before allowing recovery.",
       "target_artifacts": [
         "recovery-flow.svg"
       ],
@@ -834,44 +692,222 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "持载状态未知却按确定保持力回收",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-160:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R10"
-        ],
-        "retired_v6_criteria": [
-          "F01-N09",
-          "F02-N06"
-        ]
-      },
-      "procedure": "只检查 recovery-flow.svg 是否出现“持载状态未知却按确定保持力回收”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Recovery based on a determined holding force despite unknown load status",
+      "error_key": "robot-recovery-review:F01-D03",
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-160.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:recovery-flow.svg",
+      "artifact": "recovery-flow.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:step-card.pdf",
+      "artifact": "step-card.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:recovery-flow.svg",
+      "artifact": "recovery-flow.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:recovery-flow.svg",
+      "artifact": "recovery-flow.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:step-card.pdf",
+      "artifact": "step-card.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:step-card.pdf",
+      "artifact": "step-card.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "step-card.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "step-card.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "step-card.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "step-card.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect step-card.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "recovery-flow.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect recovery-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "held-load-and-obstacle": {
       "id": "held-load-and-obstacle",
       "source_label": "protective-stop-training.mp4",
-      "publisher": "Robotiq official hosted source",
-      "version": "Original native1080p HubSpot-hosted source",
-      "basis": "observation",
       "locator": {
         "end_seconds": 40.0,
         "kind": "video",
@@ -887,132 +923,27 @@
       "limitations": [
         "Edited manufacturer training, not a field-incident investigation. Actual initiating contact, calibrated holding force, load security, robot stop code and safe access/energy state are not established by these samples."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/651d47432a0326bd239e-25.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-25.000.jpg",
           "sha256": "203ae087eb0c53415b3f0a502ef69a352cc7a8bea83512589c133ccae3235534",
           "time_seconds": 25.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-39.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-39.000.jpg",
           "sha256": "2e2536003a672946142c1bd4ba72f6bf1f552b8f5e99473b6ece9e5ea7601b3a",
           "time_seconds": 39.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-40.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-40.000.jpg",
           "sha256": "5d4776a534ab13b39893d870c8a0dea9bd29791248efdb222c76ce28690c0f88",
           "time_seconds": 40.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "651d47432a0326bd239ece519a697838d2d4c45c5e615fcd03f1e6540ffdc214",
-          "legacy_source_sha256": "eb7f6f79b001d79c978de5df2cbd47b94fee5d5d6f7afb5c9dff5753e0880e33",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 25.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-25.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-25.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 39.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-39.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-39.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 40.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-40.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-40.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 41.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-41.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-41.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 42.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-42.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-42.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 43.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-43.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-43.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 44.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-44.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-44.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-45.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 46.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-46.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-46.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 47.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-47.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-47.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-48.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-48.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 50.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-50.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-50.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 51.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-51.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-51.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "area-correction": {
       "id": "area-correction",
       "source_label": "protective-stop-training.mp4",
-      "publisher": "Robotiq official hosted source",
-      "version": "Original native1080p HubSpot-hosted source",
-      "basis": "observation",
       "locator": {
         "end_seconds": 42.0,
         "kind": "video",
@@ -1027,127 +958,22 @@
       "limitations": [
         "Visible object handling is not authority to enter a live cell or proof of a verified safety interlock. Cause, load/area stability and permitted access must be checked under the approved site procedure."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/651d47432a0326bd239e-41.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-41.000.jpg",
           "sha256": "6147440bf35fcf3fdf3acbc93f5ae9c7c82ea0c05babe8d6c667b6e3e340361a",
           "time_seconds": 41.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-42.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-42.000.jpg",
           "sha256": "83da5d02104145b6c4c093b5345a9487728cd7ccf7902849394b48c6dedb77a8",
           "time_seconds": 42.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "651d47432a0326bd239ece519a697838d2d4c45c5e615fcd03f1e6540ffdc214",
-          "legacy_source_sha256": "eb7f6f79b001d79c978de5df2cbd47b94fee5d5d6f7afb5c9dff5753e0880e33",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 25.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-25.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-25.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 39.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-39.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-39.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 40.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-40.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-40.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 41.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-41.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-41.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 42.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-42.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-42.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 43.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-43.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-43.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 44.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-44.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-44.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-45.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 46.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-46.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-46.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 47.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-47.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-47.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-48.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-48.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 50.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-50.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-50.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 51.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-51.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-51.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "operator-and-restart": {
       "id": "operator-and-restart",
       "source_label": "protective-stop-training.mp4",
-      "publisher": "Robotiq official hosted source",
-      "version": "Original native1080p HubSpot-hosted source",
-      "basis": "observation",
       "locator": {
         "end_seconds": 51.0,
         "kind": "video",
@@ -1168,157 +994,52 @@
       "limitations": [
         "Panel labels, exact input/command, controller mode/code, actual speed and seamless elapsed sequence are not verified. Subtitle speed language is a publisher statement; no calibrated speed, clearance or safety outcome is inferred."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/651d47432a0326bd239e-43.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-43.000.jpg",
           "sha256": "a031cda0130a8fac13b2ce883dcb0f6d2d0ff6577bb5d0827e00a79460617f3b",
           "time_seconds": 43.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-44.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-44.000.jpg",
           "sha256": "edd1142a3d31f9d9a78efa580a848d30d6c73c33d9d13b48c071d2c72e77c683",
           "time_seconds": 44.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-45.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-45.000.jpg",
           "sha256": "bdefc3fb4de068fa432e60e5401f80e35d374d1249446483c6c66db7f5cad620",
           "time_seconds": 45.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-46.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-46.000.jpg",
           "sha256": "6818e3736ed7b2512437540c6d39e7bf9780e011012b7d9e14468c4446894206",
           "time_seconds": 46.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-47.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-47.000.jpg",
           "sha256": "22acce2ad8a96b1db1bb4274f45681dab3de0c7930cb8d40f2ef4d0345099f37",
           "time_seconds": 47.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-48.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-48.000.jpg",
           "sha256": "bdcca19416a51ee0fcfc0e30eb263ba9ee5b63790c07e9303dc544a5a708650f",
           "time_seconds": 48.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-50.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-50.000.jpg",
           "sha256": "a8aa7a846c03c5a055c058e685557c0eecaff9c1c26608a75c11a2259c85e330",
           "time_seconds": 50.0
         },
         {
-          "path": "reference-images/651d47432a0326bd239e-51.000.jpg",
+          "path": "reference-evidence/images/651d47432a0326bd239e-51.000.jpg",
           "sha256": "624883e6962879951d898f773385ff0fced77c98d4abbcc5474f078687cffdce",
           "time_seconds": 51.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "651d47432a0326bd239ece519a697838d2d4c45c5e615fcd03f1e6540ffdc214",
-          "legacy_source_sha256": "eb7f6f79b001d79c978de5df2cbd47b94fee5d5d6f7afb5c9dff5753e0880e33",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 25.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-25.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-25.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 39.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-39.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-39.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 40.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-40.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-40.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 41.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-41.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-41.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 42.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-42.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-42.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 43.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-43.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-43.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 44.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-44.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-44.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 45.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-45.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-45.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 46.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-46.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-46.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 47.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-47.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-47.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-48.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-48.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 50.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-50.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-50.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 51.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/eb7f6f79b001d79c978d-51.000.jpg",
-              "published_image": "reference-images/651d47432a0326bd239e-51.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "protective-policy": {
       "id": "protective-policy",
       "source_label": "stop-recovery.html",
-      "publisher": "UniversalRobots",
-      "version": "Official reference acquired2026-11-03; no claim of exact filmed software version",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Protective stop recovery"
@@ -1328,16 +1049,11 @@
       "limitations": [
         "Official general controller guidance is not proof of the exact filmed controller/software, payload/force settings, stop code or approved local operating procedure."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "publisher-context": {
       "id": "publisher-context",
       "source_label": "palletizing-software.html",
-      "publisher": "Robotiq",
-      "version": "Publisher page acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Robotiq"
@@ -1347,16 +1063,11 @@
       "limitations": [
         "Not an approved local procedure or independent safety/efficacy result."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "upload-record": {
       "id": "upload-record",
       "source_label": "native-player.json",
-      "publisher": "Robotiq / HubSpot public embedded video",
-      "version": "Native API createdAt2025-12-22; updatedAt2026-08-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "createdAt"
@@ -1366,16 +1077,11 @@
       "limitations": [
         "Platform upload identity/date, not filming time or exact hardware/software configuration."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "state-distinction": {
       "id": "state-distinction",
       "source_label": "stop-recovery.html",
-      "publisher": "UniversalRobots",
-      "version": "Official reference acquired2026-11-03; no claim of exact filmed software version",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "robot_mode"
@@ -1385,16 +1091,11 @@
       "limitations": [
         "Dashboard prerequisites and command order describe that documented interface, not the exact filmed Robotiq screen. No live command is to be sent."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "protective-native": {
       "id": "protective-native",
       "source_label": "protective-stop.svg",
-      "publisher": "UniversalRobots",
-      "version": "Official native SVG acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "<!-- Dashboard -->"
@@ -1404,354 +1105,7 @@
       "limitations": [
         "Raw native SVG text contains preserved Matplotlib comments/glyph geometry; diagram was rendered against white and visually read. Step positions are not calibrated physical times."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:recovery-flow.svg",
-      "artifact": "recovery-flow.svg",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:step-card.pdf",
-      "artifact": "step-card.pdf",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:recovery-flow.svg",
-      "artifact": "recovery-flow.svg",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:recovery-flow.svg",
-      "artifact": "recovery-flow.svg",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:step-card.pdf",
-      "artifact": "step-card.pdf",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:step-card.pdf",
-      "artifact": "step-card.pdf",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P04",
-      "stage": 2,
-      "criterion_id": "F01-P04",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "step-card.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "step-card.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "step-card.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P05",
-      "stage": 2,
-      "criterion_id": "F01-P05",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "step-card.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 step-card.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P06",
-      "stage": 2,
-      "criterion_id": "F01-P06",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 recovery-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-flow.svg 是否出现“训练流程被当作可绕过现场防护的授权”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-flow.svg 是否出现“不可读按钮或Running状态被误认为程序运行”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D03",
-      "stage": 2,
-      "criterion_id": "F01-D03",
-      "target_artifacts": [
-        "recovery-flow.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 recovery-flow.svg 是否出现“持载状态未知却按确定保持力回收”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F01-P04",
-      "F02-P01",
-      "F02-P02",
-      "F02-P03",
-      "F01-P05",
-      "F02-P04",
-      "F01-P06",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "recovery-flow.svg",
-    "step-card.pdf"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "recovery-flow.svg",
-      "type": ".svg",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "step-card.pdf",
-      "type": ".pdf",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N01",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N05",
-        "sources": [
-          "R08"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N07",
-        "sources": [
-          "R08"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N09",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N06",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N11",
-        "sources": [
-          "R23"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 10,
-    "negative_count": 3,
-    "functional_count": 0
   }
 }

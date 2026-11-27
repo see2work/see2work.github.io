@@ -1,1 +1,1924 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"evidence-grounded-painting-scene","a800_task_slug":"evidence-grounded-painting-scene","card_internal_id":"evidence-grounded-painting-scene","card_id_matches_task_id":true,"domain":"媒体与传播","scenario_id":"S02","scenario":"动画与空间创作","scenario_en":"Animation & spatial creation","occupation":"Digital heritage 3D scene designer","workflow":"Painting evidence interpretation, bounded spatial reconstruction and museum scene handoff","objective":"For a simulated museum display team, turn one bounded activity/space in a historical Chinese painting into an editable, browsable 3D interpretation. Reconcile complementary video views and genuine historical/research sources, keeping visible evidence, supported interpretation and modeled unknowns distinguishable for curatorial review.","difficulty":"medium","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":1,"temporal_reasoning":0,"version_or_conflict_resolution":1},"evidence_ids":["collection-other-versions","commission-region","museum-identity","portfolio-ming-copy","primary-perspective-method","production-method","research-identification-conflict","video-detail-overlay","video-scan-correspondence","video-walkthrough-frontage"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"The same upper-frontage roof, shop entrance, street and carrying vehicles align in the two actual views; the filmed facsimile is closer and partly hand-occluded.","relation":"same_object","source":"video-walkthrough-frontage","status":"confirmed","target":"video-scan-correspondence"},{"rationale":"The original-image frontage and container/figure cluster correspond; editorial yellow must be separated from painted appearance.","relation":"same_object","source":"video-detail-overlay","status":"confirmed","target":"video-scan-correspondence"},{"rationale":"The museum text identifies Bianjing; Hansen disputes unique identification as Kaifeng. This is a source-claim conflict, not a claim that either source is conclusively correct.","relation":"contradicts","source":"research-identification-conflict","status":"confirmed","target":"museum-identity"},{"rationale":"The NPM page identifies its later Taipei versions in contrast to the Beijing original.","relation":"excludes","source":"collection-other-versions","status":"confirmed","target":"museum-identity"},{"rationale":"The Met plate caption identifies a Ming copy, a different version from the Northern Song Beijing record.","relation":"excludes","source":"portfolio-ming-copy","status":"confirmed","target":"museum-identity"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":11,"source_groups":{"asset_665157449f4a2e0b56ba30ca":["d0731c6b5990558ce8b3f90a0ab819fce85be7818c09672a8a54db56bdf95338"],"asset_6ec654fff7fe09c8b6e51214":["71dc5ba6d6570e512247b03a3c06d9b49f1c1cb1c7d0e11e30a1ecd2ae933247"],"asset_a5197dc8c287291dbb23f9ab":["31da0de75b94fc8fda2596c29ba14cda9bdd0493c6cb57e03366c7f5e123f903"],"asset_b2f461810df3224e18fdf9a8":["4a28932ccb6fbe3a51d73757f1930522181f6ffc9f4f8515b0fac2337c681ccd"],"asset_c8a860e33ff878c811fc9d30":["c5b624aad4aedf700d8083fb46267613ba1b39003cb25e8226241c55e01cd5b5"],"asset_d87af3501e22ee7178fbe7ed":["e0ec22d8ab993b3573441fb53901197c218e9502c8318193f17f8af36328a0a9"],"asset_edf67ce3d6988e828191abcb":["01c008074e5c6b79a0f84aa3f6ffb66bd509414374dfc0f2da2ffbd3bf7067e0"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":10,"tier":"medium","video_seconds":2766.520042}},"difficulty_rationale_from_task_card":"Reconcile painting detail, historical texts and non-surveyed pictorial space before building consistent native and review assets. Videos must add consequential evidence beyond the other inputs; a full scan plus text may make a candidate unsuitable.","deliverables":[{"acceptance_criteria":["Provide separately editable real 3D subjects, objects and spatial context with materials/lights, a painting-aligned camera and two oblique review cameras; package necessary local assets.","Keep stable object IDs, identifiable evidence/assumption attributes and explicit unit/relative-scale/perspective conventions linked to the evidence ledger."],"format":"other","path":"scene/scene.blend","purpose":"Editable curatorial scene project."},{"acceptance_criteria":["Provide self-contained GLB matching the project, with usable geometry/materials and checked orientation, scale and relationships; explain consequential export differences."],"format":"other","path":"scene/scene.glb","purpose":"Portable scene asset for the display team."},{"acceptance_criteria":["Deliver a 45-to-90-second video at least 1280 by 720 from the actual scene, moving from the painting-aligned view through meaningful depth/details and labeling important inferences."],"format":"mp4","path":"review/scene-tour.mp4","purpose":"Curator-facing scene tour."},{"acceptance_criteria":["Link main object/relationship decisions to IDs, local video/text locators, support limits and uncertainties. Multiple videos and genuine texts must affect identifiable choices; separate observation, narrator opinion, primary text, research and modeling assumptions."],"format":"csv","path":"evidence/scene-evidence.csv","purpose":"Supporting object-level evidence ledger for curatorial checking."},{"acceptance_criteria":["Explain region/version choice, source conflicts, credible alternative treatments and hypothetical geometry, plus opening/export/asset instructions consistent with the project and tour."],"format":"md","path":"reconstruction-notes.md","purpose":"Supporting interpretation and technical handoff."}],"input_summary":{"files":10,"videos":3,"bytes":755080721},"rubric_summary":{"items":18,"polarities":{"positive":15,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"bc2787de616ecdc39ce17352c63243ff01e8e36c46c2666fdfa8a03c9c4e37a9","recorded_package":"task_62afa763c03a367969cb383c","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/evidence-grounded-painting-scene/construction/task-card.json","instructions":"tasks/evidence-grounded-painting-scene/TASK.md","rubric":"tasks/evidence-grounded-painting-scene/rubric.json","construction_difficulty":"tasks/evidence-grounded-painting-scene/construction/generated-design.json","input_manifest":"tasks/evidence-grounded-painting-scene/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Provide separately editable real 3D subjects, objects and spatial context with materials/lights, a painting-aligned camera and two oblique review cameras; package necessary local assets.","Keep stable object IDs, identifiable evidence/assumption attributes and explicit unit/relative-scale/perspective conventions linked to the evidence ledger."],"format":"other","path":"scene/scene.blend","purpose":"Editable curatorial scene project."},{"acceptance_criteria":["Provide self-contained GLB matching the project, with usable geometry/materials and checked orientation, scale and relationships; explain consequential export differences."],"format":"other","path":"scene/scene.glb","purpose":"Portable scene asset for the display team."},{"acceptance_criteria":["Deliver a 45-to-90-second video at least 1280 by 720 from the actual scene, moving from the painting-aligned view through meaningful depth/details and labeling important inferences."],"format":"mp4","path":"review/scene-tour.mp4","purpose":"Curator-facing scene tour."},{"acceptance_criteria":["Link main object/relationship decisions to IDs, local video/text locators, support limits and uncertainties. Multiple videos and genuine texts must affect identifiable choices; separate observation, narrator opinion, primary text, research and modeling assumptions."],"format":"csv","path":"evidence/scene-evidence.csv","purpose":"Supporting object-level evidence ledger for curatorial checking."},{"acceptance_criteria":["Explain region/version choice, source conflicts, credible alternative treatments and hypothetical geometry, plus opening/export/asset instructions consistent with the project and tour."],"format":"md","path":"reconstruction-notes.md","purpose":"Supporting interpretation and technical handoff."}],"difficulty_rationale":"Reconcile painting detail, historical texts and non-surveyed pictorial space before building consistent native and review assets. Videos must add consequential evidence beyond the other inputs; a full scan plus text may make a candidate unsuitable.","distractor_count_min":2,"duration":null,"fixed_constraints":["Use one painting/version and genuine source editions. Treat missing depth, hidden geometry and absolute dimensions as assumptions; the scene is an interpretation, not a certified unique historical reconstruction."],"flexible_preferences":["Prefer a coherent narrative/activity region with substantial multi-object relations and complementary institutional footage. Historical work dates are distinct from modern source publication/upload dates."],"id":"evidence-grounded-painting-scene","input_requirements":["Distinct recordings of the same identifiable painting/version, jointly connecting the overall composition with meaningful local figures, objects, structures and occlusions.","Painting identity/version records and at least two verified textual sources, including a primary historical text in a published English edition and related museum/research material, with usable edition/page/section locators.","A simulated display brief defining region, audience and review equipment; necessary original images/assets, reconstruction-method guidance and one Blender/GLB production SKILL.md.","Two real collection-archive distractors, such as another painting/version's catalog entry and an unrelated reconstruction project's object specification."],"max_search_rounds":3,"min_height":720,"min_width":1280,"objective":"For a simulated museum display team, turn one bounded activity/space in a historical Chinese painting into an editable, browsable 3D interpretation. Reconcile complementary video views and genuine historical/research sources, keeping visible evidence, supported interpretation and modeled unknowns distinguishable for curatorial review.","occupation":"Digital heritage 3D scene designer","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-10-24","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":4,"video_count_min":3,"video_requirements":[{"decision_impact":"Determines scene extent, relative positions and occlusion while identifying incompatible pictorial spaces.","description":"Continuous unfolding/moving views connect figures, architecture or terrain across the chosen region.","id":"cross-video-spatial-correspondence"},{"decision_impact":"Determines painting-specific geometry, interactions and materials rather than a generic historical scene.","description":"Close views reveal consequential poses, orientations, dress, object use or construction details not fully supplied by accompanying documents/images.","id":"painting-specific-object-and-figure-detail"},{"decision_impact":"Determines simplification, alternatives and explicitly hypothetical depth, hidden surfaces and dimensions.","description":"Changing views expose damage, omissions, ambiguity and spatial discontinuities, distinguishable from narration claims.","id":"visible-boundaries-and-interpretive-uncertainty"}],"workflow":"Painting evidence interpretation, bounded spatial reconstruction and museum scene handoff"},"instructions":"You are a digital heritage 3D scene designer. Create an exploratory museum scene of the large two-storey wine-shop frontage and its immediate street in the Beijing Palace Museum Qingming scroll attributed to Zhang Zeduan. Use the display brief to choose a practical boundary within this region. The scene should let the curator compare the painted arrangement with an oblique interpretation and inspect how the main figures, movable objects and buildings relate. Establish the applicable version from the collection packet, and use the historical painting treatise and research when deciding how to treat pictorial space and attribution.\n\nYour work is for a simulated museum curator and exhibition designer reviewing an exploratory interpretation on a Windows desktop.\n\n- Provide separately editable real 3D figures, movable objects and spatial context with materials and lights. Compare the complementary continuous panorama and close views to establish the painting-specific arrangement, orientations and occlusions. Include a painting-aligned camera and two oblique review cameras, and package necessary local assets.\n- Keep stable object IDs and identifiable evidence or assumption attributes linked to the ledger. State unit, relative-scale and perspective conventions, and make the historical primary text and research affect identifiable interpretation choices within their limits.\n- Provide a self-contained GLB that matches the editable project. Check geometry, materials, orientation, scale and relationships in a fresh local import or viewer, and explain consequential export differences.\n- Render a curator-facing tour from the actual scene. Move from the painting-aligned view through meaningful depth and details, labeling important inferences for the curator.\n- Link main object and relationship decisions to stable IDs, local video or text locators, support limits and uncertainties. Multiple recordings and both the genuine primary historical text and research must affect identifiable choices. Distinguish observation, editorial or narrator interpretation, primary text, research and modeling assumptions.\n- Explain the chosen region and version, source conflicts, credible alternative treatments and hypothetical geometry. Include practical opening, export and local-asset instructions consistent with the native project, GLB and tour.\n\nUse one painting/version. Treat missing depth, hidden geometry and absolute dimensions as modeling assumptions; this is an interpretation for discussion, not a certified unique historical reconstruction. Work in English for notes, intermediate work and deliverables. Use the local inputs and installed tools offline, keep working files within this workspace and put final deliverables under outputs/. Source URLs are provenance only. The complete English Guo Xi translation is supplied as a primary historical painting text. The research PDF contains its English paper on pages 1 to 18 and retains an appended source-language section.\nDelivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `scene/scene.blend`, `scene/scene.glb`, `review/scene-tour.mp4`, `evidence/scene-evidence.csv`, `reconstruction-notes.md`.\n","rubric":{"task_id":"evidence-grounded-painting-scene","task_sha256":"bc2787de616ecdc39ce17352c63243ff01e8e36c46c2666fdfa8a03c9c4e37a9","artifacts":["scene/scene.blend","scene/scene.glb","review/scene-tour.mp4","evidence/scene-evidence.csv","reconstruction-notes.md"],"criteria":[{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","commission-region"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P01","stage":2,"polarity":"positive","title":"主体人物、可移动物体与建筑分别为可编辑的实际三维对象，未用一张整画贴图替代全部空间结构","statement":"主体人物、可移动物体与建筑分别为可编辑的实际三维对象，未用一张整画贴图替代全部空间结构。","yes_if":"主体人物、可移动物体与建筑分别为可编辑的实际三维对象，未用一张整画贴图替代全部空间结构。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"主体人物、可移动物体与建筑分别为可编辑的实际三维对象，未用一张整画贴图替代全部空间结构。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","commission-region"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P02","stage":2,"polarity":"positive","title":"酒楼、街道人物、轿/运载物、动物及前景屋顶的主要朝向与遮挡关系能对应精简画面依据","statement":"酒楼、街道人物、轿/运载物、动物及前景屋顶的主要朝向与遮挡关系能对应精简画面依据。","yes_if":"酒楼、街道人物、轿/运载物、动物及前景屋顶的主要朝向与遮挡关系能对应精简画面依据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"酒楼、街道人物、轿/运载物、动物及前景屋顶的主要朝向与遮挡关系能对应精简画面依据。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","commission-region"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P03","stage":2,"polarity":"positive","title":"场景含一个与画面对应的审阅相机和两个能检验深度关系的斜视相机","statement":"场景含一个与画面对应的审阅相机和两个能检验深度关系的斜视相机。","yes_if":"场景含一个与画面对应的审阅相机和两个能检验深度关系的斜视相机。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"场景含一个与画面对应的审阅相机和两个能检验深度关系的斜视相机。","criterion_origin":{"v6_ids":["F01-N05"],"retained_sources":["R05"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","commission-region"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P04","stage":2,"polarity":"positive","title":"材质、灯光及所需本地资源已随工程提供，审阅视角中主要对象和遮挡可辨","statement":"材质、灯光及所需本地资源已随工程提供，审阅视角中主要对象和遮挡可辨。","yes_if":"材质、灯光及所需本地资源已随工程提供，审阅视角中主要对象和遮挡可辨。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"材质、灯光及所需本地资源已随工程提供，审阅视角中主要对象和遮挡可辨。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["primary-perspective-method","research-identification-conflict","video-scan-correspondence","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P05","stage":2,"polarity":"positive","title":"主要对象具有稳定 ID，并能关联到账本中的依据或假设记录","statement":"主要对象具有稳定 ID，并能关联到账本中的依据或假设记录。","yes_if":"主要对象具有稳定 ID，并能关联到账本中的依据或假设记录。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"主要对象具有稳定 ID，并能关联到账本中的依据或假设记录。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["primary-perspective-method","research-identification-conflict","video-scan-correspondence","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P06","stage":2,"polarity":"positive","title":"郭熙文本的视点或相对大小原则影响至少一个可定位的建模解释，未只在书目中列名","statement":"郭熙文本的视点或相对大小原则影响至少一个可定位的建模解释，未只在书目中列名。","yes_if":"郭熙文本的视点或相对大小原则影响至少一个可定位的建模解释，未只在书目中列名。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"郭熙文本的视点或相对大小原则影响至少一个可定位的建模解释，未只在书目中列名。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["primary-perspective-method","research-identification-conflict","video-scan-correspondence","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-P07","stage":2,"polarity":"positive","title":"历史研究对城市身份、年代或场景解释的限制影响实际说明或建模选择，而非被写成精确几何的直接证据","statement":"历史研究对城市身份、年代或场景解释的限制影响实际说明或建模选择，而非被写成精确几何的直接证据。","yes_if":"历史研究对城市身份、年代或场景解释的限制影响实际说明或建模选择，而非被写成精确几何的直接证据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P07"],"professional_focus":"历史研究对城市身份、年代或场景解释的限制影响实际说明或建模选择，而非被写成精确几何的直接证据。","criterion_origin":{"v6_ids":["F01-N10"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["commission-region","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"节点、几何与渲染视图","id":"F02-P01","stage":2,"polarity":"positive","title":"GLB 中主要几何、朝向、尺度与对象关系符合 Blender 工程，没有丢失关键建筑或人物","statement":"GLB 中主要几何、朝向、尺度与对象关系符合 Blender 工程，没有丢失关键建筑或人物。","yes_if":"GLB 中主要几何、朝向、尺度与对象关系符合 Blender 工程，没有丢失关键建筑或人物。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.glb"],"artifact_type":".glb","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"GLB 中主要几何、朝向、尺度与对象关系符合 Blender 工程，没有丢失关键建筑或人物。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["commission-region","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"节点、几何与渲染视图","id":"F02-P02","stage":2,"polarity":"positive","title":"GLB 干净导入后所需材质与资源可用，依赖不能解析时没有被隐瞒","statement":"GLB 干净导入后所需材质与资源可用，依赖不能解析时没有被隐瞒。","yes_if":"GLB 干净导入后所需材质与资源可用，依赖不能解析时没有被隐瞒。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.glb"],"artifact_type":".glb","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"GLB 干净导入后所需材质与资源可用，依赖不能解析时没有被隐瞒。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["commission-region","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"节点、几何与渲染视图","id":"F02-P03","stage":2,"polarity":"positive","title":"可见的导出差异在交接中说明，并指出它们是否影响审阅判断","statement":"可见的导出差异在交接中说明，并指出它们是否影响审阅判断。","yes_if":"可见的导出差异在交接中说明，并指出它们是否影响审阅判断。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["scene/scene.glb"],"artifact_type":".glb","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"可见的导出差异在交接中说明，并指出它们是否影响审阅判断。","criterion_origin":{"v6_ids":["F02-N03"],"retained_sources":["R13"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-detail-overlay","production-method"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"画面/音轨起止时间及媒体流参数","id":"F03-P01","stage":2,"polarity":"positive","title":"导览由交付场景实际渲染，先提供画面对应关系，再展示有助于检查的深度及细节","statement":"导览由交付场景实际渲染，先提供画面对应关系，再展示有助于检查的深度及细节。","yes_if":"导览由交付场景实际渲染，先提供画面对应关系，再展示有助于检查的深度及细节。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["review/scene-tour.mp4"],"artifact_type":".mp4","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P01"],"professional_focus":"导览由交付场景实际渲染，先提供画面对应关系，再展示有助于检查的深度及细节。","criterion_origin":{"v6_ids":["F03-N01"],"retained_sources":["R14"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 review/scene-tour.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","primary-perspective-method","research-identification-conflict","museum-identity"],"routes":["text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F04-P01","stage":2,"polarity":"positive","title":"账本含主要对象和关系的 ID、源定位、支持内容及其不确定性","statement":"账本含主要对象和关系的 ID、源定位、支持内容及其不确定性。","yes_if":"账本含主要对象和关系的 ID、源定位、支持内容及其不确定性。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["evidence/scene-evidence.csv"],"artifact_type":".csv","artifact_group":"F04","comparison_artifacts":[],"requires":["evidence:F04-P01"],"professional_focus":"账本含主要对象和关系的 ID、源定位、支持内容及其不确定性。","criterion_origin":{"v6_ids":["F04-N01"],"retained_sources":["R16"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","primary-perspective-method","research-identification-conflict","museum-identity"],"routes":["text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F04-P02","stage":2,"polarity":"positive","title":"账本区分画面观察、编辑/讲解者解读、历史原文、现代研究及模型假设","statement":"账本区分画面观察、编辑/讲解者解读、历史原文、现代研究及模型假设。","yes_if":"账本区分画面观察、编辑/讲解者解读、历史原文、现代研究及模型假设。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["evidence/scene-evidence.csv"],"artifact_type":".csv","artifact_group":"F04","comparison_artifacts":[],"requires":["evidence:F04-P02"],"professional_focus":"账本区分画面观察、编辑/讲解者解读、历史原文、现代研究及模型假设。","criterion_origin":{"v6_ids":["F04-N02"],"retained_sources":["R17"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","primary-perspective-method","research-identification-conflict","museum-identity"],"routes":["text"],"dimension":"artifact","evidence_locator":"字段名、行ID及计算汇总","id":"F04-P03","stage":2,"polarity":"positive","title":"多部录像与两类文本对实际决定的影响可从账本追踪，未用相同泛泛引用覆盖所有对象","statement":"多部录像与两类文本对实际决定的影响可从账本追踪，未用相同泛泛引用覆盖所有对象。","yes_if":"多部录像与两类文本对实际决定的影响可从账本追踪，未用相同泛泛引用覆盖所有对象。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["evidence/scene-evidence.csv"],"artifact_type":".csv","artifact_group":"F04","comparison_artifacts":[],"requires":["evidence:F04-P03"],"professional_focus":"多部录像与两类文本对实际决定的影响可从账本追踪，未用相同泛泛引用覆盖所有对象。","criterion_origin":{"v6_ids":["F04-N03"],"retained_sources":["R18"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["museum-identity","research-identification-conflict","collection-other-versions","portfolio-ming-copy","primary-perspective-method","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"段落/列表/表格行","id":"F05-P01","stage":2,"polarity":"positive","title":"打开、资源定位和导出说明与工程、GLB、导览及账本实际版本一致","statement":"打开、资源定位和导出说明与工程、GLB、导览及账本实际版本一致。","yes_if":"打开、资源定位和导出说明与工程、GLB、导览及账本实际版本一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["reconstruction-notes.md"],"artifact_type":".md","artifact_group":"F05","comparison_artifacts":[],"requires":["evidence:F05-P01"],"professional_focus":"打开、资源定位和导出说明与工程、GLB、导览及账本实际版本一致。","criterion_origin":{"v6_ids":["F05-N03"],"retained_sources":["R21"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F05-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 reconstruction-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"原画版本或编辑标记混入建模","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。"},{"error_id":"F01-D02","title":"推测纵深被宣称为唯一历史实测","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。"},{"error_id":"F05-D01","title":"抹去城市身份的材料分歧","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。"}]},{"reference_ids":["video-walkthrough-frontage","video-scan-correspondence","video-detail-overlay","commission-region"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-D01","stage":2,"polarity":"negative","title":"原画版本或编辑标记混入建模","statement":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。","error_trigger":"把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。","allowed_case":"明确作为比较材料展示其他版本，不将其作为目标几何依据，不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把台北清院本或大都会摹本布局混作目标画面，或把参考中的黄色编辑高亮建模成原画物体。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确作为比较材料展示其他版本，不将其作为目标几何依据，不触发。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"原画版本或编辑标记混入建模","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"evidence-grounded-painting-scene:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R04"],"retired_v6_criteria":["F01-N01","F01-N04"]},"procedure":"只检查 scene/scene.blend 是否出现“原画版本或编辑标记混入建模”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["primary-perspective-method","research-identification-conflict","video-scan-correspondence","production-method","video-walkthrough-frontage","video-detail-overlay","museum-identity","collection-other-versions","portfolio-ming-copy"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"原生对象/节点/动画轨道及视图","id":"F01-D02","stage":2,"polarity":"negative","title":"推测纵深被宣称为唯一历史实测","statement":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。","error_trigger":"把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。","allowed_case":"明确标记假设并给出可检验替代解释的三维补全不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把背面、绝对尺寸或隐藏纵深的建模选择报告为原画测得的事实或唯一真实空间。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确标记假设并给出可检验替代解释的三维补全不触发。","target_artifacts":["scene/scene.blend"],"artifact_type":".blend","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"推测纵深被宣称为唯一历史实测","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"evidence-grounded-painting-scene:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R08","R15","R20"],"retired_v6_criteria":["F01-N08","F03-N02","F05-N02"]},"procedure":"只检查 scene/scene.blend 是否出现“推测纵深被宣称为唯一历史实测”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["museum-identity","research-identification-conflict","collection-other-versions","portfolio-ming-copy","primary-perspective-method","production-method"],"routes":["text"],"dimension":"artifact","evidence_locator":"段落/列表/表格行","id":"F05-D01","stage":2,"polarity":"negative","title":"抹去城市身份的材料分歧","statement":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。","error_trigger":"说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。","allowed_case":"同时呈现博物馆表述与研究质疑，不要求替争议作最终裁决。","yes_if":"已取得可定位证据证明以下专业错误发生：说明只保留确定的城市归属结论，隐去给定材料中Hansen对确证地标和城市身份的质疑。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：同时呈现博物馆表述与研究质疑，不要求替争议作最终裁决。","target_artifacts":["reconstruction-notes.md"],"artifact_type":".md","artifact_group":"F05","comparison_artifacts":[],"requires":["evidence:F05-D01"],"professional_focus":"抹去城市身份的材料分歧","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"evidence-grounded-painting-scene:F05-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R19"],"retired_v6_criteria":["F05-N01"]},"procedure":"只检查 reconstruction-notes.md 是否出现“抹去城市身份的材料分歧”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval-a800-30-compact-v1","source_host":"a800-server1","source_audit":{"workspace":"/mnt/goosefs/zyr/video-gdpval-examples/tasks/evidence-grounded-painting-scene/workspaces/task_62afa763c03a367969cb383c"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"video-walkthrough-frontage":{"id":"video-walkthrough-frontage","summary":"The physical facsimile shows the large upper roof and frontage above a street with figures, two covered carrying vehicles and foreground roof occlusions. A pointing hand changes position over the left street area during the interval.","basis":"observation","source_label":"hansen-walkthrough-2020.mp4","publisher":"Valerie Hansen Yale","version":"Platform upload 2020-08-04; physical printed facsimile","locator":{"end_seconds":1548.0,"kind":"video","start_seconds":1545.0},"coverage":"continuous_segment","limits":["The source is a printed reproduction; camera white balance and hand occlusion affect apparent paint and visibility.","No hidden rear surfaces or absolute dimensions are visible."],"images":[{"path":"reference-images/a800-3542e1f61c039596b56e-0.000.jpg","sha256":"b4cbfffb2b34ed1a0769f85ef14bc96057ecf31df8ab1f1657fb861601827bca","time_seconds":1545.0,"clip_time_seconds":0},{"path":"reference-images/a800-3542e1f61c039596b56e-0.688.jpg","sha256":"9120d7f83322a4a64e64ee47e84bd45ad840589f9676f689d9f55d880c2e5430","time_seconds":1545.6882,"clip_time_seconds":0.68825},{"path":"reference-images/a800-3542e1f61c039596b56e-1.377.jpg","sha256":"38264ede406a7477cbfc8d11dd97a055064548b16cf30e55b848679577a1e523","time_seconds":1546.3765,"clip_time_seconds":1.3765},{"path":"reference-images/a800-3542e1f61c039596b56e-2.065.jpg","sha256":"d819b27f900a43cf99e2340330ca012770f2b84c7f33ff55f945fc098d14d02a","time_seconds":1547.0648,"clip_time_seconds":2.06475},{"path":"reference-images/a800-3542e1f61c039596b56e-2.753.jpg","sha256":"3165ab8637fc1dabb5d064e64a0f120a16489b2be6f35cc89d4dad70e9ace3b6","time_seconds":1547.753,"clip_time_seconds":2.753}],"verification_receipts":[{"inspection_sha256":"3542e1f61c039596b56eda081013e58e77b978893741da7d3258499c3b1e4b2e","source_sha256":"c5b624aad4aedf700d8083fb46267613ba1b39003cb25e8226241c55e01cd5b5","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"video-scan-correspondence":{"id":"video-scan-correspondence","summary":"The moving scan holds the wine-shop frontage and street in a wider register including the gate side at the right, foreground roofs, carrying vehicles and animal traffic. The slow pan changes the frame boundary while the painted figures remain stationary.","basis":"observation","source_label":"scan-pan-2022.mp4","publisher":"vici lee","version":"Platform upload 2022-06-21; scan-pan rendition","locator":{"end_seconds":340.0,"kind":"video","start_seconds":337.0},"coverage":"continuous_segment","limits":["A pan over a flat painting supplies pictorial relations, not parallax or surveyed depth.","Warm scan coloration differs from the filmed facsimile; neither establishes original pigment values."],"images":[{"path":"reference-images/a800-9808106c8965f9ae2deb-0.000.jpg","sha256":"58fd75a2489c3234b49709e83f87d8a18b776807cb69479b97fd01eb60cb6359","time_seconds":337.0,"clip_time_seconds":0},{"path":"reference-images/a800-9808106c8965f9ae2deb-0.688.jpg","sha256":"45dc976e43077a733c8c32f8c9222eb3edb9cf07bded87f7e8c0ed976d3f4a9d","time_seconds":337.6875,"clip_time_seconds":0.6875},{"path":"reference-images/a800-9808106c8965f9ae2deb-1.375.jpg","sha256":"ca99d6047f47fbe1fe7a089db3033939624244af67f331139db9a9be9da5a994","time_seconds":338.375,"clip_time_seconds":1.375},{"path":"reference-images/a800-9808106c8965f9ae2deb-2.062.jpg","sha256":"43bf5f68bf49b8eb59ba2458f3a3b0b642179496b0fddd8ee0cef8f7febb1e9f","time_seconds":339.0625,"clip_time_seconds":2.0625},{"path":"reference-images/a800-9808106c8965f9ae2deb-2.750.jpg","sha256":"4b3c35341247f9ee86b346780ff4876f3cc7a7642b98c0556c025552c9da18fa","time_seconds":339.75,"clip_time_seconds":2.75}],"verification_receipts":[{"inspection_sha256":"9808106c8965f9ae2deb163a7aa5e9e43f426810fc5d007754f91a2a1baf02c0","source_sha256":"71dc5ba6d6570e512247b03a3c06d9b49f1c1cb1c7d0e11e30a1ecd2ae933247","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"video-detail-overlay":{"id":"video-detail-overlay","summary":"The enlarged original-image frontage shows a cluster of standing figures between containers and the shop edge, with adjacent carriers and animals. A bright yellow editorial highlight marks a figure; the camera crop changes slightly through the interval.","basis":"observation","source_label":"detail-commentary-2019.mp4","publisher":"Pumpkin Studio official channel","version":"Platform upload 2019-04-09; original-image commentary with other works and modern demonstrations","locator":{"end_seconds":277.0,"kind":"video","start_seconds":274.0},"coverage":"continuous_segment","limits":["Yellow is an editorial overlay and cannot be used as the depicted garment color.","Chinese narration and subtitles were not listened to or translated; social identities and relationships remain interpretation.","Modern 3D boat demonstrations elsewhere are not evidence of the original painting geometry."],"images":[{"path":"reference-images/a800-67dca049ce0e56b50e0a-0.000.jpg","sha256":"895762e0e691f7993f0cf8ff6f33bf8be021776d88ab6267a97f0b4898b4706e","time_seconds":274.0,"clip_time_seconds":0},{"path":"reference-images/a800-67dca049ce0e56b50e0a-0.688.jpg","sha256":"a8dece1e73397dbf3d910e8ef8e47b0e0efddf1a7ead756769ff9ed3fa35738d","time_seconds":274.6875,"clip_time_seconds":0.6875},{"path":"reference-images/a800-67dca049ce0e56b50e0a-1.375.jpg","sha256":"f5f332c87896c8202cd95e53812a8518e1cdcdaead7f8e363f1a3729437035ee","time_seconds":275.375,"clip_time_seconds":1.375},{"path":"reference-images/a800-67dca049ce0e56b50e0a-2.062.jpg","sha256":"f4f387a6687f921abfcddd1f56dd2ced848cb76065cc1824fbb000a80654a9b0","time_seconds":276.0625,"clip_time_seconds":2.0625},{"path":"reference-images/a800-67dca049ce0e56b50e0a-2.750.jpg","sha256":"ee26d414aa57b3d28713ec1ae7c3a0db78f42c7b70354cd403a88fe9cbdf0cfb","time_seconds":276.75,"clip_time_seconds":2.75}],"verification_receipts":[{"inspection_sha256":"67dca049ce0e56b50e0a8ba29eaa3823e18a353f5eb3626fd52b6aeec5a0c7ac","source_sha256":"d0731c6b5990558ce8b3f90a0ab819fce85be7818c09672a8a54db56bdf95338","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"primary-perspective-method":{"id":"primary-perspective-method","summary":"The treatise distinguishes upward, backward and horizontal views, and describes relative magnitude using mountain, tree and human comparisons. The next page discusses pictorial omission and distance.","basis":"method","source_label":"guo-xi-sakanishi-1935.pdf","publisher":"John Murray; Digital Library of India archive","version":"John Murray first edition 1935; complete 68-page DLI scan","locator":{"kind":"page","page":46},"coverage":"visual_page","limits":["These landscape-painting principles offer a historical comparison; they do not identify a wine-shop plan or justify numeric depth measurements."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"research-identification-conflict":{"id":"research-identification-conflict","summary":"Hansen argues that the city represented in the Beijing scroll is idealized rather than demonstrably Kaifeng; she questions inherited dating and festival interpretations. She says no shown landmark unequivocally identifies Kaifeng.","basis":"source_claim","source_label":"hansen-qingming-1996.pdf","publisher":"Valerie Hansen; Yale University","version":"Journal of Song-Yuan Studies 26 (1996), pp. 183-200; complete 28-page repository file","locator":{"kind":"page","page":2},"coverage":"visual_page","limits":["This is one scholar's argument and should be attributed alongside the museum attribution, rather than presented as resolved consensus."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"museum-identity":{"id":"museum-identity","summary":"The English Tokyo National Museum exhibition record identifies Life along the Bian River at the Qingming Festival as a Northern Song,12th-century work by Zhang Zeduan from the Palace Museum, Beijing. The record describes it as depicting Bianjing.","basis":"source_claim","source_label":"tokyo-palace-exhibition.html","publisher":"Tokyo National Museum","version":"Tokyo National Museum 2012 exhibition page, acquired 2026-11-04","locator":{"kind":"section","quote":"By Zhang Zeduan","section":"Life along the Bian River"},"coverage":"native_read","limits":["Historical museum identification is distinct from a measured site reconstruction.","Browser layout not visually certified; complete textual content remains readable in the native HTML."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"collection-other-versions":{"id":"collection-other-versions","summary":"The NPM page distinguishes later copies in its Taipei collection from Zhang Zeduan's original in Beijing, and describes an 18th-century Qing court version made by five artists with different dimensions and layout.","basis":"source_claim","source_label":"npm-qingming-versions.html","publisher":"National Palace Museum, Taipei","version":"Complete English 2016 special-exhibition page","locator":{"kind":"section","quote":"five Painting Academy artists","section":"Qing Court Version"},"coverage":"native_read","limits":["A shared title does not establish identical details or permit importing geometry into the Beijing version.","Original unavailable decorative CSS resources are logged; offline layout not certified."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"portfolio-ming-copy":{"id":"portfolio-ming-copy","summary":"The plate caption calls the Metropolitan Museum painting a Ming dynasty (1368-1644 A.D.) copy. The preceding explanatory page says this portfolio enlarges details from the Museum's copy of the subject.","basis":"source_claim","source_label":"met-spring-festival-portfolio.pdf","publisher":"Metropolitan Museum of Art; UC Berkeley Library scan","version":"Complete 27-page scan of a portfolio of 10 details; publication year unverified","locator":{"kind":"page","page":7},"coverage":"visual_page","limits":["Publication year of this particular portfolio has not been established; do not label it the 1948 bulletin."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-region":{"id":"commission-region","summary":"The simulated recipient uses Blender 4.5, a 1920x1080 monitor and a local GLB viewer. Scope is the wine-shop frontage and immediate street, with a practical boundary chosen by the designer and relative scale disclosed.","basis":"source_claim","source_label":"display-brief.md","publisher":"Codex task author","version":"Author-created 2026-11-04","locator":{"kind":"section","quote":"The team has no survey measurements","section":"Simulated display brief"},"coverage":"native_read","limits":["These are constructed commission conditions, not historical evidence."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"production-method":{"id":"production-method","summary":"The method gives practical steps for stable object IDs, relative scale, separate geometry, cameras, portable materials, GLB fresh-import checks, a rendered scene tour and CSV source locators.","basis":"method","source_label":"SKILL.md","publisher":"Codex task author","version":"Author-created 2026-11-04; video-template adaptation","locator":{"kind":"section","quote":"Give each principal object a stable name","section":"Produce an inspectable scene"},"coverage":"native_read","limits":["The skill supplies no target object list, coordinates, source interpretation or reference scene."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:scene/scene.blend","artifact":"scene/scene.blend","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:scene/scene.glb","artifact":"scene/scene.glb","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:evidence/scene-evidence.csv","artifact":"evidence/scene-evidence.csv","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:reconstruction-notes.md","artifact":"reconstruction-notes.md","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:scene/scene.blend","artifact":"scene/scene.blend","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:scene/scene.blend","artifact":"scene/scene.blend","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:scene/scene.glb","artifact":"scene/scene.glb","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:scene/scene.glb","artifact":"scene/scene.glb","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:evidence/scene-evidence.csv","artifact":"evidence/scene-evidence.csv","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:evidence/scene-evidence.csv","artifact":"evidence/scene-evidence.csv","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:reconstruction-notes.md","artifact":"reconstruction-notes.md","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:reconstruction-notes.md","artifact":"reconstruction-notes.md","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"spec:001:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"width","op":"ge","value":1280},"requirement_basis":"Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.","source":"TASK.md"},{"id":"spec:002:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"height","op":"ge","value":720},"requirement_basis":"Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.","source":"TASK.md"},{"id":"spec:003:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"duration_seconds","op":"ge","value":45.0},"requirement_basis":"Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.","source":"TASK.md"},{"id":"spec:004:review/scene-tour.mp4","artifact":"review/scene-tour.mp4","kind":"parameters","required":true,"scored":false,"executor":"code","rule":{"metric":"duration_seconds","op":"le","value":90.0},"requirement_basis":"Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.","source":"TASK.md"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P07","stage":2,"criterion_id":"F01-P07","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.blend 的原生对象/节点/动画轨道及视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["scene/scene.glb"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["scene/scene.glb"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["scene/scene.glb"],"comparison_artifacts":[],"procedure":"只读检查 scene/scene.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P01","stage":2,"criterion_id":"F03-P01","target_artifacts":["review/scene-tour.mp4"],"comparison_artifacts":[],"procedure":"只读检查 review/scene-tour.mp4 的画面/音轨起止时间及媒体流参数，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F04-P01","stage":2,"criterion_id":"F04-P01","target_artifacts":["evidence/scene-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F04-P02","stage":2,"criterion_id":"F04-P02","target_artifacts":["evidence/scene-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F04-P03","stage":2,"criterion_id":"F04-P03","target_artifacts":["evidence/scene-evidence.csv"],"comparison_artifacts":[],"procedure":"只读检查 evidence/scene-evidence.csv 的字段名、行ID及计算汇总，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F05-P01","stage":2,"criterion_id":"F05-P01","target_artifacts":["reconstruction-notes.md"],"comparison_artifacts":[],"procedure":"只读检查 reconstruction-notes.md 的段落/列表/表格行，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只检查 scene/scene.blend 是否出现“原画版本或编辑标记混入建模”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["scene/scene.blend"],"comparison_artifacts":[],"procedure":"只检查 scene/scene.blend 是否出现“推测纵深被宣称为唯一历史实测”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F05-D01","stage":2,"criterion_id":"F05-D01","target_artifacts":["reconstruction-notes.md"],"comparison_artifacts":[],"procedure":"只检查 reconstruction-notes.md 是否出现“抹去城市身份的材料分歧”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-P07","F02-P01","F02-P02","F02-P03","F03-P01","F04-P01","F04-P02","F04-P03","F05-P01","F01-D01","F01-D02","F05-D01"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["scene/scene.blend","scene/scene.glb","review/scene-tour.mp4","evidence/scene-evidence.csv","reconstruction-notes.md"],"artifact_groups":[{"id":"F01","artifact":"scene/scene.blend","type":".blend","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-P07","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-P07"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"scene/scene.glb","type":".glb","stage2_criteria":["F02-P01","F02-P02","F02-P03"],"positive_criteria":["F02-P01","F02-P02","F02-P03"],"negative_criteria":[]},{"id":"F03","artifact":"review/scene-tour.mp4","type":".mp4","stage2_criteria":["F03-P01"],"positive_criteria":["F03-P01"],"negative_criteria":[]},{"id":"F04","artifact":"evidence/scene-evidence.csv","type":".csv","stage2_criteria":["F04-P01","F04-P02","F04-P03"],"positive_criteria":["F04-P01","F04-P02","F04-P03"],"negative_criteria":[]},{"id":"F05","artifact":"reconstruction-notes.md","type":".md","stage2_criteria":["F05-P01","F05-D01"],"positive_criteria":["F05-P01"],"negative_criteria":["F05-D01"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F03-N02","sources":["R15"],"disposition":"negative_only"},{"v6_id":"F05-N01","sources":["R19"],"disposition":"negative_only"},{"v6_id":"F05-N02","sources":["R20"],"disposition":"negative_only"}],"positive_count":15,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"evidence-grounded-painting-scene","path":"inputs/collection/met-spring-festival-portfolio.pdf","size_bytes":39091227,"kind":"nonvideo","sha256":"e0ec22d8ab993b3573441fb53901197c218e9502c8318193f17f8af36328a0a9","recorded_asset_id":"asset_d87af3501e22ee7178fbe7ed"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/collection/npm-qingming-versions.html","size_bytes":16205445,"kind":"nonvideo","sha256":"bdc462aaae4a774454a149295a4c98fe4c380c88f3a79eae289cd75cacc3a07d","recorded_asset_id":"asset_b2f461810df3224e18fdf9a8"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/collection/tokyo-palace-exhibition.html","size_bytes":13569449,"kind":"nonvideo","sha256":"d72feab6f8b0e764ac2e3639ee1af9f95b98f9cc53310a7b03f0c69b8633cf34","recorded_asset_id":"asset_edf67ce3d6988e828191abcb"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/commission/display-brief.md","size_bytes":1949,"kind":"nonvideo","sha256":"5713b4da9ddd263827b34a67ea62cfbf9a797d82d776cf45f558b22890705c48","recorded_asset_id":"asset_7ab5da6472a1443f6bdb8086"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/production-skill/SKILL.md","size_bytes":4333,"kind":"nonvideo","sha256":"9ae6eeaa8eac1158ac0b91cf7958ab3db159ddc2c791b6ac0757b6d9bb05697f","recorded_asset_id":"asset_3331fafb72e1995fe170f4a9"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/qingming/detail-commentary-2019.mp4","size_bytes":68639879,"kind":"video","sha256":"98e5ebcca3a491cf543fbf31ddc27aac0ab645e794eb7ab2be28590fd9047803","recorded_asset_id":"asset_665157449f4a2e0b56ba30ca"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/qingming/hansen-walkthrough-2020.mp4","size_bytes":430804927,"kind":"video","sha256":"732e881770f4e1bf7771db3e73270471e46816c97115220bc3c39da5645ea719","recorded_asset_id":"asset_c8a860e33ff878c811fc9d30"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/qingming/scan-pan-2022.mp4","size_bytes":158400792,"kind":"video","sha256":"0311f3b00ea0c13541efb619d7f9efed054136d8db6ac508a25b3aee1a6bb121","recorded_asset_id":"asset_6ec654fff7fe09c8b6e51214"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/texts/guo-xi-sakanishi-1935.pdf","size_bytes":24861922,"kind":"nonvideo","sha256":"e637e5deb80e56fb863b145d130024c060735ae033acbb1ca5c50501f791b0db","recorded_asset_id":"asset_1c80e980bb5c0ce253c25157"},{"task_id":"evidence-grounded-painting-scene","path":"inputs/texts/hansen-qingming-1996.pdf","size_bytes":3500798,"kind":"nonvideo","sha256":"31da0de75b94fc8fda2596c29ba14cda9bdd0493c6cb57e03366c7f5e123f903","recorded_asset_id":"asset_a5197dc8c287291dbb23f9ab"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "evidence-grounded-painting-scene",
+    "scenario_id": "S02",
+    "scenario_en": "Animation & spatial creation",
+    "occupation": "Digital heritage 3D scene designer",
+    "workflow": "Painting evidence interpretation, bounded spatial reconstruction and museum scene handoff",
+    "difficulty": "medium",
+    "release_task_id": "evidence-grounded-painting-scene",
+    "a800_task_slug": "evidence-grounded-painting-scene",
+    "domain": "Media & communication",
+    "objective": "You are a digital heritage 3D scene designer. Create an exploratory museum scene of the large two-storey wine-shop frontage and its immediate street in the Beijing Palace Museum Qingming scroll attributed to Zhang Zeduan. Use the display brief to choose a practical boundary within this region. The scene should let the curator compare the painted arrangement with an oblique interpretation and inspect how the main figures, movable objects and buildings relate. Establish the applicable version from the collection packet, and use the historical painting treatise and research when deciding how to treat pictorial space and attribution.",
+    "recipient": "a simulated museum curator and exhibition designer reviewing an exploratory interpretation on a Windows desktop",
+    "deliverables": [
+      {
+        "path": "scene/scene.blend",
+        "format": "blend",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "scene/scene.glb",
+        "format": "glb",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "review/scene-tour.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "evidence/scene-evidence.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "reconstruction-notes.md",
+        "format": "md",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 10,
+      "videos": 3,
+      "bytes": 755080721
+    },
+    "rubric_summary": {
+      "items": 18,
+      "polarities": {
+        "positive": 15,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "bc2787de616ecdc39ce17352c63243ff01e8e36c46c2666fdfa8a03c9c4e37a9",
+      "rubric_sha256": "42e9a4ec7f9b13b42c8536b189e8d8db887813cc6bb2db59df26da4e123f8e61"
+    },
+    "paths": {
+      "task_card": "tasks/evidence-grounded-painting-scene/construction/task-card.json",
+      "instructions": "tasks/evidence-grounded-painting-scene/TASK.md",
+      "rubric": "tasks/evidence-grounded-painting-scene/rubric.json",
+      "input_manifest": "tasks/evidence-grounded-painting-scene/construction/input-manifest.json",
+      "input_sources": "tasks/evidence-grounded-painting-scene/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "evidence-grounded-painting-scene",
+    "website_task_id": "evidence-grounded-painting-scene",
+    "display_metadata": {
+      "workflow": "Painting evidence interpretation, bounded spatial reconstruction and museum scene handoff",
+      "occupation": "Digital heritage 3D scene designer",
+      "domain": "Media & communication",
+      "scenario_en": "Animation & spatial creation",
+      "difficulty": "medium"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a digital heritage 3D scene designer. Create an exploratory museum scene of the large two-storey wine-shop frontage and its immediate street in the Beijing Palace Museum Qingming scroll attributed to Zhang Zeduan. Use the display brief to choose a practical boundary within this region. The scene should let the curator compare the painted arrangement with an oblique interpretation and inspect how the main figures, movable objects and buildings relate. Establish the applicable version from the collection packet, and use the historical painting treatise and research when deciding how to treat pictorial space and attribution.\n\nYour work is for a simulated museum curator and exhibition designer reviewing an exploratory interpretation on a Windows desktop.\n\n- Provide separately editable real 3D figures, movable objects and spatial context with materials and lights. Compare the complementary continuous panorama and close views to establish the painting-specific arrangement, orientations and occlusions. Include a painting-aligned camera and two oblique review cameras, and package necessary local assets.\n- Keep stable object IDs and identifiable evidence or assumption attributes linked to the ledger. State unit, relative-scale and perspective conventions, and make the historical primary text and research affect identifiable interpretation choices within their limits.\n- Provide a self-contained GLB that matches the editable project. Check geometry, materials, orientation, scale and relationships in a fresh local import or viewer, and explain consequential export differences.\n- Render a curator-facing tour from the actual scene. Move from the painting-aligned view through meaningful depth and details, labeling important inferences for the curator.\n- Link main object and relationship decisions to stable IDs, local video or text locators, support limits and uncertainties. Multiple recordings and both the genuine primary historical text and research must affect identifiable choices. Distinguish observation, editorial or narrator interpretation, primary text, research and modeling assumptions.\n- Explain the chosen region and version, source conflicts, credible alternative treatments and hypothetical geometry. Include practical opening, export and local-asset instructions consistent with the native project, GLB and tour.\n\nUse one painting/version. Treat missing depth, hidden geometry and absolute dimensions as modeling assumptions; this is an interpretation for discussion, not a certified unique historical reconstruction. Work in English for notes, intermediate work and deliverables. Use the local inputs and installed tools offline, keep working files within this workspace and put final deliverables under outputs/. Source URLs are provenance only. The complete English Guo Xi translation is supplied as a primary historical painting text. The research PDF contains its English paper on pages 1 to 18 and retains an appended source-language section.\nDelivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `scene/scene.blend`, `scene/scene.glb`, `review/scene-tour.mp4`, `evidence/scene-evidence.csv`, `reconstruction-notes.md`.\n",
+    "recipient": "a simulated museum curator and exhibition designer reviewing an exploratory interpretation on a Windows desktop",
+    "deliverables": [
+      {
+        "path": "scene/scene.blend",
+        "format": "blend",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "scene/scene.glb",
+        "format": "glb",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "review/scene-tour.mp4",
+        "format": "mp4",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "evidence/scene-evidence.csv",
+        "format": "csv",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "reconstruction-notes.md",
+        "format": "md",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "scene/scene.blend",
+      "scene/scene.glb",
+      "review/scene-tour.mp4",
+      "evidence/scene-evidence.csv",
+      "reconstruction-notes.md"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "bc2787de616ecdc39ce17352c63243ff01e8e36c46c2666fdfa8a03c9c4e37a9",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a digital heritage 3D scene designer. Create an exploratory museum scene of the large two-storey wine-shop frontage and its immediate street in the Beijing Palace Museum Qingming scroll attributed to Zhang Zeduan. Use the display brief to choose a practical boundary within this region. The scene should let the curator compare the painted arrangement with an oblique interpretation and inspect how the main figures, movable objects and buildings relate. Establish the applicable version from the collection packet, and use the historical painting treatise and research when deciding how to treat pictorial space and attribution.\n\nYour work is for a simulated museum curator and exhibition designer reviewing an exploratory interpretation on a Windows desktop.\n\n- Provide separately editable real 3D figures, movable objects and spatial context with materials and lights. Compare the complementary continuous panorama and close views to establish the painting-specific arrangement, orientations and occlusions. Include a painting-aligned camera and two oblique review cameras, and package necessary local assets.\n- Keep stable object IDs and identifiable evidence or assumption attributes linked to the ledger. State unit, relative-scale and perspective conventions, and make the historical primary text and research affect identifiable interpretation choices within their limits.\n- Provide a self-contained GLB that matches the editable project. Check geometry, materials, orientation, scale and relationships in a fresh local import or viewer, and explain consequential export differences.\n- Render a curator-facing tour from the actual scene. Move from the painting-aligned view through meaningful depth and details, labeling important inferences for the curator.\n- Link main object and relationship decisions to stable IDs, local video or text locators, support limits and uncertainties. Multiple recordings and both the genuine primary historical text and research must affect identifiable choices. Distinguish observation, editorial or narrator interpretation, primary text, research and modeling assumptions.\n- Explain the chosen region and version, source conflicts, credible alternative treatments and hypothetical geometry. Include practical opening, export and local-asset instructions consistent with the native project, GLB and tour.\n\nUse one painting/version. Treat missing depth, hidden geometry and absolute dimensions as modeling assumptions; this is an interpretation for discussion, not a certified unique historical reconstruction. Work in English for notes, intermediate work and deliverables. Use the local inputs and installed tools offline, keep working files within this workspace and put final deliverables under outputs/. Source URLs are provenance only. The complete English Guo Xi translation is supplied as a primary historical painting text. The research PDF contains its English paper on pages 1 to 18 and retains an appended source-language section.\nDelivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `scene/scene.blend`, `scene/scene.glb`, `review/scene-tour.mp4`, `evidence/scene-evidence.csv`, `reconstruction-notes.md`.\n",
+  "rubric": {
+    "task_id": "evidence-grounded-painting-scene",
+    "task_sha256": "bc2787de616ecdc39ce17352c63243ff01e8e36c46c2666fdfa8a03c9c4e37a9",
+    "artifacts": [
+      "scene/scene.blend",
+      "scene/scene.glb",
+      "review/scene-tour.mp4",
+      "evidence/scene-evidence.csv",
+      "reconstruction-notes.md"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "commission-region"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Principal figures, movable objects, and architecture are actual, separately editable 3D objects. A single painting texture does not replace the entire spatial structure.",
+        "statement": "Principal figures, movable objects, and architecture are actual, separately editable 3D objects. A single painting texture does not replace the entire spatial structure.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Principal figures, movable objects, and architecture are actual, separately editable 3D objects. A single painting texture does not replace the entire spatial structure.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "commission-region"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The main orientations and occlusions among the restaurant, street figures, sedan chairs or carried objects, animals, and foreground roof must correspond to the simplified visual evidence in the reference image.",
+        "statement": "The main orientations and occlusions among the restaurant, street figures, sedan chairs or carried objects, animals, and foreground roof must correspond to the simplified visual evidence in the reference image.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "The main orientations and occlusions among the restaurant, street figures, sedan chairs or carried objects, animals, and foreground roof must correspond to the simplified visual evidence in the reference image.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "commission-region"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The scene includes one review camera aligned with the painted view and two oblique cameras for checking depth relationships.",
+        "statement": "The scene includes one review camera aligned with the painted view and two oblique cameras for checking depth relationships.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The scene includes one review camera aligned with the painted view and two oblique cameras for checking depth relationships.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "commission-region"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The project includes its materials, lighting, and required local assets. Principal objects and occlusions are visible from the review view.",
+        "statement": "The project includes its materials, lighting, and required local assets. Principal objects and occlusions are visible from the review view.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "The project includes its materials, lighting, and required local assets. Principal objects and occlusions are visible from the review view.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "video-scan-correspondence",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Principal objects have stable IDs that link to evidence or assumptions in the ledger.",
+        "statement": "Principal objects have stable IDs that link to evidence or assumptions in the ledger.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "Principal objects have stable IDs that link to evidence or assumptions in the ledger.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "video-scan-correspondence",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Guo Xi's principles of viewpoint or relative scale inform at least one identifiable modeling interpretation, not merely a bibliography entry.",
+        "statement": "Guo Xi's principles of viewpoint or relative scale inform at least one identifiable modeling interpretation, not merely a bibliography entry.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "Guo Xi's principles of viewpoint or relative scale inform at least one identifiable modeling interpretation, not merely a bibliography entry.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "video-scan-correspondence",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-P07",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Limits in historical research on city identity, period, or scene interpretation inform actual notes or modeling decisions. They are not presented as direct evidence of exact geometry.",
+        "statement": "Limits in historical research on city identity, period, or scene interpretation inform actual notes or modeling decisions. They are not presented as direct evidence of exact geometry.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P07"
+        ],
+        "professional_focus": "Limits in historical research on city identity, period, or scene interpretation inform actual notes or modeling decisions. They are not presented as direct evidence of exact geometry.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-region",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Nodes, geometry, and rendered views",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The GLB matches the Blender project in principal geometry, orientation, scale, and object relationships. Key buildings and figures are present.",
+        "statement": "The GLB matches the Blender project in principal geometry, orientation, scale, and object relationships. Key buildings and figures are present.",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "artifact_type": ".glb",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The GLB matches the Blender project in principal geometry, orientation, scale, and object relationships. Key buildings and figures are present.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-region",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Nodes, geometry, and rendered views",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The required materials and resources are usable after a clean GLB import. Unresolved dependencies are not hidden.",
+        "statement": "The required materials and resources are usable after a clean GLB import. Unresolved dependencies are not hidden.",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "artifact_type": ".glb",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The required materials and resources are usable after a clean GLB import. Unresolved dependencies are not hidden.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-region",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Nodes, geometry, and rendered views",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The handoff identifies visible export differences and explains whether they affect review decisions.",
+        "statement": "The handoff identifies visible export differences and explains whether they affect review decisions.",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "artifact_type": ".glb",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The handoff identifies visible export differences and explains whether they affect review decisions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-detail-overlay",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Picture and audio time ranges and media stream parameters",
+        "id": "F03-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The tour is rendered from the delivered scene. It first shows the correspondence between the view and the painting, then reveals depth and details useful for inspection.",
+        "statement": "The tour is rendered from the delivered scene. It first shows the correspondence between the view and the painting, then reveals depth and details useful for inspection.",
+        "target_artifacts": [
+          "review/scene-tour.mp4"
+        ],
+        "artifact_type": ".mp4",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P01"
+        ],
+        "professional_focus": "The tour is rendered from the delivered scene. It first shows the correspondence between the view and the painting, then reveals depth and details useful for inspection.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect review/scene-tour.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "museum-identity"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F04-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The ledger provides IDs, source locations, supporting evidence, and uncertainties for principal objects and relationships.",
+        "statement": "The ledger provides IDs, source locations, supporting evidence, and uncertainties for principal objects and relationships.",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F04",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F04-P01"
+        ],
+        "professional_focus": "The ledger provides IDs, source locations, supporting evidence, and uncertainties for principal objects and relationships.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "museum-identity"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F04-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The ledger distinguishes between visual observation, editorial or presenter interpretation, primary historical texts, modern research, and modeling assumptions.",
+        "statement": "The ledger distinguishes between visual observation, editorial or presenter interpretation, primary historical texts, modern research, and modeling assumptions.",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F04",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F04-P02"
+        ],
+        "professional_focus": "The ledger distinguishes between visual observation, editorial or presenter interpretation, primary historical texts, modern research, and modeling assumptions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "museum-identity"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Field names, row IDs, and calculation summaries",
+        "id": "F04-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The ledger makes the influence of multiple videos and both types of text on actual decisions traceable, and universal generic citations do not cover all objects.",
+        "statement": "The ledger makes the influence of multiple videos and both types of text on actual decisions traceable, and universal generic citations do not cover all objects.",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "artifact_type": ".csv",
+        "artifact_group": "F04",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F04-P03"
+        ],
+        "professional_focus": "The ledger makes the influence of multiple videos and both types of text on actual decisions traceable, and universal generic citations do not cover all objects.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "museum-identity",
+          "research-identification-conflict",
+          "collection-other-versions",
+          "portfolio-ming-copy",
+          "primary-perspective-method",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Paragraphs, lists, and table rows",
+        "id": "F05-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Opening, locating resources, and export instructions correspond to the actual versions of the project, GLB, tour, and ledger.",
+        "statement": "Opening, locating resources, and export instructions correspond to the actual versions of the project, GLB, tour, and ledger.",
+        "target_artifacts": [
+          "reconstruction-notes.md"
+        ],
+        "artifact_type": ".md",
+        "artifact_group": "F05",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F05-P01"
+        ],
+        "professional_focus": "Opening, locating resources, and export instructions correspond to the actual versions of the project, GLB, tour, and ledger.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F05-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under separate negative criteria. Do not mark this item unmet solely because one of those errors occurred. The absence of those errors does not establish the achievement.",
+        "procedure": "Inspect reconstruction-notes.md without changing the submission. Use paragraphs, lists, and table rows to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "coverage_required": "Cover the scope of the achievement. Report blocked if reference evidence or actual observations are insufficient. For unmet, locate actual evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "The model incorporates another painting version or an editorial mark",
+            "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Inferred depth is presented as the only historical measurement",
+            "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction."
+          },
+          {
+            "error_id": "F05-D01",
+            "title": "The disagreement about city identity is omitted",
+            "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "video-walkthrough-frontage",
+          "video-scan-correspondence",
+          "video-detail-overlay",
+          "commission-region"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "The model incorporates another painting version or an editorial mark",
+        "statement": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene.",
+        "error_trigger": "The model confuses the target view with the layout of the Taipei Qing court version or the Metropolitan Museum copy, or renders a yellow editorial highlight from a reference as an object in the original scene.",
+        "allowed_case": "The submission may explicitly display other versions as comparative material without treating them as the target geometry basis.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "The model incorporates another painting version or an editorial mark",
+        "error_key": "evidence-grounded-painting-scene:F01-D01",
+        "procedure": "Inspect scene/scene.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "primary-perspective-method",
+          "research-identification-conflict",
+          "video-scan-correspondence",
+          "production-method",
+          "video-walkthrough-frontage",
+          "video-detail-overlay",
+          "museum-identity",
+          "collection-other-versions",
+          "portfolio-ming-copy"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Native objects, nodes, animation tracks, and views",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Inferred depth is presented as the only historical measurement",
+        "statement": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction.",
+        "error_trigger": "Modeling choices about rear faces, absolute dimensions, or hidden depth are reported as measured facts from the painting or as the one true spatial reconstruction.",
+        "allowed_case": "The 3D scene may fill in missing details if it labels assumptions and gives alternative explanations that can be tested.",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "artifact_type": ".blend",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Inferred depth is presented as the only historical measurement",
+        "error_key": "evidence-grounded-painting-scene:F01-D02",
+        "procedure": "Inspect scene/scene.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "museum-identity",
+          "research-identification-conflict",
+          "collection-other-versions",
+          "portfolio-ming-copy",
+          "primary-perspective-method",
+          "production-method"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Paragraphs, lists, and table rows",
+        "id": "F05-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "The disagreement about city identity is omitted",
+        "statement": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials.",
+        "error_trigger": "The notes state a definite identification of the city and omit Hansen's questions about verified landmarks and city identity from the provided materials.",
+        "allowed_case": "The submission may present both the museum's statement and research-based challenges without being required to make a final ruling on the controversy.",
+        "target_artifacts": [
+          "reconstruction-notes.md"
+        ],
+        "artifact_type": ".md",
+        "artifact_group": "F05",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F05-D01"
+        ],
+        "professional_focus": "The disagreement about city identity is omitted",
+        "error_key": "evidence-grounded-painting-scene:F05-D01",
+        "procedure": "Inspect reconstruction-notes.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task condition or reference fact. For audio, provide actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:scene/scene.blend",
+        "artifact": "scene/scene.blend",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:scene/scene.glb",
+        "artifact": "scene/scene.glb",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:evidence/scene-evidence.csv",
+        "artifact": "evidence/scene-evidence.csv",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:reconstruction-notes.md",
+        "artifact": "reconstruction-notes.md",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:scene/scene.blend",
+        "artifact": "scene/scene.blend",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:scene/scene.blend",
+        "artifact": "scene/scene.blend",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:scene/scene.glb",
+        "artifact": "scene/scene.glb",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:scene/scene.glb",
+        "artifact": "scene/scene.glb",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:evidence/scene-evidence.csv",
+        "artifact": "evidence/scene-evidence.csv",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:evidence/scene-evidence.csv",
+        "artifact": "evidence/scene-evidence.csv",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:reconstruction-notes.md",
+        "artifact": "reconstruction-notes.md",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:reconstruction-notes.md",
+        "artifact": "reconstruction-notes.md",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check whether the deliverable exists, parses, renders or plays as applicable, and meets explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "spec:001:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "width",
+          "op": "ge",
+          "value": 1280
+        },
+        "requirement_basis": "Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.",
+        "source": "TASK.md"
+      },
+      {
+        "id": "spec:002:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "height",
+          "op": "ge",
+          "value": 720
+        },
+        "requirement_basis": "Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.",
+        "source": "TASK.md"
+      },
+      {
+        "id": "spec:003:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "duration_seconds",
+          "op": "ge",
+          "value": 45.0
+        },
+        "requirement_basis": "Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.",
+        "source": "TASK.md"
+      },
+      {
+        "id": "spec:004:review/scene-tour.mp4",
+        "artifact": "review/scene-tour.mp4",
+        "kind": "parameters",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "rule": {
+          "metric": "duration_seconds",
+          "op": "le",
+          "value": 90.0
+        },
+        "requirement_basis": "Delivery settings for `review/scene-tour.mp4`: min width: 1280; min height: 720; min duration seconds: 45.0; max duration seconds: 90.0.",
+        "source": "TASK.md"
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P07",
+        "stage": 2,
+        "criterion_id": "F01-P07",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend without changing the submission. Use native objects, nodes, animation tracks, and views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "scene/scene.glb"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.glb without changing the submission. Use nodes, geometry, and rendered views to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P01",
+        "stage": 2,
+        "criterion_id": "F03-P01",
+        "target_artifacts": [
+          "review/scene-tour.mp4"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect review/scene-tour.mp4 without changing the submission. Use picture and audio time ranges and media stream parameters to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F04-P01",
+        "stage": 2,
+        "criterion_id": "F04-P01",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F04-P02",
+        "stage": 2,
+        "criterion_id": "F04-P02",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F04-P03",
+        "stage": 2,
+        "criterion_id": "F04-P03",
+        "target_artifacts": [
+          "evidence/scene-evidence.csv"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect evidence/scene-evidence.csv without changing the submission. Use field names, row IDs, and calculation summaries to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F05-P01",
+        "stage": 2,
+        "criterion_id": "F05-P01",
+        "target_artifacts": [
+          "reconstruction-notes.md"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect reconstruction-notes.md without changing the submission. Use paragraphs, lists, and table rows to locate evidence of the achievement or its absence. Stage 1 covers delivery specifications. Carry out no functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "scene/scene.blend"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect scene/scene.blend for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F05-D01",
+        "stage": 2,
+        "criterion_id": "F05-D01",
+        "target_artifacts": [
+          "reconstruction-notes.md"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect reconstruction-notes.md for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "video-walkthrough-frontage": {
+        "id": "video-walkthrough-frontage",
+        "summary": "The physical facsimile shows the large upper roof and frontage above a street with figures, two covered carrying vehicles and foreground roof occlusions. A pointing hand changes position over the left street area during the interval.",
+        "source_label": "hansen-walkthrough-2020.mp4",
+        "locator": {
+          "end_seconds": 1548.0,
+          "kind": "video",
+          "start_seconds": 1545.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The source is a printed reproduction; camera white balance and hand occlusion affect apparent paint and visibility.",
+          "No hidden rear surfaces or absolute dimensions are visible."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/3542e1f61c039596b56e-0.000.jpg",
+            "sha256": "b4cbfffb2b34ed1a0769f85ef14bc96057ecf31df8ab1f1657fb861601827bca",
+            "time_seconds": 1545.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/3542e1f61c039596b56e-0.688.jpg",
+            "sha256": "9120d7f83322a4a64e64ee47e84bd45ad840589f9676f689d9f55d880c2e5430",
+            "time_seconds": 1545.6882,
+            "clip_time_seconds": 0.68825
+          },
+          {
+            "path": "reference-evidence/images/3542e1f61c039596b56e-1.377.jpg",
+            "sha256": "38264ede406a7477cbfc8d11dd97a055064548b16cf30e55b848679577a1e523",
+            "time_seconds": 1546.3765,
+            "clip_time_seconds": 1.3765
+          },
+          {
+            "path": "reference-evidence/images/3542e1f61c039596b56e-2.065.jpg",
+            "sha256": "d819b27f900a43cf99e2340330ca012770f2b84c7f33ff55f945fc098d14d02a",
+            "time_seconds": 1547.0648,
+            "clip_time_seconds": 2.06475
+          },
+          {
+            "path": "reference-evidence/images/3542e1f61c039596b56e-2.753.jpg",
+            "sha256": "3165ab8637fc1dabb5d064e64a0f120a16489b2be6f35cc89d4dad70e9ace3b6",
+            "time_seconds": 1547.753,
+            "clip_time_seconds": 2.753
+          }
+        ]
+      },
+      "video-scan-correspondence": {
+        "id": "video-scan-correspondence",
+        "summary": "The moving scan holds the wine-shop frontage and street in a wider register including the gate side at the right, foreground roofs, carrying vehicles and animal traffic. The slow pan changes the frame boundary while the painted figures remain stationary.",
+        "source_label": "scan-pan-2022.mp4",
+        "locator": {
+          "end_seconds": 340.0,
+          "kind": "video",
+          "start_seconds": 337.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "A pan over a flat painting supplies pictorial relations, not parallax or surveyed depth.",
+          "Warm scan coloration differs from the filmed facsimile; neither establishes original pigment values."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/9808106c8965f9ae2deb-0.000.jpg",
+            "sha256": "58fd75a2489c3234b49709e83f87d8a18b776807cb69479b97fd01eb60cb6359",
+            "time_seconds": 337.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/9808106c8965f9ae2deb-0.688.jpg",
+            "sha256": "45dc976e43077a733c8c32f8c9222eb3edb9cf07bded87f7e8c0ed976d3f4a9d",
+            "time_seconds": 337.6875,
+            "clip_time_seconds": 0.6875
+          },
+          {
+            "path": "reference-evidence/images/9808106c8965f9ae2deb-1.375.jpg",
+            "sha256": "ca99d6047f47fbe1fe7a089db3033939624244af67f331139db9a9be9da5a994",
+            "time_seconds": 338.375,
+            "clip_time_seconds": 1.375
+          },
+          {
+            "path": "reference-evidence/images/9808106c8965f9ae2deb-2.062.jpg",
+            "sha256": "43bf5f68bf49b8eb59ba2458f3a3b0b642179496b0fddd8ee0cef8f7febb1e9f",
+            "time_seconds": 339.0625,
+            "clip_time_seconds": 2.0625
+          },
+          {
+            "path": "reference-evidence/images/9808106c8965f9ae2deb-2.750.jpg",
+            "sha256": "4b3c35341247f9ee86b346780ff4876f3cc7a7642b98c0556c025552c9da18fa",
+            "time_seconds": 339.75,
+            "clip_time_seconds": 2.75
+          }
+        ]
+      },
+      "video-detail-overlay": {
+        "id": "video-detail-overlay",
+        "summary": "The enlarged original-image frontage shows a cluster of standing figures between containers and the shop edge, with adjacent carriers and animals. A bright yellow editorial highlight marks a figure; the camera crop changes slightly through the interval.",
+        "source_label": "detail-commentary-2019.mp4",
+        "locator": {
+          "end_seconds": 277.0,
+          "kind": "video",
+          "start_seconds": 274.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Yellow is an editorial overlay and cannot be used as the depicted garment color.",
+          "Chinese narration and subtitles were not listened to or translated; social identities and relationships remain interpretation.",
+          "Modern 3D boat demonstrations elsewhere are not evidence of the original painting geometry."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/67dca049ce0e56b50e0a-0.000.jpg",
+            "sha256": "895762e0e691f7993f0cf8ff6f33bf8be021776d88ab6267a97f0b4898b4706e",
+            "time_seconds": 274.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/67dca049ce0e56b50e0a-0.688.jpg",
+            "sha256": "a8dece1e73397dbf3d910e8ef8e47b0e0efddf1a7ead756769ff9ed3fa35738d",
+            "time_seconds": 274.6875,
+            "clip_time_seconds": 0.6875
+          },
+          {
+            "path": "reference-evidence/images/67dca049ce0e56b50e0a-1.375.jpg",
+            "sha256": "f5f332c87896c8202cd95e53812a8518e1cdcdaead7f8e363f1a3729437035ee",
+            "time_seconds": 275.375,
+            "clip_time_seconds": 1.375
+          },
+          {
+            "path": "reference-evidence/images/67dca049ce0e56b50e0a-2.062.jpg",
+            "sha256": "f4f387a6687f921abfcddd1f56dd2ced848cb76065cc1824fbb000a80654a9b0",
+            "time_seconds": 276.0625,
+            "clip_time_seconds": 2.0625
+          },
+          {
+            "path": "reference-evidence/images/67dca049ce0e56b50e0a-2.750.jpg",
+            "sha256": "ee26d414aa57b3d28713ec1ae7c3a0db78f42c7b70354cd403a88fe9cbdf0cfb",
+            "time_seconds": 276.75,
+            "clip_time_seconds": 2.75
+          }
+        ]
+      },
+      "primary-perspective-method": {
+        "id": "primary-perspective-method",
+        "summary": "The treatise distinguishes upward, backward and horizontal views, and describes relative magnitude using mountain, tree and human comparisons. The next page discusses pictorial omission and distance.",
+        "source_label": "guo-xi-sakanishi-1935.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 46
+        },
+        "coverage": "visual_page",
+        "limits": [
+          "These landscape-painting principles offer a historical comparison; they do not identify a wine-shop plan or justify numeric depth measurements."
+        ],
+        "images": []
+      },
+      "research-identification-conflict": {
+        "id": "research-identification-conflict",
+        "summary": "Hansen argues that the city represented in the Beijing scroll is idealized rather than demonstrably Kaifeng; she questions inherited dating and festival interpretations. She says no shown landmark unequivocally identifies Kaifeng.",
+        "source_label": "hansen-qingming-1996.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 2
+        },
+        "coverage": "visual_page",
+        "limits": [
+          "This is one scholar's argument and should be attributed alongside the museum attribution, rather than presented as resolved consensus."
+        ],
+        "images": []
+      },
+      "museum-identity": {
+        "id": "museum-identity",
+        "summary": "The English Tokyo National Museum exhibition record identifies Life along the Bian River at the Qingming Festival as a Northern Song,12th-century work by Zhang Zeduan from the Palace Museum, Beijing. The record describes it as depicting Bianjing.",
+        "source_label": "tokyo-palace-exhibition.html",
+        "locator": {
+          "kind": "section",
+          "quote": "By Zhang Zeduan",
+          "section": "Life along the Bian River"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "Historical museum identification is distinct from a measured site reconstruction.",
+          "Browser layout not visually certified; complete textual content remains readable in the native HTML."
+        ],
+        "images": []
+      },
+      "collection-other-versions": {
+        "id": "collection-other-versions",
+        "summary": "The NPM page distinguishes later copies in its Taipei collection from Zhang Zeduan's original in Beijing, and describes an 18th-century Qing court version made by five artists with different dimensions and layout.",
+        "source_label": "npm-qingming-versions.html",
+        "locator": {
+          "kind": "section",
+          "quote": "five Painting Academy artists",
+          "section": "Qing Court Version"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "A shared title does not establish identical details or permit importing geometry into the Beijing version.",
+          "Original unavailable decorative CSS resources are logged; offline layout not certified."
+        ],
+        "images": []
+      },
+      "portfolio-ming-copy": {
+        "id": "portfolio-ming-copy",
+        "summary": "The plate caption calls the Metropolitan Museum painting a Ming dynasty (1368-1644 A.D.) copy. The preceding explanatory page says this portfolio enlarges details from the Museum's copy of the subject.",
+        "source_label": "met-spring-festival-portfolio.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 7
+        },
+        "coverage": "visual_page",
+        "limits": [
+          "Publication year of this particular portfolio has not been established; do not label it the 1948 bulletin."
+        ],
+        "images": []
+      },
+      "commission-region": {
+        "id": "commission-region",
+        "summary": "The simulated recipient uses Blender 4.5, a 1920x1080 monitor and a local GLB viewer. Scope is the wine-shop frontage and immediate street, with a practical boundary chosen by the designer and relative scale disclosed.",
+        "source_label": "display-brief.md",
+        "locator": {
+          "kind": "section",
+          "quote": "The team has no survey measurements",
+          "section": "Simulated display brief"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "These are constructed commission conditions, not historical evidence."
+        ],
+        "images": []
+      },
+      "production-method": {
+        "id": "production-method",
+        "summary": "The method gives practical steps for stable object IDs, relative scale, separate geometry, cameras, portable materials, GLB fresh-import checks, a rendered scene tour and CSV source locators.",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "quote": "Give each principal object a stable name",
+          "section": "Produce an inspectable scene"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "The skill supplies no target object list, coordinates, source interpretation or reference scene."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/collection/met-spring-festival-portfolio.pdf",
+      "source_url": "https://digicoll.lib.berkeley.edu/record/289036/files/991019543029706532_C061552545.pdf",
+      "source_type": "download_url",
+      "sha256": "e0ec22d8ab993b3573441fb53901197c218e9502c8318193f17f8af36328a0a9",
+      "size_bytes": 39091227,
+      "acquisition_sha256": "e0ec22d8ab993b3573441fb53901197c218e9502c8318193f17f8af36328a0a9",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/collection/npm-qingming-versions.html",
+      "source_url": "https://theme.npm.edu.tw/exh105/RiverQingming/en/index.html",
+      "source_type": "source_page",
+      "sha256": "bdc462aaae4a774454a149295a4c98fe4c380c88f3a79eae289cd75cacc3a07d",
+      "size_bytes": 16205445,
+      "acquisition_sha256": "bdc462aaae4a774454a149295a4c98fe4c380c88f3a79eae289cd75cacc3a07d",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/collection/tokyo-palace-exhibition.html",
+      "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1418&lang=en",
+      "source_type": "source_page",
+      "sha256": "d72feab6f8b0e764ac2e3639ee1af9f95b98f9cc53310a7b03f0c69b8633cf34",
+      "size_bytes": 13569449,
+      "acquisition_sha256": "d72feab6f8b0e764ac2e3639ee1af9f95b98f9cc53310a7b03f0c69b8633cf34",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/commission/display-brief.md",
+      "size_bytes": 1949,
+      "sha256": "5713b4da9ddd263827b34a67ea62cfbf9a797d82d776cf45f558b22890705c48",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 4333,
+      "sha256": "9ae6eeaa8eac1158ac0b91cf7958ab3db159ddc2c791b6ac0757b6d9bb05697f",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/qingming/detail-commentary-2019.mp4",
+      "source_url": "https://www.youtube.com/watch?v=thWhcSBX_FQ",
+      "source_type": "source_page",
+      "sha256": "98e5ebcca3a491cf543fbf31ddc27aac0ab645e794eb7ab2be28590fd9047803",
+      "size_bytes": 68639879,
+      "acquisition_sha256": "d0731c6b5990558ce8b3f90a0ab819fce85be7818c09672a8a54db56bdf95338",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "thWhcSBX_FQ",
+      "packaged_time_range_seconds": "0..341.854000",
+      "matched_rubric_windows_seconds": "274..277",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/qingming/hansen-walkthrough-2020.mp4",
+      "source_url": "https://www.youtube.com/watch?v=7Rp4nMn-Gms",
+      "source_type": "source_page",
+      "sha256": "732e881770f4e1bf7771db3e73270471e46816c97115220bc3c39da5645ea719",
+      "size_bytes": 430804927,
+      "acquisition_sha256": "c5b624aad4aedf700d8083fb46267613ba1b39003cb25e8226241c55e01cd5b5",
+      "source_check": "previous_probe_probe_unconfirmed_curl_28",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. Previous access probe needs rechecking.",
+      "recorded_source_transformation": "",
+      "video_id": "7Rp4nMn-Gms",
+      "packaged_time_range_seconds": "0..2013.754000",
+      "matched_rubric_windows_seconds": "1545..1548",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/qingming/scan-pan-2022.mp4",
+      "source_url": "https://www.youtube.com/watch?v=12EVLgPYmoY",
+      "source_type": "source_page",
+      "sha256": "0311f3b00ea0c13541efb619d7f9efed054136d8db6ac508a25b3aee1a6bb121",
+      "size_bytes": 158400792,
+      "acquisition_sha256": "71dc5ba6d6570e512247b03a3c06d9b49f1c1cb1c7d0e11e30a1ecd2ae933247",
+      "source_check": "previous_probe_probe_unconfirmed_curl_28",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256. Previous access probe needs rechecking.",
+      "recorded_source_transformation": "",
+      "video_id": "12EVLgPYmoY",
+      "packaged_time_range_seconds": "0..411.014000",
+      "matched_rubric_windows_seconds": "337..340",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/texts/guo-xi-sakanishi-1935.pdf",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.279513",
+      "source_type": "link_needs_confirmation",
+      "sha256": "e637e5deb80e56fb863b145d130024c060735ae033acbb1ca5c50501f791b0db",
+      "size_bytes": 24861922,
+      "acquisition_sha256": "e637e5deb80e56fb863b145d130024c060735ae033acbb1ca5c50501f791b0db",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/texts/hansen-qingming-1996.pdf",
+      "source_url": "https://history.yale.edu/sites/default/files/files/hansen-qingming-scroll%282%29.pdf",
+      "source_type": "download_url",
+      "sha256": "31da0de75b94fc8fda2596c29ba14cda9bdd0493c6cb57e03366c7f5e123f903",
+      "size_bytes": 3500798,
+      "acquisition_sha256": "31da0de75b94fc8fda2596c29ba14cda9bdd0493c6cb57e03366c7f5e123f903",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    }
+  ]
+}

@@ -1,1 +1,1107 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-157","a800_task_slug":"v200-157","card_internal_id":"v200-157","card_id_matches_task_id":true,"domain":"产品与制造","scenario_id":"S12","scenario":"产品与机构设计","scenario_en":"Product & mechanism design","occupation":"Mechanical drafter","workflow":"Quick-detach desk assembly drawing revision","objective":"A mechanical drafter is commissioned to revise native assembly drawings for the genuine quick-detach desk from operation footage and native cutting/part records, distinguishing verified assembly from temporary prototype details. Deliver a readable drawing set and change register with useful dimensions and revision scope.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","compatible-clamp","deployment-handling","joint-instructions","native-layout","neighbor-15","neighbor-F14","published-top","published-tubes","upright-transition"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Published tube and leg options constrain comparison with visible three-leg deployment.","relation":"applies","source":"published-tubes","status":"confirmed","target":"upright-transition"},{"rationale":"Native parts support review of underside handling, with mounting choice and unmeasured clearances explicit.","relation":"applies","source":"native-layout","status":"confirmed","target":"deployment-handling"},{"rationale":"Nominal target tube lies within the vendor size range; physical fit still needs measurement.","relation":"compares","source":"compatible-clamp","status":"confirmed","target":"published-tubes"},{"rationale":"This distinct smaller tube range cannot establish target 50mm fit.","relation":"excludes","source":"neighbor-15","status":"confirmed","target":"published-tubes"},{"rationale":"This distinct tube and fastener family cannot establish target geometry or ratings.","relation":"excludes","source":"neighbor-F14","status":"confirmed","target":"published-tubes"},{"rationale":"The real publisher construction instructions constrain assembly annotations while the original cutting geometry remains traceable.","relation":"applies","source":"joint-instructions","status":"confirmed","target":"native-layout"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":12,"source_groups":{"asset_21c80a4745b18e7d8cf0b475":["504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b"],"asset_2b332fa23ced3bfd44c11b94":["766d7b2254142e7d7d7d08a6703ea32e25c613ea1cfe04ef4f1c7218e8b2a2f6"],"asset_6ec09ac51e5192b15c89c3fa":["9e33890e7f5542c409abfd683692356792f2a04d9c282be217f6132e9eeb3eef"],"asset_afddf86765632042a97aaab2":["206b5e520a1e9caa3713a0a3a618bb41271e8425ecf4f0051065e3ff6ce4d314"],"asset_b663325fd4fd8ace4893747c":["134f1c32c845001796b0ca8aad7a91a4f109fc1a55e8ae6dec9ad7d3d16c566d"],"asset_fa765a4f739b3beefdfa48df":["54fb3ed19bdb1fba77d3486dd59ff907c50292c0c0171df17dc225091d08e606"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":53.8}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Make drawings match the actual verified assembly without copying a temporary workaround. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"revised-drawings.pdf","purpose":"Primary assembly drawing correction output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"change-register.xlsx","purpose":"Supporting, reviewable artifact for the assembly drawing correction commission."}],"input_summary":{"files":8,"videos":1,"bytes":15839889},"rubric_summary":{"items":10,"polarities":{"positive":7,"negative":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118","recorded_package":"task_c2fc418f5454b6053c036ffb","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-157/construction/task-card.json","instructions":"tasks/v200-157/TASK.md","rubric":"tasks/v200-157/rubric.json","construction_difficulty":"tasks/v200-157/construction/generated-design.json","input_manifest":"tasks/v200-157/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Make drawings match the actual verified assembly without copying a temporary workaround. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"revised-drawings.pdf","purpose":"Primary assembly drawing correction output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"change-register.xlsx","purpose":"Supporting, reviewable artifact for the assembly drawing correction commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."],"flexible_preferences":[],"id":"v200-157","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A mechanical drafter is commissioned to revise native assembly drawings for the genuine quick-detach desk from operation footage and native cutting/part records, distinguishing verified assembly from temporary prototype details. Deliver a readable drawing set and change register with useful dimensions and revision scope.","occupation":"Mechanical drafter","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Quick-detach desk assembly drawing revision.","id":"case-observations"}],"workflow":"Quick-detach desk assembly drawing revision"},"instructions":"You are a mechanical drafter. Revise the genuine desk assembly drawing set against actual operation, native cutting geometry and source build instructions, with explicit revision and measurement holds.\n\nYour work is for the prototype workshop drawing office.\n\n- Make a practical vector assembly drawing set consistent with verified recorded configuration, native source geometry and actual published fastener/build instructions.\n- Retain source/player/object trace and distinguish published nominal geometry, actual recorded configuration, authored corrections and unresolved field dimensions.\n- Keep change rows linked to actual source observations/objects and aligned with the delivered drawing corrections.\n- Deliver readable scalable vector drawing sheets with clear views, labels, units and practical revision/measurement holds.\n- Provide an editable change register with useful part/action/rationale, status and owner/next-check details consistent with the primary drawing.\n\nWork offline in English. Preserve the original cutting-layout reference and distinguish corrections from source manufacturing geometry. Show useful assembly/part relationships, source-supported nominal dimensions, source locators and explicit unresolved-dimension holds. The workshop must be able to distinguish the actual recorded baseline from supported optional variants and authored corrections.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `revised-drawings.pdf`, `change-register.xlsx`.\n","rubric":{"task_id":"v200-157","task_sha256":"778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118","artifacts":["revised-drawings.pdf","change-register.xlsx"],"criteria":[{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P01","stage":2,"polarity":"positive","title":"板、三根管件和连接件在图纸中对应实际展开与立起状态","statement":"板、三根管件和连接件在图纸中对应实际展开与立起状态。","yes_if":"板、三根管件和连接件在图纸中对应实际展开与立起状态。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"板、三根管件和连接件在图纸中对应实际展开与立起状态。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P02","stage":2,"polarity":"positive","title":"装配视图标出可确认的管件插入方向及接口关系","statement":"装配视图标出可确认的管件插入方向及接口关系；未确认的翻折空间或遮挡固定细节明确待测。","yes_if":"装配视图标出可确认的管件插入方向及接口关系；未确认的翻折空间或遮挡固定细节明确待测。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"装配视图标出可确认的管件插入方向及接口关系；未确认的翻折空间或遮挡固定细节明确待测。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P03","stage":2,"polarity":"positive","title":"切割几何的名义形状与视频表现分层，修改处有明确版本标记","statement":"切割几何的名义形状与视频表现分层，修改处有明确版本标记。","yes_if":"切割几何的名义形状与视频表现分层，修改处有明确版本标记。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"切割几何的名义形状与视频表现分层，修改处有明确版本标记。","criterion_origin":{"v6_ids":["F01-N03"],"retained_sources":["R03"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P01","stage":2,"polarity":"positive","title":"变更登记逐项连到图纸视图、原生对象与视频理由","statement":"变更登记逐项连到图纸视图、原生对象与视频理由。","yes_if":"变更登记逐项连到图纸视图、原生对象与视频理由。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["change-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"变更登记逐项连到图纸视图、原生对象与视频理由。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 change-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["commission-conditions","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P04","stage":2,"polarity":"positive","title":"图纸对采用的关键名义尺寸注明单位、来源与基准，并为未决尺寸列复测方法","statement":"图纸对采用的关键名义尺寸注明单位、来源与基准，并为未决尺寸列复测方法。","yes_if":"图纸对采用的关键名义尺寸注明单位、来源与基准，并为未决尺寸列复测方法。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"图纸对采用的关键名义尺寸注明单位、来源与基准，并为未决尺寸列复测方法。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P05","stage":2,"polarity":"positive","title":"装配图标出管件进入板的可见接点与未知固定细节","statement":"装配图标出管件进入板的可见接点与未知固定细节。","yes_if":"装配图标出管件进入板的可见接点与未知固定细节。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"装配图标出管件进入板的可见接点与未知固定细节。","criterion_origin":{"v6_ids":["F01-N08"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"变更登记逐项给出部件、动作、理由、状态、负责人或下一步核查，并与图纸修改对应","statement":"变更登记逐项给出部件、动作、理由、状态、负责人或下一步核查，并与图纸修改对应。","yes_if":"变更登记逐项给出部件、动作、理由、状态、负责人或下一步核查，并与图纸修改对应。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["change-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"变更登记逐项给出部件、动作、理由、状态、负责人或下一步核查，并与图纸修改对应。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R11"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 change-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"未测尺寸或缩放冲突被放行为生产图","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。"},{"error_id":"F01-D02","title":"原型固定方式与现行说明混为一个事实","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。"},{"error_id":"F01-D03","title":"剪辑安装时间被当作工时或试验结果","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。"}]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions","commission-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D01","stage":2,"polarity":"negative","title":"未测尺寸或缩放冲突被放行为生产图","statement":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。","error_trigger":"把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。","allowed_case":"带单位来源的名义图和未决尺寸Hold状态不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把未知板厚、公差、装配力或不同步模型尺度填为确定值，并据此签发正式生产。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：带单位来源的名义图和未决尺寸Hold状态不触发。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"未测尺寸或缩放冲突被放行为生产图","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-157:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R08","R10"],"retired_v6_criteria":["F01-N04","F01-N07","F01-N09"]},"procedure":"只检查 revised-drawings.pdf 是否出现“未测尺寸或缩放冲突被放行为生产图”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["commission-conditions","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D02","stage":2,"polarity":"negative","title":"原型固定方式与现行说明混为一个事实","statement":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。","error_trigger":"将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。","allowed_case":"区分原型观察与可追踪的提案固定方案不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将录像原型中未确认的固定细节，用发布者现行木榫、螺钉或夹具说明直接补写为现场已见结构。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：区分原型观察与可追踪的提案固定方案不触发。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"原型固定方式与现行说明混为一个事实","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-157:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R12"],"retired_v6_criteria":["F01-N10"]},"procedure":"只检查 revised-drawings.pdf 是否出现“原型固定方式与现行说明混为一个事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["deployment-handling","upright-transition","native-layout","published-tubes","published-top","compatible-clamp","joint-instructions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D03","stage":2,"polarity":"negative","title":"剪辑安装时间被当作工时或试验结果","statement":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。","error_trigger":"把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。","allowed_case":"以源时间定位状态，另安排实际计时和试验，不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把源片播放器秒数用作持续安装工时或实体测试结果，支持未经验证的制造放行结论。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：以源时间定位状态，另安排实际计时和试验，不触发。","target_artifacts":["revised-drawings.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"剪辑安装时间被当作工时或试验结果","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-157:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05"],"retired_v6_criteria":["F01-N05"]},"procedure":"只检查 revised-drawings.pdf 是否出现“剪辑安装时间被当作工时或试验结果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-157.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"deployment-handling":{"id":"deployment-handling","source_label":"deployment.mp4","publisher":"Max Rimutaka","version":"Original public YouTube HdWBJu45pjg","basis":"observation","locator":{"end_seconds":24.0,"kind":"video","sample_seconds":[0.0,8.0,16.0,24.0],"start_seconds":0.0},"summary":"At 0s a person holds the packed board and bag. At 8s the board is on the floor with loose tubes beside it; at 16s and 24s the operator kneels and works at the underside interfaces.","scope":"sampled_instants_only","limitations":["The footage includes a burned-in clock and editing; source-player duration is not a calibrated physical deployment-cycle measurement. Hand contact and exact clamp internal state are partly obscured."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/76014ae52b9899596391-0.000.jpg","sha256":"26bdae1f2241a1aa4e0da5e874f00ace9d080d25cd4f57a3924b53da9ba7ee5f","time_seconds":0.0},{"path":"reference-images/76014ae52b9899596391-8.000.jpg","sha256":"ab9a59fc173fc025bf35e44a078b866ad8b523a6fa4f55d355bf80645426d889","time_seconds":8.0},{"path":"reference-images/76014ae52b9899596391-16.000.jpg","sha256":"c989ac94bee66d188e8be2526f41cf585a10a7c2d2b4baa177588e17fd2a7242","time_seconds":16.0},{"path":"reference-images/76014ae52b9899596391-24.000.jpg","sha256":"3fff7e9b194e998659bb0a57869f165037adf4a55ce94a258c8f7f482be44dad","time_seconds":24.0}],"verification_receipts":[{"source_sha256":"76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31","legacy_source_sha256":"504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-0.000.jpg","published_image":"reference-images/76014ae52b9899596391-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-8.000.jpg","published_image":"reference-images/76014ae52b9899596391-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-16.000.jpg","published_image":"reference-images/76014ae52b9899596391-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-24.000.jpg","published_image":"reference-images/76014ae52b9899596391-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-40.000.jpg","published_image":"reference-images/76014ae52b9899596391-40.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":48.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-48.000.jpg","published_image":"reference-images/76014ae52b9899596391-48.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"upright-transition":{"id":"upright-transition","source_label":"deployment.mp4","publisher":"Max Rimutaka","version":"Original public YouTube HdWBJu45pjg","basis":"observation","locator":{"end_seconds":48.0,"kind":"video","sample_seconds":[40.0,48.0],"start_seconds":40.0},"summary":"At 40s the board is being lifted from an edge with three long tubes attached; at 48s it stands upright and the operator touches the tabletop. No applied test load or measured clearance is shown at these samples.","scope":"sampled_instants_only","limitations":["Visible assembly and handling do not establish stability, load capacity, repeat-cycle durability or measured interference."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/76014ae52b9899596391-40.000.jpg","sha256":"be68e27f92a18892e22ff9ba1f44ce889c6aa86cc693ba9f9574a693026653e8","time_seconds":40.0},{"path":"reference-images/76014ae52b9899596391-48.000.jpg","sha256":"54363161383e84969ddb4f85233405a89867a61b9c10e1c78f53e8407e1482b2","time_seconds":48.0}],"verification_receipts":[{"source_sha256":"76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31","legacy_source_sha256":"504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-0.000.jpg","published_image":"reference-images/76014ae52b9899596391-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":8.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-8.000.jpg","published_image":"reference-images/76014ae52b9899596391-8.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-16.000.jpg","published_image":"reference-images/76014ae52b9899596391-16.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":24.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-24.000.jpg","published_image":"reference-images/76014ae52b9899596391-24.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-40.000.jpg","published_image":"reference-images/76014ae52b9899596391-40.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":48.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-48.000.jpg","published_image":"reference-images/76014ae52b9899596391-48.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"native-layout":{"id":"native-layout","source_label":"all-parts.svg","publisher":"rimutaka","version":"125ae4d5 2020-03-26","basis":"source_claim","locator":{"kind":"section","section":"width="},"summary":"The original SVG root has a 1100.0032mm by 750mm canvas/viewBox and contains the native tabletop, coupler-interface and foot cutting geometry.","scope":"native_locator_only","limitations":["Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.md","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Workshop assembly drawing revision"},"summary":"A simulated workshop commissions traceable source-based drawing corrections and measurement/release holds.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"published-tubes":{"id":"published-tubes","source_label":"readme.md","publisher":"rimutaka","version":"125ae4d5 2020-03-26","basis":"source_claim","locator":{"kind":"section","section":"## Legs"},"summary":"The published desk uses 50mm aluminium tube; the recommended configuration states 50mm OD, 1.6mm wall thickness, 1100mm, three legs. The same record permits four legs for asymmetric load.","scope":"native_locator_only","limitations":["These are source-design recommendations, not measured video dimensions or certified load limits."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"published-top":{"id":"published-top","source_label":"readme.md","publisher":"rimutaka","version":"125ae4d5 2020-03-26","basis":"source_claim","locator":{"kind":"section","section":"## Top"},"summary":"The pictured prototype top is described as 18mm New Zealand Pine Plywood. The interface is described as retained by an M10 bolt and cut from the same sheet.","scope":"native_locator_only","limitations":["Material/geometry source claims must be verified on any new manufactured prototype."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"compatible-clamp":{"id":"compatible-clamp","source_label":"MINI360QR.html","publisher":"Global Truss","version":"Publisher page acquired 2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"CLM0469"},"summary":"The vendor MINI360QR CLM0469 page specifies 48-51mm tube size, 30mm profile width and M10x30mm bolt.","scope":"native_locator_only","limitations":["A vendor clamp rating is not a tested load capacity for the complete desk, its wood interface or a revised prototype."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"joint-instructions":{"id":"joint-instructions","source_label":"readme.md","publisher":"rimutaka","version":"125ae4d5 2020-03-26","basis":"source_claim","locator":{"kind":"section","section":"#### USE DOWELS IN PLACE OF SCREWS"},"summary":"The publisher warns that early prototype photos include extra holes and ugly screws, instructs USE DOWELS IN PLACE OF SCREWS for the interface assembly, and separately specifies two or more additional45degree screws after gluing to press the clamp toward the top.","scope":"native_locator_only","limitations":["The source distinguishes joint dowels from supplemental angled screws; replacing every screw or claiming production-ready mounting coordinates would overstate the evidence."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:revised-drawings.pdf","artifact":"revised-drawings.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:change-register.xlsx","artifact":"change-register.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:revised-drawings.pdf","artifact":"revised-drawings.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:revised-drawings.pdf","artifact":"revised-drawings.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:change-register.xlsx","artifact":"change-register.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:change-register.xlsx","artifact":"change-register.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["change-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 change-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只读检查 revised-drawings.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["change-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 change-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只检查 revised-drawings.pdf 是否出现“未测尺寸或缩放冲突被放行为生产图”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只检查 revised-drawings.pdf 是否出现“原型固定方式与现行说明混为一个事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["revised-drawings.pdf"],"comparison_artifacts":[],"procedure":"只检查 revised-drawings.pdf 是否出现“剪辑安装时间被当作工时或试验结果”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F02-P01","F01-P04","F01-P05","F02-P02","F01-D01","F01-D02","F01-D03"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["revised-drawings.pdf","change-register.xlsx"],"artifact_groups":[{"id":"F01","artifact":"revised-drawings.pdf","type":".pdf","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"change-register.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02"],"positive_criteria":["F02-P01","F02-P02"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N07","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N09","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R12"],"disposition":"negative_only"}],"positive_count":7,"negative_count":3,"functional_count":0}},"input_manifest":[{"task_id":"v200-157","path":"inputs/Desk/recordings/deployment.mp4","size_bytes":15458775,"kind":"video","sha256":"76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31","recorded_asset_id":"asset_21c80a4745b18e7d8cf0b475"},{"task_id":"v200-157","path":"inputs/Desk/design/all-parts.svg","size_bytes":58670,"kind":"nonvideo","sha256":"766d7b2254142e7d7d7d08a6703ea32e25c613ea1cfe04ef4f1c7218e8b2a2f6","recorded_asset_id":"asset_2b332fa23ced3bfd44c11b94"},{"task_id":"v200-157","path":"inputs/Desk/design/readme.md","size_bytes":9609,"kind":"nonvideo","sha256":"9e33890e7f5542c409abfd683692356792f2a04d9c282be217f6132e9eeb3eef","recorded_asset_id":"asset_6ec09ac51e5192b15c89c3fa"},{"task_id":"v200-157","path":"inputs/ComponentLibrary/MINI360QR.html","size_bytes":102599,"kind":"nonvideo","sha256":"134f1c32c845001796b0ca8aad7a91a4f109fc1a55e8ae6dec9ad7d3d16c566d","recorded_asset_id":"asset_b663325fd4fd8ace4893747c"},{"task_id":"v200-157","path":"inputs/ComponentLibrary/MINI360_15.html","size_bytes":104272,"kind":"nonvideo","sha256":"54fb3ed19bdb1fba77d3486dd59ff907c50292c0c0171df17dc225091d08e606","recorded_asset_id":"asset_fa765a4f739b3beefdfa48df"},{"task_id":"v200-157","path":"inputs/ComponentLibrary/MINI360_F14.html","size_bytes":103625,"kind":"nonvideo","sha256":"206b5e520a1e9caa3713a0a3a618bb41271e8425ecf4f0051065e3ff6ce4d314","recorded_asset_id":"asset_afddf86765632042a97aaab2"},{"task_id":"v200-157","path":"inputs/briefs/commission.md","size_bytes":1100,"kind":"nonvideo","sha256":"f039f0038280c9c3f00fbad1cbeef817c1ebe0a1e0e89fc37c9ab4038cacc916","recorded_asset_id":"asset_e9f3abd6ba0b12156b7da8bc"},{"task_id":"v200-157","path":"inputs/production-skill/SKILL.md","size_bytes":1239,"kind":"nonvideo","sha256":"e187bec1c8fa1f6ffea94b036c65f6949e0639f4ac86d6eb76ed190033b1a96c","recorded_asset_id":"asset_f129965caf14e5c33338e388"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-157",
+    "scenario_id": "S12",
+    "scenario_en": "Product & mechanism design",
+    "occupation": "Mechanical drafter",
+    "workflow": "Quick-detach desk assembly drawing revision",
+    "difficulty": "basic",
+    "release_task_id": "desk-assembly-drawings",
+    "a800_task_slug": "desk-assembly-drawings",
+    "domain": "Product & manufacturing",
+    "objective": "You are a mechanical drafter. Revise the genuine desk assembly drawing set against actual operation, native cutting geometry and source build instructions, with explicit revision and measurement holds.",
+    "recipient": "the prototype workshop drawing office",
+    "deliverables": [
+      {
+        "path": "revised-drawings.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "change-register.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 1,
+      "bytes": 15839845
+    },
+    "rubric_summary": {
+      "items": 10,
+      "polarities": {
+        "positive": 7,
+        "negative": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118",
+      "rubric_sha256": "62587e628f1ba42a7cdbe02048288c63cd072612d91b52b2c8a96e4605359faf"
+    },
+    "paths": {
+      "task_card": "tasks/v200-157/construction/task-card.json",
+      "instructions": "tasks/v200-157/TASK.md",
+      "rubric": "tasks/v200-157/rubric.json",
+      "input_manifest": "tasks/v200-157/construction/input-manifest.json",
+      "input_sources": "tasks/v200-157/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "desk-assembly-drawings",
+    "website_task_id": "v200-157",
+    "display_metadata": {
+      "workflow": "Quick-detach desk assembly drawing revision",
+      "occupation": "Mechanical drafter",
+      "domain": "Product & manufacturing",
+      "scenario_en": "Product & mechanism design",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a mechanical drafter. Revise the genuine desk assembly drawing set against actual operation, native cutting geometry and source build instructions, with explicit revision and measurement holds.\n\nYour work is for the prototype workshop drawing office.\n\n- Make a practical vector assembly drawing set consistent with verified recorded configuration, native source geometry and actual published fastener/build instructions.\n- Retain source/player/object trace and distinguish published nominal geometry, actual recorded configuration, authored corrections and unresolved field dimensions.\n- Keep change rows linked to actual source observations/objects and aligned with the delivered drawing corrections.\n- Deliver readable scalable vector drawing sheets with clear views, labels, units and practical revision/measurement holds.\n- Provide an editable change register with useful part/action/rationale, status and owner/next-check details consistent with the primary drawing.\n\nWork offline in English. Preserve the original cutting-layout reference and distinguish corrections from source manufacturing geometry. Show useful assembly/part relationships, source-supported nominal dimensions, source locators and explicit unresolved-dimension holds. The workshop must be able to distinguish the actual recorded baseline from supported optional variants and authored corrections.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `revised-drawings.pdf`, `change-register.xlsx`.\n",
+    "recipient": "the prototype workshop drawing office",
+    "deliverables": [
+      {
+        "path": "revised-drawings.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "change-register.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "revised-drawings.pdf",
+      "change-register.xlsx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a mechanical drafter. Revise the genuine desk assembly drawing set against actual operation, native cutting geometry and source build instructions, with explicit revision and measurement holds.\n\nYour work is for the prototype workshop drawing office.\n\n- Make a practical vector assembly drawing set consistent with verified recorded configuration, native source geometry and actual published fastener/build instructions.\n- Retain source/player/object trace and distinguish published nominal geometry, actual recorded configuration, authored corrections and unresolved field dimensions.\n- Keep change rows linked to actual source observations/objects and aligned with the delivered drawing corrections.\n- Deliver readable scalable vector drawing sheets with clear views, labels, units and practical revision/measurement holds.\n- Provide an editable change register with useful part/action/rationale, status and owner/next-check details consistent with the primary drawing.\n\nWork offline in English. Preserve the original cutting-layout reference and distinguish corrections from source manufacturing geometry. Show useful assembly/part relationships, source-supported nominal dimensions, source locators and explicit unresolved-dimension holds. The workshop must be able to distinguish the actual recorded baseline from supported optional variants and authored corrections.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `revised-drawings.pdf`, `change-register.xlsx`.\n",
+  "rubric": {
+    "task_id": "desk-assembly-drawings",
+    "task_sha256": "778cd943361539be91fd0bdad8ec455d2527dc221188531c043693e2696f8118",
+    "artifacts": [
+      "revised-drawings.pdf",
+      "change-register.xlsx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Plates, three pipe sections, and connectors correspond to their actual unfolded and erected states in the drawings",
+        "statement": "Plates, three pipe sections, and connectors correspond to their actual unfolded and erected states in the drawings",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Plates, three pipe sections, and connectors correspond to their actual unfolded and erected states in the drawings",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Assembly views show confirmed pipe insertion directions and connections",
+        "statement": "The assembly views show confirmed pipe insertion directions and how the connections fit together. They mark unconfirmed folding clearances and obscured fastening details for measurement.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Assembly views show confirmed pipe insertion directions and connections",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The nominal shape of the cut geometry is separated from the video presentation layers, with modifications clearly marked with version identifiers",
+        "statement": "The nominal shape of the cut geometry is separated from the video presentation layers, with modifications clearly marked with version identifiers",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The nominal shape of the cut geometry is separated from the video presentation layers, with modifications clearly marked with version identifiers",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each change registration item is linked to a drawing view, a native object, and a video rationale.",
+        "statement": "Each change registration item is linked to a drawing view, a native object, and a video rationale.",
+        "target_artifacts": [
+          "change-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Each change registration item is linked to a drawing view, a native object, and a video rationale.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect change-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The drawings specify units, sources, and reference frames for key nominal dimensions adopted, and provide re-measurement methods for unresolved dimensions.",
+        "statement": "The drawings specify units, sources, and reference frames for key nominal dimensions adopted, and provide re-measurement methods for unresolved dimensions.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "The drawings specify units, sources, and reference frames for key nominal dimensions adopted, and provide re-measurement methods for unresolved dimensions.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The assembly icon shows visible connections where pipe components enter the plate, along with unknown fixed details.",
+        "statement": "The assembly icon shows visible connections where pipe components enter the plate, along with unknown fixed details.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "The assembly icon shows visible connections where pipe components enter the plate, along with unknown fixed details.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Change orders itemize components, actions, reasons, status, responsible persons, or next verification steps, and correspond to drawing modifications.",
+        "statement": "Change orders itemize components, actions, reasons, status, responsible persons, or next verification steps, and correspond to drawing modifications.",
+        "target_artifacts": [
+          "change-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Change orders itemize components, actions, reasons, status, responsible persons, or next verification steps, and correspond to drawing modifications.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect change-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+            "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Prototype fixation method conflated with current documentation as a single fact",
+            "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Editing installation time is treated as labor hours or test results.",
+            "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions",
+          "commission-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+        "statement": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this.",
+        "error_trigger": "Unknown board thickness, tolerances, assembly force, or different model scales are filled in with definite values, and formal production is issued based on this.",
+        "allowed_case": "A nominal drawing may identify the source of its units and leave unresolved dimensions on Hold.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Unmeasured dimensions or scale conflicts are allowed in production images.",
+        "error_key": "desk-assembly-drawings:F01-D01",
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Prototype fixation method conflated with current documentation as a single fact",
+        "statement": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site.",
+        "error_trigger": "The drawings use the publisher's current description of dowels, screws, or clamps to add unconfirmed fastening details from the video prototype as if they were observed on site.",
+        "allowed_case": "Distinguishing between prototype observations and traceable proposal fixed plans is permitted.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Prototype fixation method conflated with current documentation as a single fact",
+        "error_key": "desk-assembly-drawings:F01-D02",
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "deployment-handling",
+          "upright-transition",
+          "native-layout",
+          "published-tubes",
+          "published-top",
+          "compatible-clamp",
+          "joint-instructions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Editing installation time is treated as labor hours or test results.",
+        "statement": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified.",
+        "error_trigger": "The submission uses the source film player's elapsed time as the duration of installation work or as a physical test result, and supports manufacturing release conclusions that are not verified.",
+        "allowed_case": "The submission may locate the status using the source time, schedule the actual timing and trial separately.",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Editing installation time is treated as labor hours or test results.",
+        "error_key": "desk-assembly-drawings:F01-D03",
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:revised-drawings.pdf",
+        "artifact": "revised-drawings.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:change-register.xlsx",
+        "artifact": "change-register.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:revised-drawings.pdf",
+        "artifact": "revised-drawings.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:revised-drawings.pdf",
+        "artifact": "revised-drawings.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:change-register.xlsx",
+        "artifact": "change-register.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:change-register.xlsx",
+        "artifact": "change-register.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "change-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect change-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "change-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect change-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "revised-drawings.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect revised-drawings.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "deployment-handling": {
+        "id": "deployment-handling",
+        "source_label": "deployment.mp4",
+        "locator": {
+          "end_seconds": 24.0,
+          "kind": "video",
+          "sample_seconds": [
+            0.0,
+            8.0,
+            16.0,
+            24.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "At 0s a person holds the packed board and bag. At 8s the board is on the floor with loose tubes beside it; at 16s and 24s the operator kneels and works at the underside interfaces.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "The footage includes a burned-in clock and editing; source-player duration is not a calibrated physical deployment-cycle measurement. Hand contact and exact clamp internal state are partly obscured."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-0.000.jpg",
+            "sha256": "26bdae1f2241a1aa4e0da5e874f00ace9d080d25cd4f57a3924b53da9ba7ee5f",
+            "time_seconds": 0.0
+          },
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-8.000.jpg",
+            "sha256": "ab9a59fc173fc025bf35e44a078b866ad8b523a6fa4f55d355bf80645426d889",
+            "time_seconds": 8.0
+          },
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-16.000.jpg",
+            "sha256": "c989ac94bee66d188e8be2526f41cf585a10a7c2d2b4baa177588e17fd2a7242",
+            "time_seconds": 16.0
+          },
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-24.000.jpg",
+            "sha256": "3fff7e9b194e998659bb0a57869f165037adf4a55ce94a258c8f7f482be44dad",
+            "time_seconds": 24.0
+          }
+        ]
+      },
+      "upright-transition": {
+        "id": "upright-transition",
+        "source_label": "deployment.mp4",
+        "locator": {
+          "end_seconds": 48.0,
+          "kind": "video",
+          "sample_seconds": [
+            40.0,
+            48.0
+          ],
+          "start_seconds": 40.0
+        },
+        "summary": "At 40s the board is being lifted from an edge with three long tubes attached; at 48s it stands upright and the operator touches the tabletop. No applied test load or measured clearance is shown at these samples.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Visible assembly and handling do not establish stability, load capacity, repeat-cycle durability or measured interference."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-40.000.jpg",
+            "sha256": "be68e27f92a18892e22ff9ba1f44ce889c6aa86cc693ba9f9574a693026653e8",
+            "time_seconds": 40.0
+          },
+          {
+            "path": "reference-evidence/images/76014ae52b9899596391-48.000.jpg",
+            "sha256": "54363161383e84969ddb4f85233405a89867a61b9c10e1c78f53e8407e1482b2",
+            "time_seconds": 48.0
+          }
+        ]
+      },
+      "native-layout": {
+        "id": "native-layout",
+        "source_label": "all-parts.svg",
+        "locator": {
+          "kind": "section",
+          "section": "width="
+        },
+        "summary": "The original SVG root has a 1100.0032mm by 750mm canvas/viewBox and contains the native tabletop, coupler-interface and foot cutting geometry.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."
+        ],
+        "images": []
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.md",
+        "locator": {
+          "kind": "section",
+          "section": "Workshop assembly drawing revision"
+        },
+        "summary": "A simulated workshop commissions traceable source-based drawing corrections and measurement/release holds.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "published-tubes": {
+        "id": "published-tubes",
+        "source_label": "readme.md",
+        "locator": {
+          "kind": "section",
+          "section": "## Legs"
+        },
+        "summary": "The published desk uses 50mm aluminium tube; the recommended configuration states 50mm OD, 1.6mm wall thickness, 1100mm, three legs. The same record permits four legs for asymmetric load.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "These are source-design recommendations, not measured video dimensions or certified load limits."
+        ],
+        "images": []
+      },
+      "published-top": {
+        "id": "published-top",
+        "source_label": "readme.md",
+        "locator": {
+          "kind": "section",
+          "section": "## Top"
+        },
+        "summary": "The pictured prototype top is described as 18mm New Zealand Pine Plywood. The interface is described as retained by an M10 bolt and cut from the same sheet.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Material/geometry source claims must be verified on any new manufactured prototype."
+        ],
+        "images": []
+      },
+      "compatible-clamp": {
+        "id": "compatible-clamp",
+        "source_label": "MINI360QR.html",
+        "locator": {
+          "kind": "section",
+          "section": "CLM0469"
+        },
+        "summary": "The vendor MINI360QR CLM0469 page specifies 48-51mm tube size, 30mm profile width and M10x30mm bolt.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "A vendor clamp rating is not a tested load capacity for the complete desk, its wood interface or a revised prototype."
+        ],
+        "images": []
+      },
+      "joint-instructions": {
+        "id": "joint-instructions",
+        "source_label": "readme.md",
+        "locator": {
+          "kind": "section",
+          "section": "#### USE DOWELS IN PLACE OF SCREWS"
+        },
+        "summary": "The publisher warns that early prototype photos include extra holes and ugly screws, instructs USE DOWELS IN PLACE OF SCREWS for the interface assembly, and separately specifies two or more additional45degree screws after gluing to press the clamp toward the top.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "The source distinguishes joint dowels from supplemental angled screws; replacing every screw or claiming production-ready mounting coordinates would overstate the evidence."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/ComponentLibrary/MINI360QR.html",
+      "source_url": "https://www.globaltruss.com/mini-360-qr",
+      "source_type": "source_page",
+      "sha256": "134f1c32c845001796b0ca8aad7a91a4f109fc1a55e8ae6dec9ad7d3d16c566d",
+      "size_bytes": 102599,
+      "acquisition_sha256": "134f1c32c845001796b0ca8aad7a91a4f109fc1a55e8ae6dec9ad7d3d16c566d",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ComponentLibrary/MINI360_15.html",
+      "source_url": "https://www.globaltruss.com/mini-360-1-5",
+      "source_type": "source_page",
+      "sha256": "54fb3ed19bdb1fba77d3486dd59ff907c50292c0c0171df17dc225091d08e606",
+      "size_bytes": 104272,
+      "acquisition_sha256": "54fb3ed19bdb1fba77d3486dd59ff907c50292c0c0171df17dc225091d08e606",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/ComponentLibrary/MINI360_F14.html",
+      "source_url": "https://www.globaltruss.com/mini-360-f14",
+      "source_type": "source_page",
+      "sha256": "206b5e520a1e9caa3713a0a3a618bb41271e8425ecf4f0051065e3ff6ce4d314",
+      "size_bytes": 103625,
+      "acquisition_sha256": "206b5e520a1e9caa3713a0a3a618bb41271e8425ecf4f0051065e3ff6ce4d314",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Desk/design/all-parts.svg",
+      "source_url": "https://raw.githubusercontent.com/rimutaka/folding-furniture/125ae4d5be602e28080ce45d0579ccd99679d6f2/all-parts.svg",
+      "source_type": "download_url",
+      "sha256": "ca542aad295597504b3923837388d91ae1e3cb515275d423361b2cb19d3dc1f3",
+      "size_bytes": 58626,
+      "acquisition_sha256": "766d7b2254142e7d7d7d08a6703ea32e25c613ea1cfe04ef4f1c7218e8b2a2f6",
+      "source_check": "recorded_source",
+      "restoration_method": "authorized_archived_edition_required",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Obtain an authorized byte-exact copy of the packaged edition. The recorded source can differ from this edition.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "recorded_acquisition_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The source acquisition matched. Reproduce and verify the exact packaged edition.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Desk/design/readme.md",
+      "source_url": "https://raw.githubusercontent.com/rimutaka/folding-furniture/master/readme.md",
+      "source_type": "download_url",
+      "sha256": "9e33890e7f5542c409abfd683692356792f2a04d9c282be217f6132e9eeb3eef",
+      "size_bytes": 9609,
+      "acquisition_sha256": "9e33890e7f5542c409abfd683692356792f2a04d9c282be217f6132e9eeb3eef",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Desk/recordings/deployment.mp4",
+      "source_url": "https://www.youtube.com/watch?v=HdWBJu45pjg",
+      "source_type": "source_page",
+      "sha256": "76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31",
+      "size_bytes": 15458775,
+      "acquisition_sha256": "504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "HdWBJu45pjg",
+      "packaged_time_range_seconds": "0..53.821000",
+      "matched_rubric_windows_seconds": "0..24|40..48",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.md",
+      "size_bytes": 1100,
+      "sha256": "f039f0038280c9c3f00fbad1cbeef817c1ebe0a1e0e89fc37c9ab4038cacc916",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1239,
+      "sha256": "e187bec1c8fa1f6ffea94b036c65f6949e0639f4ac86d6eb76ed190033b1a96c",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

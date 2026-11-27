@@ -1,59 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "oodi-spatial-review",
+  "website_task_id": "v200-161",
+  "display_metadata": {
+    "workflow": "Oodi library post-occupancy spatial review",
+    "occupation": "Architect",
+    "domain": "Architecture & infrastructure",
+    "scenario_en": "Architecture & urban planning",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an architect. Review the completed Oodi library against published design intent and floor plans, prioritize practical source-grounded spatial decisions, and deliver a readable annotated-plan handoff.\n\nYour work is for the library facilities and spatial-planning team.\n\n- Review at least three source-specific spatial conditions and prioritize justified revisions, retained features or follow-up decisions using actual video and plan intent.\n- Retain useful player and plan locators and distinguish sampled observation, original design intent, current plan allocation and unmeasured survey/code conclusions.\n- Keep plan markups consistent with actual supported features and explicitly label indicative location and proposed geometry.\n- Deliver readable original-plan markups that make practical priorities and follow-up checks easy for facilities staff to inspect.\n- Deliver a readable illustrated review with clear findings, priorities and action ownership or next-check guidance.\n\nWork offline in English. Review at least three source-specific spatial conditions and make their observed features affect the action or retained design choice. Preserve the official base plan; distinguish indicative zones, uncertain camera location, authored proposals and as-built geometry. Retain original-player and plan page/feature references, with survey/light/queue/code conclusions bounded by actual evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `space-review.pdf`, `plan-markups.pdf`.\n",
+  "recipient": "the library facilities and spatial-planning team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Separate as-built spatial behavior from the original design assumption and prioritize revisions. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "space-review.pdf",
-      "purpose": "Primary completed library space review output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
       "path": "plan-markups.pdf",
-      "purpose": "Supporting, reviewable artifact for the completed library space review commission."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: integrate recorded state or spatial transitions with native project records, resolve applicability by version, and produce usable professional deliverables. Difficulty is estimated after inspection, separately from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Deliver the retained native professional outputs. Treat authored commission data as simulation constraints; case observations must come from the genuine video and project records. Keep the formal workspace bounded to at most 12 files."
+  "assessed_artifacts": [
+    "space-review.pdf",
+    "plan-markups.pdf"
   ],
-  "flexible_preferences": [],
-  "id": "v200-161",
-  "input_requirements": [
-    "One or two genuine continuous public walkthrough videos of the completed library, with recoverable traversal order.",
-    "The official library floor-plan PDF and building/service records, plus at least two genuine neighboring-library or earlier-design archive records with project and date identifiers.",
-    "A clearly authored facilities commission and one offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "An architect must review Helsinki Central Library Oodi using continuous filmed traversal and the library's native floor plan. The commissioning facilities team needs a space review and marked-up plan that relate the filmed entry, circulation, daylight and sightlines to plan intent, prioritize practical follow-up, and separate observation from inference about dimensions, use or code compliance.",
-  "occupation": "Architect",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "An architect must review Helsinki Central Library Oodi using continuous filmed traversal and the library's native floor plan. The commissioning facilities team needs a space review and marked-up plan that relate the filmed entry, circulation, daylight and sightlines to plan intent, prioritize practical follow-up, and separate observation from inference about dimensions, use or code compliance.",
-      "description": "One or two genuine continuous public walkthrough videos of the completed library, with recoverable traversal order.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Oodi library post-occupancy spatial review"
+  "excluded_artifacts": [],
+  "task_sha256": "d0ea4617c5a96cb24452cde7beaf5347d99cfb16f666ba3cef591a879cf13cc6",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

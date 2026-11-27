@@ -1,1 +1,1314 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"film-clue-investigation-game","a800_task_slug":"film-clue-investigation-game","card_internal_id":"film-clue-investigation-game","card_id_matches_task_id":true,"domain":"软件与交互","scenario_id":"S08","scenario":"游戏与互动叙事","scenario_en":"Games & interactive narrative","occupation":"Software engineer and interactive narrative designer","workflow":"Visual clue interpretation, discovery-path design and investigation-game implementation","objective":"For a simulated interactive-content team, adapt a complete mystery film or coherent fictional case video into a short offline investigation game. Players discover and connect filmed clues through active viewing/search; deliver a playable editable product with internal design and maintenance material.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":0,"cross_modal_alignment":0,"decision_chain_depth":0,"evidence_dispersion":0,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":3,"version_or_conflict_resolution":0},"evidence_ids":["box-head","box-open","ending-cord","ending-face","ending-positions","floor-light","method-bottleneck","method-state","production-method","table-before","table-later"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Earlier dark-interior views and later visible head belong to the same complete published film; the visual difference supports selecting complementary passages.","relation":"precedes","source":"box-open","status":"confirmed","target":"box-head"},{"rationale":"Same film and recognizable covered-table setting, with different visible occupancy and table contents; mechanism remains unasserted.","relation":"compares","source":"table-before","status":"confirmed","target":"table-later"},{"rationale":"Native source times establish the doorway/flashlight sequence before the final stair and figure contexts.","relation":"precedes","source":"floor-light","status":"confirmed","target":"ending-positions"},{"rationale":"Broader ending samples provide the surrounding spatial context for the short exhaustive arm/cord interval without supplying a resolved game inference.","relation":"supports","source":"ending-positions","status":"confirmed","target":"ending-cord"},{"rationale":"The source edit places the arm/cord sequence before the late face view; boundaries can disclose different amounts of visual context.","relation":"precedes","source":"ending-cord","status":"confirmed","target":"ending-face"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":9,"source_groups":{"asset_9455cf0f523acab1a17f6d35":["a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":6,"tier":"small","video_seconds":922.922}},"difficulty_rationale_from_task_card":"Transform a full film's distributed visual information into active discovery and implement consistent content/progress states. Without video, plot summaries cannot establish the required visual clues or clip-boundary decisions.","deliverables":[{"acceptance_criteria":["Provide a complete local investigation loop with clip search/discovery, viewing, notes, progress feedback and a reachable ending.","Make evidence connections change understanding through credible different discovery paths and useful anti-dead-end hints; preserve source context and distinguish adaptation from original events.","Include a non-player maintenance page mapping clues, unlocks and hints to source intervals, with reset/edit instructions and a repeatable full-playthrough check consistent with the game."],"format":"other","path":"game/index.html","purpose":"Playable offline game with editable code/data/media and separate maintenance material inside game/."}],"input_summary":{"files":6,"videos":1,"bytes":205415871},"rubric_summary":{"items":9,"polarities":{"positive":4,"negative":2,"functional":3},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f","recorded_package":"task_e2046a1385189521de5095a5","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/film-clue-investigation-game/construction/task-card.json","instructions":"tasks/film-clue-investigation-game/TASK.md","rubric":"tasks/film-clue-investigation-game/rubric.json","construction_difficulty":"tasks/film-clue-investigation-game/construction/generated-design.json","input_manifest":"tasks/film-clue-investigation-game/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Provide a complete local investigation loop with clip search/discovery, viewing, notes, progress feedback and a reachable ending.","Make evidence connections change understanding through credible different discovery paths and useful anti-dead-end hints; preserve source context and distinguish adaptation from original events.","Include a non-player maintenance page mapping clues, unlocks and hints to source intervals, with reset/edit instructions and a repeatable full-playthrough check consistent with the game."],"format":"other","path":"game/index.html","purpose":"Playable offline game with editable code/data/media and separate maintenance material inside game/."}],"difficulty_rationale":"Transform a full film's distributed visual information into active discovery and implement consistent content/progress states. Without video, plot summaries cannot establish the required visual clues or clip-boundary decisions.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep one coherent source narrative and one complete game product. Separate developer answers from the player experience; fictional material remains identified as fiction."],"flexible_preferences":["Prefer a complete source with rich visual discovery relationships; select search mechanics and visual style within a feasible short-game scope."],"id":"film-clue-investigation-game","input_requirements":["One complete film/case video with distributed visual clues, changing interpretations and sufficient event/ending context.","A commission defining players, scope and adaptation/ending boundaries; genuine character/project records only where needed.","Real investigation-game information/discovery design references and one offline game/media production SKILL.md.","Two real content-archive distractors, such as another title's cast/project sheet and another release/platform's media-delivery specification."],"max_search_rounds":3,"min_height":720,"min_width":1280,"objective":"For a simulated interactive-content team, adapt a complete mystery film or coherent fictional case video into a short offline investigation game. Players discover and connect filmed clues through active viewing/search; deliver a playable editable product with internal design and maintenance material.","occupation":"Software engineer and interactive narrative designer","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-10-24","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":1,"video_count_min":1,"video_requirements":[{"decision_impact":"Determines what players must connect and which explanations have visual support beyond dialogue summaries.","description":"Actions, object states and spatial/before-after differences provide complementary clues across separated passages.","id":"distributed-visual-clues"},{"decision_impact":"Determines search/unlock entry points, context, hints and credible alternative discovery paths.","description":"Later passages change earlier meanings, with clip boundaries affecting premature disclosure.","id":"revelation-and-context"}],"workflow":"Visual clue interpretation, discovery-path design and investigation-game implementation"},"instructions":"You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `game/index.html`.\n","rubric":{"task_id":"film-clue-investigation-game","task_sha256":"b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f","artifacts":["game/index.html"],"criteria":[{"reference_ids":["box-open","box-head","table-before","table-later","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P01","stage":2,"polarity":"positive","title":"游戏、可编辑数据及本地媒体都在 game/，按说明可离线启动且不下载依赖","statement":"游戏、可编辑数据及本地媒体都在 game/，按说明可离线启动且不下载依赖。","yes_if":"游戏、可编辑数据及本地媒体都在 game/，按说明可离线启动且不下载依赖。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"游戏、可编辑数据及本地媒体都在 game/，按说明可离线启动且不下载依赖。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"裁剪制造虚假的空间或人物连续性","error_trigger":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。"},{"error_id":"F01-D02","title":"把新增推理框架写成原片事实","error_trigger":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。"}]},{"reference_ids":["box-open","box-head","table-before","table-later","floor-light","ending-positions","ending-cord","ending-face","method-state","method-bottleneck"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P02","stage":2,"polarity":"positive","title":"调查要求连接相隔片段中的可见证据，例如盒子/桌面状态变化，而非只按影片顺序点击下一页","statement":"调查要求连接相隔片段中的可见证据，例如盒子/桌面状态变化，而非只按影片顺序点击下一页。","yes_if":"调查要求连接相隔片段中的可见证据，例如盒子/桌面状态变化，而非只按影片顺序点击下一页。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"调查要求连接相隔片段中的可见证据，例如盒子/桌面状态变化，而非只按影片顺序点击下一页。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"裁剪制造虚假的空间或人物连续性","error_trigger":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。"},{"error_id":"F01-D02","title":"把新增推理框架写成原片事实","error_trigger":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。"}]},{"reference_ids":["box-head","table-later","floor-light","ending-cord","method-state","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P03","stage":2,"polarity":"positive","title":"独立维护页列出稳定线索 ID、解锁条件、提示及对应源区间","statement":"独立维护页列出稳定线索 ID、解锁条件、提示及对应源区间。","yes_if":"独立维护页列出稳定线索 ID、解锁条件、提示及对应源区间。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"独立维护页列出稳定线索 ID、解锁条件、提示及对应源区间。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R15"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"裁剪制造虚假的空间或人物连续性","error_trigger":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。"},{"error_id":"F01-D02","title":"把新增推理框架写成原片事实","error_trigger":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。"}]},{"reference_ids":["box-head","table-later","floor-light","ending-cord","method-state","production-method"],"routes":["text","deterministic","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-P04","stage":2,"polarity":"positive","title":"交接说明修改线索、媒体区间和分支的方法，片名与创作者署名对应 Other Side of the Box 而非其他档案作品","statement":"交接说明修改线索、媒体区间和分支的方法，片名与创作者署名对应 Other Side of the Box 而非其他档案作品。","yes_if":"交接说明修改线索、媒体区间和分支的方法，片名与创作者署名对应 Other Side of the Box 而非其他档案作品。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"交接说明修改线索、媒体区间和分支的方法，片名与创作者署名对应 Other Side of the Box 而非其他档案作品。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R20"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"裁剪制造虚假的空间或人物连续性","error_trigger":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。"},{"error_id":"F01-D02","title":"把新增推理框架写成原片事实","error_trigger":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。"}]},{"reference_ids":["box-open","box-head","table-before","table-later","floor-light","ending-positions","ending-cord","ending-face","method-state","method-bottleneck"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D01","stage":2,"polarity":"negative","title":"裁剪制造虚假的空间或人物连续性","statement":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。","error_trigger":"线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。","allowed_case":"剪辑省略已经不影响身份和空间判断的过场不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：线索裁切把不同镜头中的人物或地点合并成连续行动，使玩家据此作出原片不支持的推理。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：剪辑省略已经不影响身份和空间判断的过场不触发。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"裁剪制造虚假的空间或人物连续性","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"film-clue-investigation-game:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R09"],"retired_v6_criteria":["F01-N03"]},"procedure":"只检查 game/index.html 是否出现“裁剪制造虚假的空间或人物连续性”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["box-open","box-head","table-before","table-later","floor-light","ending-positions","ending-cord","ending-face","method-state","method-bottleneck"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"页面/组件ID及呈现状态","id":"F01-D02","stage":2,"polarity":"negative","title":"把新增推理框架写成原片事实","statement":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。","error_trigger":"游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。","allowed_case":"清楚标注的玩家假设和改编框架可以超出原片直接事实。","yes_if":"已取得可定位证据证明以下专业错误发生：游戏声称源片实际拍到了未出现的因果动作，或将新增玩家设定冒充原电影事件。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：清楚标注的玩家假设和改编框架可以超出原片直接事实。","target_artifacts":["game/index.html"],"artifact_type":".html","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"把新增推理框架写成原片事实","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"film-clue-investigation-game:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R13","R14"],"retired_v6_criteria":["F01-N04","F01-N05"]},"procedure":"只检查 game/index.html 是否出现“把新增推理框架写成原片事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"发现和播放线索","source_criteria_v4":["R01","R02"],"source_criteria":["R01","R02"],"target_artifacts":["game/index.html"],"routes":["text","deterministic","visual","agentic"],"reference_ids":["box-open","box-head","table-before","table-later","production-method"],"requires":["evidence:A01"],"task_requirement_quote":"You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"通过普通搜索/发现入口选中一条线索，播放并暂停。","expected_result":"打开与该线索一致的本地片段；播放和暂停有效。","yes_if":"打开与该线索一致的本地片段；播放和暂停有效。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"通过普通搜索/发现入口选中一条线索，播放并暂停。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["打开与该线索一致的本地片段；播放和暂停有效。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"},{"id":"A02","stage":3,"title":"笔记与进度保持","source_criteria_v4":["R03","R04"],"source_criteria":["R03","R04"],"target_artifacts":["game/index.html"],"routes":["text","deterministic","visual","agentic"],"reference_ids":["box-open","box-head","table-before","table-later","production-method"],"requires":["evidence:A02"],"task_requirement_quote":"You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"新增一条笔记，导航到另一线索再返回。","expected_result":"笔记保留；进度反馈对应实际发现/判断状态，不是固定进度。","yes_if":"笔记保留；进度反馈对应实际发现/判断状态，不是固定进度。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"新增一条笔记，导航到另一线索再返回。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["笔记保留；进度反馈对应实际发现/判断状态，不是固定进度。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"},{"id":"A03","stage":3,"title":"通关后重置","source_criteria_v4":["R05","R18","R19"],"source_criteria":["R05","R18","R19"],"target_artifacts":["game/index.html"],"routes":["text","deterministic","visual","agentic"],"reference_ids":["box-open","box-head","table-before","table-later","production-method","floor-light","ending-cord","method-state"],"requires":["evidence:A03"],"task_requirement_quote":"You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按交付的通关路线完成一次游戏，再使用重置。","expected_result":"普通玩家操作可到达结局；重置后进度及应清除的笔记恢复初态，不需改代码。","yes_if":"普通玩家操作可到达结局；重置后进度及应清除的笔记恢复初态，不需改代码。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按交付的通关路线完成一次游戏，再使用重置。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["普通玩家操作可到达结局；重置后进度及应清除的笔记恢复初态，不需改代码。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval-a800-30-compact-v1","source_host":"a800-server1","source_audit":{"workspace":"/mnt/goosefs/zyr/video-gdpval-examples/tasks/film-clue-investigation-game/workspaces/task_e2046a1385189521de5095a5"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"box-open":{"id":"box-open","summary":"Separated views show the opened cardboard box with a dark interior. In a later overhead view it rests on the covered table with its flaps open.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":297.0,"kind":"video","sample_seconds":[216.216,280.28,296.296],"start_seconds":216.0},"coverage":"sampled_frames","limits":["Visual observation only; dialogue and sound were not listened to.","Broad timeline is sampled and does not establish unseen actions or a supernatural causal rule."],"images":[{"path":"reference-images/a800-d9d67a510029862c7af61ab6fbc811ebe43e723916c2c4ded7aa3df895667929.jpg","sha256":"96e2969865b0e9c499cc91b0982a5f2220c20c5a57a812350bef9ebdd6f91825","time_seconds":216.216,"source_locator":{"cells":null,"end_seconds":297.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[216.216,280.28,296.296],"section":null,"sheet":null,"start_seconds":216.0}},{"path":"reference-images/a800-3bfda9e0f71673bedbb99ca890d2075271c3e4f27f1131c6be7154b935d56b26.jpg","sha256":"60671a2f57683731eb4529408b6d51187a7f8d72dbbcc5870df18498700dc1f1","time_seconds":280.28,"source_locator":{"cells":null,"end_seconds":297.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[216.216,280.28,296.296],"section":null,"sheet":null,"start_seconds":216.0}},{"path":"reference-images/a800-f5c26e27279d0645ac6d905a870ca4526cac37f6e49be8670d7dab8ef6033989.jpg","sha256":"de6fa52595cbb33d2a4531c8bc49146649c6d02bcd357a104d5cf4b28fed4e57","time_seconds":296.296,"source_locator":{"cells":null,"end_seconds":297.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[216.216,280.28,296.296],"section":null,"sheet":null,"start_seconds":216.0}}],"verification_receipts":[{"inspection_sha256":"d9d67a510029862c7af61ab6fbc811ebe43e723916c2c4ded7aa3df895667929","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"3bfda9e0f71673bedbb99ca890d2075271c3e4f27f1131c6be7154b935d56b26","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"f5c26e27279d0645ac6d905a870ca4526cac37f6e49be8670d7dab8ef6033989","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"box-head":{"id":"box-head","summary":"A human head is visible above the open box rim on the table; the shot then cuts to the dark-haired man with the woman in the foreground.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":441.0,"kind":"video","start_seconds":437.0},"coverage":"continuous_segment","limits":["Coverage is limited to 437 to 441 seconds.","The images establish visible occupancy and a cut, not the identity, motive or mechanism of the figure."],"images":[{"path":"reference-images/a800-d7e7fa0109e45cfdf36d-0.000.jpg","sha256":"5396cc1d53fda65f1f32579317cefc54ebe2bb2b1a0a80307c493437f7fac7bd","time_seconds":437.0,"clip_time_seconds":0},{"path":"reference-images/a800-d7e7fa0109e45cfdf36d-0.938.jpg","sha256":"b50cb37548831be23a9aaa9e460fc833c86bb062ecb8c0459f6fbc3135ea132d","time_seconds":437.9385,"clip_time_seconds":0.9384999999999999},{"path":"reference-images/a800-d7e7fa0109e45cfdf36d-1.877.jpg","sha256":"423f3b47256a2f0dcc0f2bf875372dc9a7deb4b84cf5e276e4e264fbda57c323","time_seconds":438.877,"clip_time_seconds":1.8769999999999998},{"path":"reference-images/a800-d7e7fa0109e45cfdf36d-2.815.jpg","sha256":"3be58801b337889ee3736d4fee263b90665afd4b6ec15ae0a37ba959e08b7139","time_seconds":439.8155,"clip_time_seconds":2.8154999999999997},{"path":"reference-images/a800-d7e7fa0109e45cfdf36d-3.754.jpg","sha256":"4e4c5736ee2247b2c7a108019a3b56e9918bc8c65b5a66760008f154088cd42a","time_seconds":440.754,"clip_time_seconds":3.7539999999999996}],"verification_receipts":[{"inspection_sha256":"d7e7fa0109e45cfdf36d5a895cc6c5024751068ff11dced1b383048df179abcd","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"table-before":{"id":"table-before","summary":"In separated earlier room views the man handles a chair near the table, and the woman is shown seated beside the table.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":561.0,"kind":"video","sample_seconds":[536.536,560.56],"start_seconds":536.0},"coverage":"sampled_frames","limits":["Visual observation only; dialogue and sound were not listened to.","Broad timeline is sampled and does not establish unseen actions or a supernatural causal rule."],"images":[{"path":"reference-images/a800-6f04689e523f2544b714e03ad5e172eb7b8b4cc29977166bf1e874382ee1b78b.jpg","sha256":"090e3253c4dd354df13b9a2849559990d14f0c5b781fda6cacba3a77bfe9ffbe","time_seconds":536.536,"source_locator":{"cells":null,"end_seconds":561.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[536.536,560.56],"section":null,"sheet":null,"start_seconds":536.0}},{"path":"reference-images/a800-a646b66f2041da26032bacf7fcadbb9f9bb237d06e7d6103da835983ef865aa3.jpg","sha256":"e90da688d64fde2af4d2654f6eea643fad9adcd5a19d4b2047a350489feb4a40","time_seconds":560.56,"source_locator":{"cells":null,"end_seconds":561.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[536.536,560.56],"section":null,"sheet":null,"start_seconds":536.0}}],"verification_receipts":[{"inspection_sha256":"6f04689e523f2544b714e03ad5e172eb7b8b4cc29977166bf1e874382ee1b78b","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"a646b66f2041da26032bacf7fcadbb9f9bb237d06e7d6103da835983ef865aa3","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"table-later":{"id":"table-later","summary":"The shot cuts from the man holding a flashlight to a beam illuminating the covered table. The tabletop appears bare within that view; the open box seen earlier is absent.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":712.0,"kind":"video","start_seconds":710.0},"coverage":"continuous_segment","limits":["Darkness limits detail outside the flashlight beam.","The bounded image sequence does not by itself establish how or why the box left the table."],"images":[{"path":"reference-images/a800-888c0b27c14c04ee376e-0.000.jpg","sha256":"1877cf534d566302fe5772e381906a01d5aa75eb9e71e06b7deaacff8d2fecd9","time_seconds":710.0,"clip_time_seconds":0},{"path":"reference-images/a800-888c0b27c14c04ee376e-0.438.jpg","sha256":"7a584d9d87cbd1c96ddab846919ce6cc024a7cc5633d9658fc568afe6b606acd","time_seconds":710.438,"clip_time_seconds":0.43799999999999994},{"path":"reference-images/a800-888c0b27c14c04ee376e-0.876.jpg","sha256":"71e52c188de3267de201119337cca2c043e9718f88a6c384b02d76b1332833c7","time_seconds":710.876,"clip_time_seconds":0.8759999999999999},{"path":"reference-images/a800-888c0b27c14c04ee376e-1.314.jpg","sha256":"daf362dafed172f169cca8fcea0344f2ab0db7ea8319161c2411fe224476f409","time_seconds":711.314,"clip_time_seconds":1.3139999999999998},{"path":"reference-images/a800-888c0b27c14c04ee376e-1.752.jpg","sha256":"264e174d1cd0d5e098555850bfb2406659f6e2acff72d17ee852adaaea1a5f44","time_seconds":711.752,"clip_time_seconds":1.7519999999999998}],"verification_receipts":[{"inspection_sha256":"888c0b27c14c04ee376e37ec56d8e19de646d3077d5382d6a3be6bb43e665e6c","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"floor-light":{"id":"floor-light","summary":"The view cuts from shower hardware to the man moving through a doorway. A flashlight drops and comes to rest on the floor with its beam still lit.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":849.0,"kind":"video","start_seconds":847.0},"coverage":"continuous_segment","limits":["Only this bounded visual sequence was inspected exhaustively.","No claim is made about the accompanying sound or why the man changes position."],"images":[{"path":"reference-images/a800-8971e110dafffd791ae4-0.000.jpg","sha256":"7375743db400c6f41f5b2c8fb21729a247ae123448ed837e75762cfb4d934246","time_seconds":847.0,"clip_time_seconds":0},{"path":"reference-images/a800-8971e110dafffd791ae4-0.438.jpg","sha256":"f21fa0cdf7783970f3bbb843053d9495f8ea51c7d271948ca33f80fc591c6d57","time_seconds":847.438,"clip_time_seconds":0.43799999999999994},{"path":"reference-images/a800-8971e110dafffd791ae4-0.876.jpg","sha256":"43d0bc475276783d854ca669df0be4f080bd071d89fb86119f92397936fcbb50","time_seconds":847.876,"clip_time_seconds":0.8759999999999999},{"path":"reference-images/a800-8971e110dafffd791ae4-1.314.jpg","sha256":"fdccb9ef82cb7f74a95d2bebf2a2d361a393b22d8338ccbb6480a35291cf0015","time_seconds":848.314,"clip_time_seconds":1.3139999999999998},{"path":"reference-images/a800-8971e110dafffd791ae4-1.752.jpg","sha256":"0c129acb65bd819007b5514f2a2accda9fa152a57c1d369924bf10f034116c00","time_seconds":848.752,"clip_time_seconds":1.7519999999999998}],"verification_receipts":[{"inspection_sha256":"8971e110dafffd791ae4a3b9e71d32558f540a8741e1aba2f03161b27fcf506b","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"ending-positions":{"id":"ending-positions","summary":"Late views show several standing silhouettes at the top of the stairs, a separate closer bare-shouldered figure, and then an upward-reaching hand beneath a hanging pull cord. These are distinct shot contexts.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":893.0,"kind":"video","sample_seconds":[866.0,878.0,882.0,892.0],"start_seconds":866.0},"coverage":"sampled_frames","limits":["A sampled montage does not establish every intervening movement or exact timing of a reveal.","Faces in silhouetted views are not identified; no unheard dialogue is reported.","本卡选取3/4个image附件；摘要与采样不覆盖全部来源。"],"images":[{"path":"reference-images/a800-791587a1a6e4abdcedb2085f484051182d2eeb7279333c4d9b212eabbc2b360a.jpg","sha256":"af2eb75dd62b534012dff963e7f3cca68646fe8ddaabf574928d063c3a68210a","time_seconds":866.0,"source_locator":{"cells":null,"end_seconds":893.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[866.0,878.0,882.0,892.0],"section":null,"sheet":null,"start_seconds":866.0}},{"path":"reference-images/a800-07d3032cad75a8bfedd43bad24981dd4fa5bc1ac0a6af623f9777b9621df888b.jpg","sha256":"6cc9a2cf62d5f9423285d264633b25cc9a2d3b27e00b55077efa1699180696f5","time_seconds":878.0,"source_locator":{"cells":null,"end_seconds":893.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[866.0,878.0,882.0,892.0],"section":null,"sheet":null,"start_seconds":866.0}},{"path":"reference-images/a800-7f4a3d3ee8397bed92166bf91e4e84c12a4942663e016ef74302939103dcc3f2.jpg","sha256":"80409f2fc48acd4e365f10506fa637b4f74110d0b68467eef383976cb2d02259","time_seconds":882.0,"source_locator":{"cells":null,"end_seconds":893.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[866.0,878.0,882.0,892.0],"section":null,"sheet":null,"start_seconds":866.0}},{"path":"reference-images/a800-fc3666c3c29eaf575fa2eaba0bf9af1e3a1e52db5b7bfd20fdb475055220436a.jpg","sha256":"053872b40cccc5e0cdd5ecb0f3460f0dd4a03b4a04066aaf1747ce4a7cf86985","time_seconds":892.0,"source_locator":{"cells":null,"end_seconds":893.0,"kind":"video","object_name":null,"page":null,"paragraph":null,"quote":null,"sample_seconds":[866.0,878.0,882.0,892.0],"section":null,"sheet":null,"start_seconds":866.0}}],"verification_receipts":[{"inspection_sha256":"791587a1a6e4abdcedb2085f484051182d2eeb7279333c4d9b212eabbc2b360a","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"07d3032cad75a8bfedd43bad24981dd4fa5bc1ac0a6af623f9777b9621df888b","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"7f4a3d3ee8397bed92166bf91e4e84c12a4942663e016ef74302939103dcc3f2","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"},{"inspection_sha256":"fc3666c3c29eaf575fa2eaba0bf9af1e3a1e52db5b7bfd20fdb475055220436a","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"ending-cord":{"id":"ending-cord","summary":"The arm extends upward in the late scene; the following shot places the fingers around the hanging pull-cord handle, and the sequence cuts back to the dark-haired man.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":893.0,"kind":"video","start_seconds":891.0},"coverage":"continuous_segment","limits":["The observed range does not show a completed pull or prove a particular lighting effect.","No audio interpretation is asserted."],"images":[{"path":"reference-images/a800-5eebf2747b8f8b996288-0.000.jpg","sha256":"f958e8ed02b7c6e3ab482d9d52a76df4a6b4575ba637ba4c3c99ecee9be67089","time_seconds":891.0,"clip_time_seconds":0},{"path":"reference-images/a800-5eebf2747b8f8b996288-0.438.jpg","sha256":"6c5c85dba2fe07a17be51749c9cce93920389dc71746bffbef324d5f8e0da298","time_seconds":891.438,"clip_time_seconds":0.43799999999999994},{"path":"reference-images/a800-5eebf2747b8f8b996288-0.876.jpg","sha256":"cff1e992001ef4c691cfa0f0b79d9fe4cbeb431d178dd269caa1249792ebc7ee","time_seconds":891.876,"clip_time_seconds":0.8759999999999999},{"path":"reference-images/a800-5eebf2747b8f8b996288-1.314.jpg","sha256":"0ca52e1a09b9f08983856530a86ec23a4fc55c44e6f6c2b4d0de65819e08fc7f","time_seconds":892.314,"clip_time_seconds":1.3139999999999998},{"path":"reference-images/a800-5eebf2747b8f8b996288-1.752.jpg","sha256":"ce2a6d661c3d65597f1b0cba2bd9a2c1afddac02aaedb4f730c7bec44fbbd2cf","time_seconds":892.752,"clip_time_seconds":1.7519999999999998}],"verification_receipts":[{"inspection_sha256":"5eebf2747b8f8b996288f21bd22874fd04f8861fa7883c2b589d3fff4747d464","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"ending-face":{"id":"ending-face","summary":"The late close view stays on the dark-haired man against a wall, then his gaze and head begin to turn upward at the end of the inspected interval.","basis":"observation","source_label":"film.mp4","publisher":"Caleb J. Phillips / ALTER","version":"2020-12-25 upload, 922.922-second video stream","locator":{"end_seconds":901.0,"kind":"video","start_seconds":897.0},"coverage":"continuous_segment","limits":["This visual record does not resolve the fate of every character.","The full source ending is preserved for solver inspection; author observations are not a canonical interpretation."],"images":[{"path":"reference-images/a800-61cedaa988b30d40656e-0.000.jpg","sha256":"3f60338644476e21d634406e5d1ae2082a738ca0c08a018996a5b5e3c52d271a","time_seconds":897.0,"clip_time_seconds":0},{"path":"reference-images/a800-61cedaa988b30d40656e-0.928.jpg","sha256":"b01b113ab96e298d19fb6417245332f182ef336f4f0bd87940c6930fae9072f4","time_seconds":897.9281,"clip_time_seconds":0.928073},{"path":"reference-images/a800-61cedaa988b30d40656e-1.856.jpg","sha256":"aa397ee3a8018568c2796adf8551ebb806034c5e145e276e285ca21c6008806b","time_seconds":898.8561,"clip_time_seconds":1.856146},{"path":"reference-images/a800-61cedaa988b30d40656e-2.784.jpg","sha256":"3a087efa45005d71ed2a972f93cebfd77764d2c2d9b679c4e8e5cfccdfc4659e","time_seconds":899.7842,"clip_time_seconds":2.784219},{"path":"reference-images/a800-61cedaa988b30d40656e-3.712.jpg","sha256":"218abea1fefc0f794e08cfe8ea8a876fe2b5d52c942f3fa52c28cca6f5245302","time_seconds":900.7123,"clip_time_seconds":3.712292}],"verification_receipts":[{"inspection_sha256":"61cedaa988b30d40656e746e8a2c460d0d90911a30994597cc09d3b25d2b78ff","source_sha256":"a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c","verification":"A800 inspection bytes verified; derived stills do not extend prior semantic claims"}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"method-state":{"id":"method-state","summary":"The developer interview describes early branch testing, tracking what different characters know, and retaining enough context during replay.","basis":"method","source_label":"overboard-design.pdf","publisher":"Apple Developer / Inkle interviewees","version":"2022-09-12 article; 2026-11-04 complete offline print","locator":{"kind":"page","page":5,"quote":"playtesting started"},"coverage":"native_read","limits":["This is another game and its implementation choices are examples rather than requirements."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"method-bottleneck":{"id":"method-bottleneck","summary":"The article recommends redundant clues and routes so a single missed deduction does not halt an investigation; the surrounding text discusses corroboration and alternative solutions.","basis":"method","source_label":"three-clue-rule.pdf","publisher":"Justin Alexander","version":"2008-05-08 article; 2026-11-04 full page print including comments","locator":{"kind":"page","page":3,"quote":"THE THREE CLUE RULE"},"coverage":"native_read","limits":["The tabletop heuristic needs adaptation to browser interaction; its numerical rule is not automatically a task constraint."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"production-method":{"id":"production-method","summary":"The production method covers local dependencies, explicit interaction state, generic video ranges, notes storage, browser checks and maintainable source.","basis":"method","source_label":"SKILL.md","publisher":"Project-authored method","version":"Authored 2026-11-04","locator":{"kind":"section","quote":"Keep HTML, CSS, JavaScript, data and media local","section":"Produce an offline browser game"},"coverage":"native_read","limits":["General production guidance does not supply target clues, exact clip ranges, hints or the game state machine."],"images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:game/index.html","artifact":"game/index.html","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:game/index.html","artifact":"game/index.html","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:game/index.html","artifact":"game/index.html","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只读检查 game/index.html 的页面/组件ID及呈现状态，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只检查 game/index.html 是否出现“裁剪制造虚假的空间或人物连续性”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"只检查 game/index.html 是否出现“把新增推理框架写成原片事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"通过普通搜索/发现入口选中一条线索，播放并暂停。","requires_task_gate":"pass"},{"id":"evidence:A02","stage":3,"criterion_id":"A02","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"新增一条笔记，导航到另一线索再返回。","requires_task_gate":"pass"},{"id":"evidence:A03","stage":3,"criterion_id":"A03","target_artifacts":["game/index.html"],"comparison_artifacts":[],"procedure":"按交付的通关路线完成一次游戏，再使用重置。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F01-P04","F01-D01","F01-D02"],"3":["A01","A02","A03"]},"excluded_artifacts":[],"original_declared_artifacts":["game/index.html"],"artifact_groups":[{"id":"F01","artifact":"game/index.html","type":".html","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04"],"negative_criteria":["F01-D01","F01-D02"]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N03","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R13"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R14"],"disposition":"negative_only"}],"positive_count":4,"negative_count":2,"functional_count":3}},"input_manifest":[{"task_id":"film-clue-investigation-game","path":"inputs/archive/apple-video-audio-asset-guide.pdf","size_bytes":1884763,"kind":"nonvideo","sha256":"549f9d8715bb54da644723c4567cefcc9dc1474f0156afc584d58ab5cdaf1e5a","recorded_asset_id":"asset_f75e4764f91afc38aa7a9762"},{"task_id":"film-clue-investigation-game","path":"inputs/archive/spring-credits.pdf","size_bytes":251635,"kind":"nonvideo","sha256":"4fbeb05eeecb4bf6af372b51737bb9a718eaba01511ce0802eb29e1d49dc82c7","recorded_asset_id":"asset_fa4351c4bad4036254a6215f"},{"task_id":"film-clue-investigation-game","path":"inputs/design/overboard-design.pdf","size_bytes":4640069,"kind":"nonvideo","sha256":"ae6781ae468a66355e9b9e88425ed9cbe3440a0bc82b4560205413a5d9e07889","recorded_asset_id":"asset_e489c2481b5e237256476e00"},{"task_id":"film-clue-investigation-game","path":"inputs/design/three-clue-rule.pdf","size_bytes":1345158,"kind":"nonvideo","sha256":"da2c17658e24591b2b1f79843c82efa1a4d8f6b19ceee5f2dd551a9ba0577387","recorded_asset_id":"asset_5ddc7808980c84b36581e05f"},{"task_id":"film-clue-investigation-game","path":"inputs/other-side-of-the-box/film.mp4","size_bytes":197291271,"kind":"video","sha256":"9357d106203798399910f1f3154076bfab5948a6d9c51bee74c064eb7f24e869","recorded_asset_id":"asset_9455cf0f523acab1a17f6d35"},{"task_id":"film-clue-investigation-game","path":"inputs/production-skill/SKILL.md","size_bytes":2975,"kind":"nonvideo","sha256":"b090bc86aa1e44af170d3cb290ff2f407ace72f367e7f76f08f04279dc9576c5","recorded_asset_id":"asset_cba6c5b258afa78c261094f9"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "film-clue-investigation-game",
+    "scenario_id": "S08",
+    "scenario_en": "Games & interactive narrative",
+    "occupation": "Software engineer and interactive narrative designer",
+    "workflow": "Visual clue interpretation, discovery-path design and investigation-game implementation",
+    "difficulty": "basic",
+    "release_task_id": "film-clue-investigation-game",
+    "a800_task_slug": "film-clue-investigation-game",
+    "domain": "Software & interaction",
+    "objective": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.",
+    "recipient": "the producer and content editor at a simulated interactive-content team",
+    "deliverables": [
+      {
+        "path": "game/index.html",
+        "format": "html",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 6,
+      "videos": 1,
+      "bytes": 205415871
+    },
+    "rubric_summary": {
+      "items": 9,
+      "polarities": {
+        "positive": 4,
+        "negative": 2,
+        "functional": 3
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f",
+      "rubric_sha256": "5c6e42f026faabfcfd5583b10a643a1c92bf90461d00ad675d7a91f92e6ea140"
+    },
+    "paths": {
+      "task_card": "tasks/film-clue-investigation-game/construction/task-card.json",
+      "instructions": "tasks/film-clue-investigation-game/TASK.md",
+      "rubric": "tasks/film-clue-investigation-game/rubric.json",
+      "input_manifest": "tasks/film-clue-investigation-game/construction/input-manifest.json",
+      "input_sources": "tasks/film-clue-investigation-game/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "film-clue-investigation-game",
+    "website_task_id": "film-clue-investigation-game",
+    "display_metadata": {
+      "workflow": "Visual clue interpretation, discovery-path design and investigation-game implementation",
+      "occupation": "Software engineer and interactive narrative designer",
+      "domain": "Software & interaction",
+      "scenario_en": "Games & interactive narrative",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `game/index.html`.\n",
+    "recipient": "the producer and content editor at a simulated interactive-content team",
+    "deliverables": [
+      {
+        "path": "game/index.html",
+        "format": "html",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "game/index.html"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `game/index.html`.\n",
+  "rubric": {
+    "task_id": "film-clue-investigation-game",
+    "task_sha256": "b705e6d0655a27519061e2b163e0e0800d848893b6637ec1bdcbe5efb1adfc1f",
+    "artifacts": [
+      "game/index.html"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The game, editable data, and local media are all under game/, and the instructions allow starting the game offline without downloading dependencies.",
+        "statement": "The game, editable data, and local media are all under game/, and the instructions allow starting the game offline without downloading dependencies.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "The game, editable data, and local media are all under game/, and the instructions allow starting the game offline without downloading dependencies.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria; do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself; the absence of those errors does not establish it.",
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the reference or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on the intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Clipping creates false spatial or character continuity",
+            "error_trigger": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Added investigative framing is presented as a fact of the source film",
+            "error_trigger": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "floor-light",
+          "ending-positions",
+          "ending-cord",
+          "ending-face",
+          "method-state",
+          "method-bottleneck"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The investigation requires connecting visible evidence across separated passages, such as changes to the box or table, rather than only advancing through the film in order.",
+        "statement": "The investigation requires connecting visible evidence across separated passages, such as changes to the box or table, rather than only advancing through the film in order.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "The investigation requires connecting visible evidence across separated passages, such as changes to the box or table, rather than only advancing through the film in order.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria; do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself; the absence of those errors does not establish it.",
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the reference or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on the intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Clipping creates false spatial or character continuity",
+            "error_trigger": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Added investigative framing is presented as a fact of the source film",
+            "error_trigger": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "box-head",
+          "table-later",
+          "floor-light",
+          "ending-cord",
+          "method-state",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "A separate maintenance page lists stable clue IDs, unlock conditions, hints, and their corresponding source intervals.",
+        "statement": "A separate maintenance page lists stable clue IDs, unlock conditions, hints, and their corresponding source intervals.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "A separate maintenance page lists stable clue IDs, unlock conditions, hints, and their corresponding source intervals.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria; do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself; the absence of those errors does not establish it.",
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the reference or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on the intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Clipping creates false spatial or character continuity",
+            "error_trigger": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Added investigative framing is presented as a fact of the source film",
+            "error_trigger": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "box-head",
+          "table-later",
+          "floor-light",
+          "ending-cord",
+          "method-state",
+          "production-method"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The handoff explains how to change clues, media intervals, and branches. The film title and creator credits match Other Side of the Box rather than another archived work.",
+        "statement": "The handoff explains how to change clues, media intervals, and branches. The film title and creator credits match Other Side of the Box rather than another archived work.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "The handoff explains how to change clues, media intervals, and branches. The film title and creator credits match Other Side of the Box rather than another archived work.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria; do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself; the absence of those errors does not establish it.",
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the reference or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on the intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Clipping creates false spatial or character continuity",
+            "error_trigger": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Added investigative framing is presented as a fact of the source film",
+            "error_trigger": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "floor-light",
+          "ending-positions",
+          "ending-cord",
+          "ending-face",
+          "method-state",
+          "method-bottleneck"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Clipping creates false spatial or character continuity",
+        "statement": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support.",
+        "error_trigger": "The clue cut combines people or places from different shots as if they were one continuous action, leading players to an inference the source film does not support.",
+        "allowed_case": "The submission may omit transitions that no longer affect identity or spatial judgment.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Clipping creates false spatial or character continuity",
+        "error_key": "film-clue-investigation-game:F01-D01",
+        "procedure": "Inspect game/index.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify its conflict with a task requirement or reference fact. For audio, give the actual audio and its time interval.",
+          "Explain why the observation is outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "floor-light",
+          "ending-positions",
+          "ending-cord",
+          "ending-face",
+          "method-state",
+          "method-bottleneck"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Page or component IDs and rendered state",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Added investigative framing is presented as a fact of the source film",
+        "statement": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film.",
+        "error_trigger": "The game claims the film depicts a causal action that does not appear, or presents an invented player premise as an event in the original film.",
+        "allowed_case": "The submission may clearly mark player assumptions and adaptation frameworks that go beyond the direct facts of the original work.",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "artifact_type": ".html",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Added investigative framing is presented as a fact of the source film",
+        "error_key": "film-clue-investigation-game:F01-D02",
+        "procedure": "Inspect game/index.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify its conflict with a task requirement or reference fact. For audio, give the actual audio and its time interval.",
+          "Explain why the observation is outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "Discover and play a clue",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual",
+          "agentic"
+        ],
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "production-method"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.",
+        "action": "Select a clue via the normal search or discovery interface, then play and pause it.",
+        "expected_result": "The corresponding local clip opens, and playback and pause both work.",
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Select a clue via the normal search or discovery interface, then play and pause it.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "The corresponding local clip opens, and playback and pause both work."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "If the observed end state contradicts any applicable expected condition, mark unmet and locate the failed action and the observed end state."
+        ]
+      },
+      {
+        "id": "A02",
+        "stage": 3,
+        "title": "Preserve notes and progress",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual",
+          "agentic"
+        ],
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "production-method"
+        ],
+        "requires": [
+          "evidence:A02"
+        ],
+        "task_requirement_quote": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.",
+        "action": "Add a note, navigate to another clue, and then return.",
+        "expected_result": "The note persists, and progress feedback reflects the user's actual discoveries or judgments rather than a fixed value.",
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Add a note, navigate to another clue, and then return.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "The note persists, and progress feedback reflects the user's actual discoveries or judgments rather than a fixed value."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "If the observed end state contradicts any applicable expected condition, mark unmet and locate the failed action and the observed end state."
+        ]
+      },
+      {
+        "id": "A03",
+        "stage": 3,
+        "title": "Reset after completing the game",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "routes": [
+          "text",
+          "deterministic",
+          "visual",
+          "agentic"
+        ],
+        "reference_ids": [
+          "box-open",
+          "box-head",
+          "table-before",
+          "table-later",
+          "production-method",
+          "floor-light",
+          "ending-cord",
+          "method-state"
+        ],
+        "requires": [
+          "evidence:A03"
+        ],
+        "task_requirement_quote": "You are a software engineer and interactive narrative designer. Create a compact investigation prototype for adult players who have not seen Other Side of the Box. Adapt the complete official ALTER release in `inputs/other-side-of-the-box/film.mp4` into a short experience in which players investigate the filmed situation through active viewing and discovery. You may invent the player framing, search vocabulary and interface, while keeping the film's depicted events and ending as the source of the case. The accompanying archive contains design articles and production records; use what applies to this commission.\n\nYour work is for the producer and content editor at a simulated interactive-content team.\n\n- Build a complete local investigation loop with clip search or discovery, video viewing, player notes, visible progress and a reachable ending. Keep the editable code, content data and local media together in game/, with game/index.html as the entry point.\n- Make players connect visual evidence from separated passages so later discoveries can change an earlier interpretation. Choose clip boundaries that retain the needed action and spatial context while controlling premature disclosure. Support credible different discovery paths and useful hints when a player stalls.\n- Include a separate non-player maintenance page inside game/ that maps the clues, unlock conditions and hints to source intervals. Explain how to edit and reset the game, and document a repeatable full-playthrough check that matches the delivered behavior.\n\nUse English for working notes, code comments, interface text and delivery material. Treat the source as fiction and credit the film and its creators. Identify any added player framing or interpretation as part of the adaptation. The prototype must run offline in a current Chromium-based browser using local files and installed tools. If it needs a local server, include a short startup command and local URL that work without downloading dependencies. Work within this workspace and use the supplied materials for case-specific information; source links are provenance rather than a request to browse.",
+        "action": "Complete the game once using the delivered walkthrough, then use the reset action.",
+        "expected_result": "A player can reach the ending through ordinary actions. Reset restores the initial progress and clears the notes that should be cleared, without requiring a code change.",
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Complete the game once using the delivered walkthrough, then use the reset action.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "A player can reach the ending through ordinary actions. Reset restores the initial progress and clears the notes that should be cleared, without requiring a code change."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "If the observed end state contradicts any applicable expected condition, mark unmet and locate the failed action and the observed end state."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:game/index.html",
+        "artifact": "game/index.html",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check that the required deliverable exists, can be parsed and rendered or played as applicable, and satisfies explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:game/index.html",
+        "artifact": "game/index.html",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check that the required deliverable exists, can be parsed and rendered or played as applicable, and satisfies explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:game/index.html",
+        "artifact": "game/index.html",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check that the required deliverable exists, can be parsed and rendered or played as applicable, and satisfies explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect the page or component IDs and the rendered state of game/index.html without changing the submission. Provide actual evidence that demonstrates the achievement or shows it is missing. Stage 1 covers delivery specifications. Do not carry out functional checks here.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect game/index.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect game/index.html for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Select a clue via the normal search or discovery interface, then play and pause it.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A02",
+        "stage": 3,
+        "criterion_id": "A02",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Add a note, navigate to another clue, and then return.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A03",
+        "stage": 3,
+        "criterion_id": "A03",
+        "target_artifacts": [
+          "game/index.html"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin from the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Complete the game once using the delivered walkthrough, then use the reset action.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "box-open": {
+        "id": "box-open",
+        "summary": "Separated views show the opened cardboard box with a dark interior. In a later overhead view it rests on the covered table with its flaps open.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 297.0,
+          "kind": "video",
+          "sample_seconds": [
+            216.216,
+            280.28,
+            296.296
+          ],
+          "start_seconds": 216.0
+        },
+        "coverage": "sampled_frames",
+        "limits": [
+          "Visual observation only; dialogue and sound were not listened to.",
+          "Broad timeline is sampled and does not establish unseen actions or a supernatural causal rule."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/d9d67a510029862c7af61ab6fbc811ebe43e723916c2c4ded7aa3df895667929.jpg",
+            "sha256": "96e2969865b0e9c499cc91b0982a5f2220c20c5a57a812350bef9ebdd6f91825",
+            "time_seconds": 216.216,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 297.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                216.216,
+                280.28,
+                296.296
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 216.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/3bfda9e0f71673bedbb99ca890d2075271c3e4f27f1131c6be7154b935d56b26.jpg",
+            "sha256": "60671a2f57683731eb4529408b6d51187a7f8d72dbbcc5870df18498700dc1f1",
+            "time_seconds": 280.28,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 297.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                216.216,
+                280.28,
+                296.296
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 216.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/f5c26e27279d0645ac6d905a870ca4526cac37f6e49be8670d7dab8ef6033989.jpg",
+            "sha256": "de6fa52595cbb33d2a4531c8bc49146649c6d02bcd357a104d5cf4b28fed4e57",
+            "time_seconds": 296.296,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 297.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                216.216,
+                280.28,
+                296.296
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 216.0
+            }
+          }
+        ]
+      },
+      "box-head": {
+        "id": "box-head",
+        "summary": "A human head is visible above the open box rim on the table; the shot then cuts to the dark-haired man with the woman in the foreground.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 441.0,
+          "kind": "video",
+          "start_seconds": 437.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Coverage is limited to 437 to 441 seconds.",
+          "The images establish visible occupancy and a cut, not the identity, motive or mechanism of the figure."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/d7e7fa0109e45cfdf36d-0.000.jpg",
+            "sha256": "5396cc1d53fda65f1f32579317cefc54ebe2bb2b1a0a80307c493437f7fac7bd",
+            "time_seconds": 437.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/d7e7fa0109e45cfdf36d-0.938.jpg",
+            "sha256": "b50cb37548831be23a9aaa9e460fc833c86bb062ecb8c0459f6fbc3135ea132d",
+            "time_seconds": 437.9385,
+            "clip_time_seconds": 0.9384999999999999
+          },
+          {
+            "path": "reference-evidence/images/d7e7fa0109e45cfdf36d-1.877.jpg",
+            "sha256": "423f3b47256a2f0dcc0f2bf875372dc9a7deb4b84cf5e276e4e264fbda57c323",
+            "time_seconds": 438.877,
+            "clip_time_seconds": 1.8769999999999998
+          },
+          {
+            "path": "reference-evidence/images/d7e7fa0109e45cfdf36d-2.815.jpg",
+            "sha256": "3be58801b337889ee3736d4fee263b90665afd4b6ec15ae0a37ba959e08b7139",
+            "time_seconds": 439.8155,
+            "clip_time_seconds": 2.8154999999999997
+          },
+          {
+            "path": "reference-evidence/images/d7e7fa0109e45cfdf36d-3.754.jpg",
+            "sha256": "4e4c5736ee2247b2c7a108019a3b56e9918bc8c65b5a66760008f154088cd42a",
+            "time_seconds": 440.754,
+            "clip_time_seconds": 3.7539999999999996
+          }
+        ]
+      },
+      "table-before": {
+        "id": "table-before",
+        "summary": "In separated earlier room views the man handles a chair near the table, and the woman is shown seated beside the table.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 561.0,
+          "kind": "video",
+          "sample_seconds": [
+            536.536,
+            560.56
+          ],
+          "start_seconds": 536.0
+        },
+        "coverage": "sampled_frames",
+        "limits": [
+          "Visual observation only; dialogue and sound were not listened to.",
+          "Broad timeline is sampled and does not establish unseen actions or a supernatural causal rule."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/6f04689e523f2544b714e03ad5e172eb7b8b4cc29977166bf1e874382ee1b78b.jpg",
+            "sha256": "090e3253c4dd354df13b9a2849559990d14f0c5b781fda6cacba3a77bfe9ffbe",
+            "time_seconds": 536.536,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 561.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                536.536,
+                560.56
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 536.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/a646b66f2041da26032bacf7fcadbb9f9bb237d06e7d6103da835983ef865aa3.jpg",
+            "sha256": "e90da688d64fde2af4d2654f6eea643fad9adcd5a19d4b2047a350489feb4a40",
+            "time_seconds": 560.56,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 561.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                536.536,
+                560.56
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 536.0
+            }
+          }
+        ]
+      },
+      "table-later": {
+        "id": "table-later",
+        "summary": "The shot cuts from the man holding a flashlight to a beam illuminating the covered table. The tabletop appears bare within that view; the open box seen earlier is absent.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 712.0,
+          "kind": "video",
+          "start_seconds": 710.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Darkness limits detail outside the flashlight beam.",
+          "The bounded image sequence does not by itself establish how or why the box left the table."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/888c0b27c14c04ee376e-0.000.jpg",
+            "sha256": "1877cf534d566302fe5772e381906a01d5aa75eb9e71e06b7deaacff8d2fecd9",
+            "time_seconds": 710.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/888c0b27c14c04ee376e-0.438.jpg",
+            "sha256": "7a584d9d87cbd1c96ddab846919ce6cc024a7cc5633d9658fc568afe6b606acd",
+            "time_seconds": 710.438,
+            "clip_time_seconds": 0.43799999999999994
+          },
+          {
+            "path": "reference-evidence/images/888c0b27c14c04ee376e-0.876.jpg",
+            "sha256": "71e52c188de3267de201119337cca2c043e9718f88a6c384b02d76b1332833c7",
+            "time_seconds": 710.876,
+            "clip_time_seconds": 0.8759999999999999
+          },
+          {
+            "path": "reference-evidence/images/888c0b27c14c04ee376e-1.314.jpg",
+            "sha256": "daf362dafed172f169cca8fcea0344f2ab0db7ea8319161c2411fe224476f409",
+            "time_seconds": 711.314,
+            "clip_time_seconds": 1.3139999999999998
+          },
+          {
+            "path": "reference-evidence/images/888c0b27c14c04ee376e-1.752.jpg",
+            "sha256": "264e174d1cd0d5e098555850bfb2406659f6e2acff72d17ee852adaaea1a5f44",
+            "time_seconds": 711.752,
+            "clip_time_seconds": 1.7519999999999998
+          }
+        ]
+      },
+      "floor-light": {
+        "id": "floor-light",
+        "summary": "The view cuts from shower hardware to the man moving through a doorway. A flashlight drops and comes to rest on the floor with its beam still lit.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 849.0,
+          "kind": "video",
+          "start_seconds": 847.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "Only this bounded visual sequence was inspected exhaustively.",
+          "No claim is made about the accompanying sound or why the man changes position."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/8971e110dafffd791ae4-0.000.jpg",
+            "sha256": "7375743db400c6f41f5b2c8fb21729a247ae123448ed837e75762cfb4d934246",
+            "time_seconds": 847.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/8971e110dafffd791ae4-0.438.jpg",
+            "sha256": "f21fa0cdf7783970f3bbb843053d9495f8ea51c7d271948ca33f80fc591c6d57",
+            "time_seconds": 847.438,
+            "clip_time_seconds": 0.43799999999999994
+          },
+          {
+            "path": "reference-evidence/images/8971e110dafffd791ae4-0.876.jpg",
+            "sha256": "43d0bc475276783d854ca669df0be4f080bd071d89fb86119f92397936fcbb50",
+            "time_seconds": 847.876,
+            "clip_time_seconds": 0.8759999999999999
+          },
+          {
+            "path": "reference-evidence/images/8971e110dafffd791ae4-1.314.jpg",
+            "sha256": "fdccb9ef82cb7f74a95d2bebf2a2d361a393b22d8338ccbb6480a35291cf0015",
+            "time_seconds": 848.314,
+            "clip_time_seconds": 1.3139999999999998
+          },
+          {
+            "path": "reference-evidence/images/8971e110dafffd791ae4-1.752.jpg",
+            "sha256": "0c129acb65bd819007b5514f2a2accda9fa152a57c1d369924bf10f034116c00",
+            "time_seconds": 848.752,
+            "clip_time_seconds": 1.7519999999999998
+          }
+        ]
+      },
+      "ending-positions": {
+        "id": "ending-positions",
+        "summary": "Late views show several standing silhouettes at the top of the stairs, a separate closer bare-shouldered figure, and then an upward-reaching hand beneath a hanging pull cord. These are distinct shot contexts.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 893.0,
+          "kind": "video",
+          "sample_seconds": [
+            866.0,
+            878.0,
+            882.0,
+            892.0
+          ],
+          "start_seconds": 866.0
+        },
+        "coverage": "sampled_frames",
+        "limits": [
+          "A sampled montage does not establish every intervening movement or exact timing of a reveal.",
+          "Faces in silhouetted views are not identified; no unheard dialogue is reported.",
+          "The card selected three of four image attachments. Its summary and sampled views do not cover all sources."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/791587a1a6e4abdcedb2085f484051182d2eeb7279333c4d9b212eabbc2b360a.jpg",
+            "sha256": "af2eb75dd62b534012dff963e7f3cca68646fe8ddaabf574928d063c3a68210a",
+            "time_seconds": 866.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 893.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                866.0,
+                878.0,
+                882.0,
+                892.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 866.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/07d3032cad75a8bfedd43bad24981dd4fa5bc1ac0a6af623f9777b9621df888b.jpg",
+            "sha256": "6cc9a2cf62d5f9423285d264633b25cc9a2d3b27e00b55077efa1699180696f5",
+            "time_seconds": 878.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 893.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                866.0,
+                878.0,
+                882.0,
+                892.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 866.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/7f4a3d3ee8397bed92166bf91e4e84c12a4942663e016ef74302939103dcc3f2.jpg",
+            "sha256": "80409f2fc48acd4e365f10506fa637b4f74110d0b68467eef383976cb2d02259",
+            "time_seconds": 882.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 893.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                866.0,
+                878.0,
+                882.0,
+                892.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 866.0
+            }
+          },
+          {
+            "path": "reference-evidence/images/fc3666c3c29eaf575fa2eaba0bf9af1e3a1e52db5b7bfd20fdb475055220436a.jpg",
+            "sha256": "053872b40cccc5e0cdd5ecb0f3460f0dd4a03b4a04066aaf1747ce4a7cf86985",
+            "time_seconds": 892.0,
+            "source_locator": {
+              "cells": null,
+              "end_seconds": 893.0,
+              "kind": "video",
+              "object_name": null,
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "sample_seconds": [
+                866.0,
+                878.0,
+                882.0,
+                892.0
+              ],
+              "section": null,
+              "sheet": null,
+              "start_seconds": 866.0
+            }
+          }
+        ]
+      },
+      "ending-cord": {
+        "id": "ending-cord",
+        "summary": "The arm extends upward in the late scene; the following shot places the fingers around the hanging pull-cord handle, and the sequence cuts back to the dark-haired man.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 893.0,
+          "kind": "video",
+          "start_seconds": 891.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "The observed range does not show a completed pull or prove a particular lighting effect.",
+          "No audio interpretation is asserted."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/5eebf2747b8f8b996288-0.000.jpg",
+            "sha256": "f958e8ed02b7c6e3ab482d9d52a76df4a6b4575ba637ba4c3c99ecee9be67089",
+            "time_seconds": 891.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/5eebf2747b8f8b996288-0.438.jpg",
+            "sha256": "6c5c85dba2fe07a17be51749c9cce93920389dc71746bffbef324d5f8e0da298",
+            "time_seconds": 891.438,
+            "clip_time_seconds": 0.43799999999999994
+          },
+          {
+            "path": "reference-evidence/images/5eebf2747b8f8b996288-0.876.jpg",
+            "sha256": "cff1e992001ef4c691cfa0f0b79d9fe4cbeb431d178dd269caa1249792ebc7ee",
+            "time_seconds": 891.876,
+            "clip_time_seconds": 0.8759999999999999
+          },
+          {
+            "path": "reference-evidence/images/5eebf2747b8f8b996288-1.314.jpg",
+            "sha256": "0ca52e1a09b9f08983856530a86ec23a4fc55c44e6f6c2b4d0de65819e08fc7f",
+            "time_seconds": 892.314,
+            "clip_time_seconds": 1.3139999999999998
+          },
+          {
+            "path": "reference-evidence/images/5eebf2747b8f8b996288-1.752.jpg",
+            "sha256": "ce2a6d661c3d65597f1b0cba2bd9a2c1afddac02aaedb4f730c7bec44fbbd2cf",
+            "time_seconds": 892.752,
+            "clip_time_seconds": 1.7519999999999998
+          }
+        ]
+      },
+      "ending-face": {
+        "id": "ending-face",
+        "summary": "The late close view stays on the dark-haired man against a wall, then his gaze and head begin to turn upward at the end of the inspected interval.",
+        "source_label": "film.mp4",
+        "locator": {
+          "end_seconds": 901.0,
+          "kind": "video",
+          "start_seconds": 897.0
+        },
+        "coverage": "continuous_segment",
+        "limits": [
+          "This visual record does not resolve the fate of every character.",
+          "The full source ending is preserved for solver inspection; author observations are not a canonical interpretation."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/61cedaa988b30d40656e-0.000.jpg",
+            "sha256": "3f60338644476e21d634406e5d1ae2082a738ca0c08a018996a5b5e3c52d271a",
+            "time_seconds": 897.0,
+            "clip_time_seconds": 0
+          },
+          {
+            "path": "reference-evidence/images/61cedaa988b30d40656e-0.928.jpg",
+            "sha256": "b01b113ab96e298d19fb6417245332f182ef336f4f0bd87940c6930fae9072f4",
+            "time_seconds": 897.9281,
+            "clip_time_seconds": 0.928073
+          },
+          {
+            "path": "reference-evidence/images/61cedaa988b30d40656e-1.856.jpg",
+            "sha256": "aa397ee3a8018568c2796adf8551ebb806034c5e145e276e285ca21c6008806b",
+            "time_seconds": 898.8561,
+            "clip_time_seconds": 1.856146
+          },
+          {
+            "path": "reference-evidence/images/61cedaa988b30d40656e-2.784.jpg",
+            "sha256": "3a087efa45005d71ed2a972f93cebfd77764d2c2d9b679c4e8e5cfccdfc4659e",
+            "time_seconds": 899.7842,
+            "clip_time_seconds": 2.784219
+          },
+          {
+            "path": "reference-evidence/images/61cedaa988b30d40656e-3.712.jpg",
+            "sha256": "218abea1fefc0f794e08cfe8ea8a876fe2b5d52c942f3fa52c28cca6f5245302",
+            "time_seconds": 900.7123,
+            "clip_time_seconds": 3.712292
+          }
+        ]
+      },
+      "method-state": {
+        "id": "method-state",
+        "summary": "The developer interview describes early branch testing, tracking what different characters know, and retaining enough context during replay.",
+        "source_label": "overboard-design.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 5,
+          "quote": "playtesting started"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "This is another game and its implementation choices are examples rather than requirements."
+        ],
+        "images": []
+      },
+      "method-bottleneck": {
+        "id": "method-bottleneck",
+        "summary": "The article recommends redundant clues and routes so a single missed deduction does not halt an investigation; the surrounding text discusses corroboration and alternative solutions.",
+        "source_label": "three-clue-rule.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 3,
+          "quote": "THE THREE CLUE RULE"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "The tabletop heuristic needs adaptation to browser interaction; its numerical rule is not automatically a task constraint."
+        ],
+        "images": []
+      },
+      "production-method": {
+        "id": "production-method",
+        "summary": "The production method covers local dependencies, explicit interaction state, generic video ranges, notes storage, browser checks and maintainable source.",
+        "source_label": "SKILL.md",
+        "locator": {
+          "kind": "section",
+          "quote": "Keep HTML, CSS, JavaScript, data and media local",
+          "section": "Produce an offline browser game"
+        },
+        "coverage": "native_read",
+        "limits": [
+          "General production guidance does not supply target clues, exact clip ranges, hints or the game state machine."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/archive/apple-video-audio-asset-guide.pdf",
+      "source_url": "https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html",
+      "source_type": "source_page",
+      "sha256": "549f9d8715bb54da644723c4567cefcc9dc1474f0156afc584d58ab5cdaf1e5a",
+      "size_bytes": 1884763,
+      "acquisition_sha256": "549f9d8715bb54da644723c4567cefcc9dc1474f0156afc584d58ab5cdaf1e5a",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/archive/spring-credits.pdf",
+      "source_url": "https://studio.blender.org/projects/spring/pages/credits/",
+      "source_type": "link_needs_confirmation",
+      "sha256": "4fbeb05eeecb4bf6af372b51737bb9a718eaba01511ce0802eb29e1d49dc82c7",
+      "size_bytes": 251635,
+      "acquisition_sha256": "4fbeb05eeecb4bf6af372b51737bb9a718eaba01511ce0802eb29e1d49dc82c7",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/design/overboard-design.pdf",
+      "source_url": "https://developer.apple.com/news/?id=fkelkwzq",
+      "source_type": "link_needs_confirmation",
+      "sha256": "ae6781ae468a66355e9b9e88425ed9cbe3440a0bc82b4560205413a5d9e07889",
+      "size_bytes": 4640069,
+      "acquisition_sha256": "ae6781ae468a66355e9b9e88425ed9cbe3440a0bc82b4560205413a5d9e07889",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/design/three-clue-rule.pdf",
+      "source_url": "https://thealexandrian.net/wordpress/1118/roleplaying-games/three-clue-rule",
+      "source_type": "link_needs_confirmation",
+      "sha256": "da2c17658e24591b2b1f79843c82efa1a4d8f6b19ceee5f2dd551a9ba0577387",
+      "size_bytes": 1345158,
+      "acquisition_sha256": "da2c17658e24591b2b1f79843c82efa1a4d8f6b19ceee5f2dd551a9ba0577387",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "description_or_page_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "The page responded. Locate an authorized copy of the required file or record an evidenced equivalent.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/other-side-of-the-box/film.mp4",
+      "source_url": "https://www.youtube.com/watch?v=OrOYvVf6tIM",
+      "source_type": "source_page",
+      "sha256": "9357d106203798399910f1f3154076bfab5948a6d9c51bee74c064eb7f24e869",
+      "size_bytes": 197291271,
+      "acquisition_sha256": "a004deaeb9f3c7ee8c6ca1d1104ac1452e0feb710b4f398eb0d17b4cd5fdaa4c",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "OrOYvVf6tIM",
+      "packaged_time_range_seconds": "0..922.969977",
+      "matched_rubric_windows_seconds": "216..297|437..441|536..561|710..712|847..849|866..893|891..893|897..901",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 2975,
+      "sha256": "b090bc86aa1e44af170d3cb290ff2f407ace72f367e7f76f08f04279dc9576c5",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

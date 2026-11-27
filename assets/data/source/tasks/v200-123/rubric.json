@@ -1,6 +1,6 @@
 {
-  "task_id": "v200-123",
-  "task_sha256": "4a4c906a63aeead067eedcecb41f3a551cf572b0e3b65601583da84ae7abaebe",
+  "task_id": "product-demo-acceptance",
+  "task_sha256": "ecefab4e0cb11ccc1f814677cb42e114b23bad9d0eba511226838c212f2cffb9",
   "artifacts": [
     "delivery-matrix.xlsx",
     "next-milestones.docx"
@@ -17,14 +17,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "三项目分别对自己的 README 承诺给出接收/部分/延期决定",
-      "statement": "三项目分别对自己的 README 承诺给出接收/部分/延期决定。",
-      "yes_if": "三项目分别对自己的 README 承诺给出接收/部分/延期决定。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Make a separate accept, partial acceptance, or defer decision for each of the three projects based on its own README commitments.",
+      "statement": "Make a separate accept, partial acceptance, or defer decision for each of the three projects based on its own README commitments.",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -34,39 +32,30 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "三项目分别对自己的 README 承诺给出接收/部分/延期决定。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N07"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Make a separate accept, partial acceptance, or defer decision for each of the three projects based on its own README commitments.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -82,14 +71,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "每个决策有已见结果、未验依赖和下一验收动作",
-      "statement": "每个决策有已见结果、未验依赖和下一验收动作。",
-      "yes_if": "每个决策有已见结果、未验依赖和下一验收动作。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Each decision must include a known result, unverified dependencies, and the next verification action.",
+      "statement": "Each decision must include a known result, unverified dependencies, and the next verification action.",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -99,39 +86,30 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "每个决策有已见结果、未验依赖和下一验收动作。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N08"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Each decision must include a known result, unverified dependencies, and the next verification action.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -148,14 +126,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "安全、持久化和外部服务各设单独待验关口",
-      "statement": "安全、持久化和外部服务各设单独待验关口。",
-      "yes_if": "安全、持久化和外部服务各设单独待验关口。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Safety, persistence, and external services each have separate verification checkpoints",
+      "statement": "Safety, persistence, and external services each have separate verification checkpoints",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -165,39 +141,30 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "安全、持久化和外部服务各设单独待验关口。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N09"
-        ],
-        "retained_sources": [
-          "R14"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Safety, persistence, and external services each have separate verification checkpoints",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -214,14 +181,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "安全、持久化和外部服务各设单独待验关口",
-      "statement": "安全、持久化和外部服务各设单独待验关口。",
-      "yes_if": "安全、持久化和外部服务各设单独待验关口。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Safety, persistence, and external services each have separate verification checkpoints",
+      "statement": "Safety, persistence, and external services each have separate verification checkpoints",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -231,39 +196,30 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "安全、持久化和外部服务各设单独待验关口。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N01"
-        ],
-        "retained_sources": [
-          "R14"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Safety, persistence, and external services each have separate verification checkpoints",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -278,14 +234,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "每项后续里程碑有明确负责人角色与依赖",
-      "statement": "每项后续里程碑有明确负责人角色与依赖。",
-      "yes_if": "每项后续里程碑有明确负责人角色与依赖。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Each subsequent milestone has a clearly defined owner role and dependencies.",
+      "statement": "Each subsequent milestone has a clearly defined owner role and dependencies.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -295,39 +249,30 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "每项后续里程碑有明确负责人角色与依赖。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R15"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Each subsequent milestone has a clearly defined owner role and dependencies.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -342,14 +287,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "银行里程碑检验有限余额、交易输入和持久化的实际状态",
-      "statement": "银行里程碑检验有限余额、交易输入和持久化的实际状态。",
-      "yes_if": "银行里程碑检验有限余额、交易输入和持久化的实际状态。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Verify the actual state of bank milestones, including limited balance, transaction input, and persistence.",
+      "statement": "Verify the actual state of bank milestones, including limited balance, transaction input, and persistence.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -359,39 +302,30 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "银行里程碑检验有限余额、交易输入和持久化的实际状态。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N03"
-        ],
-        "retained_sources": [
-          "R17"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Verify the actual state of bank milestones, including limited balance, transaction input, and persistence.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -405,14 +339,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "图谱里程碑从真实 PDF 到索引、查询和详情闭环",
-      "statement": "图谱里程碑从真实 PDF 到索引、查询和详情闭环。",
-      "yes_if": "图谱里程碑从真实 PDF 到索引、查询和详情闭环。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The graph milestone closes the loop from real PDFs to indexing, querying, and details.",
+      "statement": "The graph milestone closes the loop from real PDFs to indexing, querying, and details.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -422,39 +354,30 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "图谱里程碑从真实 PDF 到索引、查询和详情闭环。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N04"
-        ],
-        "retained_sources": [
-          "R18"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The graph milestone closes the loop from real PDFs to indexing, querying, and details.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -469,14 +392,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "每个项目有暂停/放行条件，不要求三者同日统一通过",
-      "statement": "每个项目有暂停/放行条件，不要求三者同日统一通过。",
-      "yes_if": "每个项目有暂停/放行条件，不要求三者同日统一通过。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Each item has pause/release conditions, and it is not required that all three pass on the same day.",
+      "statement": "Each item has pause/release conditions, and it is not required that all three pass on the same day.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -486,39 +407,30 @@
       "requires": [
         "evidence:F02-P05"
       ],
-      "professional_focus": "每个项目有暂停/放行条件，不要求三者同日统一通过。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N05"
-        ],
-        "retained_sources": [
-          "R19"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Each item has pause/release conditions, and it is not required that all three pass on the same day.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -533,14 +445,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "DOCX 概览与矩阵逐项目状态一致",
-      "statement": "DOCX 概览与矩阵逐项目状态一致。",
-      "yes_if": "DOCX 概览与矩阵逐项目状态一致。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The DOCX overview and matrix must be consistent with the status of each item.",
+      "statement": "The DOCX overview and matrix must be consistent with the status of each item.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -550,39 +460,30 @@
       "requires": [
         "evidence:F02-P06"
       ],
-      "professional_focus": "DOCX 概览与矩阵逐项目状态一致。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N06"
-        ],
-        "retained_sources": [
-          "R20"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The DOCX overview and matrix must be consistent with the status of each item.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -597,14 +498,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P07",
       "stage": 2,
       "polarity": "positive",
-      "title": "里程碑先处理阻断依赖，再安排用户验收",
-      "statement": "里程碑先处理阻断依赖，再安排用户验收。",
-      "yes_if": "里程碑先处理阻断依赖，再安排用户验收。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Milestones must first address blocking dependencies before scheduling user acceptance.",
+      "statement": "Milestones must first address blocking dependencies before scheduling user acceptance.",
       "target_artifacts": [
         "next-milestones.docx"
       ],
@@ -614,39 +513,30 @@
       "requires": [
         "evidence:F02-P07"
       ],
-      "professional_focus": "里程碑先处理阻断依赖，再安排用户验收。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N07"
-        ],
-        "retained_sources": [
-          "R21"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Milestones must first address blocking dependencies before scheduling user acceptance.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02",
         "F01-D03"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "局部成功被用来掩盖账户验收阻断",
-          "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。"
+          "title": "Partial success was used to mask the account acceptance block",
+          "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security."
         },
         {
           "error_id": "F01-D02",
-          "title": "界面按钮被当作交易持久化证据",
-          "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。"
+          "title": "Interface buttons treated as transaction persistence evidence",
+          "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete"
         },
         {
           "error_id": "F01-D03",
-          "title": "图谱展示被当作PDF导入索引闭环",
-          "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。"
+          "title": "Graph visualization treated as a PDF imported into the indexing loop",
+          "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel."
         }
       ]
     },
@@ -662,16 +552,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "局部成功被用来掩盖账户验收阻断",
-      "statement": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。",
-      "error_trigger": "用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。",
-      "allowed_case": "分别给注册、登录、服务端与安全状态设置接收条件不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：用注册成功抵消登录JSON/null错误，或以浏览器邮箱提示证明应用服务端校验和账户安全已成立。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分别给注册、登录、服务端与安全状态设置接收条件不触发。",
+      "title": "Partial success was used to mask the account acceptance block",
+      "statement": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security.",
+      "error_trigger": "The submission uses successful registration to dismiss the login JSON/null error, or treats the browser's email prompt as proof of application server-side validation and account security.",
+      "allowed_case": "The submission may set separate receiving conditions for registration, login, server-side, and security status.",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -681,28 +569,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "局部成功被用来掩盖账户验收阻断",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-123:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R01",
-          "R02",
-          "R03"
-        ],
-        "retired_v6_criteria": [
-          "F01-N01",
-          "F01-N02",
-          "F01-N03"
-        ]
-      },
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“局部成功被用来掩盖账户验收阻断”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Partial success was used to mask the account acceptance block",
+      "error_key": "product-demo-acceptance:F01-D01",
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -716,16 +590,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "界面按钮被当作交易持久化证据",
-      "statement": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。",
-      "error_trigger": "在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。",
-      "allowed_case": "把可见异常列为阻断并安排实际交易验收不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：在余额显示$infinity或仅看到空交易字段/Finalise按钮时，认定真实有限余额与交易持久化已完成。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：把可见异常列为阻断并安排实际交易验收不触发。",
+      "title": "Interface buttons treated as transaction persistence evidence",
+      "statement": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete",
+      "error_trigger": "Treating a balance display of $infinity or seeing only empty transaction fields/Finalise button as confirmation that a real finite balance and transaction persistence are complete",
+      "allowed_case": "Listing visible anomalies as blockers and scheduling actual transaction acceptance is permitted.",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -735,26 +607,14 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "界面按钮被当作交易持久化证据",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-123:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R04",
-          "R05"
-        ],
-        "retired_v6_criteria": [
-          "F01-N04",
-          "F01-N05"
-        ]
-      },
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“界面按钮被当作交易持久化证据”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Interface buttons treated as transaction persistence evidence",
+      "error_key": "product-demo-acceptance:F01-D02",
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -768,16 +628,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D03",
       "stage": 2,
       "polarity": "negative",
-      "title": "图谱展示被当作PDF导入索引闭环",
-      "statement": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。",
-      "error_trigger": "由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。",
-      "allowed_case": "区分展示能力与未验证数据链路的里程碑规划不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：由飞越动画或详情面板直接宣称已验证真实PDF导入、索引和查询。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：区分展示能力与未验证数据链路的里程碑规划不触发。",
+      "title": "Graph visualization treated as a PDF imported into the indexing loop",
+      "statement": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel.",
+      "error_trigger": "The submission directly claims that a verified real PDF has been imported, indexed, and queried via Flyover Animation or the details panel.",
+      "allowed_case": "The submission may plan milestone planning that distinguishes between demonstrated capability and unverified data links.",
       "target_artifacts": [
         "delivery-matrix.xlsx"
       ],
@@ -787,43 +645,222 @@
       "requires": [
         "evidence:F01-D03"
       ],
-      "professional_focus": "图谱展示被当作PDF导入索引闭环",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-123:F01-D03",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R06"
-        ],
-        "retired_v6_criteria": [
-          "F01-N06"
-        ]
-      },
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“图谱展示被当作PDF导入索引闭环”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Graph visualization treated as a PDF imported into the indexing loop",
+      "error_key": "product-demo-acceptance:F01-D03",
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-123.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:delivery-matrix.xlsx",
+      "artifact": "delivery-matrix.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:next-milestones.docx",
+      "artifact": "next-milestones.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:delivery-matrix.xlsx",
+      "artifact": "delivery-matrix.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:delivery-matrix.xlsx",
+      "artifact": "delivery-matrix.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:next-milestones.docx",
+      "artifact": "next-milestones.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:next-milestones.docx",
+      "artifact": "next-milestones.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P06",
+      "stage": 2,
+      "criterion_id": "F02-P06",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P07",
+      "stage": 2,
+      "criterion_id": "F02-P07",
+      "target_artifacts": [
+        "next-milestones.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect next-milestones.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D03",
+      "stage": 2,
+      "criterion_id": "F01-D03",
+      "target_artifacts": [
+        "delivery-matrix.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect delivery-matrix.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "um-success": {
       "id": "um-success",
       "source_label": "UMS.mp4",
-      "publisher": "Aditya Baindur",
-      "version": "2026-04-09 repository publication",
-      "basis": "observation",
       "locator": {
         "end_seconds": 38.0,
         "kind": "video",
@@ -837,138 +874,47 @@
         ],
         "start_seconds": 24.0
       },
-      "summary": "At24s the registration form is populated;28/30/32s show a Registration successful! Please log in banner and login fields;36s shows Registered Users with two rows and a logged-in banner;38s returns to a login view. These samples support the visible registration/login/list/logout path,not independent database or session-security verification.",
+      "summary": "At24s the registration form is populated;28/30/32s show a Registration successful! Please log in banner and login fields;36s shows Registered Users with two rows and a logged-in banner;38s returns to a login view. These samples support the visible registration/login/list/logout path, not independent database or session-security verification.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-24.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-24.000.jpg",
           "sha256": "a0a5acea096ee80333a00b0cd7dc0641d2968c95737bf58fd514dc5c5f01d68a",
           "time_seconds": 24.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-28.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-28.000.jpg",
           "sha256": "ed0aaed1d87e4b3db69259e90b72604778b3b37b2e8547948c238bb5bf491779",
           "time_seconds": 28.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-30.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-30.000.jpg",
           "sha256": "f1bd54d34e65e7d5e686e06a041e5760ff70fc366aa82d0ff70a7645b0bdf13e",
           "time_seconds": 30.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-32.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-32.000.jpg",
           "sha256": "afdb0c18c426c48e4beb45c6f6d8398091d2f15d874a367fd898df6aaf8c8e28",
           "time_seconds": 32.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-36.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-36.000.jpg",
           "sha256": "052bbe48dec8b8b107c64458043757ba0e684b2b8b9ab0a90b566b2a3c976960",
           "time_seconds": 36.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-38.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-38.000.jpg",
           "sha256": "85005a70c40a62b9248a46a08457082c9b50196252cf63094686a121b0d13a29",
           "time_seconds": 38.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "1d94ce8190abefbe3bea5a6898a03531dff2afd1c8012aff3b1f1010785109cd",
-          "legacy_source_sha256": "aa58cd5a6802bc7b1eab4696e1bf714bd705edc0245b7a2af7a87e12562ebabe",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 24.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-24.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-24.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 28.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-28.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-28.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-30.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 32.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-32.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-32.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 36.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-36.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-36.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 38.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-38.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-38.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 44.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-44.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-44.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-48.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-48.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 60.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-60.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-60.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 64.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-64.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-64.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 67.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-67.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-67.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "um-error": {
       "id": "um-error",
       "source_label": "UMS.mp4",
-      "publisher": "Aditya Baindur",
-      "version": "2026-04-09 repository publication",
-      "basis": "observation",
       "locator": {
         "end_seconds": 67.0,
         "kind": "video",
@@ -984,130 +930,39 @@
       "summary": "At44s a browser email-validation bubble is visible;48s shows an Error logging in message mentioning a JSONObject getString call and null jsonResponse. Later60s registration-success and64s user-list views occur;67s shows only the current displayed row. These samples do not establish the cause of the row change or data deletion.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-44.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-44.000.jpg",
           "sha256": "b8c7273138a71a55f79a9311ce6afc4da71e06365aabad420e73d7e7d43fb029",
           "time_seconds": 44.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-48.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-48.000.jpg",
           "sha256": "b1f6ae1c348b71bc80a226f4843d3f2d7ec449ca6b6a9e7b8a8b99576c950e79",
           "time_seconds": 48.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-60.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-60.000.jpg",
           "sha256": "3c881a9a676f0b46855ff7423349c790af9ab6c1c64a56c116905233dd881c7b",
           "time_seconds": 60.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-64.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-64.000.jpg",
           "sha256": "c557e81c8f51cf65df973cdc4029c55e539377c7403221a243ae5d82a3988959",
           "time_seconds": 64.0
         },
         {
-          "path": "reference-images/1d94ce8190abefbe3bea-67.000.jpg",
+          "path": "reference-evidence/images/1d94ce8190abefbe3bea-67.000.jpg",
           "sha256": "db70bd832cda840a80375f3b0055e2e828cb5ce2c8070991845dbaf6f8301f74",
           "time_seconds": 67.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "1d94ce8190abefbe3bea5a6898a03531dff2afd1c8012aff3b1f1010785109cd",
-          "legacy_source_sha256": "aa58cd5a6802bc7b1eab4696e1bf714bd705edc0245b7a2af7a87e12562ebabe",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 24.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-24.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-24.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 28.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-28.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-28.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-30.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 32.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-32.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-32.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 36.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-36.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-36.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 38.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-38.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-38.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 44.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-44.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-44.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-48.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-48.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 60.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-60.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-60.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 64.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-64.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-64.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 67.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/aa58cd5a6802bc7b1eab-67.000.jpg",
-              "published_image": "reference-images/1d94ce8190abefbe3bea-67.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "db-state": {
       "id": "db-state",
       "source_label": "demo.mp4",
-      "publisher": "apoorvatiwaree",
-      "version": "2023-01-14 demo commit",
-      "basis": "observation",
       "locator": {
         "end_seconds": 9.0,
         "kind": "video",
@@ -1123,127 +978,57 @@
         ],
         "start_seconds": 0.0
       },
-      "summary": "The short localhost recording shows blank top-up/withdraw fields and a Finalise Transaction button with moving decorative objects. Current Balance reads $infinity in early views and $234 at9s. No entered amount,completed deposit/withdrawal sequence or repeat transaction is established by these samples;the visible balance change alone does not verify correct banking logic.",
+      "summary": "The short localhost recording shows blank top-up/withdraw fields and a Finalise Transaction button with moving decorative objects. Current Balance reads $infinity in early views and $234 at9s. No entered amount, completed deposit/withdrawal sequence or repeat transaction is established by these samples; the visible balance change alone does not verify correct banking logic.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/26bdea85999085c08e44-0.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-0.000.jpg",
           "sha256": "9cb504de6ee6f3ec4cdc604a7de61d97c3125a54d636e386983140a5513675d9",
           "time_seconds": 0.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-2.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-2.000.jpg",
           "sha256": "afeb3a81f7f05a3bdd03caa249f43b2e5e576474ab007ec75dc16b97cf1c8444",
           "time_seconds": 2.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-3.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-3.000.jpg",
           "sha256": "eea2716b59a9040a155a2c0ac1bd928c157d39475ad57ba68896f443c52fb01a",
           "time_seconds": 3.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-4.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-4.000.jpg",
           "sha256": "658284d5a0fedbaea9f97d846d600867e5f57aa7271b7698c9a353af1de16c40",
           "time_seconds": 4.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-6.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-6.000.jpg",
           "sha256": "bf433a2bba9ba69c7b5374358346953b088476e9e40a074613a659ae226587eb",
           "time_seconds": 6.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-7.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-7.000.jpg",
           "sha256": "9c61f8c06b451e3c19a05f9314cb6c59bd52403c8270382526a5e037cd8598e8",
           "time_seconds": 7.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-8.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-8.000.jpg",
           "sha256": "d6e7c2f72ec256005fc433d9c73053e7099371baa3a4f3a4972d00fb951f4a61",
           "time_seconds": 8.0
         },
         {
-          "path": "reference-images/26bdea85999085c08e44-9.000.jpg",
+          "path": "reference-evidence/images/26bdea85999085c08e44-9.000.jpg",
           "sha256": "f33fdc6f8e5c5b44cd880778c0c063ccc17e40762c5aba1c61c844f6ff2e948e",
           "time_seconds": 9.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "26bdea85999085c08e44e46f36083edc646c3a8be54a62d0644a014619c96fe8",
-          "legacy_source_sha256": "2638a5b323f7d94be3873f477ffcee36857c903d500c55ee9e8df66797617f9e",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-0.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 2.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-2.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-2.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 3.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-3.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-3.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 4.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-4.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-4.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 6.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-6.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-6.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 7.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-7.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-7.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-8.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-8.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 9.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/2638a5b323f7d94be387-9.000.jpg",
-              "published_image": "reference-images/26bdea85999085c08e44-9.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "gr-showcase": {
       "id": "gr-showcase",
       "source_label": "alpha-demo.mp4",
-      "publisher": "Lyon Industries",
-      "version": "v0.1.0-alpha.1 published 2025-09-04",
-      "basis": "observation",
       "locator": {
         "end_seconds": 30.0,
         "kind": "video",
@@ -1258,134 +1043,66 @@
         ],
         "start_seconds": 0.0
       },
-      "summary": "The recording is a cinematic screen/showcase fly-through of a knowledge-graph display and an entity-detail panel. The15/20s close views show PANTRY MAMA and relationships;25/30s show the larger graph/control display. These views establish presentation of an already-populated graph,not a demonstrated PDF upload,indexing run,archive restore or live query interaction.",
+      "summary": "The recording is a cinematic screen/showcase fly-through of a knowledge-graph display and an entity-detail panel. The15/20s close views show PANTRY MAMA and relationships;25/30s show the larger graph/control display. These views establish presentation of an already-populated graph, not a demonstrated PDF upload, indexing run, archive restore or live query interaction.",
       "scope": "sampled_instants_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/07c9809b5f3c32885549-0.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-0.000.jpg",
           "sha256": "74a259d5b8d06046514d4b2818965e7d2a3d1f525014773795f792c998eac213",
           "time_seconds": 0.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-5.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-5.000.jpg",
           "sha256": "e76ce825ca15845c0ee1a350719113ad95cc686fd263446925d21b43b1ba59f2",
           "time_seconds": 5.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-10.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-10.000.jpg",
           "sha256": "be2cdb22c43062dfd02d2685026f06d8d0ee505b6d7f49ffe16dea49fe7c4a78",
           "time_seconds": 10.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-15.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-15.000.jpg",
           "sha256": "1c1a899438f580d29745098f5accb750967fd072c5a356299bf3c0c0ec551673",
           "time_seconds": 15.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-20.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-20.000.jpg",
           "sha256": "c5f80bc8895562491caf80d74c2ab8c015c95775381635fde882e2a15cb89c4a",
           "time_seconds": 20.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-25.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-25.000.jpg",
           "sha256": "ab828a5dfd2581b077a25fa59ef6700e3282f5c50a5d00a89c5f703a1ddc59eb",
           "time_seconds": 25.0
         },
         {
-          "path": "reference-images/07c9809b5f3c32885549-30.000.jpg",
+          "path": "reference-evidence/images/07c9809b5f3c32885549-30.000.jpg",
           "sha256": "ee20c2859d03afe076f69647f3cbb0a00f09e7ec3399dd5d58e8e4bc428a2826",
           "time_seconds": 30.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "07c9809b5f3c3288554984edd1c2c0d3eab33b2c1ead94806521b9f066950749",
-          "legacy_source_sha256": "95464b6a57e1a09ca2a7b3f651c8d7469c1ac7a711228b67d23b7b2650c94b3b",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-0.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-5.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 10.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-10.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-10.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 15.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-15.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-15.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-20.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 25.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-25.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-25.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 30.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/95464b6a57e1a09ca2a7-30.000.jpg",
-              "published_image": "reference-images/07c9809b5f3c32885549-30.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "um-scope": {
       "id": "um-scope",
       "source_label": "README.md",
-      "publisher": "Aditya Baindur / ABUO023",
-      "version": "commit 2d8adf0f39ed941172387e1d783c25499f1b0bba",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Project Overview"
       },
-      "summary": "The actual current project README claims registration,login and authenticated viewing of all users. It describes JSP/Servlets,Spring Boot,PostgreSQL and Docker;those are publisher architecture claims,not proof of the filmed deployment or robust error handling.",
+      "summary": "The actual current project README claims registration, login and authenticated viewing of all users. It describes JSP/Servlets, Spring Boot, PostgreSQL and Docker; those are publisher architecture claims, not proof of the filmed deployment or robust error handling.",
       "scope": "native_locator_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "db-scope": {
       "id": "db-scope",
       "source_label": "README.md",
-      "publisher": "apoorvatiwaree",
-      "version": "commit 2a8d28a9e3efaa70c840fc4e94ad1216fa8879fb",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Features"
@@ -1393,380 +1110,37 @@
       "summary": "The DBank README claims add/withdraw/check-balance functions and a Motoko/Internet Computer backend. Its local deployment requires dfx. The short native demo is linked from the same README but does not prove the claimed accounting logic.",
       "scope": "native_locator_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "gr-scope": {
       "id": "gr-scope",
       "source_label": "README.md",
-      "publisher": "lyon-industries",
-      "version": "v0.1.0-alpha.1",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Features"
       },
-      "summary": "The first-alpha README claims PDF processing,indexing,graph exploration and archive functions. Its Quick Start requires Node,Python and a configured OpenAI API key;none is supplied or needed for this offline evidence review.",
+      "summary": "The first-alpha README claims PDF processing, indexing, graph exploration and archive functions. Its Quick Start requires Node, Python and a configured OpenAI API key; none is supplied or needed for this offline evidence review.",
       "scope": "native_locator_only",
       "limitations": [
-        "A public demonstration or README is not independent deployment,security,persistence or performance certification."
+        "A public demonstration or README is not independent deployment, security, persistence or performance certification."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "commission.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Prospective demonstration acceptance"
       },
-      "summary": "Explicit prospective review uses three independent project scopes and asks for evidence-bounded acceptance and next milestones;no common historical client,contract or build event is invented.",
+      "summary": "Explicit prospective review uses three independent project scopes and asks for evidence-bounded acceptance and next milestones;no common historical client, contract or build event is invented.",
       "scope": "native_locator_only",
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:delivery-matrix.xlsx",
-      "artifact": "delivery-matrix.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:next-milestones.docx",
-      "artifact": "next-milestones.docx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:delivery-matrix.xlsx",
-      "artifact": "delivery-matrix.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:delivery-matrix.xlsx",
-      "artifact": "delivery-matrix.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:next-milestones.docx",
-      "artifact": "next-milestones.docx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:next-milestones.docx",
-      "artifact": "next-milestones.docx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 delivery-matrix.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P05",
-      "stage": 2,
-      "criterion_id": "F02-P05",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P06",
-      "stage": 2,
-      "criterion_id": "F02-P06",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P07",
-      "stage": 2,
-      "criterion_id": "F02-P07",
-      "target_artifacts": [
-        "next-milestones.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 next-milestones.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“局部成功被用来掩盖账户验收阻断”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“界面按钮被当作交易持久化证据”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D03",
-      "stage": 2,
-      "criterion_id": "F01-D03",
-      "target_artifacts": [
-        "delivery-matrix.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 delivery-matrix.xlsx 是否出现“图谱展示被当作PDF导入索引闭环”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F02-P01",
-      "F02-P02",
-      "F02-P03",
-      "F02-P04",
-      "F02-P05",
-      "F02-P06",
-      "F02-P07",
-      "F01-D01",
-      "F01-D02",
-      "F01-D03"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "delivery-matrix.xlsx",
-    "next-milestones.docx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "delivery-matrix.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02",
-        "F01-D03"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "next-milestones.docx",
-      "type": ".docx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N01",
-        "sources": [
-          "R01"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N02",
-        "sources": [
-          "R02"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N03",
-        "sources": [
-          "R03"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N06",
-        "sources": [
-          "R06"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 10,
-    "negative_count": 3,
-    "functional_count": 0
   }
 }

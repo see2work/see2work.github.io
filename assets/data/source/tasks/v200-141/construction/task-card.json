@@ -1,81 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "bedside-handoff-rehearsal",
+  "website_task_id": "v200-141",
+  "display_metadata": {
+    "workflow": "Simulated bedside handoff redesign and rehearsal",
+    "occupation": "Registered nurse",
+    "domain": "Healthcare & care",
+    "scenario_en": "Clinical workflows & procedures",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a registered nurse. Revise a nurse-to-nurse shift-handoff practice using inputs/AHA/media/Handoff.mp4. This is a public animated teaching simulation, not an actual patient record. Work offline in English. The nurse educator needs concrete repairs and an executable12-minute rehearsal for a sender, receiver and observer.\n\nInspect the actual audio and visible sequence. Compare the performed readiness, question, correction and receiver-synthesis pattern in inputs/AHA/media/Demonstration.mp4; it depicts a different fictional patient, so never import its clinical details into the target handoff. Track what is communicated, uncertain, omitted or left unconfirmed; distinguish a source statement from verified clinical information. Use source player times for the consequential gap, pause, ownership, contingency and receiver-synthesis decisions. Do not infer hidden chart information, fill missing clinical values or convert a fictional suggestion into an actual order.\n\nThe local rehearsal uses IPASS, supported by the actual February2024 AHA pocket guide. Create handoff-gap-matrix.xlsx as an editable gap/verification and follow-up mechanism; revised-handoff.docx as a usable send/receive handoff with clearly identified source claims and fields still to verify; and training-script.pdf as the runnable practice with role cues, question/read-back/correction, explicit accountability, safe stop/escalation, retry and observer recording. The adjacent toolkit records have their own scopes.\n\nDifferent supported wording and allocation are acceptable. Keep all three artifacts consistent and genuinely reusable; unfilled practice fields are future records, not historical logs. The generic production method is inputs/production-skill/SKILL.md. Put final deliverables in outputs/.\n\nYour work is for Registered nurse educator rehearsing accountable shift handoffs.\n\n- Analyze the actual spoken and visible shift-handoff sequence. Use timed evidence to repair uncertainty handling, action ownership/contingencies and the question/synthesis/departure sequence in the revised handoff and practice.\n- Separate fictional source statements, the observable communication process, proposed repair and unknown clinical fields. Do not turn a suggestion into an order or fill absent identifiers, values, allergy/medication history or diagnoses.\n- Apply the actual February2024 IPASS, handoff and closed-loop methods and distinguish the neighboring Brief/Huddle module scope.\n- Provide the commissioned12-minute paired-nurse practice with an observer: pause/verify, receiver questions and synthesis, sender correction, named task acceptance, stop/escalation, retry and an unfilled recording mechanism.\n- Deliver a readable PDF, genuinely editable gap workbook and DOCX handoff; keep field status, source times and completion rules consistent.\n\nWork offline in English. The simulated patient statements are not independently verified; this task does not authorize diagnosis, prescribing or real patient care. Original audio is required for the communication analysis. Automatic transcription, if used, remains a fallible source interpretation.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `handoff-gap-matrix.xlsx`, `revised-handoff.docx`, `training-script.pdf`.\n",
+  "recipient": "Registered nurse educator rehearsing accountable shift handoffs",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Distinguish missing information from information present but poorly communicated. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "handoff-gap-matrix.xlsx",
-      "purpose": "Primary simulated nursing handoff redesign output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must remain editable and distinguish findings, recommendations, and unresolved questions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "docx",
       "path": "revised-handoff.docx",
-      "purpose": "Supporting, reviewable artifact for the simulated nursing handoff redesign commission."
+      "format": "docx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
       "path": "training-script.pdf",
-      "purpose": "Supporting, reviewable artifact for the simulated nursing handoff redesign commission."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Preserve the listed practical native deliverables and the occupational decisions in the objective. Each consequential case-specific decision needs an inspectable native source/time/page/object locator.",
-    "Keep observed evidence, published claims, professional proposals and material unknowns distinct. The intended new case parameters may change, but the main professional work must remain substantive."
+  "assessed_artifacts": [
+    "handoff-gap-matrix.xlsx",
+    "revised-handoff.docx",
+    "training-script.pdf"
   ],
-  "flexible_preferences": [
-    "Prefer substantial complete processes when evidence coverage and readability are comparable; retain acquisition failures and explicit candidate tradeoffs."
-  ],
-  "id": "v200-141",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 3,
-    "max_records": 10,
-    "min_files": 5,
-    "min_images": 0,
-    "min_records": 3
-  },
-  "input_requirements": [
-    "A new coherent externally acquired public professional/teaching case with source identities, native media and necessary compatible stages/views; retain publisher/date and actual original/derivation lineage.",
-    "Authentic case work materials and primary professional references that fill necessary knowledge gaps, with actual version and scope. Explicitly authored commission conditions or blank templates may set the local recipient constraints but cannot impersonate historical/clinical/legal factual records.",
-    "At least two genuine, distinguishable adjacent archive versions/events/objects from the same business or teaching collection, in native non-video formats; their applicability must be inspected rather than revealed by distractor filenames.",
-    "One concise offline production SKILL.md for the listed native outputs, without case judgments or target answers."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Review a new officially released simulated nursing handoff case and improve the process. Separate information absent from the record, information not communicated in the observed handoff, and information communicated poorly. Revise the usable handoff and a rehearsal script with clear identity/confirmation and interruption handling.",
-  "occupation": "Registered nurse",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 4,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "Missing-versus-poorly-communicated information and a revised rehearsal depend on the performed handoff, not just the pre-case chart or handoff method.",
-      "description": "Actual spoken handoff content and confirmation, visible bedside/record/identity interactions and interruptions in a documented nursing simulation.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Simulated bedside handoff redesign and rehearsal"
+  "excluded_artifacts": [],
+  "task_sha256": "510b5b12d07da9d5ce57a8959c78e1f0933b76b50181b2e1f021ebe84114c2f2",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

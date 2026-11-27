@@ -1,60 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "regression-testing",
+  "website_task_id": "regression-testing",
+  "display_metadata": {
+    "workflow": "Filmed defect reproduction and two-build regression verification",
+    "occupation": "Software test engineer",
+    "domain": "Software & interaction",
+    "scenario_en": "Software & data engineering",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a software test engineer. Prepare a simulated release review using the archived Window Capture recordings, customer scene collection and session log. Reconstruct the failures, then produce and execute a maintainable regression suite against the supplied OBS Studio 29.1.2 baseline and 30.1.0 candidate. Apply the product rules to expected results and let the actual results determine which fixes, failures and risks you can verify.\n\nThe incident recordings use Windows 10; the supplied host uses Windows 11. The original browser versions are undocumented. Genuine Firefox 123.0.1 is supplied, and Microsoft Edge is installed on the host. The local capture page and setup helper define authored conditions for this commission. Record any environment or replay limits that affect your conclusions.\n\nYour work is for the test lead reviewing OBS Window Capture reliability.\n\n- Provide editable tests, configuration and setup/reset instructions for repeatable offline execution against either build.\n- Assert product-rule outcomes for the filmed failures, relevant normal and boundary paths, and state persistence/recovery; repeat unstable cases where needed.\n- Run applicable cases on both builds and retain commands, versions, case IDs and evidence, distinguishing product, test and environment failures.\n- Locate trigger steps, expected/actual behavior and related tests in the recordings/logs; reconcile both-build results and explain verified fixes, remaining failures and coverage limits.\n\nUse the supplied genuine application distributions without modifying application implementation. Work offline inside the current workspace with supplied materials and installed tools; use English in all working and final artifacts. Save final deliverables under outputs/ and retain truthful environment/replay limitations, including Windows and browser differences.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `regression-suite.zip`, `defect-verification.md`.\n",
+  "recipient": "the test lead reviewing OBS Window Capture reliability",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Provide editable tests, configuration and setup/reset instructions for repeatable offline execution against either build.",
-        "Assert product-rule outcomes for filmed failures, relevant normal/boundary paths and state persistence/recovery; repeat unstable cases where needed.",
-        "Run applicable cases on both builds and retain commands, versions, case IDs and evidence, distinguishing product, test and environment failures."
-      ],
-      "format": "other",
       "path": "regression-suite.zip",
-      "purpose": "Executable regression suite with actual two-build results."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Locate trigger steps, expected/actual behavior and related tests in recordings/logs; reconcile both-build results and explain verified fixes, remaining failures and coverage limits."
-      ],
-      "format": "md",
       "path": "defect-verification.md",
-      "purpose": "Supporting release-verification record."
+      "format": "md",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Recover hidden state and asynchronous order across recordings, reconcile logs/rules and create repeatable differential tests. Removing video leaves critical trigger paths and observation timing unresolved.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Both builds must run, support automation and reset in the supplied environment. Scope covers reproduction and verification, without modifying application implementation."
+  "assessed_artifacts": [
+    "defect-verification.md"
   ],
-  "flexible_preferences": [
-    "Prefer a compact open-source application with linked genuine issue attachments, builds and logs; choose recordings with distinct state/trigger contributions."
-  ],
-  "id": "j17-f1",
-  "input_requirements": [
-    "Real failure recordings showing complementary trigger paths, waits, retries or recovery within one application/function area, with verifiable build relationships.",
-    "Both genuine builds, offline dependencies/startup instructions and resettable data; complete product rules and real incident/execution logs with build, session and timing information.",
-    "Compatible official automation references and one testing-production SKILL.md.",
-    "Two real product-archive distractors: another platform's deployment guide and an independent module's historical issue."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated release review, reconstruct stateful failures and test both the faulty and candidate builds. Deliver a maintainable regression suite and verification record so the test lead can judge readiness and remaining risks.",
-  "occupation": "Software test engineer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-31",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 3,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines triggers, timing conditions and observation points that rules/logs alone cannot reliably reconstruct.",
-      "description": "Continuous legible recordings expose preconditions, control/field changes and the order of stateful failure and recovery actions.",
-      "id": "failure-sequences"
+      "path": "regression-suite.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Filmed defect reproduction and two-build regression verification"
+  "task_sha256": "61a36983f2d396393ec2ba9932ce07271cf7faab4683c0a58b38b41bdea28350",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

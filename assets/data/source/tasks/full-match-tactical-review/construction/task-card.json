@@ -1,67 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "full-match-tactical-review",
+  "website_task_id": "full-match-tactical-review",
+  "display_metadata": {
+    "workflow": "Full-match build-up coding, contrasting tactical cases and training design",
+    "occupation": "Football performance analyst",
+    "domain": "Education & coaching",
+    "scenario_en": "Music, sports & esports coaching",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a football performance analyst. Review Spain's build-up against Portugal in the FIFA World Cup group match played in Sochi on 15 June 2018. Help the coaching staff choose which support movements and ball choices to reinforce or change in its next practice. Prepare a main presentation for the 20-minute meeting, an editable full-match appendix and an annotated clip compilation.\n\nYour work is for Spain senior head coach and assistants in a simulated post-match staff meeting.\n\n- Define build-up inclusion and outcome rules and apply them across both halves and added time, covering restarts, unpressured phases, recycling, transitions and interrupted coverage. Index every eligible readable build-up in an editable PowerPoint appendix. For each, record a stable possession ID, half/phase, source elapsed in/out points, useful match-clock times, score and personnel conditions, visible pressure/support structure, outcome and rationale. Log unreadable or interrupted candidates and exclusions with intervals and reasons. Embed essential images and match the IDs to the clips.\n- Compare successful build-ups with failed or limiting cases under comparable pressure and support conditions. Explain how visible positions, off-ball movement order and passing timing affect progression routes. Test patterns across halves, score states and relevant personnel changes, citing possession IDs and intervals. Address counterexamples, differences that weaken comparison and plausible alternative explanations. Use the comparisons to justify coaching priorities.\n- Distinguish direct observation, tactical interpretation and unavailable information. Verify fixture/date and personnel against the applicable records; nominal lineup shapes do not establish in-play positions. Explain consequential source disagreements and camera gaps. Do not infer unseen positions or trajectories, precise coordinates, running speed, intent or missing causal steps. Treat teaching footage as methods, not target-match evidence.\n- Translate supported priorities into a resource-feasible 60-minute tactical practice using the supplied coaching brief. Specify objectives, organization, constraints/progressions, player and coach roles, cues and observable checks. Account for setup, explanation, repetitions, rotation, recovery and transitions. Adapt the supplied coaching references to the problem and available resources, explaining tradeoffs, applicability and links to match evidence.\n- Compile supporting and limiting target possessions with continuous source-speed lead-in through the outcome. Match possession IDs and source intervals to the appendix. Annotate visible pressure, support and timing; label separate freeze/slow-motion explanations, replays and blind spots. Preserve the actual sequence and check annotations as the camera moves. Keep source-file elapsed time, match clock and compilation time distinct.\n\nUse the local target recording in inputs/match/portugal-spain-2018.mkv; it shortens the inactive halftime break, so do not assume one clock offset across halves. Use the complete IFAB 2018/19 Laws for historical restart constraints when adapting newer teaching, distinguishing goal kicks from open play. Keep observed facts separate from simulated brief conditions. Audio analysis is not required.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `coaching-review.pptx`, `review-clips.mp4`.\n",
+  "recipient": "Spain senior head coach and assistants in a simulated post-match staff meeting",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Apply consistent inclusion rules across the match. Compare successful and failed build-ups under score, personnel and pressure conditions, citing possession IDs, source intervals and useful match-clock times.",
-        "Support claims with visible positions and movement; separate observation, interpretation and unavailable information. Address counterexamples, alternative explanations and consequential source conflicts.",
-        "Turn priorities into resource-feasible training objectives, organization, constraints, role cues and observable checks, explaining tradeoffs and applicability.",
-        "Index all eligible readable build-ups in an editable appendix: phase, intervals, pressure/support structure, outcome and rationale. Record unreadable/interrupted cases and exclusions; match clip IDs and embed essential images."
-      ],
-      "format": "pptx",
       "path": "coaching-review.pptx",
-      "purpose": "Editable coaching review, full-match possession index and resource-feasible training proposal."
+      "format": "pptx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Show supporting and limiting possessions with continuous start-to-outcome context, matching IDs and source intervals.",
-        "Annotate visible pressure, support and timing; preserve original speed in continuous passages and mark blind spots. Do not fabricate causal sequences or off-screen positions."
-      ],
-      "format": "mp4",
       "path": "review-clips.mp4",
-      "purpose": "Annotated match clips for coach-to-player explanation."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Track off-ball structures across a full match, compare conditional successes/failures, and build teachable clips and feasible drills. Records and coaching methods cannot reconstruct these possession-level spatial changes.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Three videos, two delivery items and checkable target-view identity/timing. Select a match supporting meaningful readable positive and negative cases.",
-    "Restrict findings to visible play. Ordinary broadcasts do not establish precise coordinates, running speed, complete off-ball trajectories or unexpressed intentions."
+  "assessed_artifacts": [
+    "coaching-review.pptx",
+    "review-clips.mp4"
   ],
-  "flexible_preferences": [
-    "Prefer official recordings and wider views, with a roughly 90-to-210-minute main recording and useful shorter supplements. Match identity is flexible."
-  ],
-  "id": "full-match-tactical-review",
-  "input_requirements": [
-    "Three videos: a continuous full match, including both halves and any played extra time, plus two complementary same-match views/replays or tactical teaching recordings. Other-match references cannot establish target events.",
-    "Genuine identity, lineup and substitution records; complete coaching references on build-up, pressing, support and comparable possessions. Teaching videos count within the total; distinguish nominal formation from actual positioning.",
-    "A simulated brief specifying team, question, audience and training time/players/field/equipment; one annotated-video-and-presentation SKILL.md and at least two distinct real archive distractors, such as another match sheet and differently dated team record."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a coaching staff, analyze one team's build-up against pressure across a complete football match. Explain positioning, off-ball movement and passing timing through an editable coaching review and annotated clips informing the next training session.",
-  "occupation": "Football performance analyst",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-16",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "Connects movement order and changing space to available progression routes rather than inferring tactics from formation labels or results.",
-      "description": "Readable possessions show pressure, support positions, off-ball movements and ball choices continuously through their outcome.",
-      "id": "off-ball-structure"
-    },
-    {
-      "decision_impact": "Tests patterns, alternatives and their conditions before choosing training priorities; one successful move cannot establish a stable tactical rule.",
-      "description": "Comparable successful and unsuccessful build-ups occur across match phases, personnel changes or changing pressure, including limiting examples.",
-      "id": "comparable-positive-negative-cases"
-    }
-  ],
-  "workflow": "Full-match build-up coding, contrasting tactical cases and training design"
+  "excluded_artifacts": [],
+  "task_sha256": "ffcd0a2a6fd9d1420117fc50fb295541b5fc9d0986b4eb99e3333487e529d4ed",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

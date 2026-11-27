@@ -1,60 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "drawing-history-defect-repair",
+  "website_task_id": "v200-112",
+  "display_metadata": {
+    "workflow": "Recorded interactive drawing defect repair",
+    "occupation": "Software developer",
+    "domain": "Software & interaction",
+    "scenario_en": "Software & data engineering",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a software developer. Repair the supplied explicitly authored offline editor candidate using the genuine recorded geometry/history failure as the target behavior, with actual repeatable regression checks and a scoped developer handoff.\n\nYour work is for the local drawing-editor development team.\n\n- Repair the supplied local editor so the consequential recorded geometry/history failure pattern is corrected while initial scene relationships, ordinary edits and history remain usable.\n- Explain actual source-player visual states, publisher context versus direct observation, fixture correspondence and local-versus-upstream validation limits.\n- Keep concise regression notes aligned with the delivered actual implementation, test results and remaining limits.\n- Include editable runnable regression checks that exercise the recorded history pattern repeatedly and meaningful nearby edits, undo/redo branching, zoom and reset.\n- Keep the repaired native project self-contained, editable and practically runnable offline.\n\nWork offline in English. Fix the actual local program rather than hiding affected geometry or disabling ordinary edits/history. Include runnable tests for repeated relevant history cycles and nearby edit/branch/zoom/reset paths. Distinguish the authored local fixture from upstream tldraw and identify exactly what was actually tested.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `patched-project.zip`, `regression-notes.md`.\n",
+  "recipient": "the local drawing-editor development team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Reproduce the recorded state transition and verify the fix against normal and failing paths. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The archive must include editable source files and brief instructions for opening or running them offline.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "other",
       "path": "patched-project.zip",
-      "purpose": "Primary recorded software defect repair output for the commissioning recipient."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The file must open offline in its native format and preserve the details needed for practical use.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "md",
       "path": "regression-notes.md",
-      "purpose": "Supporting, reviewable artifact for the recorded software defect repair commission."
+      "format": "md",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "regression-notes.md"
   ],
-  "flexible_preferences": [],
-  "id": "v200-112",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A software developer is commissioned to repair an actual publicly recorded interactive drawing defect, using genuine issue/project context and an explicitly authored minimal offline reproduction fixture where the full application is unsuitable for an isolated local trial. Preserve the observed trigger and normal/nearby-path regression work.",
-  "occupation": "Software developer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Recorded interactive drawing defect repair.",
-      "id": "case-observations"
+      "path": "patched-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Recorded interactive drawing defect repair"
+  "task_sha256": "d05b0661b825337ac14a1855b0382e6d2e3a8d4eeda60847faab46107b87469f",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

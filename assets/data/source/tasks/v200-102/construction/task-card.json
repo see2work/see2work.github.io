@@ -1,68 +1,40 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "shoe-film-treatment",
+  "website_task_id": "v200-102",
+  "display_metadata": {
+    "workflow": "Treadmill shoe-film director treatment",
+    "occupation": "Producer and director",
+    "domain": "Media & communication",
+    "scenario_en": "Film & storytelling",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a producer and director. Deliver the six-beat director treatment, editable production shot list and actual moving previz for creative review.\n\nYour work is for a simulated commercial-film creative director.\n\n- Build a coherent source-specific 30-second treatment with readable six-beat storyboard and at least two justified movement / angle transitions.\n- Separate observed movement, original publisher claims and unverified commercial / model assumptions.\n- Keep editable source/time shot rows aligned with storyboard and moving previz.\n- Provide an editable workbook with durations, units, transitions, proposed pickups and practical validation notes.\n- Deliver readable PDF and an actual offline moving 30-second MP4 with relevant synchronized sound.\n\nWork offline in English. The target edit is a proposed advertisement, not a released brand approval or measured shoe test result. Label future pickups and do not assert exact per-shot model identity without evidence. Different supported direction, edit order and pacing are acceptable.\nDelivery settings for `motion-previz.mp4`: min width: 1280; min height: 720; min duration seconds: 29.8; max duration seconds: 30.2.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `ad-storyboard.pdf`, `shot-list.xlsx`, `motion-previz.mp4`.\n",
+  "recipient": "a simulated commercial-film creative director",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Turn observed movement into credible shot transitions rather than generic product close-ups. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "pdf",
       "path": "ad-storyboard.pdf",
-      "purpose": "Primary athletic shoe advertisement shot planning output for the commissioning recipient."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "xlsx",
       "path": "shot-list.xlsx",
-      "purpose": "Supporting, reviewable artifact for the athletic shoe advertisement shot planning commission."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The video must play offline with synchronized sound where relevant and make the selected sequence intelligible.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "mp4",
       "path": "motion-previz.mp4",
-      "purpose": "Supporting, reviewable artifact for the athletic shoe advertisement shot planning commission."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Requires integrating observed foot landing, rebound, acceleration, and the difference between observed motion and product claims with approved product facts, shoe model, athlete brief, and shoot constraints, then turn observed movement into credible shot transitions rather than generic product close-ups.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use 6 to 9 formal input files. Simulated working conditions do not establish case facts. All proposed actions absent from the footage must be labeled for testing."
+  "assessed_artifacts": [
+    "ad-storyboard.pdf",
+    "shot-list.xlsx",
+    "motion-previz.mp4"
   ],
-  "flexible_preferences": [],
-  "id": "v200-102",
-  "input_requirements": [
-    "One complete externally sourced recording with native audio and original publisher/version provenance.",
-    "The native publisher/product record, two authentic adjacent project/model archive records, a simulated recipient commission and one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A commercial director must design a simulated 30-second performance-shoe film from the real h/p/cosmos Patrick Lange equipment-test recording. Build credible transitions from observed landing, rebound and running gestures while separating filmed movement from publisher performance claims. Deliver a storyboard PDF, editable shot workbook and moving previz.",
-  "occupation": "Producer and director",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "The visual sequence is necessary to turn observed movement into credible shot transitions rather than generic product close-ups. Non-video inputs cannot establish these case-specific actions or changes.",
-      "description": "Landing, rebound, hand/foot timing and changes between equipment-test views.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Treadmill shoe-film director treatment"
+  "excluded_artifacts": [],
+  "task_sha256": "bf06ad350ba0d08effe6f33a6e4b185d344358fe8b7e50d9425229777b31d411",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

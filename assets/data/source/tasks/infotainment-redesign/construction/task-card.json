@@ -1,65 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "infotainment-redesign",
+  "website_task_id": "infotainment-redesign",
+  "display_metadata": {
+    "workflow": "Infotainment workflow analysis and interactive redesign",
+    "occupation": "Digital interface designer",
+    "domain": "Software & interaction",
+    "scenario_en": "Web & interaction design",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a digital interface designer. For this simulated future commission, improve switching among navigation, music and front climate, including return paths and state feedback. Use the US MY2019 XC60 portrait Sensus front display and its existing physical inputs as the design boundary. The V60 and S60 recordings provide complementary operating contexts from the same front-screen generation; establish which supplied product records and observed behaviors apply before using them. The team needs an operable concept and a concise rationale to decide what to develop and test.\n\nYour work is for Simulated automotive product and interaction-development review team.\n\n- Build infotainment_prototype.html as an editable, self-contained prototype with connected navigation, music and front-climate tasks. Make switching and return actions operable, with coherent shared state and visible playback and climate feedback.\n- Provide a defined start/reset and an interruption/resumption journey. Make the simulated services, review controls and current status clear enough for the team to run the prototype without a presenter.\n- In interaction_design_notes.pdf, reconstruct the relevant observed flows and states with recording filenames and time locators. Distinguish visible observations, manufacturer statements and your design inferences; explain applicable versions and any uncertainty caused by edits, obscured actions or unshown behavior.\n- Use the same PDF to compare credible alternatives in operation cost, visibility, screen use and established behavior. Explain the selected prototype, give review journeys for opening and exercising it, and identify remaining user-testing hypotheses with an appropriate use of the supplied automotive interaction reference.\n\nPreserve the portrait screen geometry and existing screen/physical input boundary. Maps, music services and vehicle control must be clearly simulated; this is a review concept with no live vehicle connection. Work offline from the supplied inputs. Write notes, intermediate work and deliverables in English.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `infotainment_prototype.html`, `interaction_design_notes.pdf`.\n",
+  "recipient": "Simulated automotive product and interaction-development review team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Implement connected tasks within the target screen/input boundary, with coherent shared state and visible switching, return, playback and climate feedback.",
-        "Provide a defined start/reset and interruption/resumption journey; clearly present simulated services and review-ready controls/status."
-      ],
-      "format": "other",
       "path": "infotainment_prototype.html",
-      "purpose": "Editable, self-contained HTML review prototype."
+      "format": "html",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Locate observed flows/states in the recordings and distinguish observations, manual statements and design inference.",
-        "Compare credible alternatives in operation cost, visibility, screen use and established behavior; explain the selected prototype and remaining user-testing hypotheses."
-      ],
-      "format": "pdf",
       "path": "interaction_design_notes.pdf",
-      "purpose": "Supporting design rationale and review journeys."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Reconstruct cross-video states and timing, choose among competing interactions and implement coherent behavior. Without video, actual feedback, persistence and return paths cannot be reliably established.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use compatible generation, region and software behavior within the existing screen/physical inputs. Maps, music services and vehicle control are simulated."
+  "assessed_artifacts": [
+    "infotainment_prototype.html",
+    "interaction_design_notes.pdf"
   ],
-  "flexible_preferences": [
-    "Prefer continuous recordings that contribute distinct entry states, interruptions or return paths rather than duplicate demonstrations."
-  ],
-  "id": "j16-f2",
-  "input_requirements": [
-    "Complementary operation recordings from one compatible infotainment generation/configuration, covering different entry states and revisits.",
-    "A commission defining redesign scope and review conditions; complete manufacturer manuals and necessary screen/control or version records.",
-    "An applicable automotive interaction reference and one offline web-prototyping SKILL.md.",
-    "Two real product-archive distractors: an older generation's manual and a phone companion-app guide."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated automotive product team, improve navigation/music/climate switching, return paths and state feedback. Deliver an operable prototype and design rationale for product and interaction-development review.",
-  "occupation": "Digital interface designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-31",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 3,
-  "video_requirements": [
-    {
-      "decision_impact": "Reconstructs actual paths and feedback order rather than static page layouts.",
-      "description": "Continuous actions expose navigation/music/climate entry, switching, return and visible feedback.",
-      "id": "cross-function-operation"
-    },
-    {
-      "decision_impact": "Determines persistent information and resumption behavior unavailable from isolated screens.",
-      "description": "Different starting states and revisits reveal background navigation/playback/climate persistence and interrupted-task context.",
-      "id": "state-continuity"
-    }
-  ],
-  "workflow": "Infotainment workflow analysis and interactive redesign"
+  "excluded_artifacts": [],
+  "task_sha256": "b898d88ba2438950dec9c1fde3aac5a874282724a7dcc5b4cc197264a2e2379d",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

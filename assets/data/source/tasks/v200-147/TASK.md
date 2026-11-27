@@ -1,4 +1,4 @@
-You are a radiologic technologist. Prepare an8-minute supervised pre-acquisition positioning practice as the radiologic technologist using the three actual local manufacturer examples in inputs/YSIO/media/. Work offline in English. Create positioning-guide.pdf and step-video.mp4.
+You are a radiologic technologist. Prepare an 8-minute supervised pre-acquisition positioning practice as the radiologic technologist using the three actual local manufacturer examples in inputs/YSIO/media/. Work offline in English. Create positioning-guide.pdf and step-video.mp4.
 
 Inspect the visible body/detector/tube, movement/distance, table/console field and reference-selection relationships. The final MP4 must use the actual supplied footage with readable chapter/source intervals; give the guide a usable output-to-source map and specific learner/observer actions. These separate examples must not be presented as one continuous clinical exam. Original audio remains context; no source speech is required to infer a hidden clinical condition.
 
@@ -14,7 +14,7 @@ Your work is for Radiologic technologist running supervised pre-acquisition posi
 - Provide the8-minute supervised pre-acquisition practice with concrete learner return-demonstration checks, stop/recheck/retry rules, role responsibility and blank future observations; the chaptered MP4 and guide must work together.
 - Deliver a readable PDF and actually playable/fully decodable source-derived MP4 with consistent readable source labels and time mapping. Build/check media against exact formal solver files.
 
-Work offline in English. Manufacturer workflow demonstrations, not independent expert certification or a complete clinical examination. Historical December2023 operator training copy is explicitly adopted; actual filmed build/current clinical applicability remain to verify. Original audio was actually decoded and automatically analyzed with no recognizable speech segments; visible operations/UI/captions are the core.
+Work offline in English. Manufacturer workflow demonstrations, not independent expert certification or a complete clinical examination. Historical December2023 operator training copy is explicitly adopted; actual filmed build/current clinical applicability remain to verify. No recognizable speech was identified. Use the visible operations, interface, and captions as the primary evidence.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `positioning-guide.pdf`, `step-video.mp4`.

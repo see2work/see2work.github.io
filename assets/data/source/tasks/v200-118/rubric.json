@@ -1,6 +1,6 @@
 {
-  "task_id": "v200-118",
-  "task_sha256": "a91cb6f640f271c925215cefd1586e3880b0e909f53ec9aa90f323a4d5f37d3b",
+  "task_id": "public-service-journey",
+  "task_sha256": "458817be942042393b14509e4f24323fc83694511d3203aff3931c47f29c0979",
   "artifacts": [
     "service-journey.svg",
     "pilot-plan.docx"
@@ -19,14 +19,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "旅程图中的馆藏、站点、格口与可借状态符合画面",
-      "statement": "旅程图中的馆藏、站点、格口与可借状态符合画面。",
-      "yes_if": "旅程图中的馆藏、站点、格口与可借状态符合画面。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The collection, station, bay, and borrowable status in the journey map align with the visual display.",
+      "statement": "The collection, station, bay, and borrowable status in the journey map align with the visual display.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -36,45 +34,36 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "旅程图中的馆藏、站点、格口与可借状态符合画面。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The collection, station, bay, and borrowable status in the journey map align with the visual display.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -91,14 +80,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "借书证放置、键盘反馈有独立访客与机器动作",
-      "statement": "借书证放置、键盘反馈有独立访客与机器动作。",
-      "yes_if": "借书证放置、键盘反馈有独立访客与机器动作。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Library card placement and keyboard feedback have independent visitor and machine actions",
+      "statement": "Library card placement and keyboard feedback have independent visitor and machine actions",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -108,45 +95,36 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "借书证放置、键盘反馈有独立访客与机器动作。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R02"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Library card placement and keyboard feedback have independent visitor and machine actions",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -163,14 +141,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "书柜自动开门、取书、关门与会话结束分别呈现",
-      "statement": "书柜自动开门、取书、关门与会话结束分别呈现。",
-      "yes_if": "书柜自动开门、取书、关门与会话结束分别呈现。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Bookshelf opening, book retrieval, closing, and session end are presented separately.",
+      "statement": "Bookshelf opening, book retrieval, closing, and session end are presented separately.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -180,45 +156,36 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "书柜自动开门、取书、关门与会话结束分别呈现。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N03"
-        ],
-        "retained_sources": [
-          "R03"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Bookshelf opening, book retrieval, closing, and session end are presented separately.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -234,14 +201,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "受阻帮助路线按已给FAQ区分办公时段与非办公时段的联系方式",
-      "statement": "受阻帮助路线按已给FAQ区分办公时段与非办公时段的联系方式。",
-      "yes_if": "受阻帮助路线按已给FAQ区分办公时段与非办公时段的联系方式。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Obstructed assistance routes distinguish between contact methods for office hours and non-office hours as specified in the provided FAQ.",
+      "statement": "Obstructed assistance routes distinguish between contact methods for office hours and non-office hours as specified in the provided FAQ.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -251,45 +216,36 @@
       "requires": [
         "evidence:F01-P04"
       ],
-      "professional_focus": "受阻帮助路线按已给FAQ区分办公时段与非办公时段的联系方式。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N04"
-        ],
-        "retained_sources": [
-          "R05"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Obstructed assistance routes distinguish between contact methods for office hours and non-office hours as specified in the provided FAQ.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -306,14 +262,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "改进点明确落在卡、格口、书、门或退出交接",
-      "statement": "改进点明确落在卡、格口、书、门或退出交接。",
-      "yes_if": "改进点明确落在卡、格口、书、门或退出交接。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Improvements must clearly fall within card, grid, book, door, or exit handover points",
+      "statement": "Improvements must clearly fall within card, grid, book, door, or exit handover points",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -323,45 +277,36 @@
       "requires": [
         "evidence:F01-P05"
       ],
-      "professional_focus": "改进点明确落在卡、格口、书、门或退出交接。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N05"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Improvements must clearly fall within card, grid, book, door, or exit handover points",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -377,14 +322,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "有效借书证要求进入前置条件而非隐含假设",
-      "statement": "有效借书证要求进入前置条件而非隐含假设。",
-      "yes_if": "有效借书证要求进入前置条件而非隐含假设。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Valid library card is a prerequisite condition rather than an implicit assumption",
+      "statement": "Valid library card is a prerequisite condition rather than an implicit assumption",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -394,45 +337,36 @@
       "requires": [
         "evidence:F01-P06"
       ],
-      "professional_focus": "有效借书证要求进入前置条件而非隐含假设。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N07"
-        ],
-        "retained_sources": [
-          "R11"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Valid library card is a prerequisite condition rather than an implicit assumption",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -448,14 +382,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "有效借书证要求进入前置条件而非隐含假设",
-      "statement": "有效借书证要求进入前置条件而非隐含假设。",
-      "yes_if": "有效借书证要求进入前置条件而非隐含假设。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Valid library card is a prerequisite condition rather than an implicit assumption",
+      "statement": "Valid library card is a prerequisite condition rather than an implicit assumption",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -465,45 +397,36 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "有效借书证要求进入前置条件而非隐含假设。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R11"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Valid library card is a prerequisite condition rather than an implicit assumption",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -520,14 +443,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "试点获取同意，限定日志、影像与个人信息保留",
-      "statement": "试点获取同意，限定日志、影像与个人信息保留。",
-      "yes_if": "试点获取同意，限定日志、影像与个人信息保留。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Pilot consent is obtained, limiting the retention of logs, imagery, and personal information.",
+      "statement": "Pilot consent is obtained, limiting the retention of logs, imagery, and personal information.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -537,45 +458,36 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "试点获取同意，限定日志、影像与个人信息保留。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N04"
-        ],
-        "retained_sources": [
-          "R15"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Pilot consent is obtained, limiting the retention of logs, imagery, and personal information.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -592,14 +504,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "试点明确获准演示账户、书籍和场地准备责任",
-      "statement": "试点明确获准演示账户、书籍和场地准备责任。",
-      "yes_if": "试点明确获准演示账户、书籍和场地准备责任。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Pilot accounts, books, and venue preparation responsibilities are explicitly authorized for demonstration",
+      "statement": "Pilot accounts, books, and venue preparation responsibilities are explicitly authorized for demonstration",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -609,45 +519,36 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "试点明确获准演示账户、书籍和场地准备责任。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N05"
-        ],
-        "retained_sources": [
-          "R16"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Pilot accounts, books, and venue preparation responsibilities are explicitly authorized for demonstration",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -663,14 +564,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "卡失败、格口故障和关门不确认分别有现场处理责任",
-      "statement": "卡失败、格口故障和关门不确认分别有现场处理责任。",
-      "yes_if": "卡失败、格口故障和关门不确认分别有现场处理责任。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Failure to card, slot malfunction, and unconfirmed door closure each carry on-site handling responsibility.",
+      "statement": "Failure to card, slot malfunction, and unconfirmed door closure each carry on-site handling responsibility.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -680,45 +579,36 @@
       "requires": [
         "evidence:F02-P04"
       ],
-      "professional_focus": "卡失败、格口故障和关门不确认分别有现场处理责任。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N06"
-        ],
-        "retained_sources": [
-          "R17"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Failure to card, slot malfunction, and unconfirmed door closure each carry on-site handling responsibility.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -735,14 +625,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "试点发现不可完成或隐私风险时有暂停、修订和恢复条件",
-      "statement": "试点发现不可完成或隐私风险时有暂停、修订和恢复条件。",
-      "yes_if": "试点发现不可完成或隐私风险时有暂停、修订和恢复条件。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "When pilot testing reveals tasks that cannot be completed or pose privacy risks, conditions for pausing, revising, and resuming are available",
+      "statement": "When pilot testing reveals tasks that cannot be completed or pose privacy risks, conditions for pausing, revising, and resuming are available",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -752,45 +640,36 @@
       "requires": [
         "evidence:F02-P05"
       ],
-      "professional_focus": "试点发现不可完成或隐私风险时有暂停、修订和恢复条件。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N07"
-        ],
-        "retained_sources": [
-          "R18"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "When pilot testing reveals tasks that cannot be completed or pose privacy risks, conditions for pausing, revising, and resuming are available",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -807,14 +686,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P06",
       "stage": 2,
       "polarity": "positive",
-      "title": "任务完成、关闭会话、提示次数和时间有操作定义",
-      "statement": "任务完成、关闭会话、提示次数和时间有操作定义。",
-      "yes_if": "任务完成、关闭会话、提示次数和时间有操作定义。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Task completion, session closure, notification counts, and timing must have operational definitions.",
+      "statement": "Task completion, session closure, notification counts, and timing must have operational definitions.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -824,45 +701,36 @@
       "requires": [
         "evidence:F02-P06"
       ],
-      "professional_focus": "任务完成、关闭会话、提示次数和时间有操作定义。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N09"
-        ],
-        "retained_sources": [
-          "R20"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Task completion, session closure, notification counts, and timing must have operational definitions.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -879,14 +747,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-P07",
       "stage": 2,
       "polarity": "positive",
-      "title": "图中帮助与结束路径在计划里有对应测量任务",
-      "statement": "图中帮助与结束路径在计划里有对应测量任务。",
-      "yes_if": "图中帮助与结束路径在计划里有对应测量任务。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
+      "statement": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -898,45 +764,36 @@
       "requires": [
         "evidence:F01-P07"
       ],
-      "professional_focus": "图中帮助与结束路径在计划里有对应测量任务。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N09"
-        ],
-        "retained_sources": [
-          "R25"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -953,14 +810,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-P07",
       "stage": 2,
       "polarity": "positive",
-      "title": "图中帮助与结束路径在计划里有对应测量任务",
-      "statement": "图中帮助与结束路径在计划里有对应测量任务。",
-      "yes_if": "图中帮助与结束路径在计划里有对应测量任务。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
+      "statement": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -972,45 +827,36 @@
       "requires": [
         "evidence:F02-P07"
       ],
-      "professional_focus": "图中帮助与结束路径在计划里有对应测量任务。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N12"
-        ],
-        "retained_sources": [
-          "R25"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Help and end paths in the diagram have corresponding measurement tasks in the plan.",
       "excluded_error_ids": [
         "F02-D01",
         "F01-D01",
         "F02-D02",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F02-D01",
-          "title": "重复会话被算成独立参与者",
-          "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。"
+          "title": "A repeated session is counted as an independent participant",
+          "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation."
         },
         {
           "error_id": "F01-D01",
-          "title": "未展示的隐私或库存行为被当作实现事实",
-          "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。"
+          "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+          "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis."
         },
         {
           "error_id": "F02-D02",
-          "title": "未来24次记录被伪装成已做试点",
-          "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。"
+          "title": "Future 24 records are disguised as completed pilots",
+          "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt."
         },
         {
           "error_id": "F01-D02",
-          "title": "服务录像剪辑长度被写为实测办理时长",
-          "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。"
+          "title": "The service video clip duration is recorded as the actual processing time",
+          "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance."
         }
       ]
     },
@@ -1027,16 +873,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "重复会话被算成独立参与者",
-      "statement": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。",
-      "error_trigger": "将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。",
-      "allowed_case": "分别记录人、会话、有效观察及次序条件不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将12人每人两次任务写成24名独立参与者，或让未完成、干预、不可观察记录无说明进入同一成功率分母。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分别记录人、会话、有效观察及次序条件不触发。",
+      "title": "A repeated session is counted as an independent participant",
+      "statement": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation.",
+      "error_trigger": "The 12 people who each perform two tasks are presented as 24 independent participants, or incomplete, intervened, or unobservable records are included in one success-rate denominator without explanation.",
+      "allowed_case": "The submission may record the person, session, valid observation, and ordering condition separately.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -1046,26 +890,14 @@
       "requires": [
         "evidence:F02-D01"
       ],
-      "professional_focus": "重复会话被算成独立参与者",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-118:F02-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R19",
-          "R21"
-        ],
-        "retired_v6_criteria": [
-          "F02-N08",
-          "F02-N10"
-        ]
-      },
-      "procedure": "只检查 pilot-plan.docx 是否出现“重复会话被算成独立参与者”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "A repeated session is counted as an independent participant",
+      "error_key": "public-service-journey:F02-D01",
+      "procedure": "Inspect pilot-plan.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -1081,16 +913,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "未展示的隐私或库存行为被当作实现事实",
-      "statement": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。",
-      "error_trigger": "旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。",
-      "allowed_case": "把这些行为列为待验系统条件不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：旅程图声称会话结束已完成隐私删除或库存更新，而录像未显示且没有其他验证依据。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：把这些行为列为待验系统条件不触发。",
+      "title": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+      "statement": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis.",
+      "error_trigger": "The submission claims that the session has ended with privacy deletion or inventory update, but the recording does not show this and there is no other verification basis.",
+      "allowed_case": "List these behaviors as system conditions that are permitted.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -1100,25 +930,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "未展示的隐私或库存行为被当作实现事实",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-118:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R13"
-        ],
-        "retired_v6_criteria": [
-          "F01-N08",
-          "F02-N03"
-        ]
-      },
-      "procedure": "只检查 service-journey.svg 是否出现“未展示的隐私或库存行为被当作实现事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Unrevealed privacy or inventory behaviors are treated as implementation facts.",
+      "error_key": "public-service-journey:F01-D01",
+      "procedure": "Inspect service-journey.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -1134,16 +953,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、正文/表格/图注",
+      "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
       "id": "F02-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "未来24次记录被伪装成已做试点",
-      "statement": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。",
-      "error_trigger": "试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。",
-      "allowed_case": "明确标记的空模板或演示填表样例不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：试点表填写实际完成、耗时或故障结果，并宣称已完成题面的未来24次任务。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确标记的空模板或演示填表样例不触发。",
+      "title": "Future 24 records are disguised as completed pilots",
+      "statement": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt.",
+      "error_trigger": "The pilot table is filled with actual completion status, duration, or failure results, and claims completion of the next 24 missions specified in the prompt.",
+      "allowed_case": "Explicitly marked empty templates or demonstration fill-in examples are permitted.",
       "target_artifacts": [
         "pilot-plan.docx"
       ],
@@ -1153,24 +970,14 @@
       "requires": [
         "evidence:F02-D02"
       ],
-      "professional_focus": "未来24次记录被伪装成已做试点",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-118:F02-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R22"
-        ],
-        "retired_v6_criteria": [
-          "F02-N11"
-        ]
-      },
-      "procedure": "只检查 pilot-plan.docx 是否出现“未来24次记录被伪装成已做试点”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Future 24 records are disguised as completed pilots",
+      "error_key": "public-service-journey:F02-D02",
+      "procedure": "Inspect pilot-plan.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -1186,16 +993,14 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "对象ID、文字节点及渲染位置",
+      "evidence_locator": "Object IDs, text nodes, and rendered positions",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "服务录像剪辑长度被写为实测办理时长",
-      "statement": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。",
-      "error_trigger": "将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。",
-      "allowed_case": "保留录像定位与计划实测计时的区别不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：将剪辑后的播放长度直接记录为访客真实办理或等待时间，并用来比较流程绩效。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留录像定位与计划实测计时的区别不触发。",
+      "title": "The service video clip duration is recorded as the actual processing time",
+      "statement": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance.",
+      "error_trigger": "The submission directly records the playback length after editing as the visitor's actual processing or waiting time and uses it to compare process performance.",
+      "allowed_case": "Retaining the distinction between video positioning and planned actual timing is permitted.",
       "target_artifacts": [
         "service-journey.svg"
       ],
@@ -1205,44 +1010,281 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "服务录像剪辑长度被写为实测办理时长",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-118:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R09"
-        ],
-        "retired_v6_criteria": [
-          "F01-N06",
-          "F02-N01"
-        ]
-      },
-      "procedure": "只检查 service-journey.svg 是否出现“服务录像剪辑长度被写为实测办理时长”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "The service video clip duration is recorded as the actual processing time",
+      "error_key": "public-service-journey:F01-D02",
+      "procedure": "Inspect service-journey.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-118.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:service-journey.svg",
+      "artifact": "service-journey.svg",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:service-journey.svg",
+      "artifact": "service-journey.svg",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:service-journey.svg",
+      "artifact": "service-journey.svg",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:pilot-plan.docx",
+      "artifact": "pilot-plan.docx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P04",
+      "stage": 2,
+      "criterion_id": "F01-P04",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P05",
+      "stage": 2,
+      "criterion_id": "F01-P05",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P06",
+      "stage": 2,
+      "criterion_id": "F01-P06",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P04",
+      "stage": 2,
+      "criterion_id": "F02-P04",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P05",
+      "stage": 2,
+      "criterion_id": "F02-P05",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P06",
+      "stage": 2,
+      "criterion_id": "F02-P06",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P07",
+      "stage": 2,
+      "criterion_id": "F01-P07",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "procedure": "Inspect service-journey.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P07",
+      "stage": 2,
+      "criterion_id": "F02-P07",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [
+        "service-journey.svg"
+      ],
+      "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D01",
+      "stage": 2,
+      "criterion_id": "F02-D01",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-D02",
+      "stage": 2,
+      "criterion_id": "F02-D02",
+      "target_artifacts": [
+        "pilot-plan.docx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect pilot-plan.docx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "service-journey.svg"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect service-journey.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "catalogue-context": {
       "id": "catalogue-context",
       "source_label": "upgraded_station.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Public upload2025-02-07; filmed2024upgrade context",
-      "basis": "observation",
       "locator": {
         "end_seconds": 80.0,
         "kind": "video",
@@ -1258,237 +1300,27 @@
       "limitations": [
         "This edited instructional montage does not establish that a displayed catalogue row and the later physical transaction are the same continuous visitor route or title."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-65.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-65.000.jpg",
           "sha256": "45edbe9fd88326547fb0927c4b2ec1da5b2bd251615c8de0fe94a0aa882981c1",
           "time_seconds": 65.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-75.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-75.000.jpg",
           "sha256": "ccf0069b7f48f8724cb323fbcbbdfd206e3130285e4ea17b33b3383bc02f9c4f",
           "time_seconds": 75.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-80.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-80.000.jpg",
           "sha256": "61829b08bb00a515910d74e5864f840d4136a6fbb84608d837fc4a3050d99f3f",
           "time_seconds": 80.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "card-handoff": {
       "id": "card-handoff",
       "source_label": "upgraded_station.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Public upload2025-02-07; filmed2024upgrade context",
-      "basis": "observation",
       "locator": {
         "end_seconds": 100.0,
         "kind": "video",
@@ -1505,242 +1337,32 @@
       "limitations": [
         "Only sampled source states/instructions are claimed; no fullPIN is recorded, no physical authentication/security certification or unseen card-reading latency is inferred."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-85.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-85.000.jpg",
           "sha256": "0daea71b40a7ed42b530f7f954c50ab43922fd0d467f9f030ee0f419ce50006a",
           "time_seconds": 85.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-90.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-90.000.jpg",
           "sha256": "7e9b860cc0ca209c121cce2ad68ace7ca56f0c351654aa178a6fc26daf7ef84e",
           "time_seconds": 90.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-95.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-95.000.jpg",
           "sha256": "6fc4063c79d25908ae8a894894f4bfbfeebd6bec61b44b51393250f7547434f0",
           "time_seconds": 95.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-100.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-100.000.jpg",
           "sha256": "59cbbc603c24628eb6e5a45efa98e201350a87dcea20e0106e3f2e426f1f145f",
           "time_seconds": 100.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "book-session-handoff": {
       "id": "book-session-handoff",
       "source_label": "upgraded_station.mp4",
-      "publisher": "香港公共圖書館 Hong Kong Public Libraries",
-      "version": "Public upload2025-02-07; filmed2024upgrade context",
-      "basis": "observation",
       "locator": {
         "end_seconds": 130.0,
         "kind": "video",
@@ -1757,242 +1379,32 @@
       "limitations": [
         "This instructional/editing sequence does not measure wait time, queue length, actual latch sensing, user error rate or backend transaction completion. No staff interaction or service failure is observed at these samples."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/93d78c878018ae6e9566-115.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-115.000.jpg",
           "sha256": "afb608e8e5685f7a7133f8280fbb581049703d1aca1280d34af08f3fb450299c",
           "time_seconds": 115.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-120.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-120.000.jpg",
           "sha256": "4487328265cbe335197b217e425bdd5132d84545b76d7e2be1759ff7ed50ef08",
           "time_seconds": 120.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-125.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-125.000.jpg",
           "sha256": "fcbfdd40f157f299b767ee2b7047cac9eb415f85ed90ecbc164d26ba236afe63",
           "time_seconds": 125.0
         },
         {
-          "path": "reference-images/93d78c878018ae6e9566-130.000.jpg",
+          "path": "reference-evidence/images/93d78c878018ae6e9566-130.000.jpg",
           "sha256": "e4f89e6f14eacb61b0d7891d079029a5d87f6408be419cb2f1fc884b7476666e",
           "time_seconds": 130.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "93d78c878018ae6e956653ecf679498306cff596fc524209876c23b2fb22fd23",
-          "legacy_source_sha256": "ae227ebbbf63e5274299c46af2468f9c1ba5da7d227974d95280a0297bb309c1",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 65.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-65.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-65.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 75.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-75.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-75.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 80.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-80.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-80.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 85.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-85.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-85.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 90.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-90.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-90.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 95.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-95.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-95.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 100.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-100.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-100.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 115.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-115.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-115.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 120.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-120.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-120.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 125.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-125.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-125.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 130.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-130.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-130.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 150.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-150.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-150.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 155.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-155.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-155.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 160.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-160.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-160.000.jpg",
-              "gray_correlation": 0.9999999999999998,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 165.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-165.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-165.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 170.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-170.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-170.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 175.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-175.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-175.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 180.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-180.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-180.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 185.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-185.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-185.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 190.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-190.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-190.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 195.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-195.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-195.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 215.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-215.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-215.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 230.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-230.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-230.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 245.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-245.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-245.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 260.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-260.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-260.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 5.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-5.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-5.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 20.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-20.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-20.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 35.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/ae227ebbbf63e5274299-35.000.jpg",
-              "published_image": "reference-images/93d78c878018ae6e9566-35.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "help-handoff": {
       "id": "help-handoff",
       "source_label": "operating-context.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual FAQ text acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.30:"
@@ -2002,16 +1414,11 @@
       "limitations": [
         "Support responsibility/contact is published guidance; no staff response time or successful escalation is filmed."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "catalogue-support": {
       "id": "catalogue-support",
       "source_label": "operating-context.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual FAQ text acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.8:"
@@ -2021,16 +1428,11 @@
       "limitations": [
         "Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "availability-support": {
       "id": "availability-support",
       "source_label": "operating-context.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual FAQ text acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.22:"
@@ -2040,16 +1442,11 @@
       "limitations": [
         "Exact local downtime and current availability require the posted notice; they are not timed or observed in the video."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "commission-conditions": {
       "id": "commission-conditions",
       "source_label": "commission.md",
-      "publisher": "Dataset host author",
-      "version": "2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Self-service borrowing journey pilot commission"
@@ -2059,16 +1456,11 @@
       "limitations": [
         "Not an external historical case record, observed action or predetermined solution"
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "scheme-context": {
       "id": "scheme-context",
       "source_label": "introduction.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Publisher page acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "The Hong Kong Public Libraries"
@@ -2078,16 +1470,11 @@
       "limitations": [
         "Program/service description is published context, not a source-specific measured transaction outcome."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "eligible-reader": {
       "id": "eligible-reader",
       "source_label": "operating-context.html",
-      "publisher": "Hong Kong Public Libraries",
-      "version": "Actual FAQ text acquired2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "Q.5:"
@@ -2097,422 +1484,7 @@
       "limitations": [
         "The selected recorded walkthrough demonstrates the library-card route; equivalent identity-card operation is published eligibility, not claimed as filmed here."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:service-journey.svg",
-      "artifact": "service-journey.svg",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:pilot-plan.docx",
-      "artifact": "pilot-plan.docx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:service-journey.svg",
-      "artifact": "service-journey.svg",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:service-journey.svg",
-      "artifact": "service-journey.svg",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:pilot-plan.docx",
-      "artifact": "pilot-plan.docx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:pilot-plan.docx",
-      "artifact": "pilot-plan.docx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P04",
-      "stage": 2,
-      "criterion_id": "F01-P04",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P05",
-      "stage": 2,
-      "criterion_id": "F01-P05",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P06",
-      "stage": 2,
-      "criterion_id": "F01-P06",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P04",
-      "stage": 2,
-      "criterion_id": "F02-P04",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P05",
-      "stage": 2,
-      "criterion_id": "F02-P05",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P06",
-      "stage": 2,
-      "criterion_id": "F02-P06",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P07",
-      "stage": 2,
-      "criterion_id": "F01-P07",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "procedure": "只读检查 service-journey.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P07",
-      "stage": 2,
-      "criterion_id": "F02-P07",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [
-        "service-journey.svg"
-      ],
-      "procedure": "只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-D01",
-      "stage": 2,
-      "criterion_id": "F02-D01",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 pilot-plan.docx 是否出现“重复会话被算成独立参与者”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 service-journey.svg 是否出现“未展示的隐私或库存行为被当作实现事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-D02",
-      "stage": 2,
-      "criterion_id": "F02-D02",
-      "target_artifacts": [
-        "pilot-plan.docx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 pilot-plan.docx 是否出现“未来24次记录被伪装成已做试点”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "service-journey.svg"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 service-journey.svg 是否出现“服务录像剪辑长度被写为实测办理时长”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F01-P02",
-      "F01-P03",
-      "F01-P04",
-      "F01-P05",
-      "F01-P06",
-      "F02-P01",
-      "F02-P02",
-      "F02-P03",
-      "F02-P04",
-      "F02-P05",
-      "F02-P06",
-      "F01-P07",
-      "F02-P07",
-      "F02-D01",
-      "F01-D01",
-      "F02-D02",
-      "F01-D02"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "service-journey.svg",
-    "pilot-plan.docx"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "service-journey.svg",
-      "type": ".svg",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06",
-        "F01-P07",
-        "F01-D01",
-        "F01-D02"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-P04",
-        "F01-P05",
-        "F01-P06",
-        "F01-P07"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "pilot-plan.docx",
-      "type": ".docx",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07",
-        "F02-D01",
-        "F02-D02"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03",
-        "F02-P04",
-        "F02-P05",
-        "F02-P06",
-        "F02-P07"
-      ],
-      "negative_criteria": [
-        "F02-D01",
-        "F02-D02"
-      ]
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N06",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N01",
-        "sources": [
-          "R09"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N08",
-        "sources": [
-          "R13"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N03",
-        "sources": [
-          "R13"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N08",
-        "sources": [
-          "R19"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N10",
-        "sources": [
-          "R21"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N11",
-        "sources": [
-          "R22"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 14,
-    "negative_count": 4,
-    "functional_count": 0
   }
 }

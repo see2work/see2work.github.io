@@ -1,4 +1,4 @@
-import {loadCatalog,deliverableFormat} from './lib/data.js';
+import {loadCatalog,deliverableFormat} from './lib/data.js?release=final-20261127';
 import {readState,writeState,taskURL} from './lib/state.js';
 import {capturePositions,flip} from './lib/motion.js';
 /**
@@ -54,15 +54,15 @@ const MAX_INPUT_MARKS = 12;
 
 const DOMAINS = Object.freeze(
   [
-    ['媒体与传播', 'media', 'Media & communication', '#f59e3b'],
-    ['医疗与照护', 'healthcare', 'Healthcare & care', '#4fd1a1'],
-    ['软件与交互', 'software', 'Software & interaction', '#6e9cff'],
-    ['建筑与基础设施', 'architecture', 'Architecture & infrastructure', '#cdb08a'],
-    ['商业与运营', 'business', 'Business & operations', '#ea7bc6'],
-    ['法律与公共安全', 'law', 'Law & public safety', '#a48bfa'],
-    ['教育与教练', 'education', 'Education & coaching', '#f2d057'],
-    ['科学、环境与地理', 'science', 'Science, environment & geography', '#3bc4d6'],
-    ['产品与制造', 'product', 'Product & manufacturing', '#a6d45c'],
+    ['Media & communication', 'media', 'Media & communication', '#f59e3b'],
+    ['Healthcare & care', 'healthcare', 'Healthcare & care', '#4fd1a1'],
+    ['Software & interaction', 'software', 'Software & interaction', '#6e9cff'],
+    ['Architecture & infrastructure', 'architecture', 'Architecture & infrastructure', '#cdb08a'],
+    ['Business & operations', 'business', 'Business & operations', '#ea7bc6'],
+    ['Law & public safety', 'law', 'Law & public safety', '#a48bfa'],
+    ['Education & coaching', 'education', 'Education & coaching', '#f2d057'],
+    ['Science, environment & geography', 'science', 'Science, environment & geography', '#3bc4d6'],
+    ['Product & manufacturing', 'product', 'Product & manufacturing', '#a6d45c'],
   ].map(([source, key, label, color]) => Object.freeze({ source, key, label, color })),
 );
 const OTHER_DOMAIN = Object.freeze({ source: '', key: 'other', label: 'Other domain', color: '#9a9a9a' });

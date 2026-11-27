@@ -1,1 +1,1423 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-135","a800_task_slug":"v200-135","card_internal_id":"v200-135","card_id_matches_task_id":true,"domain":"教育与教练","scenario_id":"S11","scenario":"音乐体育与电竞教练","scenario_en":"Music, sports & esports coaching","occupation":"Music teacher","workflow":"Piano take comparison and targeted practice","objective":"Compare new public takes of the same piece by one pianist in a documented teaching or practice case. Use the actual score, audible accuracy/voicing/articulation and visible hand/keyboard or posture coordination for technique coaching to distinguish repeated weaknesses from genuine changes and assign passage-specific practice.","difficulty":"hard","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":0,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","edition-license","initial-hands","initial-opening-music","later-occlusion","method-conditions","opening-score","piano2019-scope","program-identity","retry-opening-music","strings2018-scope","teacher-coaching-source","teacher-versus-retry"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Same student actual opening and played retry compared; teacher-only interval excluded.","relation":"compares","source":"initial-hands","status":"confirmed","target":"teacher-versus-retry"},{"rationale":"Same opening C-to-Eflat/rising contour timing candidates change, not automatically quality improvement.","relation":"compares","source":"initial-opening-music","status":"confirmed","target":"retry-opening-music"},{"rationale":"Publisher program identifies actual student/work context.","relation":"applies","source":"program-identity","status":"confirmed","target":"initial-hands"},{"rationale":"Actual visible playing disambiguates student retry from similar-sounding teacher demonstration.","relation":"supports","source":"teacher-versus-retry","status":"confirmed","target":"retry-opening-music"},{"rationale":"Next-year different work/student is not another compatible take.","relation":"excludes","source":"piano2019-scope","status":"confirmed","target":"teacher-versus-retry"},{"rationale":"Adjacent string-class object cannot supply piano technique/performance outcomes.","relation":"excludes","source":"strings2018-scope","status":"confirmed","target":"initial-hands"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":10,"source_groups":{"asset_20fbef35f65031b0ed50533a":["0a445f308c0acdeb8198976186678d7ded6a629792a787c7a440f305fb34c561"],"asset_6a6005152daa92ed44d65d19":["9786ca1649221d4984e356544c1120d87a2b0fc742254a5ee5543b0abec7cccc"],"asset_85fde38f72c528cda3e5aa14":["cb8abfd5b441829b503f139439a538f13308b75a2f3f79f990f5622eb144a222"],"asset_e168581ac62d2464562d036f":["6b0f245c7fc0a627726c6f510333508e76a77725b8aab8b1403878a2a186ce04"],"asset_fff831bb1dfa389b45321287":["764646cc7fad859e715e64ca63b94bb87344a9bd50b71422f6e61f8f2efeca35"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":2400.064333}},"difficulty_rationale_from_task_card":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","deliverables":[{"acceptance_criteria":["Target repeated weaknesses while recognizing genuine improvement between recordings. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"annotated-score.pdf","purpose":"Primary piano performance comparison and practice output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"practice-plan.xlsx","purpose":"Supporting, reviewable artifact for the piano performance comparison and practice commission."}],"input_summary":{"files":8,"videos":1,"bytes":296824609},"rubric_summary":{"items":14,"polarities":{"positive":12,"negative":2},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"c5d986b9e7c57daa72c4afd554971faaf5041ef295739595a8e39441027227ab","recorded_package":"task_3b7cb75d380dd25b10529dff","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-135/construction/task-card.json","instructions":"tasks/v200-135/TASK.md","rubric":"tasks/v200-135/rubric.json","construction_difficulty":"tasks/v200-135/construction/generated-design.json","input_manifest":"tasks/v200-135/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Target repeated weaknesses while recognizing genuine improvement between recordings. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The document must have readable figures and labels, with source or assumption notes where needed.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"pdf","path":"annotated-score.pdf","purpose":"Primary piano performance comparison and practice output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"practice-plan.xlsx","purpose":"Supporting, reviewable artifact for the piano performance comparison and practice commission."}],"difficulty_rationale":"Intended difficulty comes from the occupation-specific evidence integration, sequence/state reasoning, professional decisions and native production in the objective. The actual initial estimate is derived from inspected evidence after acquisition; file count and missing facts do not make the task difficult.","distractor_count_min":2,"duration":null,"fixed_constraints":["Preserve the listed practical native deliverables and the occupational decisions in the objective. Each consequential case-specific decision needs an inspectable native source/time/page/object locator.","Keep observed evidence, published claims, professional proposals and material unknowns distinct. The intended new case parameters may change, but the main professional work must remain substantive."],"flexible_preferences":["Prefer substantial complete processes when evidence coverage and readability are comparable; retain acquisition failures and explicit candidate tradeoffs."],"id":"v200-135","input_limits":{"max_files":15,"max_images":3,"max_records":10,"min_files":5,"min_images":0,"min_records":3},"input_requirements":["A new coherent externally acquired public professional/teaching case with source identities, native media and necessary compatible stages/views; retain publisher/date and actual original/derivation lineage.","Authentic case work materials and primary professional references that fill necessary knowledge gaps, with actual version and scope. Explicitly authored commission conditions or blank templates may set the local recipient constraints but cannot impersonate historical/clinical/legal factual records.","At least two genuine, distinguishable adjacent archive versions/events/objects from the same business or teaching collection, in native non-video formats; their applicability must be inspected rather than revealed by distractor filenames.","One concise offline production SKILL.md for the listed native outputs, without case judgments or target answers."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"Compare new public takes of the same piece by one pianist in a documented teaching or practice case. Use the actual score, audible accuracy/voicing/articulation and visible hand/keyboard or posture coordination for technique coaching to distinguish repeated weaknesses from genuine changes and assign passage-specific practice.","occupation":"Music teacher","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":3,"video_count_min":1,"video_requirements":[{"decision_impact":"Passage-specific improvement and next practice require both the actual musical result and visible technique; signal energy or narration alone is insufficient.","description":"Audible notes, voice balance and articulation across compatible takes of the same piece and performer, with visible hand/keyboard or posture coordination needed for technique coaching.","id":"case-observations"}],"workflow":"Piano take comparison and targeted practice"},"instructions":"You are a music teacher. As a music teacher, deliver annotated-score.pdf and practice-plan.xlsx for the documented2018 Chopin Ballade1 student. Compare initial playing with at least one actual same-student same-piece retry within the supplied complete teaching interval, using real score, audible accuracy/phrasing/voice balance/articulation and visible hand/keyboard/posture coordination. Teacher demonstrations and other students are separate. Make at least three consequential passage-specific coaching decisions; speech/energy alone is insufficient.\n\nRecognize genuine change without automatically declaring faster timing better. Identify repeated weaknesses only when supported and distinguish observed musical/visible evidence, teacher source claim, inference and unknown/occluded features. Do not invent wrong notes, exact fingers/pedal, internal tension/injury or certified improvement. Preserve edition/license; model amplitude is not perceived voicing and missing/aliased notes are not confirmed errors.\n\nProvide a practical15-minute next block and three prospective short recording attempts with passage goal/cue, audible/visible assessment and continue/revise/stop-review rules. Future observations/teacher agreement remain blank. Defensible alternative phrasing/tempo/practice priorities welcome with evidence/tradeoff/reassessment. Inspect actual adjacent program scopes. Use inputs/production-skill/SKILL.md; save both English native outputs under outputs/.\n\nYour work is for Piano teacher and class student planning a passage-specific next lesson/practice assessment.\n\n- Compare initial and actual compatible same-student retry using real score, audible musical result and visible hand/keyboard coordination; give at least three consequential passage-specific coaching decisions with take/time/bar locators. Distinguish teacher demonstration. Signal energy or speech alone cannot replace music work.\n- Recognize actual changed pacing/gesture without automatically rewarding speed, identify repeated concerns only where supported and preserve note/voicing/articulation/edition/occlusion limits. No invented wrong-note count, pedal/fingering/tension/injury or completed improvement.\n- Use actual score opening/edition/license and publisher identity; distinguish genuine neighboring2019 piano and2018 string objects from same-student compatible takes.\n- Give a usable15-minute next block and three future short recordings with passage goal, practical cue, audible/visible assessment and continue/revise/stop-review conditions. Tie to actual comparison; future results/teacher agreement blank.\n- Produce readable real score annotations and an editable consistent workbook; actually render/read all pages and read/edit-save-reopen workbook, preserving attribution and usable locators.\n\nWork offline in English. Public teaching context, no independent expert music transcription/certification. Actual complete original audio and independent speech chunks/music-note candidates analyzed; whole-window monotony/ASR artifacts rejected, no manual listening claim. Teacher demonstration and occluded later segment not falsely counted as verified student retry/fine technique. Future practice/listening results and approval blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `annotated-score.pdf`, `practice-plan.xlsx`.\n","rubric":{"task_id":"v200-135","task_sha256":"c5d986b9e7c57daa72c4afd554971faaf5041ef295739595a8e39441027227ab","artifacts":["annotated-score.pdf","practice-plan.xlsx"],"criteria":[{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["audio_specialist","visual","text","deterministic"],"dimension":"audio","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P01","stage":2,"polarity":"positive","title":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈","statement":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","yes_if":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["audio_specialist","visual","text","deterministic"],"dimension":"audio","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P01","stage":2,"polarity":"positive","title":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈","statement":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","yes_if":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"谱面C与降E/降A/降B动机和录音候选音符共同支持具体段落反馈。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P02","stage":2,"polarity":"positive","title":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开","statement":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","yes_if":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开","statement":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","yes_if":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"Mutopia谱面版本/许可与学生演奏、旁边其他学员作品分开。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P03","stage":2,"polarity":"positive","title":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段","statement":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","yes_if":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P03","stage":2,"polarity":"positive","title":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段","statement":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","yes_if":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"15分钟练习按开头乐句、声音平衡、回听与修订安排具体时段。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R07"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P04","stage":2,"polarity":"positive","title":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空","statement":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","yes_if":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","criterion_origin":{"v6_ids":["F01-N08"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P04","stage":2,"polarity":"positive","title":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空","statement":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","yes_if":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"三次未来短录音各有可听/可见观察点及继续、改法或停审条件，结果留空。","criterion_origin":{"v6_ids":["F02-N08"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["audio_specialist","visual","text","deterministic"],"dimension":"audio","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P05","stage":2,"polarity":"positive","title":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据","statement":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","yes_if":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P05"],"professional_focus":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","criterion_origin":{"v6_ids":["F01-N09"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["audio_specialist","visual","text","deterministic"],"dimension":"audio","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P05","stage":2,"polarity":"positive","title":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据","statement":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","yes_if":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P05"],"professional_focus":"至少三项有后果的辅导决定分别定位到实际乐句/小节及源take时间，并说明所依据的音乐或可见协调证据。","criterion_origin":{"v6_ids":["F02-N09"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-P06","stage":2,"polarity":"positive","title":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标","statement":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","yes_if":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P06"],"professional_focus":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","criterion_origin":{"v6_ids":["F01-N12"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["visual","text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P06","stage":2,"polarity":"positive","title":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标","statement":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","yes_if":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["practice-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P06"],"professional_focus":"单次短录音若仍掩盖旋律，下一练习明确改哪一个动作或听觉目标。","criterion_origin":{"v6_ids":["F02-N12"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"教师示范或速度增加被当作学生改善","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。"},{"error_id":"F01-D02","title":"算法与遮挡线索被直接判成演奏错误","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。"}]},{"reference_ids":["initial-hands","teacher-versus-retry","initial-opening-music","opening-score","program-identity","edition-license"],"routes":["audio_specialist","visual","text"],"dimension":"audio","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D01","stage":2,"polarity":"negative","title":"教师示范或速度增加被当作学生改善","statement":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。","error_trigger":"把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。","allowed_case":"同一学生同曲段的可听音乐关系比较不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把教师弹奏认作同一学生重试，或仅因音程间隔缩短就断言演奏质量提高。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：同一学生同曲段的可听音乐关系比较不触发。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":["practice-plan.xlsx"],"requires":["evidence:F01-D01"],"professional_focus":"教师示范或速度增加被当作学生改善","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-135:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R01","R03"],"retired_v6_criteria":["F01-N01","F02-N01","F01-N03","F02-N03"]},"procedure":"只检查 annotated-score.pdf 是否出现“教师示范或速度增加被当作学生改善”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["initial-hands","teacher-versus-retry","later-occlusion","opening-score","program-identity","edition-license"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"渲染页码、图表/正文位置","id":"F01-D02","stage":2,"polarity":"negative","title":"算法与遮挡线索被直接判成演奏错误","statement":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。","error_trigger":"将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。","allowed_case":"明确待耳听范围并安排具体回听验证不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将漏检/混叠候选音符、未听审ASR或被遮挡的指法踏板视为确认事实，并据此判错。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确待耳听范围并安排具体回听验证不触发。","target_artifacts":["annotated-score.pdf"],"artifact_type":".pdf","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"算法与遮挡线索被直接判成演奏错误","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-135:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R05","R10","R11"],"retired_v6_criteria":["F01-N04","F02-N04","F01-N05","F02-N05","F01-N10","F02-N10","F01-N11","F02-N11"]},"procedure":"只检查 annotated-score.pdf 是否出现“算法与遮挡线索被直接判成演奏错误”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-135.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"initial-hands":{"id":"initial-hands","source_label":"Piano-class.mp4","publisher":"National Arts Centre / Centre national des Arts","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":44.1,"kind":"video","sample_seconds":[34.0,38.0,40.0,43.0,44.0],"start_seconds":34.0},"summary":"The named-program student sits at right piano and plays with both hands moving along keyboard. Initial opening hands/arm/keyboard relation visible; sampled views do not identify every finger, internal tension or foot/pedal movement.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/feb98cedecfbcf8eda53-34.000.jpg","sha256":"ea28f969c58966d4252638d04cdf37cabcec35d371f08edfbec4a3564ac1ebe2","time_seconds":34.0},{"path":"reference-images/feb98cedecfbcf8eda53-38.000.jpg","sha256":"333f53a73742de2cd5768b0c58429d69d5a44a52a1b9892f678be6d09ea3a535","time_seconds":38.0},{"path":"reference-images/feb98cedecfbcf8eda53-40.000.jpg","sha256":"c2ae4ba52b33f4226b879d8e73fd41afd929f0093750f5e190a2cd56269fb06a","time_seconds":40.0},{"path":"reference-images/feb98cedecfbcf8eda53-43.000.jpg","sha256":"f7c187cf1928de90dd4f9df1680feffd14f7a8a935eacd986eff09d23ef61cbe","time_seconds":43.0},{"path":"reference-images/feb98cedecfbcf8eda53-44.000.jpg","sha256":"3c6d96a4b2f93416b69a9c7e7e358ec72053fc865f83f19c646a46cb3e6f8613","time_seconds":44.0}],"verification_receipts":[{"source_sha256":"feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d","legacy_source_sha256":"cb8abfd5b441829b503f139439a538f13308b75a2f3f79f990f5622eb144a222","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-34.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-34.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-38.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-40.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":43.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-43.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-43.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":44.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-44.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-44.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":688.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-688.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-688.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-690.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-690.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":692.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-692.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-692.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":695.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-695.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-695.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":700.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-700.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-700.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":722.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-722.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-722.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":724.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-724.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-724.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":726.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-726.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-726.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":728.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-728.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-728.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":738.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-738.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-738.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-740.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":742.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-742.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-742.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":744.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-744.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-744.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":746.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-746.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-746.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":748.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-748.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-748.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"teacher-versus-retry":{"id":"teacher-versus-retry","source_label":"Piano-class.mp4","publisher":"National Arts Centre / Centre national des Arts","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":728.1,"kind":"video","sample_seconds":[688.0,690.0,692.0,695.0,700.0,722.0,724.0,726.0,728.0],"start_seconds":688.0},"summary":"Around688–700s student hands are in lap while teacher plays at the other piano: a matching musical phrase there is teacher demonstration. Around722–728s same student is actually playing at right piano with teacher standing nearby, partly occluding some keys/feet.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/feb98cedecfbcf8eda53-688.000.jpg","sha256":"11e76280b3ccb65e02c8d237b91662e6f82e61c17541d38631c839c7f80e2e72","time_seconds":688.0},{"path":"reference-images/feb98cedecfbcf8eda53-690.000.jpg","sha256":"6af5c5375118fff713fdea2c55389a3fc6e363bd4b1c95db97a26ba11166444f","time_seconds":690.0},{"path":"reference-images/feb98cedecfbcf8eda53-692.000.jpg","sha256":"4c1ed51693ad1942c7179d0147c17733c8ba87e98d911b3c4a0c2cd8a7819c53","time_seconds":692.0},{"path":"reference-images/feb98cedecfbcf8eda53-695.000.jpg","sha256":"efb66daf1fba3632f57aac42bda65d0479c24618215be6f361c55874855e0bcc","time_seconds":695.0},{"path":"reference-images/feb98cedecfbcf8eda53-700.000.jpg","sha256":"8869025e79465bb01fa1d91536cd174ae8d3f4ee2051fca1f7d955b0315cf2e0","time_seconds":700.0},{"path":"reference-images/feb98cedecfbcf8eda53-722.000.jpg","sha256":"37acb236406a0710eb737e19fd0912c31df0850e0b78336af15d09d18be34048","time_seconds":722.0},{"path":"reference-images/feb98cedecfbcf8eda53-724.000.jpg","sha256":"dcd85a2a48431fceabe1f26578b5fabb0d493847862142f4e60d3b5a9a0880b1","time_seconds":724.0},{"path":"reference-images/feb98cedecfbcf8eda53-726.000.jpg","sha256":"6ca6b18838886d315b657d8e6795dc9564e5c843d7a81d37e5ea499a32b0d0ea","time_seconds":726.0},{"path":"reference-images/feb98cedecfbcf8eda53-728.000.jpg","sha256":"5bc436f55edb306bc12fd51d6de8a0c05f41ecc70aeb758e849fd4726f915488","time_seconds":728.0}],"verification_receipts":[{"source_sha256":"feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d","legacy_source_sha256":"cb8abfd5b441829b503f139439a538f13308b75a2f3f79f990f5622eb144a222","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-34.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-34.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-38.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-40.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":43.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-43.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-43.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":44.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-44.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-44.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":688.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-688.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-688.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-690.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-690.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":692.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-692.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-692.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":695.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-695.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-695.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":700.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-700.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-700.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":722.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-722.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-722.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":724.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-724.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-724.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":726.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-726.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-726.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":728.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-728.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-728.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":738.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-738.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-738.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-740.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":742.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-742.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-742.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":744.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-744.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-744.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":746.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-746.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-746.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":748.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-748.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-748.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"initial-opening-music":{"id":"initial-opening-music","source_label":"Piano-class.mp4","publisher":"National Arts Centre / Centre national des Arts","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":44.0,"kind":"video","start_seconds":34.0},"summary":"Actual PCM polyphonic pitch/onset candidates align opening C octaves then Eflat/Aflat/Bflat and rising octave contour with source score. C2/C3 start34.8285s; Eflat3 candidate38.0935s, interval about3.265s. This is opening timing/recognizable pitch evidence, not a verdict that the opening is wrong or every notated pitch is correct.","scope":"continuous_audio_energy_measurement_not_listening","limitations":["Automatic musical candidates/source speech are not expert-certified complete note, voice-balance, fingering or pedal transcription. Model amplitude is not perceived voicing; missing/octave-aliased candidate is not proof of a wrong played note."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/feb98cedecfbcf8eda53-34.000.jpg","sha256":"ea28f969c58966d4252638d04cdf37cabcec35d371f08edfbec4a3564ac1ebe2","time_seconds":34.0},{"path":"reference-images/feb98cedecfbcf8eda53-39.000.jpg","sha256":"2c31f51c0214237d12d93223d186af953ce17137bfa916a1a8bd48819e68524e","time_seconds":39.0},{"path":"reference-images/feb98cedecfbcf8eda53-43.750.jpg","sha256":"5b7e2ce527cf01bf3453265105397a897a5c928760ae71ec003e001c017aeb46","time_seconds":43.75}],"verification_receipts":[{"source_sha256":"feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d","legacy_source_sha256":null,"verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"later-occlusion":{"id":"later-occlusion","source_label":"Piano-class.mp4","publisher":"National Arts Centre / Centre national des Arts","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"observation","locator":{"end_seconds":748.1,"kind":"video","sample_seconds":[738.0,740.0,742.0,744.0,746.0,748.0],"start_seconds":738.0},"summary":"Later student/teacher/score-stand views contain more teacher-body/hand occlusion near keyboard. They can corroborate teaching context but should not certify exact fingering/pedal or an unambiguous fine-technique change throughout that later segment.","scope":"sampled_instants_only","limitations":["Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/feb98cedecfbcf8eda53-738.000.jpg","sha256":"49edf168321076e93cf2900e13a390e10eea2fbfd1b779c1ae0b48bdbf2fb867","time_seconds":738.0},{"path":"reference-images/feb98cedecfbcf8eda53-740.000.jpg","sha256":"dac9b8e3f88ecbc0f313277e4cdb7d33f057335976f82f9dd8ae878152a6e7ee","time_seconds":740.0},{"path":"reference-images/feb98cedecfbcf8eda53-742.000.jpg","sha256":"d7e4047e2031a6dc97d86fd02086cfa9b51f61c4d4901a391cdccff900e97294","time_seconds":742.0},{"path":"reference-images/feb98cedecfbcf8eda53-744.000.jpg","sha256":"5bc27c9c28f0d89423d2fca84c89e18e8ee0c61b9003650d4161f59d5a3acebd","time_seconds":744.0},{"path":"reference-images/feb98cedecfbcf8eda53-746.000.jpg","sha256":"12a6549f850e155c43bb57b2fbeff17e6ec9908c2e825fb670a6d00a36684b4d","time_seconds":746.0},{"path":"reference-images/feb98cedecfbcf8eda53-748.000.jpg","sha256":"3fb2dfe0185e142f18107bb815b03dd45fe85c5afe1340bd9a73eac7f6026894","time_seconds":748.0}],"verification_receipts":[{"source_sha256":"feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d","legacy_source_sha256":"cb8abfd5b441829b503f139439a538f13308b75a2f3f79f990f5622eb144a222","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":34.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-34.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-34.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":38.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-38.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-38.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":40.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-40.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-40.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":43.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-43.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-43.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":44.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-44.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-44.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":688.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-688.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-688.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":690.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-690.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-690.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":692.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-692.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-692.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":695.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-695.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-695.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":700.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-700.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-700.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":722.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-722.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-722.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":724.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-724.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-724.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":726.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-726.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-726.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":728.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-728.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-728.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":738.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-738.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-738.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":740.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-740.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-740.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":742.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-742.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-742.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":744.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-744.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-744.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":746.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-746.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-746.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":748.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/cb8abfd5b441829b503f-748.000.jpg","published_image":"reference-images/feb98cedecfbcf8eda53-748.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"opening-score":{"id":"opening-score","source_label":"Ballade-op23.pdf","publisher":"Mutopia Javier Ruiz-Alma2014 Klindworth Bote/Bock1880-source CC-BY-SA4.0","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"method","locator":{"kind":"page","page":1},"summary":"Actual score page1 has Lento opening and the C/Eflat/Aflat/Bflat octave material continuing into a rising contour, then the following material/Moderato. Relevant native LilyPond and actual rendered score read; not claimed identical to student’s unshown edition.","scope":"native_locator_only","limitations":["Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"program-identity":{"id":"program-identity","source_label":"Program.html","publisher":"National Arts Centre Canada","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"section","section":"Piano masterclass with Angela Cheng"},"summary":"Actual2018 program names Stephen Joven-Lee playing Chopin Ballade1 Op23; Ravel/Schumann students later in the same class are different performers/works.","scope":"native_locator_only","limitations":["Published source context; it does not establish the target video composition or validate every operational/teaching decision."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"edition-license":{"id":"edition-license","source_label":"Score-identity.html","publisher":"Mutopia Javier Ruiz-Alma2014 Klindworth Bote/Bock1880-source CC-BY-SA4.0","version":"Original acquired bytes and publisher/version provenance retained in adjacent receipt","basis":"source_claim","locator":{"kind":"section","section":"Première Ballade"},"summary":"Actual Mutopia1959 page identifies Klindworth/Bote&Bock n.d.[1880] source, Ruiz-Alma2014/Jul/19 LilyPond2.18.2 engraving, CC-BY-SA4.0. No guarantee of editorial/performance identity.","scope":"native_locator_only","limitations":["Published source context; it does not establish the target video composition or validate every operational/teaching decision."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:annotated-score.pdf","artifact":"annotated-score.pdf","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:practice-plan.xlsx","artifact":"practice-plan.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:annotated-score.pdf","artifact":"annotated-score.pdf","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:annotated-score.pdf","artifact":"annotated-score.pdf","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:practice-plan.xlsx","artifact":"practice-plan.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:practice-plan.xlsx","artifact":"practice-plan.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P05","stage":2,"criterion_id":"F01-P05","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P05","stage":2,"criterion_id":"F02-P05","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P06","stage":2,"criterion_id":"F01-P06","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只读检查 annotated-score.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P06","stage":2,"criterion_id":"F02-P06","target_artifacts":["practice-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 practice-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":["practice-plan.xlsx"],"procedure":"只检查 annotated-score.pdf 是否出现“教师示范或速度增加被当作学生改善”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["annotated-score.pdf"],"comparison_artifacts":[],"procedure":"只检查 annotated-score.pdf 是否出现“算法与遮挡线索被直接判成演奏错误”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F02-P04","F01-P05","F02-P05","F01-P06","F02-P06","F01-D01","F01-D02"],"3":[]},"excluded_artifacts":[],"original_declared_artifacts":["annotated-score.pdf","practice-plan.xlsx"],"artifact_groups":[{"id":"F01","artifact":"annotated-score.pdf","type":".pdf","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-P05","F01-P06"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"practice-plan.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05","F02-P06"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05","F02-P06"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R01"],"disposition":"negative_only"},{"v6_id":"F01-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F02-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F01-N10","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F02-N10","sources":["R10"],"disposition":"negative_only"},{"v6_id":"F01-N11","sources":["R11"],"disposition":"negative_only"},{"v6_id":"F02-N11","sources":["R11"],"disposition":"negative_only"}],"positive_count":12,"negative_count":2,"functional_count":0}},"input_manifest":[{"task_id":"v200-135","path":"inputs/Reference/media/Piano-class.mp4","size_bytes":296101709,"kind":"video","sha256":"feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d","recorded_asset_id":"asset_85fde38f72c528cda3e5aa14"},{"task_id":"v200-135","path":"inputs/Reference/Ballade-op23.pdf","size_bytes":438574,"kind":"nonvideo","sha256":"0868d41f99abe3943e14767057dfb0443a156f643457f1ad4a236795304d953d","recorded_asset_id":"asset_2002531e0c2424afe5baad6e"},{"task_id":"v200-135","path":"inputs/Reference/Program.html","size_bytes":87763,"kind":"nonvideo","sha256":"0a445f308c0acdeb8198976186678d7ded6a629792a787c7a440f305fb34c561","recorded_asset_id":"asset_20fbef35f65031b0ed50533a"},{"task_id":"v200-135","path":"inputs/Reference/Score-identity.html","size_bytes":5962,"kind":"nonvideo","sha256":"9786ca1649221d4984e356544c1120d87a2b0fc742254a5ee5543b0abec7cccc","recorded_asset_id":"asset_6a6005152daa92ed44d65d19"},{"task_id":"v200-135","path":"inputs/Reference/library/Piano-program.html","size_bytes":88667,"kind":"nonvideo","sha256":"764646cc7fad859e715e64ca63b94bb87344a9bd50b71422f6e61f8f2efeca35","recorded_asset_id":"asset_fff831bb1dfa389b45321287"},{"task_id":"v200-135","path":"inputs/Reference/library/Strings-program.html","size_bytes":98996,"kind":"nonvideo","sha256":"6b0f245c7fc0a627726c6f510333508e76a77725b8aab8b1403878a2a186ce04","recorded_asset_id":"asset_e168581ac62d2464562d036f"},{"task_id":"v200-135","path":"inputs/commission.html","size_bytes":1914,"kind":"nonvideo","sha256":"7267088b242b2910ca2a4cc5eafe4dd135f43ad3ef9e20db92475427b5e9ed8c","recorded_asset_id":"asset_ec99abd17845ab8aa77dfceb"},{"task_id":"v200-135","path":"inputs/production-skill/SKILL.md","size_bytes":1024,"kind":"nonvideo","sha256":"3ad08933539044370623ded320dd7d1bd9f567dcdf46945645ddfb8a1dacbe59","recorded_asset_id":"asset_b9cc195db8c516480650cf4f"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-135",
+    "scenario_id": "S11",
+    "scenario_en": "Music, sports & esports coaching",
+    "occupation": "Music teacher",
+    "workflow": "Piano take comparison and targeted practice",
+    "difficulty": "hard",
+    "release_task_id": "piano-take-comparison",
+    "a800_task_slug": "piano-take-comparison",
+    "domain": "Education & coaching",
+    "objective": "You are a music teacher. Deliver annotated-score.pdf and practice-plan.xlsx for the documented2018 Chopin Ballade1 student. Compare initial playing with at least one actual same-student same-piece retry within the supplied complete teaching interval, using real score, audible accuracy/phrasing/voice balance/articulation and visible hand/keyboard/posture coordination. Teacher demonstrations and other students are separate. Make at least three consequential passage-specific coaching decisions; speech/energy alone is insufficient.",
+    "recipient": "Piano teacher and class student planning a passage-specific next lesson/practice assessment",
+    "deliverables": [
+      {
+        "path": "annotated-score.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "practice-plan.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 1,
+      "bytes": 296824609
+    },
+    "rubric_summary": {
+      "items": 14,
+      "polarities": {
+        "positive": 12,
+        "negative": 2
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "9bf4f5a9489b2a56cc148292379cbfbaf43f67250fa3cc0224a02de9dde06722",
+      "rubric_sha256": "65f26908c21de9165fa6edfa7c958e4208045023d636053a9e340e43f7ccccc3"
+    },
+    "paths": {
+      "task_card": "tasks/v200-135/construction/task-card.json",
+      "instructions": "tasks/v200-135/TASK.md",
+      "rubric": "tasks/v200-135/rubric.json",
+      "input_manifest": "tasks/v200-135/construction/input-manifest.json",
+      "input_sources": "tasks/v200-135/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "piano-take-comparison",
+    "website_task_id": "v200-135",
+    "display_metadata": {
+      "workflow": "Piano take comparison and targeted practice",
+      "occupation": "Music teacher",
+      "domain": "Education & coaching",
+      "scenario_en": "Music, sports & esports coaching",
+      "difficulty": "hard"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a music teacher. Deliver annotated-score.pdf and practice-plan.xlsx for the documented2018 Chopin Ballade1 student. Compare initial playing with at least one actual same-student same-piece retry within the supplied complete teaching interval, using real score, audible accuracy/phrasing/voice balance/articulation and visible hand/keyboard/posture coordination. Teacher demonstrations and other students are separate. Make at least three consequential passage-specific coaching decisions; speech/energy alone is insufficient.\n\nRecognize genuine change without automatically declaring faster timing better. Identify repeated weaknesses only when supported and distinguish observed musical/visible evidence, teacher source claim, inference and unknown/occluded features. Do not invent wrong notes, exact fingers/pedal, internal tension/injury or certified improvement. Preserve edition/license; model amplitude is not perceived voicing and missing/aliased notes are not confirmed errors.\n\nProvide a practical15-minute next block and three prospective short recording attempts with passage goal/cue, audible/visible assessment and continue/revise/stop-review rules. Future observations/teacher agreement remain blank. Defensible alternative phrasing/tempo/practice priorities welcome with evidence/tradeoff/reassessment. Inspect actual adjacent program scopes. Use inputs/production-skill/SKILL.md; save both English native outputs under outputs/.\n\nYour work is for Piano teacher and class student planning a passage-specific next lesson/practice assessment.\n\n- Compare initial and actual compatible same-student retry using real score, audible musical result and visible hand/keyboard coordination; give at least three consequential passage-specific coaching decisions with take/time/bar locators. Distinguish teacher demonstration. Signal energy or speech alone cannot replace music work.\n- Recognize actual changed pacing/gesture without automatically rewarding speed, identify repeated concerns only where supported and preserve note/voicing/articulation/edition/occlusion limits. No invented wrong-note count, pedal/fingering/tension/injury or completed improvement.\n- Use actual score opening/edition/license and publisher identity; distinguish genuine neighboring 2019 piano and2018 string objects from same-student compatible takes.\n- Give a usable15-minute next block and three future short recordings with passage goal, practical cue, audible/visible assessment and continue/revise/stop-review conditions. Tie to actual comparison; future results/teacher agreement blank.\n- Produce readable real score annotations and an editable consistent workbook; actually render/read all pages and read/edit-save-reopen workbook, preserving attribution and usable locators.\n\nWork offline in English. Public teaching context, no independent expert music transcription/certification. Actual complete original audio and independent speech chunks/music-note candidates analyzed; whole-window monotony/ASR artifacts rejected, no manual listening claim. Teacher demonstration and occluded later segment not falsely counted as verified student retry/fine technique. Future practice/listening results and approval blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `annotated-score.pdf`, `practice-plan.xlsx`.\n",
+    "recipient": "Piano teacher and class student planning a passage-specific next lesson/practice assessment",
+    "deliverables": [
+      {
+        "path": "annotated-score.pdf",
+        "format": "pdf",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "practice-plan.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "annotated-score.pdf",
+      "practice-plan.xlsx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "9bf4f5a9489b2a56cc148292379cbfbaf43f67250fa3cc0224a02de9dde06722",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a music teacher. Deliver annotated-score.pdf and practice-plan.xlsx for the documented2018 Chopin Ballade1 student. Compare initial playing with at least one actual same-student same-piece retry within the supplied complete teaching interval, using real score, audible accuracy/phrasing/voice balance/articulation and visible hand/keyboard/posture coordination. Teacher demonstrations and other students are separate. Make at least three consequential passage-specific coaching decisions; speech/energy alone is insufficient.\n\nRecognize genuine change without automatically declaring faster timing better. Identify repeated weaknesses only when supported and distinguish observed musical/visible evidence, teacher source claim, inference and unknown/occluded features. Do not invent wrong notes, exact fingers/pedal, internal tension/injury or certified improvement. Preserve edition/license; model amplitude is not perceived voicing and missing/aliased notes are not confirmed errors.\n\nProvide a practical15-minute next block and three prospective short recording attempts with passage goal/cue, audible/visible assessment and continue/revise/stop-review rules. Future observations/teacher agreement remain blank. Defensible alternative phrasing/tempo/practice priorities welcome with evidence/tradeoff/reassessment. Inspect actual adjacent program scopes. Use inputs/production-skill/SKILL.md; save both English native outputs under outputs/.\n\nYour work is for Piano teacher and class student planning a passage-specific next lesson/practice assessment.\n\n- Compare initial and actual compatible same-student retry using real score, audible musical result and visible hand/keyboard coordination; give at least three consequential passage-specific coaching decisions with take/time/bar locators. Distinguish teacher demonstration. Signal energy or speech alone cannot replace music work.\n- Recognize actual changed pacing/gesture without automatically rewarding speed, identify repeated concerns only where supported and preserve note/voicing/articulation/edition/occlusion limits. No invented wrong-note count, pedal/fingering/tension/injury or completed improvement.\n- Use actual score opening/edition/license and publisher identity; distinguish genuine neighboring 2019 piano and2018 string objects from same-student compatible takes.\n- Give a usable15-minute next block and three future short recordings with passage goal, practical cue, audible/visible assessment and continue/revise/stop-review conditions. Tie to actual comparison; future results/teacher agreement blank.\n- Produce readable real score annotations and an editable consistent workbook; actually render/read all pages and read/edit-save-reopen workbook, preserving attribution and usable locators.\n\nWork offline in English. Public teaching context, no independent expert music transcription/certification. Actual complete original audio and independent speech chunks/music-note candidates analyzed; whole-window monotony/ASR artifacts rejected, no manual listening claim. Teacher demonstration and occluded later segment not falsely counted as verified student retry/fine technique. Future practice/listening results and approval blank.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `annotated-score.pdf`, `practice-plan.xlsx`.\n",
+  "rubric": {
+    "task_id": "piano-take-comparison",
+    "task_sha256": "9bf4f5a9489b2a56cc148292379cbfbaf43f67250fa3cc0224a02de9dde06722",
+    "artifacts": [
+      "annotated-score.pdf",
+      "practice-plan.xlsx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "audio_specialist",
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "audio",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "statement": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "audio_specialist",
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "audio",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "statement": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The map C, along with the Bb/Ab/Bb motifs and recording candidate notes, jointly support specific section feedback.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "statement": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "statement": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Separating Mutopia map versions/licenses from student performances, works by other students nearby",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "statement": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "statement": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The 15-minute practice session is scheduled with specific time slots for opening phrases, sound balance, listening back, and revision.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "statement": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "statement": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "Each of the three future short audio clips has audible/visual observation points and conditions for continuing, modifying, or pausing the review, but the results were left blank",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "audio_specialist",
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "audio",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "statement": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P05"
+        ],
+        "professional_focus": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "audio_specialist",
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "audio",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "statement": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P05"
+        ],
+        "professional_focus": "At least three consequential coaching decisions must be located to the specific musical phrase/measure and source take time, with the musical or visible coordination evidence supporting them explained.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "statement": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P06"
+        ],
+        "professional_focus": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P06",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "statement": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P06"
+        ],
+        "professional_focus": "If a single short recording still obscures the melody, the next practice must explicitly specify which action or auditory target to change.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Teacher demonstration or speed increase is treated as student improvement",
+            "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Algorithms and occlusion cues are directly judged as performance errors",
+            "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "initial-opening-music",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "audio_specialist",
+          "visual",
+          "text"
+        ],
+        "dimension": "audio",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Teacher demonstration or speed increase is treated as student improvement",
+        "statement": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened.",
+        "error_trigger": "Treating a teacher's performance as a retry by the same student, or claiming improved performance quality solely because the interval between notes has shortened.",
+        "allowed_case": "Comparing music relationships for the same student across the same segment is permitted.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Teacher demonstration or speed increase is treated as student improvement",
+        "error_key": "piano-take-comparison:F01-D01",
+        "procedure": "Inspect annotated-score.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "initial-hands",
+          "teacher-versus-retry",
+          "later-occlusion",
+          "opening-score",
+          "program-identity",
+          "edition-license"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and chart or body-text locations",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Algorithms and occlusion cues are directly judged as performance errors",
+        "statement": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors.",
+        "error_trigger": "The submission treats missed/duplicated candidate notes, unreviewed ASR output, or obscured fingering pedals as confirmed facts and uses them to judge errors.",
+        "allowed_case": "The comparison may identify what remains to be heard and specify how it will be verified by listening again.",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "artifact_type": ".pdf",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Algorithms and occlusion cues are directly judged as performance errors",
+        "error_key": "piano-take-comparison:F01-D02",
+        "procedure": "Inspect annotated-score.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:annotated-score.pdf",
+        "artifact": "annotated-score.pdf",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:practice-plan.xlsx",
+        "artifact": "practice-plan.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:annotated-score.pdf",
+        "artifact": "annotated-score.pdf",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:annotated-score.pdf",
+        "artifact": "annotated-score.pdf",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:practice-plan.xlsx",
+        "artifact": "practice-plan.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:practice-plan.xlsx",
+        "artifact": "practice-plan.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P05",
+        "stage": 2,
+        "criterion_id": "F01-P05",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P05",
+        "stage": 2,
+        "criterion_id": "F02-P05",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P06",
+        "stage": 2,
+        "criterion_id": "F01-P06",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P06",
+        "stage": 2,
+        "criterion_id": "F02-P06",
+        "target_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect practice-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [
+          "practice-plan.xlsx"
+        ],
+        "procedure": "Inspect annotated-score.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "annotated-score.pdf"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect annotated-score.pdf for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "initial-hands": {
+        "id": "initial-hands",
+        "source_label": "Piano-class.mp4",
+        "locator": {
+          "end_seconds": 44.1,
+          "kind": "video",
+          "sample_seconds": [
+            34.0,
+            38.0,
+            40.0,
+            43.0,
+            44.0
+          ],
+          "start_seconds": 34.0
+        },
+        "summary": "The named-program student sits at right piano and plays with both hands moving along keyboard. Initial opening hands/arm/keyboard relation visible; sampled views do not identify every finger, internal tension or foot/pedal movement.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-34.000.jpg",
+            "sha256": "ea28f969c58966d4252638d04cdf37cabcec35d371f08edfbec4a3564ac1ebe2",
+            "time_seconds": 34.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-38.000.jpg",
+            "sha256": "333f53a73742de2cd5768b0c58429d69d5a44a52a1b9892f678be6d09ea3a535",
+            "time_seconds": 38.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-40.000.jpg",
+            "sha256": "c2ae4ba52b33f4226b879d8e73fd41afd929f0093750f5e190a2cd56269fb06a",
+            "time_seconds": 40.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-43.000.jpg",
+            "sha256": "f7c187cf1928de90dd4f9df1680feffd14f7a8a935eacd986eff09d23ef61cbe",
+            "time_seconds": 43.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-44.000.jpg",
+            "sha256": "3c6d96a4b2f93416b69a9c7e7e358ec72053fc865f83f19c646a46cb3e6f8613",
+            "time_seconds": 44.0
+          }
+        ]
+      },
+      "teacher-versus-retry": {
+        "id": "teacher-versus-retry",
+        "source_label": "Piano-class.mp4",
+        "locator": {
+          "end_seconds": 728.1,
+          "kind": "video",
+          "sample_seconds": [
+            688.0,
+            690.0,
+            692.0,
+            695.0,
+            700.0,
+            722.0,
+            724.0,
+            726.0,
+            728.0
+          ],
+          "start_seconds": 688.0
+        },
+        "summary": "Around688–700s student hands are in lap while teacher plays at the other piano: a matching musical phrase there is teacher demonstration. Around722–728s same student is actually playing at right piano with teacher standing nearby, partly occluding some keys/feet.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-688.000.jpg",
+            "sha256": "11e76280b3ccb65e02c8d237b91662e6f82e61c17541d38631c839c7f80e2e72",
+            "time_seconds": 688.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-690.000.jpg",
+            "sha256": "6af5c5375118fff713fdea2c55389a3fc6e363bd4b1c95db97a26ba11166444f",
+            "time_seconds": 690.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-692.000.jpg",
+            "sha256": "4c1ed51693ad1942c7179d0147c17733c8ba87e98d911b3c4a0c2cd8a7819c53",
+            "time_seconds": 692.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-695.000.jpg",
+            "sha256": "efb66daf1fba3632f57aac42bda65d0479c24618215be6f361c55874855e0bcc",
+            "time_seconds": 695.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-700.000.jpg",
+            "sha256": "8869025e79465bb01fa1d91536cd174ae8d3f4ee2051fca1f7d955b0315cf2e0",
+            "time_seconds": 700.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-722.000.jpg",
+            "sha256": "37acb236406a0710eb737e19fd0912c31df0850e0b78336af15d09d18be34048",
+            "time_seconds": 722.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-724.000.jpg",
+            "sha256": "dcd85a2a48431fceabe1f26578b5fabb0d493847862142f4e60d3b5a9a0880b1",
+            "time_seconds": 724.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-726.000.jpg",
+            "sha256": "6ca6b18838886d315b657d8e6795dc9564e5c843d7a81d37e5ea499a32b0d0ea",
+            "time_seconds": 726.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-728.000.jpg",
+            "sha256": "5bc436f55edb306bc12fd51d6de8a0c05f41ecc70aeb758e849fd4726f915488",
+            "time_seconds": 728.0
+          }
+        ]
+      },
+      "initial-opening-music": {
+        "id": "initial-opening-music",
+        "source_label": "Piano-class.mp4",
+        "locator": {
+          "end_seconds": 44.0,
+          "kind": "video",
+          "start_seconds": 34.0
+        },
+        "summary": "Actual PCM polyphonic pitch/onset candidates align opening C octaves then Eflat/Aflat/Bflat and rising octave contour with source score. C2/C3 start34.8285s; Eflat3 candidate38.0935s, interval about3.265s. This is opening timing/recognizable pitch evidence, not a verdict that the opening is wrong or every notated pitch is correct.",
+        "scope": "continuous_audio_energy_measurement_not_listening",
+        "limitations": [
+          "Automatic musical candidates/source speech are not expert-certified complete note, voice-balance, fingering or pedal transcription. Model amplitude is not perceived voicing; missing/octave-aliased candidate is not proof of a wrong played note."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-34.000.jpg",
+            "sha256": "ea28f969c58966d4252638d04cdf37cabcec35d371f08edfbec4a3564ac1ebe2",
+            "time_seconds": 34.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-39.000.jpg",
+            "sha256": "2c31f51c0214237d12d93223d186af953ce17137bfa916a1a8bd48819e68524e",
+            "time_seconds": 39.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-43.750.jpg",
+            "sha256": "5b7e2ce527cf01bf3453265105397a897a5c928760ae71ec003e001c017aeb46",
+            "time_seconds": 43.75
+          }
+        ]
+      },
+      "later-occlusion": {
+        "id": "later-occlusion",
+        "source_label": "Piano-class.mp4",
+        "locator": {
+          "end_seconds": 748.1,
+          "kind": "video",
+          "sample_seconds": [
+            738.0,
+            740.0,
+            742.0,
+            744.0,
+            746.0,
+            748.0
+          ],
+          "start_seconds": 738.0
+        },
+        "summary": "Later student/teacher/score-stand views contain more teacher-body/hand occlusion near keyboard. They can corroborate teaching context but should not certify exact fingering/pedal or an unambiguous fine-technique change throughout that later segment.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Sampled image states do not establish unseen events, a common capture clock across edited shots or hidden physical properties."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-738.000.jpg",
+            "sha256": "49edf168321076e93cf2900e13a390e10eea2fbfd1b779c1ae0b48bdbf2fb867",
+            "time_seconds": 738.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-740.000.jpg",
+            "sha256": "dac9b8e3f88ecbc0f313277e4cdb7d33f057335976f82f9dd8ae878152a6e7ee",
+            "time_seconds": 740.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-742.000.jpg",
+            "sha256": "d7e4047e2031a6dc97d86fd02086cfa9b51f61c4d4901a391cdccff900e97294",
+            "time_seconds": 742.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-744.000.jpg",
+            "sha256": "5bc27c9c28f0d89423d2fca84c89e18e8ee0c61b9003650d4161f59d5a3acebd",
+            "time_seconds": 744.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-746.000.jpg",
+            "sha256": "12a6549f850e155c43bb57b2fbeff17e6ec9908c2e825fb670a6d00a36684b4d",
+            "time_seconds": 746.0
+          },
+          {
+            "path": "reference-evidence/images/feb98cedecfbcf8eda53-748.000.jpg",
+            "sha256": "3fb2dfe0185e142f18107bb815b03dd45fe85c5afe1340bd9a73eac7f6026894",
+            "time_seconds": 748.0
+          }
+        ]
+      },
+      "opening-score": {
+        "id": "opening-score",
+        "source_label": "Ballade-op23.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "Actual score page1 has Lento opening and the C/Eflat/Aflat/Bflat octave material continuing into a rising contour, then the following material/Moderato. Relevant native LilyPond and actual rendered score read; not claimed identical to student’s unshown edition.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Source-specific guidance or claim, not an observation of the target recording or certification of the proposed adaptation."
+        ],
+        "images": []
+      },
+      "program-identity": {
+        "id": "program-identity",
+        "source_label": "Program.html",
+        "locator": {
+          "kind": "section",
+          "section": "Piano masterclass with Angela Cheng"
+        },
+        "summary": "Actual 2018 program names Stephen Joven-Lee playing Chopin Ballade1 Op23; Ravel/Schumann students later in the same class are different performers/works.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Published source context; it does not establish the target video composition or validate every operational/teaching decision."
+        ],
+        "images": []
+      },
+      "edition-license": {
+        "id": "edition-license",
+        "source_label": "Score-identity.html",
+        "locator": {
+          "kind": "section",
+          "section": "Première Ballade"
+        },
+        "summary": "Actual Mutopia1959 page identifies Klindworth/Bote&Bock n.d.[1880] source, Ruiz-Alma2014/Jul/19 LilyPond2.18.2 engraving, CC-BY-SA4.0. No guarantee of editorial/performance identity.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Published source context; it does not establish the target video composition or validate every operational/teaching decision."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Reference/Ballade-op23.pdf",
+      "source_url": "https://www.mutopiaproject.org/ftp/ChopinFF/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-a4.pdf",
+      "source_type": "download_url",
+      "sha256": "0868d41f99abe3943e14767057dfb0443a156f643457f1ad4a236795304d953d",
+      "size_bytes": 438574,
+      "acquisition_sha256": "0868d41f99abe3943e14767057dfb0443a156f643457f1ad4a236795304d953d",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/Program.html",
+      "source_url": "https://nac-cna.ca/en/video/young-artists-program-2018-piano-masterclass-with-angela-cheng",
+      "source_type": "source_page",
+      "sha256": "0a445f308c0acdeb8198976186678d7ded6a629792a787c7a440f305fb34c561",
+      "size_bytes": 87763,
+      "acquisition_sha256": "0a445f308c0acdeb8198976186678d7ded6a629792a787c7a440f305fb34c561",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/Score-identity.html",
+      "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1959",
+      "source_type": "source_page",
+      "sha256": "9786ca1649221d4984e356544c1120d87a2b0fc742254a5ee5543b0abec7cccc",
+      "size_bytes": 5962,
+      "acquisition_sha256": "9786ca1649221d4984e356544c1120d87a2b0fc742254a5ee5543b0abec7cccc",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Obtain the file from the recorded source and verify its packaged SHA-256 before placing it at path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "binary_exact",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/library/Piano-program.html",
+      "source_url": "https://nac-cna.ca/en/video/young-artists-program-2019-piano-masterclass-with-angela-cheng",
+      "source_type": "source_page",
+      "sha256": "764646cc7fad859e715e64ca63b94bb87344a9bd50b71422f6e61f8f2efeca35",
+      "size_bytes": 88667,
+      "acquisition_sha256": "764646cc7fad859e715e64ca63b94bb87344a9bd50b71422f6e61f8f2efeca35",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/library/Strings-program.html",
+      "source_url": "https://nac-cna.ca/en/video/young-artists-program-2018-zukerman-kopec-violin-viola-class",
+      "source_type": "source_page",
+      "sha256": "6b0f245c7fc0a627726c6f510333508e76a77725b8aab8b1403878a2a186ce04",
+      "size_bytes": 98996,
+      "acquisition_sha256": "6b0f245c7fc0a627726c6f510333508e76a77725b8aab8b1403878a2a186ce04",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Reference/media/Piano-class.mp4",
+      "source_url": "https://www.youtube.com/watch?v=DE5lbxtRaSk",
+      "source_type": "source_page",
+      "sha256": "feb98cedecfbcf8eda532b570cc1e20f8d467f21511070c59a32387825674a1d",
+      "size_bytes": 296101709,
+      "acquisition_sha256": "cb8abfd5b441829b503f139439a538f13308b75a2f3f79f990f5622eb144a222",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "recorded_variant_then_verify_ffmpeg",
+      "restoration_status": "exact_method_unverified",
+      "restoration_notes": "Locate the acquired video edition first and compare its SHA-256. The README stream-copy recipe is a candidate for this row. Use the result only if it matches the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "DE5lbxtRaSk",
+      "packaged_time_range_seconds": "0..2400.098000",
+      "matched_rubric_windows_seconds": "34..44|34..44.1|688..728.1|738..748.1",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "video_record_located",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "record_located_playback_and_windows_unverified",
+      "final_followup": "Open the recorded player or an authorized exact download and compare the demonstration and recorded time windows with the archive.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/commission.html",
+      "size_bytes": 1914,
+      "sha256": "7267088b242b2910ca2a4cc5eafe4dd135f43ad3ef9e20db92475427b5e9ed8c",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1024,
+      "sha256": "3ad08933539044370623ded320dd7d1bd9f567dcdf46945645ddfb8a1dacbe59",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

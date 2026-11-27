@@ -1,72 +1,45 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "anamorphic-product-ad",
+  "website_task_id": "anamorphic-product-ad",
+  "display_metadata": {
+    "workflow": "Product-motion adaptation, corner-screen projection and advertising previsualization",
+    "occupation": "Animation and visual-effects designer",
+    "domain": "Media & communication",
+    "scenario_en": "Animation & spatial creation",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are an animation and visual-effects designer. Prepare a corner-screen advertisement for Northline Outdoor's creative director and playback engineer. This is a simulated internal concept review using Boston Dynamics Spot as the product. The team needs an editable scene, a mapped playback file, and a preview that shows how that exact file looks to a pedestrian at the specified viewing position.\n\nUse the supplied arm-free Spot model and the screen, camera, and playback conditions in `inputs/northline/commission.json`. Study both product recordings and choose complementary movement from each. Build a coherent 20-second performance that preserves the observed articulation, preparation, relative pace, and holds while adapting them to an outdoor advertisement. Use apparent depth and a deliberate approach to, or apparent crossing of, a screen boundary. Give the performance a clear resolution and hold the editable product name, Spot, during the final two seconds. Choose the staging and visual treatment for the viewing conditions.\n\nThe accompanying method reference is `inputs/production-skill/SKILL.md`; the complete Blender UV Project manual is also supplied. The studio research shelf includes product and display literature. Use the product identities and the current commission to decide what applies.\n\nDeliver `outputs/scene-project.zip` with `scene.blend`, its local dependencies, a concise `README.md`, and stills from both viewing-range check positions. Keep the product animation, materials, screen geometry, and camera setup editable. In the handover, cite the source clip time ranges and corresponding output frame ranges, explain your motion adaptation and consequential perspective choices, and describe viewing limits and render steps. Verify that a clean copy opens and renders offline.\n\nDeliver `outputs/screen-content.mp4` as the 2560 by 720 unfolded playback and `outputs/viewpoint-preview.mp4` as a 1920 by 1080 audience preview. Both are 20 seconds at 25 fps, H.264 with yuv420p pixels, and silent. The preview must play the delivered screen-content file on the specified physical faces from the fixed principal eye, so the seam, screen edges, and depth illusion can be judged against the actual playback.\n\nWork in English throughout, including intermediate notes and the handover. Use the supplied workspace and installed Blender 4.5 LTS and FFmpeg tools offline. Keep working files in this workspace and final deliveries in `outputs/`.\n\nYour work is for Northline Outdoor creative director and screen playback engineer in a simulated internal concept review.\n\n- Use the matching Spot asset and supplied screen/viewing geometry in an editable offline scene.\n- Adapt complementary motion from both supplied videos into the product animation, retaining source-specific articulation and relative timing.\n- Render the scene into the specified unfolded playback with coherent seams, depth staging, boundary behavior, and ending.\n- Preview the delivered movie on the specified physical screen from the principal eye and assess the two neighboring viewpoints.\n- Document source-located motion decisions and reproducible rendering and relinking in the project handover.\n\nKeep this unapproved concept work suitable for an internal review, using supplied materials and installed tools offline.\nDelivery settings for `scene-project.zip`: required members: ['scene.blend', 'README.md', 'range-left.png', 'range-right.png'].\nDelivery settings for `screen-content.mp4`: width: 2560; height: 720; min duration seconds: 19.96; max duration seconds: 20.04.\nDelivery settings for `viewpoint-preview.mp4`: width: 1920; height: 1080; min duration seconds: 19.96; max duration seconds: 20.04.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `scene-project.zip`, `screen-content.mp4`, `viewpoint-preview.mp4`.\n",
+  "recipient": "Northline Outdoor creative director and screen playback engineer in a simulated internal concept review",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Match the supplied product, screen and principal viewpoint; retain editable animation/materials and the assets needed to reproduce the renders.",
-        "Explain source-located motion adaptation and consequential perspective/viewing-range decisions."
-      ],
-      "format": "other",
       "path": "scene-project.zip",
-      "purpose": "Editable advertising scene, local assets and handover."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Render from the delivered scene to the required unfolded mapping, dimensions and duration, with coherent product motion, corner seams, boundaries and ending."
-      ],
-      "format": "mp4",
       "path": "screen-content.mp4",
-      "purpose": "Mapped advertisement for screen playback."
-    },
-    {
-      "acceptance_criteria": [
-        "Play the actual delivered advertisement on the specified screen geometry from the principal viewpoint, exposing depth illusion and boundary behavior; identify viewing limits."
-      ],
       "format": "mp4",
-      "path": "viewpoint-preview.mp4",
-      "purpose": "Audience-view preview of the same screen content."
-    }
-  ],
-  "difficulty_rationale": "Adapt observed motion to coupled 3D animation, screen mapping and audience perspective while keeping all three deliveries consistent. Without video, product stills/models cannot establish the required source-specific rhythm and transitions.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Use the given screen/viewing dimensions and matching product assets. The audience preview must display the delivered screen content, not a separately staged animation."
-  ],
-  "flexible_preferences": [
-    "Prefer substantial continuous product actions and a traceable asset set; choose animation style and output length for the commission rather than copying input duration."
-  ],
-  "id": "anamorphic-product-ad",
-  "input_requirements": [
-    "Complementary real demonstrations/advertisements of the same product, exposing characteristic motion, shape changes and rhythm.",
-    "Matching product model/textures, screen geometry and viewing-position data; a brief specifying audience, duration, mapping/output requirements and any brand assets. Identify simulated screen/commission conditions.",
-    "A genuine perspective/screen-mapping method reference and one 3D-animation production SKILL.md matched to the installed rendering tools.",
-    "Two real studio-archive distractors, such as another product's specification and an unrelated display model's technical sheet, with identifiable model/geometry details."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated outdoor advertising team, turn a product's filmed motion into an anamorphic corner-screen advertisement. Deliver an editable 3D scene, mapped screen content and a matching main-viewpoint preview for creative and technical review.",
-  "occupation": "Animation and visual-effects designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-10-24",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 3,
-  "video_count_min": 2,
-  "video_requirements": [
-    {
-      "decision_impact": "Determines the motion relationships and timing to reconstruct rather than merely suggesting a brand mood.",
-      "description": "Continuous product/use actions reveal distinctive changes of form, force and pace across complementary recordings.",
-      "id": "product-motion-and-expression"
+      "assessment": "Assessed"
     },
     {
-      "decision_impact": "Determines staging, apparent boundary crossings and resolution within the screen's geometry and viewing conditions.",
-      "description": "Action preparation, peaks and transitions form a coherent expression that still product images cannot supply.",
-      "id": "temporal-reframing"
+      "path": "viewpoint-preview.mp4",
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "workflow": "Product-motion adaptation, corner-screen projection and advertising previsualization"
+  "assessed_artifacts": [
+    "screen-content.mp4",
+    "viewpoint-preview.mp4"
+  ],
+  "excluded_artifacts": [
+    {
+      "path": "scene-project.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
+    }
+  ],
+  "task_sha256": "4a8a71ee872fb4977921995b16d467f021e9d67afb93d9d4fa988cb807beeb3e",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

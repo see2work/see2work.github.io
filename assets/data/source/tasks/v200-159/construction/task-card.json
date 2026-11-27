@@ -1,60 +1,34 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "machining-first-article",
+  "website_task_id": "v200-159",
+  "display_metadata": {
+    "workflow": "Machining setup and first-article review",
+    "occupation": "CNC machinist",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Manufacturing & automation",
+    "difficulty": "basic"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a cnc machinist. Prepare a practical source-grounded setup-risk review and supervised first-article measurement handoff for a prospective native2mm/S1920candidate trial, using real process observations and correctly bounded program/experiment records.\n\nYour work is for a simulated machining supervisor.\n\n- Compare source-located initial, cutting and withdrawn-tool states to identify meaningful workholding/clearance/visibility and first-article floor/profile/edge checks, while distinguishing observed states from unshown setup verification.\n- Review the supplied native ap2/S1920 candidate against actual controller/tool/datum/return-mode dependencies and same-project parameter branches; make correct conditional nominal calculations without assigning unverified filmed settings.\n- Keep actual case observations, source intentions, unknown setup/metrology and authored trial requirements distinct. State what competent verification is needed before proposed operation or acceptance.\n- Provide at least six practical source-specific first-article checks with datum/method, owner, acceptance or evidence-needed boundary, and blank unrun results. Make the proposed trial-depth band explicit and keep readiness separate from future measurements.\n- Deliver a valid editable workbook and readable illustrated PDF with consistent source and program references, meaningful formula/edit/readback behavior and clear units/status.\n\nWork offline in English. The physical clip belongs to the published project; its exact parameter run is unassigned. Review the explicitly selected candidate prospectively. The sponsor trial depth of 2.00 ± 0.10 mm is authored; actual future measurements and approvals remain unrun. Prepare at least six practical checks with methods/datums/owners and conditional acceptance/evidence boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `setup-review.xlsx`, `first-article-plan.pdf`.\n",
+  "recipient": "a simulated machining supervisor",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Identify observed setup risks without treating footage as a dimensional measurement. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.",
-        "The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.",
-        "Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."
-      ],
-      "format": "xlsx",
       "path": "setup-review.xlsx",
-      "purpose": "Primary machining setup verification output for the commissioning recipient."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.",
-        "The document must have readable figures and labels, with source or assumption notes where needed.",
-        "Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."
-      ],
-      "format": "pdf",
       "path": "first-article-plan.pdf",
-      "purpose": "Supporting, reviewable artifact for the machining setup verification commission."
+      "format": "pdf",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.",
-    "Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."
+  "assessed_artifacts": [
+    "setup-review.xlsx",
+    "first-article-plan.pdf"
   ],
-  "flexible_preferences": [],
-  "id": "v200-159",
-  "input_requirements": [
-    "One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.",
-    "Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.",
-    "A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "A cnc machinist is commissioned to review genuine setup/first-article footage against real part/program/tool/machine records and deliver an editable setup-risk review and practical first-article measurement plan.",
-  "occupation": "CNC machinist",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 2,
-  "video_count_min": 1,
-  "video_requirements": [
-    {
-      "decision_impact": "Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.",
-      "description": "Actual case-specific visible action, state, spatial or process comparisons needed for Machining setup and first-article review.",
-      "id": "case-observations"
-    }
-  ],
-  "workflow": "Machining setup and first-article review"
+  "excluded_artifacts": [],
+  "task_sha256": "2d43b5628295c708b23fd8b1b93acb35ba670d805fd762afd998fbf8e95067e5",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

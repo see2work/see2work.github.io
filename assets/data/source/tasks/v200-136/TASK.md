@@ -8,11 +8,11 @@ Your work is for Vocational welding instructor delivering concrete visible-techn
 
 - Assess actual timed torch/joint access, arc-travel and visible profile differences, distinguish the labeled work/travel-angle examples and give specific corrective technique feedback. Preserve the independent setup-reference context and actual source locators.
 - Separate observed shape/position/motion, creator technique/fusion claims, general guidance, future measurements and unknown. Do not infer actual angles/speed, coupon/setup continuity, internal fusion/strength, passed quality test or historical learner improvement.
-- Apply the actual2025 joint/process-dependent technique and setup scope, keep the2019/2021 sources separate and inspect the real other-family/aluminum comparison charts rather than transfer capabilities or UI parameters into an unknown actual WPS.
+- Apply the actual 2025 joint/process-dependent technique and setup scope, keep the2019/2021 sources separate and inspect the real other-family/aluminum comparison charts rather than transfer capabilities or UI parameters into an unknown actual WPS.
 - Provide the concrete editable three-trial supervised plan: actual source-based technique focus, one declared change/held conditions, setup-release responsibility, visible motion/profile checks and repeat/adjust/stop rule. Keep actual future measurements/results and approvals blank.
 - Deliver a readable feedback PDF with usable actual view/source notes and a genuinely editable consistent practice workbook. Render/read PDF and actually edit/save/reopen workbook; distinguish planned versus completed trials.
 
-Work offline in English. Public manufacturer demonstrations with deliberately captioned technique examples, not an actual learner record or independent quality qualification. Actual2025 manufacturer guide is explicitly adopted for bounded future teaching; actual WPS/setup and hidden weld quality are not established. Original English audio actually decoded and automatically analyzed; angle-source beyond-duration ASR tail rejected, no manually certified listening.
+Work offline in English. Public manufacturer demonstrations with deliberately captioned technique examples, not an actual learner record or independent quality qualification. Actual 2025 manufacturer guide is explicitly adopted for bounded future teaching; actual WPS/setup and hidden weld quality are not established. Use the original English audio. No verified transcript is supplied. Disregard any transcript text beyond the duration of the angle demonstration.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `skill-feedback.pdf`, `practice-plan.xlsx`.

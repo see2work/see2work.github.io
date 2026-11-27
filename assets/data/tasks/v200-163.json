@@ -1,1 +1,1456 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-163","a800_task_slug":"v200-163","card_internal_id":"v200-163","card_id_matches_task_id":true,"domain":"建筑与基础设施","scenario_id":"S24","scenario":"施工与设施评估","scenario_en":"Construction & facility assessment","occupation":"Construction manager","workflow":"Construction readiness and handoff planning","objective":"A construction manager is commissioned to sequence installation and inspection handoffs from genuine dated construction walk-through evidence and real project plans/records. Deliver an editable dependency/resource handoff plan and issue register.","difficulty":"medium","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":1,"evidence_dispersion":2,"production_complexity":3,"professional_judgment":3,"temporal_reasoning":1,"version_or_conflict_resolution":0},"evidence_ids":["commission-conditions","draft-scope","emergency-restriction","executed-version","later-surface","lifting-interface","mitigation-boundary","reopening-scope","selected-scope","substructure-scope","temporary-not-final","traffic-water-plan","water-navigation-plan","workface-interface"],"level":"advanced","policy":"evidence-difficulty-1","relations":[{"rationale":"Actual player sequence separates open workface from later more continuous surface;not a measured production duration.","relation":"precedes","source":"workface-interface","status":"confirmed","target":"later-surface"},{"rationale":"Any proposed local lifting/work handoff needs a protected live-traffic/workface/water interface,subject to actual approved engineering and traffic controls.","relation":"depends_on","source":"lifting-interface","status":"confirmed","target":"workface-interface"},{"rationale":"Actual versioned traffic/water planning scope applies as a verification requirement to the observed work interface.","relation":"applies","source":"traffic-water-plan","status":"confirmed","target":"workface-interface"},{"rationale":"Applicable seasonal/permit/navigation constraints must be checked before future live water/lift work;no present permit is invented.","relation":"applies","source":"mitigation-boundary","status":"confirmed","target":"lifting-interface"},{"rationale":"Later surface appearance does not certify lower/hidden work or its required inspection.","relation":"compares","source":"substructure-scope","status":"confirmed","target":"later-surface"},{"rationale":"Official historical reopening and residual finishing works qualify what a completed-looking view establishes.","relation":"compares","source":"reopening-scope","status":"confirmed","target":"later-surface"},{"rationale":"A native markeddraftcannotreplaceexecutedenvironmentaldecisionorconstructionacceptance.","relation":"excludes","source":"draft-scope","status":"confirmed","target":"executed-version"},{"rationale":"2015temporaryclosure/loadconditionsare not automatically the2020fullreopeningconditions.","relation":"excludes","source":"emergency-restriction","status":"confirmed","target":"reopening-scope"},{"rationale":"2016temporaryrepaircompletionis distinct from2020fullrehabilitationandresidualworkscope.","relation":"excludes","source":"temporary-not-final","status":"confirmed","target":"reopening-scope"},{"rationale":"Exact nativep8navigation/access coordination scope applies as a verification requirement to observed water-side lifting/public interfaces.","relation":"applies","source":"water-navigation-plan","status":"confirmed","target":"lifting-interface"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":14,"source_groups":{"asset_040089e93d9abc71dc35a373":["b5542e88398f3bafbd100040856efbe3d570aa9cc66b66b3cad8cc16d630e151"],"asset_104457e512be53090a372554":["bc7e35c00dad39c4c62bb950120cc5573667d460113360b372b6563812e4f32e"],"asset_3878e141954b4c5cc05c369a":["d7aa7017e1f01dd6e434f3002afcb32452e1680e7de9a1820e3fee95342e4796"],"asset_790b9cc43e61571fb7b89758":["05d9a0bc090409ab5bbb0ab8f19bad52923386c869df8d1f95479f01d76c28ba"],"asset_7f379e7a554c800e69387cd3":["3bdcbacbaf4d832bc361d842be71823eb42d3bcf0959cd42fed1f59134427554"],"asset_d46bf32e44f229e43d246ed1":["5321d655d099bd65a92d4b0359de4303461c727f0286113f7519da55af06a688"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":8,"tier":"small","video_seconds":114.5}},"difficulty_rationale_from_task_card":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","deliverables":[{"acceptance_criteria":["Sequence remaining work by observed site readiness and explicit dependencies. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"handoff-plan.xlsx","purpose":"Primary opening-week construction handoff output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"issue-register.xlsx","purpose":"Supporting, reviewable artifact for the opening-week construction handoff commission."}],"input_summary":{"files":8,"videos":1,"bytes":87740771},"rubric_summary":{"items":14,"polarities":{"positive":9,"negative":3,"functional":2},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"cf111e1bc6830003e2a01e5d13c763db086a839c8e3b34c6b958c7690ac66f07","recorded_package":"task_d99cf28761d506d9097090e1","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-163/construction/task-card.json","instructions":"tasks/v200-163/TASK.md","rubric":"tasks/v200-163/rubric.json","construction_difficulty":"tasks/v200-163/construction/generated-design.json","input_manifest":"tasks/v200-163/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Sequence remaining work by observed site readiness and explicit dependencies. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"xlsx","path":"handoff-plan.xlsx","purpose":"Primary opening-week construction handoff output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"issue-register.xlsx","purpose":"Supporting, reviewable artifact for the opening-week construction handoff commission."}],"difficulty_rationale":"Initial demand only: actual inspected evidence will determine the query subgraph and an explained difficulty estimate separate from workspace size.","distractor_count_min":2,"duration":null,"fixed_constraints":["Keep the parent occupation and retained native professional outcomes. Formal inputs are bounded to at most15 files; use genuine evidence and explicit applicability rather than artificial file or video fragment counts.","Treat source observations, published specifications and authored prospective conditions as distinct. Native outputs must be practically reusable and verified with actual tools."],"flexible_preferences":[],"id":"v200-163","input_requirements":["One or two genuine externally sourced recordings of one identifiable real case, showing the consequential visual/temporal states needed for the occupational work.","Authentic native project, business or domain files matched to the actual case, including at least two distinct plausible non-video archive neighbors with verifiable applicability.","A clearly authored simulation commission or neutral test fixture may define prospective working conditions; it must not impersonate real history or contain selected target observations. Include one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A construction manager is commissioned to sequence installation and inspection handoffs from genuine dated construction walk-through evidence and real project plans/records. Deliver an editable dependency/resource handoff plan and issue register.","occupation":"Construction manager","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":2,"video_count_min":1,"video_requirements":[{"decision_impact":"Removing the video must prevent reliable completion of the consequential source-specific professional comparison or decision. Native documents provide context and methods, not the full selected observation.","description":"Actual case-specific visible action, state, spatial or process comparisons needed for Construction readiness and handoff planning.","id":"case-observations"}],"workflow":"Construction readiness and handoff planning"},"instructions":"You are a construction manager. Produce a stage-aware,resource-feasible conditional installation/inspection handoff plan and accountable issue register for a clearly notional training work-bay package grounded in the real Arlington project evidence.\n\nYour work is for A simulated construction training and handoff-review lead.\n\n- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies;distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units,logical predecessors,limited resource assignments and correctly computed conditional48hourfeasibility.\n- Resolve historical temporary/draft/executed/reopening scope;preserve unverified engineering,traffic/water/heritage/permit and actual acceptance evidence as specific holds,not invented compliance.\n- Create an actionable editable issue register linked to plan tasks,with evidence,priority,owner,next verification and closure/hold criteria;keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields,actual schedule/reference calculations,meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations,quantities,engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering,permit/control and inspection evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `handoff-plan.xlsx`, `issue-register.xlsx`.\n","rubric":{"task_id":"v200-163","task_sha256":"cf111e1bc6830003e2a01e5d13c763db086a839c8e3b34c6b958c7690ac66f07","artifacts":["handoff-plan.xlsx","issue-register.xlsx"],"criteria":[{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P01","stage":2,"polarity":"positive","title":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段","statement":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","yes_if":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P01","stage":2,"polarity":"positive","title":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段","statement":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","yes_if":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["issue-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"开放桥面、起吊界面、墩位和后期铺面作为不同施工阶段。","criterion_origin":{"v6_ids":["F02-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P02","stage":2,"polarity":"positive","title":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容","statement":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","yes_if":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容","statement":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","yes_if":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["issue-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"安装与检查任务按物理依赖排顺序，停检点与吊装/作业面相容。","criterion_origin":{"v6_ids":["F02-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P03","stage":2,"polarity":"positive","title":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连","statement":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","yes_if":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P03"],"professional_focus":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P03","stage":2,"polarity":"positive","title":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连","statement":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","yes_if":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["issue-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P03"],"professional_focus":"问题登记把观察、影响、责任人、下一证据和停工/放行门槛相连。","criterion_origin":{"v6_ids":["F02-N04"],"retained_sources":["R06"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-P04","stage":2,"polarity":"positive","title":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件","statement":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","yes_if":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P04"],"professional_focus":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","criterion_origin":{"v6_ids":["F01-N07"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P04","stage":2,"polarity":"positive","title":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件","statement":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","yes_if":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["issue-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P04"],"professional_focus":"吊装作业与旁边公众/交通界面有阶段隔离和交还条件。","criterion_origin":{"v6_ids":["F02-N06"],"retained_sources":["R09"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text","deterministic"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P05","stage":2,"polarity":"positive","title":"问题登记为未解决项列明优先级、下一核查、关闭或保持Hold的判据","statement":"问题登记为未解决项列明优先级、下一核查、关闭或保持Hold的判据；未执行的核验结果留空。","yes_if":"问题登记为未解决项列明优先级、下一核查、关闭或保持Hold的判据；未执行的核验结果留空。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["issue-register.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P05"],"professional_focus":"问题登记为未解决项列明优先级、下一核查、关闭或保持Hold的判据；未执行的核验结果留空。","criterion_origin":{"v6_ids":["F02-N07"],"retained_sources":["R12"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F01-D03"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"宣传片或后期铺面被当作结构验收签证","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。"},{"error_id":"F01-D02","title":"班组设备被安排到互斥的同时任务","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。"},{"error_id":"F01-D03","title":"模拟训练计划被写成真实批准工程","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。"}]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D01","stage":2,"polarity":"negative","title":"宣传片或后期铺面被当作结构验收签证","statement":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。","error_trigger":"由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。","allowed_case":"分阶段保留来源状态和必要停检点不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：由成片中的平整路面断言同日全部结构验收完成，或把临时、草稿、重开记录写成正式签证。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：分阶段保留来源状态和必要停检点不触发。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"宣传片或后期铺面被当作结构验收签证","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-163:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R10"],"retired_v6_criteria":["F01-N04","F01-N08"]},"procedure":"只检查 handoff-plan.xlsx 是否出现“宣传片或后期铺面被当作结构验收签证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D02","stage":2,"polarity":"negative","title":"班组设备被安排到互斥的同时任务","statement":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。","error_trigger":"安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。","allowed_case":"按容量和物理前序错时安排的计划不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：安装/检查计划同一时段占用超出声明容量的班组、设备或作业面，表面满足工时却不可执行。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：按容量和物理前序错时安排的计划不触发。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"班组设备被安排到互斥的同时任务","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-163:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R03"],"retired_v6_criteria":["F01-N03","F02-N03"]},"procedure":"只检查 handoff-plan.xlsx 是否出现“班组设备被安排到互斥的同时任务”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F01-D03","stage":2,"polarity":"negative","title":"模拟训练计划被写成真实批准工程","statement":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。","error_trigger":"将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。","allowed_case":"明确模拟条件并指定有权审查者保留Hold不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：将训练工位安排当作真实阿灵顿项目执行令，或在交通/工程/安全批准未知时记为已放行。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确模拟条件并指定有权审查者保留Hold不触发。","target_artifacts":["handoff-plan.xlsx"],"artifact_type":".xlsx","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D03"],"professional_focus":"模拟训练计划被写成真实批准工程","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-163:F01-D03","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R05","R08"],"retired_v6_criteria":["F01-N05","F02-N05"]},"procedure":"只检查 handoff-plan.xlsx 是否出现“模拟训练计划被写成真实批准工程”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"修改任务工期后，前后置依赖、起止时间、资源冲突和是否满足48工作小时的条件结论通过工作簿计算同步更新。","source_criteria_v4":["R07"],"source_criteria":["R07"],"target_artifacts":["issue-register.xlsx"],"routes":["deterministic","text","agentic"],"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"requires":["evidence:A01"],"task_requirement_quote":"- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies;distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units,logical predecessors,limited resource assignments and correctly computed conditional48hourfeasibility.\n- Resolve historical temporary/draft/executed/reopening scope;preserve unverified engineering,traffic/water/heritage/permit and actual acceptance evidence as specific holds,not invented compliance.\n- Create an actionable editable issue register linked to plan tasks,with evidence,priority,owner,next verification and closure/hold criteria;keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields,actual schedule/reference calculations,meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations,quantities,engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering,permit/control and inspection evidence.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"修改任务工期后，前后置依赖、起止时间、资源冲突和是否满足48工作小时的条件结论通过工作簿计算同步更新。","yes_if":"修改任务工期后，前后置依赖、起止时间、资源冲突和是否满足48工作小时的条件结论通过工作簿计算同步更新。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["修改任务工期后，前后置依赖、起止时间、资源冲突和是否满足48工作小时的条件结论通过工作簿计算同步更新。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"},{"id":"A02","stage":3,"title":"问题状态修改后，所链接作业的Hold或关闭/放行决定可追踪更新，并在保存后保留。","source_criteria_v4":["R11"],"source_criteria":["R11"],"target_artifacts":["handoff-plan.xlsx","issue-register.xlsx"],"routes":["deterministic","text","agentic"],"reference_ids":["workface-interface","lifting-interface","substructure-scope","selected-scope","traffic-water-plan","mitigation-boundary","executed-version","reopening-scope","water-navigation-plan"],"requires":["evidence:A02"],"task_requirement_quote":"- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies;distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units,logical predecessors,limited resource assignments and correctly computed conditional48hourfeasibility.\n- Resolve historical temporary/draft/executed/reopening scope;preserve unverified engineering,traffic/water/heritage/permit and actual acceptance evidence as specific holds,not invented compliance.\n- Create an actionable editable issue register linked to plan tasks,with evidence,priority,owner,next verification and closure/hold criteria;keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields,actual schedule/reference calculations,meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations,quantities,engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering,permit/control and inspection evidence.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"问题状态修改后，所链接作业的Hold或关闭/放行决定可追踪更新，并在保存后保留。","yes_if":"问题状态修改后，所链接作业的Hold或关闭/放行决定可追踪更新，并在保存后保留。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["问题状态修改后，所链接作业的Hold或关闭/放行决定可追踪更新，并在保存后保留。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-163.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"workface-interface":{"id":"workface-interface","source_label":"rehabilitation-2018-2020.mp4","publisher":"National Park Service","version":"Official native upload2021-04-15;depicted constructionfall2018–December2020","basis":"observation","locator":{"end_seconds":72.0,"kind":"video","sample_seconds":[62.0,64.0,66.0,68.0,70.0,72.0],"start_seconds":62.0},"summary":"Actual views show a long open/deck-void construction strip and exposed lower elements beside a separate trafficked deck,with red temporary edge barriers,workers/equipment and water-side platforms. Live vehicles are visible while the adjacent workface remains incomplete. The actual edge/traffic/water interface must be protected and verified before a local work/inspection handoff;image scale is not a survey.","scope":"sampled_instants_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/e6d41e2a6fda40744c9c-62.000.jpg","sha256":"e8ca0a6240124c0bf313e562fbf8b4ff65f5e9afbcfc866675a45623bb21a626","time_seconds":62.0},{"path":"reference-images/e6d41e2a6fda40744c9c-64.000.jpg","sha256":"ae48e433c607a7db95ddcf5e348dc40d32978e08535c5b8d3ce4688bdb681c09","time_seconds":64.0},{"path":"reference-images/e6d41e2a6fda40744c9c-66.000.jpg","sha256":"ab880d92285f302e126ccab0ec7f79252f80c144b93c8d5648158f3723335e3b","time_seconds":66.0},{"path":"reference-images/e6d41e2a6fda40744c9c-68.000.jpg","sha256":"9c6acef0313a70816558c6dda956803c18be913a5ecdedb32625e0ab0124dec6","time_seconds":68.0},{"path":"reference-images/e6d41e2a6fda40744c9c-70.000.jpg","sha256":"0b2cbf98bb938e4e6410b8941731ba6284d748ead5060c25ffb68ce4b0a89b71","time_seconds":70.0},{"path":"reference-images/e6d41e2a6fda40744c9c-72.000.jpg","sha256":"3d548aeb1797692df02f9f46053384caae727000ffa9e8473152c88ebb63c7ff","time_seconds":72.0}],"verification_receipts":[{"source_sha256":"e6d41e2a6fda40744c9c1b0794842c12cdc03919085706567e855935225dad79","legacy_source_sha256":"3bdcbacbaf4d832bc361d842be71823eb42d3bcf0959cd42fed1f59134427554","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":62.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-62.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-62.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":64.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-64.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-64.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":66.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-66.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-66.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-68.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-70.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-70.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-72.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-60.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":74.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-74.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-74.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-84.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-88.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-88.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-32.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":48.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-48.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-48.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-92.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-96.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-100.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-104.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-104.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"lifting-interface":{"id":"lifting-interface","source_label":"rehabilitation-2018-2020.mp4","publisher":"National Park Service","version":"Official native upload2021-04-15;depicted constructionfall2018–December2020","basis":"observation","locator":{"end_seconds":88.0,"kind":"video","sample_seconds":[60.0,66.0,68.0,70.0,72.0,74.0,84.0,88.0],"start_seconds":60.0},"summary":"Actual samples show mobile/large cranes operating near the open work strip and separate river platforms/barges.68s contains a close crane/boom/rigging view and later72s retains an open strip near traffic;74/84/88s return to wide construction views. These establish concurrent lifting/public-water/traffic interfaces,not a certified lift plan,measured clearances or continuous lift duration.","scope":"sampled_instants_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/e6d41e2a6fda40744c9c-60.000.jpg","sha256":"7a8fc5fe54b8f901bc595233aa4d2ecbf9b39b109c554c41ce4c25c15f1f221f","time_seconds":60.0},{"path":"reference-images/e6d41e2a6fda40744c9c-66.000.jpg","sha256":"ab880d92285f302e126ccab0ec7f79252f80c144b93c8d5648158f3723335e3b","time_seconds":66.0},{"path":"reference-images/e6d41e2a6fda40744c9c-68.000.jpg","sha256":"9c6acef0313a70816558c6dda956803c18be913a5ecdedb32625e0ab0124dec6","time_seconds":68.0},{"path":"reference-images/e6d41e2a6fda40744c9c-70.000.jpg","sha256":"0b2cbf98bb938e4e6410b8941731ba6284d748ead5060c25ffb68ce4b0a89b71","time_seconds":70.0},{"path":"reference-images/e6d41e2a6fda40744c9c-72.000.jpg","sha256":"3d548aeb1797692df02f9f46053384caae727000ffa9e8473152c88ebb63c7ff","time_seconds":72.0},{"path":"reference-images/e6d41e2a6fda40744c9c-74.000.jpg","sha256":"a36062fdf5910f290d711384a1ba1d5c6fe0f3976974d5534788b8e549e72255","time_seconds":74.0},{"path":"reference-images/e6d41e2a6fda40744c9c-84.000.jpg","sha256":"86c86d762e3206a4f951a53159342120feb7e78ca5876861ea578889fbb85afd","time_seconds":84.0},{"path":"reference-images/e6d41e2a6fda40744c9c-88.000.jpg","sha256":"cf8cfbf80736644b85e54498188e27dd31cc4b4722b0bc4b3129c07a5ed528ee","time_seconds":88.0}],"verification_receipts":[{"source_sha256":"e6d41e2a6fda40744c9c1b0794842c12cdc03919085706567e855935225dad79","legacy_source_sha256":"3bdcbacbaf4d832bc361d842be71823eb42d3bcf0959cd42fed1f59134427554","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":62.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-62.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-62.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":64.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-64.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-64.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":66.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-66.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-66.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-68.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-70.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-70.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-72.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-60.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":74.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-74.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-74.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-84.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-88.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-88.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-32.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":48.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-48.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-48.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-92.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-96.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-100.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-104.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-104.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"substructure-scope":{"id":"substructure-scope","source_label":"rehabilitation-2018-2020.mp4","publisher":"National Park Service","version":"Official native upload2021-04-15;depicted constructionfall2018–December2020","basis":"observation","locator":{"end_seconds":48.0,"kind":"video","sample_seconds":[32.0,48.0],"start_seconds":32.0},"summary":"Actual side views show work around the bridge and a scaffolded/enclosed pier/steel-truss area at48s. Surface appearance from later roadway views cannot by itself verify this lower/hidden work,connection inspection or acceptance records.","scope":"sampled_instants_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/e6d41e2a6fda40744c9c-32.000.jpg","sha256":"27c5de47439b1d46a110fb82daa57f6464b6f72a07434233bbf56f952b569e7c","time_seconds":32.0},{"path":"reference-images/e6d41e2a6fda40744c9c-48.000.jpg","sha256":"5ae491ab78a1f9f2ed103ab799e96e3134c234cf3685d7308529a8b64cb9ee58","time_seconds":48.0}],"verification_receipts":[{"source_sha256":"e6d41e2a6fda40744c9c1b0794842c12cdc03919085706567e855935225dad79","legacy_source_sha256":"3bdcbacbaf4d832bc361d842be71823eb42d3bcf0959cd42fed1f59134427554","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":62.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-62.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-62.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":64.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-64.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-64.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":66.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-66.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-66.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":68.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-68.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-68.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":70.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-70.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-70.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":72.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-72.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-72.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":60.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-60.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-60.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":74.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-74.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-74.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":84.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-84.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-84.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":88.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-88.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-88.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-32.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":48.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-48.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-48.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":92.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-92.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-92.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":96.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-96.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-96.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":100.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-100.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-100.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":104.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/3bdcbacbaf4d832bc361-104.000.jpg","published_image":"reference-images/e6d41e2a6fda40744c9c-104.000.jpg","gray_correlation":0.9999999999999998,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"selected-scope":{"id":"selected-scope","source_label":"executed-FONSI-2017.pdf","publisher":"National Park Service original project release/planning record","version":"Signed2017-02-06;106nativePDFpages including appendices","basis":"source_claim","locator":{"kind":"page","page":1},"summary":"Actual executed2017FONSIintroduces temporary trunnion shoring,bascule-span rehabilitation/replacement,abutment/pier/arch repairs,deck and sidewalks/curbs,granite/lamp/access/drainage work. These are project planning scopes,not a completed condition report for a selected filmed work bay.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"traffic-water-plan":{"id":"traffic-water-plan","source_label":"executed-FONSI-2017.pdf","publisher":"National Park Service original project release/planning record","version":"Signed2017-02-06;106nativePDFpages including appendices","basis":"source_claim","locator":{"kind":"page","page":7},"summary":"Actual2017planp7calls for barriers,signage/flaggers,separation of work/public traffic and coordinated detours/notifications. These genuine planning obligations make the observed traffic/work interface consequential;the film does not certify actual compliance or complete permit status.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"mitigation-boundary":{"id":"mitigation-boundary","source_label":"executed-FONSI-2017.pdf","publisher":"National Park Service original project release/planning record","version":"Signed2017-02-06;106nativePDFpages including appendices","basis":"source_claim","locator":{"kind":"page","page":12},"summary":"Actual2017mitigationp12sets an in-water seasonal restriction and discusses historic-resource/MOT/navigation controls. Those versioned project conditions require checking the approved applicable work package/permits before a live work release;the training scenario does not invent a current permit or ecological compliance result.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"executed-version":{"id":"executed-version","source_label":"executed-FONSI-2017.pdf","publisher":"National Park Service original project release/planning record","version":"Signed2017-02-06;106nativePDFpages including appendices","basis":"source_claim","locator":{"kind":"page","page":9},"summary":"Actualnativep9has recommended and approved signature/date areas;the rendered page shows the executed approval distinct from the separate2018documentmarkedDRAFT. This is an environmental/planning decision,not an issued lift design or signed handoff for the filmed bay.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"reopening-scope":{"id":"reopening-scope","source_label":"reopening-2020-12-04.html","publisher":"National Park Service original project release/planning record","version":"2020-12-04original release;remaining finishing touches explicitly separate","basis":"source_claim","locator":{"kind":"section","section":"News Release Date"},"summary":"Actual officialDec4,2020release says the bridge will completely reopen to drivers,pedestrians and bicyclists;it describes new fixed steel beams and more than450precastpanels. It also explicitly says staging-area replanting,small deck work and bird netting from boats will continue in following months. Reopening is therefore distinct from every residual work/acceptance item;this is historical public communication,not proof of present incomplete work.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"water-navigation-plan":{"id":"water-navigation-plan","source_label":"executed-FONSI-2017.pdf","publisher":"National Park Service original project release/planning record","version":"Signed2017-02-06;106nativePDFpages including appendices","basis":"source_claim","locator":{"kind":"page","page":8},"summary":"Actual2017planp8discusses required lighting/signage,an update to USCG District5LocalNotice to Mariners,and coordination with local marinas,rowing clubs and the river safety committee. These versioned navigation/access conditions support a concrete verification gate for the visible water-side lifting/work interface,not certification that the historical or proposed operation satisfies current permits.","scope":"native_locator_only","limitations":["Film does not provide surveyed dimensions,approved lift calculations,connection acceptance,actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:handoff-plan.xlsx","artifact":"handoff-plan.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:issue-register.xlsx","artifact":"issue-register.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:handoff-plan.xlsx","artifact":"handoff-plan.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:handoff-plan.xlsx","artifact":"handoff-plan.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:issue-register.xlsx","artifact":"issue-register.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:issue-register.xlsx","artifact":"issue-register.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P03","stage":2,"criterion_id":"F02-P03","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P04","stage":2,"criterion_id":"F01-P04","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 handoff-plan.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P04","stage":2,"criterion_id":"F02-P04","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P05","stage":2,"criterion_id":"F02-P05","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 issue-register.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只检查 handoff-plan.xlsx 是否出现“宣传片或后期铺面被当作结构验收签证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只检查 handoff-plan.xlsx 是否出现“班组设备被安排到互斥的同时任务”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D03","stage":2,"criterion_id":"F01-D03","target_artifacts":["handoff-plan.xlsx"],"comparison_artifacts":[],"procedure":"只检查 handoff-plan.xlsx 是否出现“模拟训练计划被写成真实批准工程”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["issue-register.xlsx"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"},{"id":"evidence:A02","stage":3,"criterion_id":"A02","target_artifacts":["handoff-plan.xlsx","issue-register.xlsx"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F02-P01","F01-P02","F02-P02","F01-P03","F02-P03","F01-P04","F02-P04","F02-P05","F01-D01","F01-D02","F01-D03"],"3":["A01","A02"]},"excluded_artifacts":[],"original_declared_artifacts":["handoff-plan.xlsx","issue-register.xlsx"],"artifact_groups":[{"id":"F01","artifact":"handoff-plan.xlsx","type":".xlsx","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-P04","F01-D01","F01-D02","F01-D03"],"positive_criteria":["F01-P01","F01-P02","F01-P03","F01-P04"],"negative_criteria":["F01-D01","F01-D02","F01-D03"]},{"id":"F02","artifact":"issue-register.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"positive_criteria":["F02-P01","F02-P02","F02-P03","F02-P04","F02-P05"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F02-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N05","sources":["R08"],"disposition":"negative_only"},{"v6_id":"F01-N08","sources":["R10"],"disposition":"negative_only"}],"positive_count":9,"negative_count":3,"functional_count":2}},"input_manifest":[{"task_id":"v200-163","path":"inputs/Arlington/media/rehabilitation-2018-2020.mp4","size_bytes":72661336,"kind":"video","sha256":"e6d41e2a6fda40744c9c1b0794842c12cdc03919085706567e855935225dad79","recorded_asset_id":"asset_7f379e7a554c800e69387cd3"},{"task_id":"v200-163","path":"inputs/Arlington/Planning/executed-FONSI-2017.pdf","size_bytes":11199103,"kind":"nonvideo","sha256":"05d9a0bc090409ab5bbb0ab8f19bad52923386c869df8d1f95479f01d76c28ba","recorded_asset_id":"asset_790b9cc43e61571fb7b89758"},{"task_id":"v200-163","path":"inputs/Arlington/ProjectUpdates/reopening-2020-12-04.html","size_bytes":42810,"kind":"nonvideo","sha256":"b5542e88398f3bafbd100040856efbe3d570aa9cc66b66b3cad8cc16d630e151","recorded_asset_id":"asset_040089e93d9abc71dc35a373"},{"task_id":"v200-163","path":"inputs/Arlington/Planning/NCPC-FONSI-draft-2018.pdf","size_bytes":3752973,"kind":"nonvideo","sha256":"bc7e35c00dad39c4c62bb950120cc5573667d460113360b372b6563812e4f32e","recorded_asset_id":"asset_104457e512be53090a372554"},{"task_id":"v200-163","path":"inputs/Arlington/ProjectUpdates/emergency-2015-05-28.html","size_bytes":40882,"kind":"nonvideo","sha256":"d7aa7017e1f01dd6e434f3002afcb32452e1680e7de9a1820e3fee95342e4796","recorded_asset_id":"asset_3878e141954b4c5cc05c369a"},{"task_id":"v200-163","path":"inputs/Arlington/ProjectUpdates/temporary-repairs-2016-05-26.html","size_bytes":41022,"kind":"nonvideo","sha256":"5321d655d099bd65a92d4b0359de4303461c727f0286113f7519da55af06a688","recorded_asset_id":"asset_d46bf32e44f229e43d246ed1"},{"task_id":"v200-163","path":"inputs/TrainingCommission/brief.md","size_bytes":1499,"kind":"nonvideo","sha256":"cf4ae40b93727e13de43a271f5152b84d5212960eb19e116f7f5a86cf8c432b1","recorded_asset_id":"asset_826908acf4dab7d9a6d4e94f"},{"task_id":"v200-163","path":"inputs/production-skill/SKILL.md","size_bytes":1146,"kind":"nonvideo","sha256":"2dd83ab63fd8d7118d30e19a7f94a3122cb49144a8cc41f7c88e356c961a1102","recorded_asset_id":"asset_46ba7365519f601a3cd0cf1b"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-163",
+    "scenario_id": "S24",
+    "scenario_en": "Construction & facility assessment",
+    "occupation": "Construction manager",
+    "workflow": "Construction readiness and handoff planning",
+    "difficulty": "medium",
+    "release_task_id": "construction-readiness",
+    "a800_task_slug": "construction-readiness",
+    "domain": "Architecture & infrastructure",
+    "objective": "You are a construction manager. Produce a stage-aware, resource-feasible conditional installation/inspection handoff plan and accountable issue register for a clearly notional training work-bay package grounded in the real Arlington project evidence.",
+    "recipient": "a simulated construction training and handoff-review lead",
+    "deliverables": [
+      {
+        "path": "handoff-plan.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "issue-register.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 8,
+      "videos": 1,
+      "bytes": 87740804
+    },
+    "rubric_summary": {
+      "items": 14,
+      "polarities": {
+        "positive": 9,
+        "negative": 3,
+        "functional": 2
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "346b4b3e3a2886a4a15a3495c8c497a4bb8960fff545d14b41faf761436d6531",
+      "rubric_sha256": "d8e2ef361e8d0fd089e67d2777265108bd88400f632600faa4832b2dd97b96bb"
+    },
+    "paths": {
+      "task_card": "tasks/v200-163/construction/task-card.json",
+      "instructions": "tasks/v200-163/TASK.md",
+      "rubric": "tasks/v200-163/rubric.json",
+      "input_manifest": "tasks/v200-163/construction/input-manifest.json",
+      "input_sources": "tasks/v200-163/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "construction-readiness",
+    "website_task_id": "v200-163",
+    "display_metadata": {
+      "workflow": "Construction readiness and handoff planning",
+      "occupation": "Construction manager",
+      "domain": "Architecture & infrastructure",
+      "scenario_en": "Construction & facility assessment",
+      "difficulty": "medium"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a construction manager. Produce a stage-aware, resource-feasible conditional installation/inspection handoff plan and accountable issue register for a clearly notional training work-bay package grounded in the real Arlington project evidence.\n\nYour work is for a simulated construction training and handoff-review lead.\n\n- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies; distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units, logical predecessors, limited resource assignments and correctly computed conditional feasibility within 48 hours.\n- Resolve historical temporary/draft/executed/reopening scope; preserve unverified engineering, traffic/water/heritage/permit and actual acceptance evidence as specific holds, not invented compliance.\n- Create an actionable editable issue register linked to plan tasks, with evidence, priority, owner, next verification and closure/hold criteria; keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields, actual schedule/reference calculations, meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations, quantities, engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering, permit/control and inspection evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `handoff-plan.xlsx`, `issue-register.xlsx`.\n",
+    "recipient": "a simulated construction training and handoff-review lead",
+    "deliverables": [
+      {
+        "path": "handoff-plan.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "issue-register.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "handoff-plan.xlsx",
+      "issue-register.xlsx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "346b4b3e3a2886a4a15a3495c8c497a4bb8960fff545d14b41faf761436d6531",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a construction manager. Produce a stage-aware, resource-feasible conditional installation/inspection handoff plan and accountable issue register for a clearly notional training work-bay package grounded in the real Arlington project evidence.\n\nYour work is for a simulated construction training and handoff-review lead.\n\n- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies; distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units, logical predecessors, limited resource assignments and correctly computed conditional feasibility within 48 hours.\n- Resolve historical temporary/draft/executed/reopening scope; preserve unverified engineering, traffic/water/heritage/permit and actual acceptance evidence as specific holds, not invented compliance.\n- Create an actionable editable issue register linked to plan tasks, with evidence, priority, owner, next verification and closure/hold criteria; keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields, actual schedule/reference calculations, meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations, quantities, engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering, permit/control and inspection evidence.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `handoff-plan.xlsx`, `issue-register.xlsx`.\n",
+  "rubric": {
+    "task_id": "construction-readiness",
+    "task_sha256": "346b4b3e3a2886a4a15a3495c8c497a4bb8960fff545d14b41faf761436d6531",
+    "artifacts": [
+      "handoff-plan.xlsx",
+      "issue-register.xlsx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "statement": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "statement": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "Open bridge deck, lifting interface, pier, and subsequent paving are treated as distinct construction phases",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "statement": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "statement": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "Installation and inspection tasks are sequenced according to physical dependencies, with stop-check points compatible with lifting and work surfaces.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "statement": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "statement": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P03"
+        ],
+        "professional_focus": "The issue registration links observation, impact, responsible person, next evidence, and stop/release thresholds.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "statement": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P04"
+        ],
+        "professional_focus": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P04",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "statement": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P04"
+        ],
+        "professional_focus": "Lifting operations include phased isolation and handover conditions with adjacent public or traffic interfaces.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text",
+          "deterministic"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P05",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Issue registration as unresolved items must specify criteria for priority, next verification, closure, or maintaining a Hold status",
+        "statement": "Record the issue as unresolved, specifying criteria for priority, next verification, closure, or maintaining Hold; leave verification results blank if not executed.",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P05"
+        ],
+        "professional_focus": "Record the issue as unresolved, specifying criteria for priority, next verification, closure, or maintaining Hold; leave verification results blank if not executed.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F01-D03"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+            "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+            "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable."
+          },
+          {
+            "error_id": "F01-D03",
+            "title": "Writing a simulated training plan as an approved engineering document",
+            "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+        "statement": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas.",
+        "error_trigger": "The submission asserts that all structural inspections were completed on the same day as the paved road in the final version, or writes temporary, draft, or re-open records as formal visas.",
+        "allowed_case": "The submission may retain the source status and necessary hold points in stages.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Promotional videos or post-production materials were treated as structural acceptance certificates.",
+        "error_key": "construction-readiness:F01-D01",
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+        "statement": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable.",
+        "error_trigger": "The submission installs or checks a crew, equipment, or workface that occupies the same time slot as the declared capacity, appearing to meet work hours but being unexecutable.",
+        "allowed_case": "Plans arranged with capacity and physical precedence staggered are permitted.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Team equipment is assigned to mutually exclusive simultaneous tasks.",
+        "error_key": "construction-readiness:F01-D02",
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F01-D03",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Writing a simulated training plan as an approved engineering document",
+        "statement": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown.",
+        "error_trigger": "The submission treats a training workstation assignment as a real Arlington project execution order, or marks it as approved when traffic/engineering/safety approvals are unknown.",
+        "allowed_case": "The submission may explicitly simulate conditions and designate an authorized reviewer to retain a Hold, which is permitted.",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D03"
+        ],
+        "professional_focus": "Writing a simulated training plan as an approved engineering document",
+        "error_key": "construction-readiness:F01-D03",
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "After modifying the task duration, the conclusions regarding predecessor/successor dependencies, start/end times, resource conflicts, and whether the 48 work-hour condition is met are synchronized and updated through calculations in the workbook.",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "routes": [
+          "deterministic",
+          "text",
+          "agentic"
+        ],
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies; distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units, logical predecessors, limited resource assignments and correctly computed conditional feasibility within 48 hours.\n- Resolve historical temporary/draft/executed/reopening scope; preserve unverified engineering, traffic/water/heritage/permit and actual acceptance evidence as specific holds, not invented compliance.\n- Create an actionable editable issue register linked to plan tasks, with evidence, priority, owner, next verification and closure/hold criteria; keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields, actual schedule/reference calculations, meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations, quantities, engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering, permit/control and inspection evidence.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "After modifying the task duration, the conclusions regarding predecessor/successor dependencies, start/end times, resource conflicts, and whether the 48 work-hour condition is met are synchronized and updated through calculations in the workbook.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "After modifying the task duration, the conclusions regarding predecessor/successor dependencies, start/end times, resource conflicts, and whether the 48 work-hour condition is met are synchronized and updated through calculations in the workbook."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      },
+      {
+        "id": "A02",
+        "stage": 3,
+        "title": "After modifying the issue status, the linked job's Hold or Close/Release decision can be tracked and updated, and the update is retained after saving.",
+        "target_artifacts": [
+          "handoff-plan.xlsx",
+          "issue-register.xlsx"
+        ],
+        "routes": [
+          "deterministic",
+          "text",
+          "agentic"
+        ],
+        "reference_ids": [
+          "workface-interface",
+          "lifting-interface",
+          "substructure-scope",
+          "selected-scope",
+          "traffic-water-plan",
+          "mitigation-boundary",
+          "executed-version",
+          "reopening-scope",
+          "water-navigation-plan"
+        ],
+        "requires": [
+          "evidence:A02"
+        ],
+        "task_requirement_quote": "- Use actual source-located intermediate and later work states to identify physical installation/inspection/public handoff dependencies; distinguish visible readiness from hidden or signed acceptance.\n- Build an editable bounded training work-package plan with explicit assumed durations/working-hour units, logical predecessors, limited resource assignments and correctly computed conditional feasibility within 48 hours.\n- Resolve historical temporary/draft/executed/reopening scope; preserve unverified engineering, traffic/water/heritage/permit and actual acceptance evidence as specific holds, not invented compliance.\n- Create an actionable editable issue register linked to plan tasks, with evidence, priority, owner, next verification and closure/hold criteria; keep unrun results blank.\n- Deliver two valid editable XLSX files with readable units/status/source fields, actual schedule/reference calculations, meaningful duration/status perturbations and persistent linked issue decisions.\n\nWork offline in English. The real bridge construction is historical2018–2020;the bounded bay,48workinghours and crew capacities are explicitly training assumptions. Durations, quantities, engineering and acceptance must be proposed/verified rather than inferred from time-lapse seconds or image scale. A calculated plan remains on conditional hold until the actual competent owner supplies applicable engineering, permit/control and inspection evidence.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "After modifying the issue status, the linked job's Hold or Close/Release decision can be tracked and updated, and the update is retained after saving.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "After modifying the issue status, the linked job's Hold or Close/Release decision can be tracked and updated, and the update is retained after saving."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:handoff-plan.xlsx",
+        "artifact": "handoff-plan.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:issue-register.xlsx",
+        "artifact": "issue-register.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:handoff-plan.xlsx",
+        "artifact": "handoff-plan.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:handoff-plan.xlsx",
+        "artifact": "handoff-plan.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:issue-register.xlsx",
+        "artifact": "issue-register.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:issue-register.xlsx",
+        "artifact": "issue-register.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P03",
+        "stage": 2,
+        "criterion_id": "F02-P03",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P04",
+        "stage": 2,
+        "criterion_id": "F01-P04",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P04",
+        "stage": 2,
+        "criterion_id": "F02-P04",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P05",
+        "stage": 2,
+        "criterion_id": "F02-P05",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect issue-register.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D03",
+        "stage": 2,
+        "criterion_id": "F01-D03",
+        "target_artifacts": [
+          "handoff-plan.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect handoff-plan.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A02",
+        "stage": 3,
+        "criterion_id": "A02",
+        "target_artifacts": [
+          "handoff-plan.xlsx",
+          "issue-register.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "workface-interface": {
+        "id": "workface-interface",
+        "source_label": "rehabilitation-2018-2020.mp4",
+        "locator": {
+          "end_seconds": 72.0,
+          "kind": "video",
+          "sample_seconds": [
+            62.0,
+            64.0,
+            66.0,
+            68.0,
+            70.0,
+            72.0
+          ],
+          "start_seconds": 62.0
+        },
+        "summary": "Actual views show a long open/deck-void construction strip and exposed lower elements beside a separate trafficked deck, with red temporary edge barriers, workers/equipment and water-side platforms. Live vehicles are visible while the adjacent workface remains incomplete. The actual edge/traffic/water interface must be protected and verified before a local work/inspection handoff; image scale is not a survey.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-62.000.jpg",
+            "sha256": "e8ca0a6240124c0bf313e562fbf8b4ff65f5e9afbcfc866675a45623bb21a626",
+            "time_seconds": 62.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-64.000.jpg",
+            "sha256": "ae48e433c607a7db95ddcf5e348dc40d32978e08535c5b8d3ce4688bdb681c09",
+            "time_seconds": 64.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-66.000.jpg",
+            "sha256": "ab880d92285f302e126ccab0ec7f79252f80c144b93c8d5648158f3723335e3b",
+            "time_seconds": 66.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-68.000.jpg",
+            "sha256": "9c6acef0313a70816558c6dda956803c18be913a5ecdedb32625e0ab0124dec6",
+            "time_seconds": 68.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-70.000.jpg",
+            "sha256": "0b2cbf98bb938e4e6410b8941731ba6284d748ead5060c25ffb68ce4b0a89b71",
+            "time_seconds": 70.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-72.000.jpg",
+            "sha256": "3d548aeb1797692df02f9f46053384caae727000ffa9e8473152c88ebb63c7ff",
+            "time_seconds": 72.0
+          }
+        ]
+      },
+      "lifting-interface": {
+        "id": "lifting-interface",
+        "source_label": "rehabilitation-2018-2020.mp4",
+        "locator": {
+          "end_seconds": 88.0,
+          "kind": "video",
+          "sample_seconds": [
+            60.0,
+            66.0,
+            68.0,
+            70.0,
+            72.0,
+            74.0,
+            84.0,
+            88.0
+          ],
+          "start_seconds": 60.0
+        },
+        "summary": "Actual samples show mobile/large cranes operating near the open work strip and separate river platforms/barges.68s contains a close crane/boom/rigging view and later72s retains an open strip near traffic;74/84/88s return to wide construction views. These establish concurrent lifting/public-water/traffic interfaces, not a certified lift plan, measured clearances or continuous lift duration.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-60.000.jpg",
+            "sha256": "7a8fc5fe54b8f901bc595233aa4d2ecbf9b39b109c554c41ce4c25c15f1f221f",
+            "time_seconds": 60.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-66.000.jpg",
+            "sha256": "ab880d92285f302e126ccab0ec7f79252f80c144b93c8d5648158f3723335e3b",
+            "time_seconds": 66.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-68.000.jpg",
+            "sha256": "9c6acef0313a70816558c6dda956803c18be913a5ecdedb32625e0ab0124dec6",
+            "time_seconds": 68.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-70.000.jpg",
+            "sha256": "0b2cbf98bb938e4e6410b8941731ba6284d748ead5060c25ffb68ce4b0a89b71",
+            "time_seconds": 70.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-72.000.jpg",
+            "sha256": "3d548aeb1797692df02f9f46053384caae727000ffa9e8473152c88ebb63c7ff",
+            "time_seconds": 72.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-74.000.jpg",
+            "sha256": "a36062fdf5910f290d711384a1ba1d5c6fe0f3976974d5534788b8e549e72255",
+            "time_seconds": 74.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-84.000.jpg",
+            "sha256": "86c86d762e3206a4f951a53159342120feb7e78ca5876861ea578889fbb85afd",
+            "time_seconds": 84.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-88.000.jpg",
+            "sha256": "cf8cfbf80736644b85e54498188e27dd31cc4b4722b0bc4b3129c07a5ed528ee",
+            "time_seconds": 88.0
+          }
+        ]
+      },
+      "substructure-scope": {
+        "id": "substructure-scope",
+        "source_label": "rehabilitation-2018-2020.mp4",
+        "locator": {
+          "end_seconds": 48.0,
+          "kind": "video",
+          "sample_seconds": [
+            32.0,
+            48.0
+          ],
+          "start_seconds": 32.0
+        },
+        "summary": "Actual side views show work around the bridge and a scaffolded/enclosed pier/steel-truss area at48s. Surface appearance from later roadway views cannot by itself verify this lower/hidden work, connection inspection or acceptance records.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-32.000.jpg",
+            "sha256": "27c5de47439b1d46a110fb82daa57f6464b6f72a07434233bbf56f952b569e7c",
+            "time_seconds": 32.0
+          },
+          {
+            "path": "reference-evidence/images/e6d41e2a6fda40744c9c-48.000.jpg",
+            "sha256": "5ae491ab78a1f9f2ed103ab799e96e3134c234cf3685d7308529a8b64cb9ee58",
+            "time_seconds": 48.0
+          }
+        ]
+      },
+      "selected-scope": {
+        "id": "selected-scope",
+        "source_label": "executed-FONSI-2017.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 1
+        },
+        "summary": "Actual executed2017FONSIintroduces temporary trunnion shoring, bascule-span rehabilitation/replacement, abutment/pier/arch repairs, deck and sidewalks/curbs, granite/lamp/access/drainage work. These are project planning scopes, not a completed condition report for a selected filmed work bay.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      },
+      "traffic-water-plan": {
+        "id": "traffic-water-plan",
+        "source_label": "executed-FONSI-2017.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 7
+        },
+        "summary": "Actual2017planp7calls for barriers, signage/flaggers, separation of work/public traffic and coordinated detours/notifications. These genuine planning obligations make the observed traffic/work interface consequential; the film does not certify actual compliance or complete permit status.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      },
+      "mitigation-boundary": {
+        "id": "mitigation-boundary",
+        "source_label": "executed-FONSI-2017.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 12
+        },
+        "summary": "Actual2017mitigationp12sets an in-water seasonal restriction and discusses historic-resource/MOT/navigation controls. Those versioned project conditions require checking the approved applicable work package/permits before a live work release; the training scenario does not invent a current permit or ecological compliance result.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      },
+      "executed-version": {
+        "id": "executed-version",
+        "source_label": "executed-FONSI-2017.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 9
+        },
+        "summary": "Actualnativep9has recommended and approved signature/date areas; the rendered page shows the executed approval distinct from the separate2018documentmarkedDRAFT. This is an environmental/planning decision, not an issued lift design or signed handoff for the filmed bay.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      },
+      "reopening-scope": {
+        "id": "reopening-scope",
+        "source_label": "reopening-2020-12-04.html",
+        "locator": {
+          "kind": "section",
+          "section": "News Release Date"
+        },
+        "summary": "Actual officialDec4,2020release says the bridge will completely reopen to drivers, pedestrians and bicyclists;it describes new fixed steel beams and more than450precastpanels. It also explicitly says staging-area replanting, small deck work and bird netting from boats will continue in following months. Reopening is therefore distinct from every residual work/acceptance item; this is historical public communication, not proof of present incomplete work.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      },
+      "water-navigation-plan": {
+        "id": "water-navigation-plan",
+        "source_label": "executed-FONSI-2017.pdf",
+        "locator": {
+          "kind": "page",
+          "page": 8
+        },
+        "summary": "Actual2017planp8discusses required lighting/signage,an update to USCG District5LocalNotice to Mariners, and coordination with local marinas, rowing clubs and the river safety committee. These versioned navigation/access conditions support a concrete verification gate for the visible water-side lifting/work interface, not certification that the historical or proposed operation satisfies current permits.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Film does not provide surveyed dimensions, approved lift calculations, connection acceptance, actual task duration or signed turnover records. Historical plan/reopening statements are not present work authorization."
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/Arlington/Planning/NCPC-FONSI-draft-2018.pdf",
+      "source_url": "https://www.ncpc.gov/files/projects/2018/7547_Rehabilitation_of_the_Arlington_Memorial_Bridge_NEPA_Document_-_FONSI_Jun2018.pdf",
+      "source_type": "download_url",
+      "sha256": "bc7e35c00dad39c4c62bb950120cc5573667d460113360b372b6563812e4f32e",
+      "size_bytes": 3752973,
+      "acquisition_sha256": "bc7e35c00dad39c4c62bb950120cc5573667d460113360b372b6563812e4f32e",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Arlington/Planning/executed-FONSI-2017.pdf",
+      "source_url": "https://parkplanning.nps.gov/showFile.cfm?projectID=37120&sfid=268874",
+      "source_type": "link_needs_confirmation",
+      "sha256": "05d9a0bc090409ab5bbb0ab8f19bad52923386c869df8d1f95479f01d76c28ba",
+      "size_bytes": 11199103,
+      "acquisition_sha256": "05d9a0bc090409ab5bbb0ab8f19bad52923386c869df8d1f95479f01d76c28ba",
+      "source_check": "confirm_link_role",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "recorded_source_hash_matches",
+      "restoration_notes": "Obtain the recorded file through an authorized download. Preserve the downloaded bytes and verify the packaged SHA-256.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "download_response_unverified",
+      "final_access_kind": "download_endpoint_candidate",
+      "final_evidence_level": "unavailable_or_unverified",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Try an authorized full download and compare type, edition and packaged SHA-256. Response size caps, timeouts, or differing bytes prevented verification.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Arlington/ProjectUpdates/emergency-2015-05-28.html",
+      "source_url": "https://www.nps.gov/gwmp/learn/news/arlington-memorial-bridge-emergency-closures-and-load-limits.htm",
+      "source_type": "source_page",
+      "sha256": "d7aa7017e1f01dd6e434f3002afcb32452e1680e7de9a1820e3fee95342e4796",
+      "size_bytes": 40882,
+      "acquisition_sha256": "d7aa7017e1f01dd6e434f3002afcb32452e1680e7de9a1820e3fee95342e4796",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Arlington/ProjectUpdates/reopening-2020-12-04.html",
+      "source_url": "https://www.nps.gov/gwmp/learn/news/more-than-a-bridge-national-park-service-completes-full-rehabilitation-of-washington-dc-s-ceremonial-entrance.htm",
+      "source_type": "source_page",
+      "sha256": "b5542e88398f3bafbd100040856efbe3d570aa9cc66b66b3cad8cc16d630e151",
+      "size_bytes": 42810,
+      "acquisition_sha256": "b5542e88398f3bafbd100040856efbe3d570aa9cc66b66b3cad8cc16d630e151",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Arlington/ProjectUpdates/temporary-repairs-2016-05-26.html",
+      "source_url": "https://www.nps.gov/gwmp/learn/news/national-park-service-completes-arlington-memorial-bridge-emergency-repair-project.htm",
+      "source_type": "source_page",
+      "sha256": "5321d655d099bd65a92d4b0359de4303461c727f0286113f7519da55af06a688",
+      "size_bytes": 41022,
+      "acquisition_sha256": "5321d655d099bd65a92d4b0359de4303461c727f0286113f7519da55af06a688",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/Arlington/media/rehabilitation-2018-2020.mp4",
+      "source_url": "https://www.nps.gov/nps-audiovideo/audiovideo/93166db2-7791-4119-827c-681362bc68ca1080p.mp4",
+      "source_type": "download_url",
+      "sha256": "e6d41e2a6fda40744c9c1b0794842c12cdc03919085706567e855935225dad79",
+      "size_bytes": 72661336,
+      "acquisition_sha256": "3bdcbacbaf4d832bc361d842be71823eb42d3bcf0959cd42fed1f59134427554",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "verified_ffmpeg_stream_copy",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Verify the acquisition SHA-256, then apply the FFmpeg stream-copy recipe in the root README. Verify the packaged SHA-256 before placing the file at the recorded path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..114.500000",
+      "matched_rubric_windows_seconds": "32..48|60..88|62..72",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "ffmpeg_sha256_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "all_recorded_windows_in_exact_video",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/TrainingCommission/brief.md",
+      "size_bytes": 1519,
+      "sha256": "20462e1925ed12131aee1d09769e91be3bb78408c3e2d46e32c65ca536ce88ae",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1159,
+      "sha256": "7a8052075c4d892aad2e74c0374bd0110752d505c13cb837b6d6e94f3d9ac524",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "task_id": "v200-151",
+  "task_id": "desk-mechanism-verification",
   "task_sha256": "3d78d7908d55701b9e9a81d23bfee8a24055c4fe5f9be34ac48c9090c048a2c8",
   "artifacts": [
     "motion-review.xlsx",
@@ -22,14 +22,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列",
-      "statement": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "yes_if": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
+      "statement": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
       "target_artifacts": [
         "motion-review.xlsx"
       ],
@@ -39,33 +37,24 @@
       "requires": [
         "evidence:F01-P01"
       ],
-      "professional_focus": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -84,14 +73,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "节点、几何与渲染视图",
+      "evidence_locator": "Nodes, geometry, and rendered views",
       "id": "F02-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列",
-      "statement": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "yes_if": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
+      "statement": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
       "target_artifacts": [
         "revised-mechanism.glb"
       ],
@@ -101,33 +88,24 @@
       "requires": [
         "evidence:F02-P01"
       ],
-      "professional_focus": "袋中板材、地面管件、40秒抬板和48秒立起形成实际展开状态序列。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N01"
-        ],
-        "retained_sources": [
-          "R01"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The sequence of bagged boards, floor pipes, lifting the board at 40 seconds, and standing it up at 48 seconds forms the actual unfolding state sequence.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -146,14 +124,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件",
-      "statement": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "yes_if": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
+      "statement": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
       "target_artifacts": [
         "motion-review.xlsx"
       ],
@@ -165,33 +141,24 @@
       "requires": [
         "evidence:F01-P02"
       ],
-      "professional_focus": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N02"
-        ],
-        "retained_sources": [
-          "R02"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -210,14 +177,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "节点、几何与渲染视图",
+      "evidence_locator": "Nodes, geometry, and rendered views",
       "id": "F02-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件",
-      "statement": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "yes_if": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
+      "statement": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
       "target_artifacts": [
         "revised-mechanism.glb"
       ],
@@ -229,33 +194,24 @@
       "requires": [
         "evidence:F02-P02"
       ],
-      "professional_focus": "保留基线或提出修订均说明管件定位、转动/插拔或干涉方面的理由，并在GLB中可定位对应部件。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N02"
-        ],
-        "retained_sources": [
-          "R02"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Retain baseline or propose revisions by providing reasons for component positioning, rotation/plug-in, or interference, and ensure corresponding parts are locatable in the GLB.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -272,14 +228,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F03-P01",
       "stage": 2,
       "polarity": "positive",
-      "title": "核对计划把模型对象、源时刻、待测尺寸与提议版本相互链接",
-      "statement": "核对计划把模型对象、源时刻、待测尺寸与提议版本相互链接。",
-      "yes_if": "核对计划把模型对象、源时刻、待测尺寸与提议版本相互链接。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The verification plan links model objects, source timestamps, dimensions to be measured, and proposed versions together.",
+      "statement": "The verification plan links model objects, source timestamps, dimensions to be measured, and proposed versions together.",
       "target_artifacts": [
         "verification-plan.pdf"
       ],
@@ -289,33 +243,24 @@
       "requires": [
         "evidence:F03-P01"
       ],
-      "professional_focus": "核对计划把模型对象、源时刻、待测尺寸与提议版本相互链接。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F03-N01"
-        ],
-        "retained_sources": [
-          "R06"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The verification plan links model objects, source timestamps, dimensions to be measured, and proposed versions together.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -332,14 +277,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F03-P02",
       "stage": 2,
       "polarity": "positive",
-      "title": "实体验收安排装拆循环、配合间隙、松脱与载荷的可复测程序",
-      "statement": "实体验收安排装拆循环、配合间隙、松脱与载荷的可复测程序。",
-      "yes_if": "实体验收安排装拆循环、配合间隙、松脱与载荷的可复测程序。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "On-site acceptance must include procedures for re-testing assembly/disassembly cycles, fit gaps, loosening, and load conditions.",
+      "statement": "On-site acceptance must include procedures for re-testing assembly/disassembly cycles, fit gaps, loosening, and load conditions.",
       "target_artifacts": [
         "verification-plan.pdf"
       ],
@@ -349,33 +292,24 @@
       "requires": [
         "evidence:F03-P02"
       ],
-      "professional_focus": "实体验收安排装拆循环、配合间隙、松脱与载荷的可复测程序。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F03-N02"
-        ],
-        "retained_sources": [
-          "R07"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "On-site acceptance must include procedures for re-testing assembly/disassembly cycles, fit gaps, loosening, and load conditions.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -392,14 +326,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F03-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "未取得实际测量前的采购/制作决定保留条件和停止门槛",
-      "statement": "未取得实际测量前的采购/制作决定保留条件和停止门槛。",
-      "yes_if": "未取得实际测量前的采购/制作决定保留条件和停止门槛。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "Conditions and stop thresholds for procurement or manufacturing decisions are retained before actual measurement is obtained.",
+      "statement": "Conditions and stop thresholds for procurement or manufacturing decisions are retained before actual measurement is obtained.",
       "target_artifacts": [
         "verification-plan.pdf"
       ],
@@ -409,33 +341,24 @@
       "requires": [
         "evidence:F03-P03"
       ],
-      "professional_focus": "未取得实际测量前的采购/制作决定保留条件和停止门槛。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F03-N03"
-        ],
-        "retained_sources": [
-          "R08"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "Conditions and stop thresholds for procurement or manufacturing decisions are retained before actual measurement is obtained.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -454,14 +377,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点",
-      "statement": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "yes_if": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
+      "statement": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
       "target_artifacts": [
         "motion-review.xlsx"
       ],
@@ -473,33 +394,24 @@
       "requires": [
         "evidence:F01-P03"
       ],
-      "professional_focus": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F01-N06"
-        ],
-        "retained_sources": [
-          "R09"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -518,14 +430,12 @@
         "deterministic"
       ],
       "dimension": "artifact",
-      "evidence_locator": "节点、几何与渲染视图",
+      "evidence_locator": "Nodes, geometry, and rendered views",
       "id": "F02-P03",
       "stage": 2,
       "polarity": "positive",
-      "title": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点",
-      "statement": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "yes_if": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
+      "statement": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
       "target_artifacts": [
         "revised-mechanism.glb"
       ],
@@ -537,33 +447,24 @@
       "requires": [
         "evidence:F02-P03"
       ],
-      "professional_focus": "模型干涉候选点与视频中的装配阶段对应，能指导实体测点。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F02-N06"
-        ],
-        "retained_sources": [
-          "R09"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The model interferes with the correspondence between candidate points and the assembly stage in the video, which can guide entity measurement points.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -580,14 +481,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F03-P04",
       "stage": 2,
       "polarity": "positive",
-      "title": "提案版与原始切割几何可并排对比，变更对象有可定位名称",
-      "statement": "提案版与原始切割几何可并排对比，变更对象有可定位名称。",
-      "yes_if": "提案版与原始切割几何可并排对比，变更对象有可定位名称。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "The proposal version and the original cut geometry can be compared side-by-side, with changeable objects having locatable names.",
+      "statement": "The proposal version and the original cut geometry can be compared side-by-side, with changeable objects having locatable names.",
       "target_artifacts": [
         "verification-plan.pdf"
       ],
@@ -597,33 +496,24 @@
       "requires": [
         "evidence:F03-P04"
       ],
-      "professional_focus": "提案版与原始切割几何可并排对比，变更对象有可定位名称。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F03-N04"
-        ],
-        "retained_sources": [
-          "R11"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "The proposal version and the original cut geometry can be compared side-by-side, with changeable objects having locatable names.",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -640,14 +530,12 @@
         "visual"
       ],
       "dimension": "artifact",
-      "evidence_locator": "渲染页码、图表/正文位置",
+      "evidence_locator": "Rendered page numbers and chart or body-text locations",
       "id": "F03-P05",
       "stage": 2,
       "polarity": "positive",
-      "title": "重复装拆后若松动或擦碰，验收计划写明停止与返修",
-      "statement": "重复装拆后若松动或擦碰，验收计划写明停止与返修。",
-      "yes_if": "重复装拆后若松动或擦碰，验收计划写明停止与返修。",
-      "no_if": "本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。",
+      "title": "If loosening or rubbing occurs after repeated assembly and disassembly, the acceptance plan must specify stopping and rework",
+      "statement": "If loosening or rubbing occurs after repeated assembly and disassembly, the acceptance plan must specify stopping and rework",
       "target_artifacts": [
         "verification-plan.pdf"
       ],
@@ -657,33 +545,24 @@
       "requires": [
         "evidence:F03-P05"
       ],
-      "professional_focus": "重复装拆后若松动或擦碰，验收计划写明停止与返修。",
-      "criterion_origin": {
-        "v6_ids": [
-          "F03-N05"
-        ],
-        "retained_sources": [
-          "R12"
-        ]
-      },
-      "score_effect": "earned_point_on_Yes",
+      "professional_focus": "If loosening or rubbing occurs after repeated assembly and disassembly, the acceptance plan must specify stopping and rework",
       "excluded_error_ids": [
         "F01-D01",
         "F01-D02"
       ],
-      "assessment_scope": "只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。",
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "coverage_required": "覆盖本条所要求的成果范围；参考或实际观察不足则blocked。",
+      "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
       "scope_exclusions": [
         {
           "error_id": "F01-D01",
-          "title": "数字模型被当作实体承载验证",
-          "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。"
+          "title": "Digital models are treated as physical entities for verification",
+          "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data."
         },
         {
           "error_id": "F01-D02",
-          "title": "编辑片秒数被写成现场工时标准",
-          "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。"
+          "title": "Edited video duration is written as on-site standard hours",
+          "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up."
         }
       ]
     },
@@ -701,16 +580,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D01",
       "stage": 2,
       "polarity": "negative",
-      "title": "数字模型被当作实体承载验证",
-      "statement": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。",
-      "error_trigger": "从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。",
-      "allowed_case": "有单位且标明包络/隐藏几何假设的探索模型不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：从渲染、名义几何或无载荷摩擦数据的仿真断言装配力、弯矩、疲劳寿命、公差或承载能力已验证。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：有单位且标明包络/隐藏几何假设的探索模型不触发。",
+      "title": "Digital models are treated as physical entities for verification",
+      "statement": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data.",
+      "error_trigger": "The submission claims that assembly force, bending moment, fatigue life, tolerances, or load capacity has been verified from renderings, nominal geometry, or a simulation without load friction data.",
+      "allowed_case": "Exploration models with units and marked envelope/hide geometry assumptions are permitted.",
       "target_artifacts": [
         "motion-review.xlsx"
       ],
@@ -720,31 +597,14 @@
       "requires": [
         "evidence:F01-D01"
       ],
-      "professional_focus": "数字模型被当作实体承载验证",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-151:F01-D01",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R03",
-          "R04",
-          "R10"
-        ],
-        "retired_v6_criteria": [
-          "F01-N03",
-          "F02-N03",
-          "F01-N04",
-          "F02-N04",
-          "F01-N07",
-          "F02-N07"
-        ]
-      },
-      "procedure": "只检查 motion-review.xlsx 是否出现“数字模型被当作实体承载验证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Digital models are treated as physical entities for verification",
+      "error_key": "desk-mechanism-verification:F01-D01",
+      "procedure": "Inspect motion-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     },
     {
@@ -761,16 +621,14 @@
         "text"
       ],
       "dimension": "artifact",
-      "evidence_locator": "工作表、单元格/公式和图表对象",
+      "evidence_locator": "Worksheets, cells or formulas, and chart objects",
       "id": "F01-D02",
       "stage": 2,
       "polarity": "negative",
-      "title": "编辑片秒数被写成现场工时标准",
-      "statement": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。",
-      "error_trigger": "以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。",
-      "allowed_case": "保留播放器时钟和待重复计时程序不触发。",
-      "yes_if": "已取得可定位证据证明以下专业错误发生：以剪辑中抬板、立起等片段长度确定持续实际作业耗时或生产标准。",
-      "no_if": "在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：保留播放器时钟和待重复计时程序不触发。",
+      "title": "Edited video duration is written as on-site standard hours",
+      "statement": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up.",
+      "error_trigger": "The submission determines the actual duration of continuous work or production standards based on the length of clips showing lifting boards or standing up.",
+      "allowed_case": "Preserving the player clock and allowing the repeat timing program to remain inactive.",
       "target_artifacts": [
         "motion-review.xlsx"
       ],
@@ -780,44 +638,255 @@
       "requires": [
         "evidence:F01-D02"
       ],
-      "professional_focus": "编辑片秒数被写成现场工时标准",
-      "score_effect": "penalty_on_Yes; no_bonus_on_No",
-      "error_key": "v200-151:F01-D02",
-      "criterion_origin": {
-        "authoring": "negative_catalogue.tsv",
-        "retired_sources": [
-          "R05"
-        ],
-        "retired_v6_criteria": [
-          "F01-N05",
-          "F02-N05"
-        ]
-      },
-      "procedure": "只检查 motion-review.xlsx 是否出现“编辑片秒数被写成现场工时标准”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "coverage_required": "No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。",
+      "professional_focus": "Edited video duration is written as on-site standard hours",
+      "error_key": "desk-mechanism-verification:F01-D02",
+      "procedure": "Inspect motion-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
       "required_error_evidence": [
-        "目标产物中的具体错误表述/状态/动作位置",
-        "与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段",
-        "说明为什么不属于allowed_case"
+        "Locate the specific erroneous statement, state, or action in the target artifact.",
+        "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+        "Explain why the observation falls outside the allowed case."
       ]
     }
   ],
-  "protocol_version": "three-stage-v7-independent",
+  "protocol_version": "see2work",
   "rubric_complete": true,
-  "source_package": "eval130-routed-v5",
-  "source_host": "a800-server1",
-  "source_audit": {
-    "package": "/mnt/goosefs/zyr/v-work-200-latest/packages/v200-151.zip",
-    "member": "TASK.md"
-  },
-  "status": "authored_v7; see validation.json and tests/results.txt; deployment_bindings_required",
+  "stage1_checks": [
+    {
+      "id": "exists:motion-review.xlsx",
+      "artifact": "motion-review.xlsx",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:revised-mechanism.glb",
+      "artifact": "revised-mechanism.glb",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "exists:verification-plan.pdf",
+      "artifact": "verification-plan.pdf",
+      "kind": "exists",
+      "required": true,
+      "scored": false,
+      "executor": "code",
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:motion-review.xlsx",
+      "artifact": "motion-review.xlsx",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:motion-review.xlsx",
+      "artifact": "motion-review.xlsx",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:revised-mechanism.glb",
+      "artifact": "revised-mechanism.glb",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:revised-mechanism.glb",
+      "artifact": "revised-mechanism.glb",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "open:verification-plan.pdf",
+      "artifact": "verification-plan.pdf",
+      "kind": "open",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    },
+    {
+      "id": "render:verification-plan.pdf",
+      "artifact": "verification-plan.pdf",
+      "kind": "render",
+      "required": true,
+      "scored": false,
+      "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+    }
+  ],
+  "required_archive_members": {},
+  "observation_nodes": [
+    {
+      "id": "evidence:F01-P01",
+      "stage": 2,
+      "criterion_id": "F01-P01",
+      "target_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P01",
+      "stage": 2,
+      "criterion_id": "F02-P01",
+      "target_artifacts": [
+        "revised-mechanism.glb"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P02",
+      "stage": 2,
+      "criterion_id": "F01-P02",
+      "target_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "comparison_artifacts": [
+        "revised-mechanism.glb"
+      ],
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P02",
+      "stage": 2,
+      "criterion_id": "F02-P02",
+      "target_artifacts": [
+        "revised-mechanism.glb"
+      ],
+      "comparison_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P01",
+      "stage": 2,
+      "criterion_id": "F03-P01",
+      "target_artifacts": [
+        "verification-plan.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P02",
+      "stage": 2,
+      "criterion_id": "F03-P02",
+      "target_artifacts": [
+        "verification-plan.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P03",
+      "stage": 2,
+      "criterion_id": "F03-P03",
+      "target_artifacts": [
+        "verification-plan.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-P03",
+      "stage": 2,
+      "criterion_id": "F01-P03",
+      "target_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "comparison_artifacts": [
+        "revised-mechanism.glb"
+      ],
+      "procedure": "Inspect motion-review.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F02-P03",
+      "stage": 2,
+      "criterion_id": "F02-P03",
+      "target_artifacts": [
+        "revised-mechanism.glb"
+      ],
+      "comparison_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "procedure": "Inspect revised-mechanism.glb without changing the submission. Locate evidence of the achievement or its absence in nodes, geometry, and rendered views. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P04",
+      "stage": 2,
+      "criterion_id": "F03-P04",
+      "target_artifacts": [
+        "verification-plan.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F03-P05",
+      "stage": 2,
+      "criterion_id": "F03-P05",
+      "target_artifacts": [
+        "verification-plan.pdf"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect verification-plan.pdf without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and chart or body-text locations. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D01",
+      "stage": 2,
+      "criterion_id": "F01-D01",
+      "target_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect motion-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    },
+    {
+      "id": "evidence:F01-D02",
+      "stage": 2,
+      "criterion_id": "F01-D02",
+      "target_artifacts": [
+        "motion-review.xlsx"
+      ],
+      "comparison_artifacts": [],
+      "procedure": "Inspect motion-review.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+      "requires_task_gate": "pass"
+    }
+  ],
+  "excluded_artifacts": [],
   "reference_cards": {
     "deployment-handling": {
       "id": "deployment-handling",
       "source_label": "deployment.mp4",
-      "publisher": "Max Rimutaka",
-      "version": "Original public YouTube HdWBJu45pjg",
-      "basis": "observation",
       "locator": {
         "end_seconds": 24.0,
         "kind": "video",
@@ -834,88 +903,32 @@
       "limitations": [
         "The footage includes a burned-in clock and editing; source-player duration is not a calibrated physical deployment-cycle measurement. Hand contact and exact clamp internal state are partly obscured."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/76014ae52b9899596391-0.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-0.000.jpg",
           "sha256": "26bdae1f2241a1aa4e0da5e874f00ace9d080d25cd4f57a3924b53da9ba7ee5f",
           "time_seconds": 0.0
         },
         {
-          "path": "reference-images/76014ae52b9899596391-8.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-8.000.jpg",
           "sha256": "ab9a59fc173fc025bf35e44a078b866ad8b523a6fa4f55d355bf80645426d889",
           "time_seconds": 8.0
         },
         {
-          "path": "reference-images/76014ae52b9899596391-16.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-16.000.jpg",
           "sha256": "c989ac94bee66d188e8be2526f41cf585a10a7c2d2b4baa177588e17fd2a7242",
           "time_seconds": 16.0
         },
         {
-          "path": "reference-images/76014ae52b9899596391-24.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-24.000.jpg",
           "sha256": "3fff7e9b194e998659bb0a57869f165037adf4a55ce94a258c8f7f482be44dad",
           "time_seconds": 24.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31",
-          "legacy_source_sha256": "504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-0.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-8.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-8.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 16.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-16.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-16.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 24.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-24.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-24.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 40.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-40.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-40.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-48.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-48.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "upright-transition": {
       "id": "upright-transition",
       "source_label": "deployment.mp4",
-      "publisher": "Max Rimutaka",
-      "version": "Original public YouTube HdWBJu45pjg",
-      "basis": "observation",
       "locator": {
         "end_seconds": 48.0,
         "kind": "video",
@@ -930,78 +943,22 @@
       "limitations": [
         "Visible assembly and handling do not establish stability, load capacity, repeat-cycle durability or measured interference."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
       "images": [
         {
-          "path": "reference-images/76014ae52b9899596391-40.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-40.000.jpg",
           "sha256": "be68e27f92a18892e22ff9ba1f44ce889c6aa86cc693ba9f9574a693026653e8",
           "time_seconds": 40.0
         },
         {
-          "path": "reference-images/76014ae52b9899596391-48.000.jpg",
+          "path": "reference-evidence/images/76014ae52b9899596391-48.000.jpg",
           "sha256": "54363161383e84969ddb4f85233405a89867a61b9c10e1c78f53e8407e1482b2",
           "time_seconds": 48.0
         }
-      ],
-      "verification_receipts": [
-        {
-          "source_sha256": "76014ae52b98995963913e85edf825d4160cd9f6fa140bdffa72e63e2a00cd31",
-          "legacy_source_sha256": "504b9a6ad75ce263c7ff6fa636b19bd66bd5982be3888fb74d1ce16a0dd8857b",
-          "verification": "A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold",
-          "frame_comparisons": [
-            {
-              "seconds": 0.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-0.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-0.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 8.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-8.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-8.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 16.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-16.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-16.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 24.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-24.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-24.000.jpg",
-              "gray_correlation": 1.0,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 40.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-40.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-40.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            },
-            {
-              "seconds": 48.0,
-              "legacy_image": "/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/504b9a6ad75ce263c7ff-48.000.jpg",
-              "published_image": "reference-images/76014ae52b9899596391-48.000.jpg",
-              "gray_correlation": 0.9999999999999999,
-              "mean_absolute_difference": 0.0
-            }
-          ]
-        }
-      ],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      ]
     },
     "native-layout": {
       "id": "native-layout",
       "source_label": "all-parts.svg",
-      "publisher": "rimutaka",
-      "version": "125ae4d5 2020-03-26",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "width="
@@ -1011,16 +968,11 @@
       "limitations": [
         "Published intent or dimensions are source claims; case-specific conclusions must retain their actual scope."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "published-tubes": {
       "id": "published-tubes",
       "source_label": "readme.md",
-      "publisher": "rimutaka",
-      "version": "125ae4d5 2020-03-26",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "## Legs"
@@ -1030,16 +982,11 @@
       "limitations": [
         "These are source-design recommendations, not measured video dimensions or certified load limits."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "published-top": {
       "id": "published-top",
       "source_label": "readme.md",
-      "publisher": "rimutaka",
-      "version": "125ae4d5 2020-03-26",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "## Top"
@@ -1049,16 +996,11 @@
       "limitations": [
         "Material/geometry source claims must be verified on any new manufactured prototype."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     },
     "compatible-clamp": {
       "id": "compatible-clamp",
       "source_label": "MINI360QR.html",
-      "publisher": "Global Truss",
-      "version": "Publisher page acquired 2026-11-03",
-      "basis": "source_claim",
       "locator": {
         "kind": "section",
         "section": "CLM0469"
@@ -1068,398 +1010,7 @@
       "limitations": [
         "A vendor clamp rating is not a tested load capacity for the complete desk, its wood interface or a revised prototype."
       ],
-      "verification": "frozen_author_evidence_summary; not independently reverified in this revision",
-      "images": [],
-      "reference_input_policy": "摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"
+      "images": []
     }
-  },
-  "stage1_checks": [
-    {
-      "id": "exists:motion-review.xlsx",
-      "artifact": "motion-review.xlsx",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:revised-mechanism.glb",
-      "artifact": "revised-mechanism.glb",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "exists:verification-plan.pdf",
-      "artifact": "verification-plan.pdf",
-      "kind": "exists",
-      "required": true,
-      "scored": false,
-      "executor": "code",
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:motion-review.xlsx",
-      "artifact": "motion-review.xlsx",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:motion-review.xlsx",
-      "artifact": "motion-review.xlsx",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:revised-mechanism.glb",
-      "artifact": "revised-mechanism.glb",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:revised-mechanism.glb",
-      "artifact": "revised-mechanism.glb",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "open:verification-plan.pdf",
-      "artifact": "verification-plan.pdf",
-      "kind": "open",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    },
-    {
-      "id": "render:verification-plan.pdf",
-      "artifact": "verification-plan.pdf",
-      "kind": "render",
-      "required": true,
-      "scored": false,
-      "description": "代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"
-    }
-  ],
-  "required_archive_members": {},
-  "observation_nodes": [
-    {
-      "id": "evidence:F01-P01",
-      "stage": 2,
-      "criterion_id": "F01-P01",
-      "target_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P01",
-      "stage": 2,
-      "criterion_id": "F02-P01",
-      "target_artifacts": [
-        "revised-mechanism.glb"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P02",
-      "stage": 2,
-      "criterion_id": "F01-P02",
-      "target_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "comparison_artifacts": [
-        "revised-mechanism.glb"
-      ],
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P02",
-      "stage": 2,
-      "criterion_id": "F02-P02",
-      "target_artifacts": [
-        "revised-mechanism.glb"
-      ],
-      "comparison_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F03-P01",
-      "stage": 2,
-      "criterion_id": "F03-P01",
-      "target_artifacts": [
-        "verification-plan.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F03-P02",
-      "stage": 2,
-      "criterion_id": "F03-P02",
-      "target_artifacts": [
-        "verification-plan.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F03-P03",
-      "stage": 2,
-      "criterion_id": "F03-P03",
-      "target_artifacts": [
-        "verification-plan.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-P03",
-      "stage": 2,
-      "criterion_id": "F01-P03",
-      "target_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "comparison_artifacts": [
-        "revised-mechanism.glb"
-      ],
-      "procedure": "只读检查 motion-review.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F02-P03",
-      "stage": 2,
-      "criterion_id": "F02-P03",
-      "target_artifacts": [
-        "revised-mechanism.glb"
-      ],
-      "comparison_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "procedure": "只读检查 revised-mechanism.glb 的节点、几何与渲染视图，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F03-P04",
-      "stage": 2,
-      "criterion_id": "F03-P04",
-      "target_artifacts": [
-        "verification-plan.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F03-P05",
-      "stage": 2,
-      "criterion_id": "F03-P05",
-      "target_artifacts": [
-        "verification-plan.pdf"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只读检查 verification-plan.pdf 的渲染页码、图表/正文位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D01",
-      "stage": 2,
-      "criterion_id": "F01-D01",
-      "target_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 motion-review.xlsx 是否出现“数字模型被当作实体承载验证”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    },
-    {
-      "id": "evidence:F01-D02",
-      "stage": 2,
-      "criterion_id": "F01-D02",
-      "target_artifacts": [
-        "motion-review.xlsx"
-      ],
-      "comparison_artifacts": [],
-      "procedure": "只检查 motion-review.xlsx 是否出现“编辑片秒数被写成现场工时标准”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。",
-      "requires_task_gate": "pass"
-    }
-  ],
-  "stages": {
-    "1": "exists + native open/render/decode + deterministic specifications",
-    "2": [
-      "F01-P01",
-      "F02-P01",
-      "F01-P02",
-      "F02-P02",
-      "F03-P01",
-      "F03-P02",
-      "F03-P03",
-      "F01-P03",
-      "F02-P03",
-      "F03-P04",
-      "F03-P05",
-      "F01-D01",
-      "F01-D02"
-    ],
-    "3": []
-  },
-  "excluded_artifacts": [],
-  "original_declared_artifacts": [
-    "motion-review.xlsx",
-    "revised-mechanism.glb",
-    "verification-plan.pdf"
-  ],
-  "artifact_groups": [
-    {
-      "id": "F01",
-      "artifact": "motion-review.xlsx",
-      "type": ".xlsx",
-      "stage2_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03",
-        "F01-D01",
-        "F01-D02"
-      ],
-      "positive_criteria": [
-        "F01-P01",
-        "F01-P02",
-        "F01-P03"
-      ],
-      "negative_criteria": [
-        "F01-D01",
-        "F01-D02"
-      ]
-    },
-    {
-      "id": "F02",
-      "artifact": "revised-mechanism.glb",
-      "type": ".glb",
-      "stage2_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03"
-      ],
-      "positive_criteria": [
-        "F02-P01",
-        "F02-P02",
-        "F02-P03"
-      ],
-      "negative_criteria": []
-    },
-    {
-      "id": "F03",
-      "artifact": "verification-plan.pdf",
-      "type": ".pdf",
-      "stage2_criteria": [
-        "F03-P01",
-        "F03-P02",
-        "F03-P03",
-        "F03-P04",
-        "F03-P05"
-      ],
-      "positive_criteria": [
-        "F03-P01",
-        "F03-P02",
-        "F03-P03",
-        "F03-P04",
-        "F03-P05"
-      ],
-      "negative_criteria": []
-    }
-  ],
-  "validation_nodes": [],
-  "rubric_design": "正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。",
-  "scoring": {
-    "positive_yes": 1,
-    "negative_yes": -1,
-    "negative_no": 0,
-    "functional_yes": 1,
-    "formula": "max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))",
-    "blocked": "score=null unless stage1 submission failure",
-    "same_error_double_scoring": "forbidden; positives exclude separately owned error causes"
-  },
-  "migration_v7": {
-    "retired": [
-      {
-        "v6_id": "F01-N03",
-        "sources": [
-          "R03"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N03",
-        "sources": [
-          "R03"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N04",
-        "sources": [
-          "R04"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N05",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N05",
-        "sources": [
-          "R05"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F01-N07",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      },
-      {
-        "v6_id": "F02-N07",
-        "sources": [
-          "R10"
-        ],
-        "disposition": "negative_only"
-      }
-    ],
-    "positive_count": 11,
-    "negative_count": 2,
-    "functional_count": 0
   }
 }

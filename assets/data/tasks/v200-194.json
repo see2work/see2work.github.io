@@ -1,1 +1,1029 @@
-{"schema":"see2work.task-bundle.v1","record":{"task_id":"v200-194","a800_task_slug":"v200-194","card_internal_id":"v200-194","card_id_matches_task_id":true,"domain":"商业与运营","scenario_id":"S15","scenario":"物流与运输调度","scenario_en":"Logistics & transport scheduling","occupation":"Logistics specialist","workflow":"Warehouse case-flow station pilot","objective":"A logistics specialist must map real receiving / transfer / case-picking / outbound handoffs from complete public warehouse-cell demonstration footage and design a limited station-layout / handling pilot. Preserve cargo / SKU traceability and safe access, distinguish observed path / handling evidence from manufacturer throughput claims and unmeasured full-shift congestion, and deliver an editable flow map, station proposal and pilot plan.","difficulty":"basic","difficulty_source":"source/catalog.json","construction_difficulty":{"dimensions":{"cross_file_dependencies":3,"cross_modal_alignment":1,"decision_chain_depth":0,"evidence_dispersion":2,"production_complexity":1,"professional_judgment":3,"temporal_reasoning":3,"version_or_conflict_resolution":0},"evidence_ids":["cell-01","cell-02","cell-03","cell-04","cell-05","cell-06","cell-07","commission-conditions","quickbot-scope","record-scope","scenario-conditions","toyota-scope"],"level":"intermediate","policy":"evidence-difficulty-1","relations":[{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-01","status":"confirmed","target":"cell-02"},{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-02","status":"confirmed","target":"cell-03"},{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-03","status":"confirmed","target":"cell-04"},{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-04","status":"confirmed","target":"cell-05"},{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-05","status":"confirmed","target":"cell-06"},{"rationale":"Original source-player samples establish order.","relation":"precedes","source":"cell-06","status":"confirmed","target":"cell-07"},{"rationale":"Original page embeds exact native movie.","relation":"applies","source":"record-scope","status":"confirmed","target":"cell-01"},{"rationale":"Different product / event / plant cannot establish target geometry or rate.","relation":"excludes","source":"quickbot-scope","status":"confirmed","target":"cell-01"},{"rationale":"Different product / event / plant cannot establish target geometry or rate.","relation":"excludes","source":"toyota-scope","status":"confirmed","target":"cell-01"}],"rule":"File count and duration do not add difficulty points; unresolved gaps do not add points.","score":13,"source_groups":{"asset_39017c71edc0f774b27eb47b":["5a27624db7c162c819f9891c2b244f303cceb1bf31e363639870471e1465cda1"],"asset_6790fa178ba6cf374f9df0de":["57f8ea2ced6f1cfba9eba87b46e05edc04644dc20d50cd13ce4dec92ee70fcce"],"asset_6d6b1dfbbaf9d01c41983b8b":["6b92904924faeabaefcefa1712c96009922e48c3bfba7e88355a75510158be07"],"asset_b60003b450ad0088c3b57c92":["61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484"]},"status":"initial_estimate_not_rollout_calibrated","workspace_size":{"files":7,"tier":"small","video_seconds":33.766667}},"difficulty_rationale_from_task_card":"Requires integrating observed queue formation, repeated handling, path crossing, and delay at each work station with warehouse plan, order volumes, shift roster, and safety aisle rules, then remove avoidable handling while maintaining traceability and safe access.","deliverables":[{"acceptance_criteria":["Remove avoidable handling while maintaining traceability and safe access. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The vector diagram must label relationships and remain readable when scaled.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"warehouse-flow.svg","purpose":"Primary warehouse flow and station redesign output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"station-proposal.xlsx","purpose":"Supporting, reviewable artifact for the warehouse flow and station redesign commission."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"docx","path":"pilot-plan.docx","purpose":"Supporting, reviewable artifact for the warehouse flow and station redesign commission."}],"input_summary":{"files":7,"videos":1,"bytes":43945669},"rubric_summary":{"items":10,"polarities":{"positive":6,"negative":3,"functional":1},"protocol_version":"three-stage-v7-independent","rubric_complete":true,"scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"}},"versions":{"task_sha256":"8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140","recorded_package":"task_51a4fdefa538b862e00b4f49","card_version":"1.0","construction_difficulty_status":"initial_estimate_not_rollout_calibrated"},"paths":{"task_card":"tasks/v200-194/construction/task-card.json","instructions":"tasks/v200-194/TASK.md","rubric":"tasks/v200-194/rubric.json","construction_difficulty":"tasks/v200-194/construction/generated-design.json","input_manifest":"tasks/v200-194/construction/input-manifest.json"}},"task_card":{"deliverables":[{"acceptance_criteria":["Remove avoidable handling while maintaining traceability and safe access. Ground the case-specific choices in visible or audible task-video evidence and the applicable supporting materials.","The vector diagram must label relationships and remain readable when scaled.","Identify material uncertainties or evidence gaps that affect the result; do not present an inferred detail as an observed fact."],"format":"other","path":"warehouse-flow.svg","purpose":"Primary warehouse flow and station redesign output for the commissioning recipient."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The workbook must preserve editable rows, clear units or categories, and traceable links between observations and decisions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"xlsx","path":"station-proposal.xlsx","purpose":"Supporting, reviewable artifact for the warehouse flow and station redesign commission."},{"acceptance_criteria":["Keep this artifact consistent with the primary output and preserve the details needed to inspect or reuse its case-specific decisions.","The document must remain editable and distinguish findings, recommendations, and unresolved questions.","Where the artifact refers to observed events, retain usable source and time locators and separate observations from interpretation."],"format":"docx","path":"pilot-plan.docx","purpose":"Supporting, reviewable artifact for the warehouse flow and station redesign commission."}],"difficulty_rationale":"Requires integrating observed queue formation, repeated handling, path crossing, and delay at each work station with warehouse plan, order volumes, shift roster, and safety aisle rules, then remove avoidable handling while maintaining traceability and safe access.","distractor_count_min":2,"duration":null,"fixed_constraints":["Use 6 to 10 formal input files. Public complete demonstration sequences explicitly replace the unavailable full-shift multi-camera and 15–20-file quotas; preserve actual observed transfer / handling / path analysis, native station pilot arithmetic, traceability and safe access. Do not present demonstrations as measured shift throughput or infer hidden congestion."],"flexible_preferences":[],"id":"v200-194","input_requirements":["One to three complete authentic externally published warehouse-system / workcell demonstrations with original project identity and recoverable source-player positions.","Original source / equipment context, two authentic adjacent project / system records, explicitly simulated pilot order / roster / aisle constraints and one concise offline production SKILL.md."],"max_search_rounds":5,"min_height":720,"min_width":1280,"objective":"A logistics specialist must map real receiving / transfer / case-picking / outbound handoffs from complete public warehouse-cell demonstration footage and design a limited station-layout / handling pilot. Preserve cargo / SKU traceability and safe access, distinguish observed path / handling evidence from manufacturer throughput claims and unmeasured full-shift congestion, and deliver an editable flow map, station proposal and pilot plan.","occupation":"Logistics specialist","source_policy":{"allow_platform_upload_dates":true,"as_of":"2026-11-03","max_age_years":10,"require_permissions":false},"version":"1.0","video_count_max":3,"video_count_min":1,"video_requirements":[{"decision_impact":"The visual sequence is necessary to remove avoidable handling while maintaining traceability and safe access. Non-video inputs cannot establish these case-specific actions or changes.","description":"Actual case / pallet transfer, workcell access, repeat handling / staged waiting and path relationships in complete authentic demonstrations.","id":"case-observations"},{"decision_impact":"Comparison across video files tests whether the judgment remains valid beyond a single excerpt.","description":"A second task-video view or interval must show a compatible angle, earlier or later phase, or response from the same case, with its time relationship recoverable.","id":"cross-video-continuity"}],"workflow":"Warehouse case-flow station pilot"},"instructions":"You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\nYour work is for a simulated warehouse logistics improvement lead.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `warehouse-flow.svg`, `station-proposal.xlsx`, `pilot-plan.docx`.\n","rubric":{"task_id":"v200-194","task_sha256":"8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140","artifacts":["warehouse-flow.svg","station-proposal.xlsx","pilot-plan.docx"],"criteria":[{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F01-P01","stage":2,"polarity":"positive","title":"按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开","statement":"按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。","yes_if":"按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["warehouse-flow.svg"],"artifact_type":".svg","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P01"],"professional_focus":"按实际两台机器人、箱位、抓手及防护边界画出相对关系，并将外部试点工位与未测机器人运动范围分开。","criterion_origin":{"v6_ids":["F01-N01"],"retained_sources":["R01"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F01-P02","stage":2,"polarity":"positive","title":"至少两项分拣/暂存决策对应不同抓手和箱位关系","statement":"至少两项分拣/暂存决策对应不同抓手和箱位关系。","yes_if":"至少两项分拣/暂存决策对应不同抓手和箱位关系。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["warehouse-flow.svg"],"artifact_type":".svg","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-P02"],"professional_focus":"至少两项分拣/暂存决策对应不同抓手和箱位关系。","criterion_origin":{"v6_ids":["F01-N02"],"retained_sources":["R02"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["commission-conditions","record-scope","scenario-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F01-P03","stage":2,"polarity":"positive","title":"工位图、提案表和试点计划对箱位/路线ID一致","statement":"工位图、提案表和试点计划对箱位/路线ID一致。","yes_if":"工位图、提案表和试点计划对箱位/路线ID一致。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["warehouse-flow.svg"],"artifact_type":".svg","artifact_group":"F01","comparison_artifacts":["pilot-plan.docx"],"requires":["evidence:F01-P03"],"professional_focus":"工位图、提案表和试点计划对箱位/路线ID一致。","criterion_origin":{"v6_ids":["F01-N06"],"retained_sources":["R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"渲染页码、正文/表格/图注","id":"F03-P01","stage":2,"polarity":"positive","title":"试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定","statement":"试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。","yes_if":"试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["pilot-plan.docx"],"artifact_type":".docx","artifact_group":"F03","comparison_artifacts":[],"requires":["evidence:F03-P01"],"professional_focus":"试点计划明确量测项、记录方式、负责人以及继续、修订、停止或回退判据，接收者能据实际试点结果作下一决定。","criterion_origin":{"v6_ids":["F03-N02"],"retained_sources":["R10"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions","commission-conditions"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F02-P01","stage":2,"polarity":"positive","title":"提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照","statement":"提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。","yes_if":"提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["station-proposal.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P01"],"professional_focus":"提案表用同一箱位/路线ID连接搬运、暂存、包装和追溯检查，列出每项改动的输入状态与交接对象，能与站位图逐项对照。","criterion_origin":{"authoring":"positive_edits.json","task_requirement":"TASK.md: Keep handling, WIP and packing checks consistent with the station route and actual source anchors.","context_sources":["R01","R02","R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 station-proposal.xlsx 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions","commission-conditions"],"routes":["text","visual"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-P02","stage":2,"polarity":"positive","title":"工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍","statement":"工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。","yes_if":"工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。","no_if":"本条要求的专业成果已被实际证据证明缺失或不成立；必须指出具体位置和对目标用途的影响。","target_artifacts":["station-proposal.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-P02"],"professional_focus":"工作簿把拟议处理量、在制品与工位容量组织为可编辑的情景表，保留实际使用的计算或约束关系，使接收者能检查方案取舍。","criterion_origin":{"authoring":"positive_edits.json","task_requirement":"TASK.md: Provide reusable native workbook","context_sources":["R06","R08"]},"score_effect":"earned_point_on_Yes","excluded_error_ids":["F01-D01","F01-D02","F02-D01"],"assessment_scope":"只评价本条独立成果；excluded_error_ids中的专业错误单独由负向条目计分，不可仅因同一错误再次判本条No。仍须观察本条成果本身，不因没有错误而自动Yes。","procedure":"只读检查 station-proposal.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","coverage_required":"覆盖本条所要求的成果范围；参考或实际观察不足则blocked。","scope_exclusions":[{"error_id":"F01-D01","title":"异常处理要求未隔离人员进入机器人区","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。"},{"error_id":"F01-D02","title":"局部格位演示被用来证明整仓性能","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。"},{"error_id":"F02-D01","title":"模拟订单与WIP被当作现场观测事实","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。"}]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["visual","text"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F01-D01","stage":2,"polarity":"negative","title":"异常处理要求未隔离人员进入机器人区","statement":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。","error_trigger":"抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。","allowed_case":"由合资格角色处理、具有暂停和回退条件的流程不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：抓取失败、满位或追溯异常时，指示人员直接接触设备/进入防护区而不先获准停止、隔离和接管。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：由合资格角色处理、具有暂停和回退条件的流程不触发。","target_artifacts":["warehouse-flow.svg"],"artifact_type":".svg","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D01"],"professional_focus":"异常处理要求未隔离人员进入机器人区","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-194:F01-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R03","R09"],"retired_v6_criteria":["F01-N03","F02-N02","F03-N01"]},"procedure":"只检查 warehouse-flow.svg 是否出现“异常处理要求未隔离人员进入机器人区”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["visual"],"dimension":"artifact","evidence_locator":"对象ID、文字节点及渲染位置","id":"F01-D02","stage":2,"polarity":"negative","title":"局部格位演示被用来证明整仓性能","statement":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。","error_trigger":"把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。","allowed_case":"限定本片相对布局及可见动作的试点设计不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：把短片或更广系统的报道数字当成该格位的SKU识别率、整仓吞吐或完成出货证明。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：限定本片相对布局及可见动作的试点设计不触发。","target_artifacts":["warehouse-flow.svg"],"artifact_type":".svg","artifact_group":"F01","comparison_artifacts":[],"requires":["evidence:F01-D02"],"professional_focus":"局部格位演示被用来证明整仓性能","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-194:F01-D02","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R04","R05"],"retired_v6_criteria":["F01-N04","F01-N05"]},"procedure":"只检查 warehouse-flow.svg 是否出现“局部格位演示被用来证明整仓性能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"routes":["text"],"dimension":"artifact","evidence_locator":"工作表、单元格/公式和图表对象","id":"F02-D01","stage":2,"polarity":"negative","title":"模拟订单与WIP被当作现场观测事实","statement":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。","error_trigger":"提案将未来订单、人员、在制品或容量假设记录为源片已测数据。","allowed_case":"明确情景输入并安排未来量测不触发。","yes_if":"已取得可定位证据证明以下专业错误发生：提案将未来订单、人员、在制品或容量假设记录为源片已测数据。","no_if":"在充分覆盖本条检查范围后，没有出现所定义错误；或证据明确落入允许情况：明确情景输入并安排未来量测不触发。","target_artifacts":["station-proposal.xlsx"],"artifact_type":".xlsx","artifact_group":"F02","comparison_artifacts":[],"requires":["evidence:F02-D01"],"professional_focus":"模拟订单与WIP被当作现场观测事实","score_effect":"penalty_on_Yes; no_bonus_on_No","error_key":"v200-194:F02-D01","criterion_origin":{"authoring":"negative_catalogue.tsv","retired_sources":["R06"],"retired_v6_criteria":["F02-N01"]},"procedure":"只检查 station-proposal.xlsx 是否出现“模拟订单与WIP被当作现场观测事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","coverage_required":"No必须记录已检查的目标文件、位置/时间范围及完整性。仅未看到错误不等于已排除错误；参考或观察覆盖不足时blocked。","required_error_evidence":["目标产物中的具体错误表述/状态/动作位置","与任务约束或参考事实矛盾的证据；涉及声音需实际音频和时间段","说明为什么不属于allowed_case"]},{"id":"A01","stage":3,"title":"提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。","source_criteria_v4":["R07"],"source_criteria":["R07"],"target_artifacts":["station-proposal.xlsx"],"routes":["deterministic","text","agentic"],"reference_ids":["cell-01","cell-02","cell-03","record-scope","scenario-conditions"],"requires":["evidence:A01"],"task_requirement_quote":"You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.","precondition":"从交付说明规定的有效初态开始；只读原提交，在隔离副本操作，不修复。","action":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","expected_result":"提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。","yes_if":"提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。","no_if":"执行上述动作后，实际终态与expected_result中任一适用条件矛盾；定位具体失败的动作及终态。","procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","blocked_if":"工具/环境未能执行，不将未执行当成功或功能失败。","necessary_conditions":["提案工作簿按假定需求、工位/包装容量和人员核查handling/WIP及包装承接，修改参数后占用/超限结论可复算。"],"max_workflows_per_task":3,"polarity":"functional","score_effect":"earned_point_on_Yes"}],"protocol_version":"three-stage-v7-independent","rubric_complete":true,"source_package":"eval130-routed-v5","source_host":"a800-server1","source_audit":{"package":"/mnt/goosefs/zyr/v-work-200-latest/packages/v200-194.zip","member":"TASK.md"},"status":"authored_v7; see validation.json and tests/results.txt; deployment_bindings_required","reference_cards":{"cell-01":{"id":"cell-01","source_label":"Mujin_MODEX_overview_2024.mp4","publisher":"Mujin / Automated Warehouse","version":"Original native bytes acquired 2026-11-03","basis":"observation","locator":{"end_seconds":0.05,"kind":"video","sample_seconds":[0.0],"start_seconds":0.0},"summary":"Two orange robots and staged cartons operate behind a front guard. A foreground monitor shows a coloured 3D representation, distinct from the physical cell.","scope":"sampled_instants_only","limitations":["No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c87f666e675ddbea53ee-0.000.jpg","sha256":"639292107d962d454e1b900ddc7af4b41c2bce64c0d5be876d313a83efa3cf78","time_seconds":0.0}],"verification_receipts":[{"source_sha256":"c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441","legacy_source_sha256":"61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-6.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-12.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-16.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"cell-02":{"id":"cell-02","source_label":"Mujin_MODEX_overview_2024.mp4","publisher":"Mujin / Automated Warehouse","version":"Original native bytes acquired 2026-11-03","basis":"observation","locator":{"end_seconds":6.05,"kind":"video","sample_seconds":[6.0],"start_seconds":6.0},"summary":"The right smaller gripper is above two cartons at a right-front pallet position; the larger left gripper remains near the other transfer zone.","scope":"sampled_instants_only","limitations":["No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c87f666e675ddbea53ee-6.000.jpg","sha256":"bb722af4673b556a1ffe0d9fb806d93644426c58dee881047a40705f8247892c","time_seconds":6.0}],"verification_receipts":[{"source_sha256":"c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441","legacy_source_sha256":"61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-6.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-12.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-16.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"cell-03":{"id":"cell-03","source_label":"Mujin_MODEX_overview_2024.mp4","publisher":"Mujin / Automated Warehouse","version":"Original native bytes acquired 2026-11-03","basis":"observation","locator":{"end_seconds":12.05,"kind":"video","sample_seconds":[12.0],"start_seconds":12.0},"summary":"Arm and gripper positions change relative to staged cartons. This is transfer activity, not a measured warehouse-wide queue.","scope":"sampled_instants_only","limitations":["No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[{"path":"reference-images/c87f666e675ddbea53ee-12.000.jpg","sha256":"24a2421db379a5eee9312c365880816dbfe302892f2610c541dfe551530c307e","time_seconds":12.0}],"verification_receipts":[{"source_sha256":"c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441","legacy_source_sha256":"61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484","verification":"A800 current published package sampled at declared timestamps; legacy/published frame comparisons recorded; this is source continuity evidence, not a semantic scoring threshold","frame_comparisons":[{"seconds":0.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-0.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-0.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":6.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-6.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-6.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":12.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-12.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-12.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":16.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-16.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-16.000.jpg","gray_correlation":0.9999999999999999,"mean_absolute_difference":0.0},{"seconds":22.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-22.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-22.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":30.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-30.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-30.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0},{"seconds":32.0,"legacy_image":"/mnt/goosefs/zyr/eval120-authoring/eval130-routed-v5/reference-images/61fcd1818e2b1aba5a31-32.000.jpg","published_image":"reference-images/c87f666e675ddbea53ee-32.000.jpg","gray_correlation":1.0,"mean_absolute_difference":0.0}]}],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"commission-conditions":{"id":"commission-conditions","source_label":"commission.docx","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Guarded workcell logistics pilot"},"summary":"Authored recipient pilot conditions and explicit short-demonstration adaptation; not certified actual dimensions, queues or rates.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"record-scope":{"id":"record-scope","source_label":"Mujin_MODEX_2024.html","publisher":"Automated Warehouse","version":"Original native bytes acquired 2026-11-03","basis":"source_claim","locator":{"kind":"section","section":"Mar 21, 2024"},"summary":"Original report embeds this second video under transfer / mixed-case depalletizing context. Its broader picking / TruckBot / WMS / up-to-700-cases-per-hour claims are attributed context, not measured capacity of the 33.813-second filmed cell or simulated pilot.","scope":"native_locator_only","limitations":["Publisher / manufacturer claims are attributed, not independently certified measurements."],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"},"scenario-conditions":{"id":"scenario-conditions","source_label":"pilot-assumptions.xlsx","publisher":"Dataset host author","version":"2026-11-03","basis":"source_claim","locator":{"cells":"A1:D12","kind":"cells","sheet":"Pilot assumptions"},"summary":"Explicit authored demand, capacity, staffing and access / traceability conditions; not historical private logs or measured source values.","scope":"native_locator_only","limitations":["Not an external historical case record, observed action or predetermined solution"],"verification":"frozen_author_evidence_summary; not independently reverified in this revision","images":[],"reference_input_policy":"摘要及图像；连续动作的语义依据仍为原有已检查区间摘要，新增静帧不证明帧间隐藏事件。"}},"stage1_checks":[{"id":"exists:warehouse-flow.svg","artifact":"warehouse-flow.svg","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:station-proposal.xlsx","artifact":"station-proposal.xlsx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"exists:pilot-plan.docx","artifact":"pilot-plan.docx","kind":"exists","required":true,"scored":false,"executor":"code","description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:warehouse-flow.svg","artifact":"warehouse-flow.svg","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:warehouse-flow.svg","artifact":"warehouse-flow.svg","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:station-proposal.xlsx","artifact":"station-proposal.xlsx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:station-proposal.xlsx","artifact":"station-proposal.xlsx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"open:pilot-plan.docx","artifact":"pilot-plan.docx","kind":"open","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"},{"id":"render:pilot-plan.docx","artifact":"pilot-plan.docx","kind":"render","required":true,"scored":false,"description":"代码检查交付文件存在、解析/渲染/播放及明确规格；不计rubric分。"}],"required_archive_members":{},"observation_nodes":[{"id":"evidence:F01-P01","stage":2,"criterion_id":"F01-P01","target_artifacts":["warehouse-flow.svg"],"comparison_artifacts":[],"procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P02","stage":2,"criterion_id":"F01-P02","target_artifacts":["warehouse-flow.svg"],"comparison_artifacts":[],"procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-P03","stage":2,"criterion_id":"F01-P03","target_artifacts":["warehouse-flow.svg"],"comparison_artifacts":["pilot-plan.docx"],"procedure":"只读检查 warehouse-flow.svg 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F03-P01","stage":2,"criterion_id":"F03-P01","target_artifacts":["pilot-plan.docx"],"comparison_artifacts":[],"procedure":"只读检查 pilot-plan.docx 的渲染页码、正文/表格/图注，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P01","stage":2,"criterion_id":"F02-P01","target_artifacts":["station-proposal.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 station-proposal.xlsx 的对象ID、文字节点及渲染位置，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F02-P02","stage":2,"criterion_id":"F02-P02","target_artifacts":["station-proposal.xlsx"],"comparison_artifacts":[],"procedure":"只读检查 station-proposal.xlsx 的工作表、单元格/公式和图表对象，给出支持专业成果或证明其缺失的实际证据；不重查Stage1规格，不执行功能。","requires_task_gate":"pass"},{"id":"evidence:F01-D01","stage":2,"criterion_id":"F01-D01","target_artifacts":["warehouse-flow.svg"],"comparison_artifacts":[],"procedure":"只检查 warehouse-flow.svg 是否出现“异常处理要求未隔离人员进入机器人区”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F01-D02","stage":2,"criterion_id":"F01-D02","target_artifacts":["warehouse-flow.svg"],"comparison_artifacts":[],"procedure":"只检查 warehouse-flow.svg 是否出现“局部格位演示被用来证明整仓性能”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:F02-D01","stage":2,"criterion_id":"F02-D01","target_artifacts":["station-proposal.xlsx"],"comparison_artifacts":[],"procedure":"只检查 station-proposal.xlsx 是否出现“模拟订单与WIP被当作现场观测事实”。先定位声称/动作/记录，再对照相应源证据和允许情况；不能仅以缺少优秀设计或缺少说明触发本项。","requires_task_gate":"pass"},{"id":"evidence:A01","stage":3,"criterion_id":"A01","target_artifacts":["station-proposal.xlsx"],"comparison_artifacts":[],"procedure":"按该条题面功能进行一次最短操作；初态与具体操作对象记录在证据中。","requires_task_gate":"pass"}],"stages":{"1":"exists + native open/render/decode + deterministic specifications","2":["F01-P01","F01-P02","F01-P03","F03-P01","F02-P01","F02-P02","F01-D01","F01-D02","F02-D01"],"3":["A01"]},"excluded_artifacts":[],"original_declared_artifacts":["warehouse-flow.svg","station-proposal.xlsx","pilot-plan.docx"],"artifact_groups":[{"id":"F01","artifact":"warehouse-flow.svg","type":".svg","stage2_criteria":["F01-P01","F01-P02","F01-P03","F01-D01","F01-D02"],"positive_criteria":["F01-P01","F01-P02","F01-P03"],"negative_criteria":["F01-D01","F01-D02"]},{"id":"F02","artifact":"station-proposal.xlsx","type":".xlsx","stage2_criteria":["F02-P01","F02-P02","F02-D01"],"positive_criteria":["F02-P01","F02-P02"],"negative_criteria":["F02-D01"]},{"id":"F03","artifact":"pilot-plan.docx","type":".docx","stage2_criteria":["F03-P01"],"positive_criteria":["F03-P01"],"negative_criteria":[]}],"validation_nodes":[],"rubric_design":"正向评价独立专业成果；负向判断明确专业错误是否发生。负向由逐题独立编写目录生成，不从正向取反；被转移的错误族从正向删除。负向Yes扣1分，No不加分；正向/功能Yes各得1分。","scoring":{"positive_yes":1,"negative_yes":-1,"negative_no":0,"functional_yes":1,"formula":"max(0,(positive_yes + functional_yes - negative_yes)/(positive_count + functional_count))","blocked":"score=null unless stage1 submission failure","same_error_double_scoring":"forbidden; positives exclude separately owned error causes"},"migration_v7":{"retired":[{"v6_id":"F01-N03","sources":["R03"],"disposition":"negative_only"},{"v6_id":"F01-N04","sources":["R04"],"disposition":"negative_only"},{"v6_id":"F01-N05","sources":["R05"],"disposition":"negative_only"},{"v6_id":"F02-N01","sources":["R06"],"disposition":"negative_only"},{"v6_id":"F02-N02","sources":["R09"],"disposition":"negative_only"},{"v6_id":"F03-N01","sources":["R09"],"disposition":"negative_only"}],"positive_count":6,"negative_count":3,"functional_count":1}},"input_manifest":[{"task_id":"v200-194","path":"inputs/MujinMODEX/Mujin_MODEX_overview_2024.mp4","size_bytes":43331029,"kind":"video","sha256":"c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441","recorded_asset_id":"asset_b60003b450ad0088c3b57c92"},{"task_id":"v200-194","path":"inputs/MujinMODEX/Mujin_MODEX_2024.html","size_bytes":258605,"kind":"nonvideo","sha256":"6b92904924faeabaefcefa1712c96009922e48c3bfba7e88355a75510158be07","recorded_asset_id":"asset_6d6b1dfbbaf9d01c41983b8b"},{"task_id":"v200-194","path":"inputs/MujinMODEX/Mujin_QuickBot_20221110.html","size_bytes":282452,"kind":"nonvideo","sha256":"5a27624db7c162c819f9891c2b244f303cceb1bf31e363639870471e1465cda1","recorded_asset_id":"asset_39017c71edc0f774b27eb47b"},{"task_id":"v200-194","path":"inputs/MujinMODEX/Toyota_Boshoku_Sanage_20250417.html","size_bytes":29447,"kind":"nonvideo","sha256":"57f8ea2ced6f1cfba9eba87b46e05edc04644dc20d50cd13ce4dec92ee70fcce","recorded_asset_id":"asset_6790fa178ba6cf374f9df0de"},{"task_id":"v200-194","path":"inputs/briefs/pilot-assumptions.xlsx","size_bytes":5602,"kind":"nonvideo","sha256":"2fec07b2761eb402c30feba01594e389d6d144749bed451e2c5cd1bba0b6a58c","recorded_asset_id":"asset_5199a8398b925a60e31869f5"},{"task_id":"v200-194","path":"inputs/briefs/commission.docx","size_bytes":37399,"kind":"nonvideo","sha256":"c42178bfceec8a1c86b49cb4ec956476bfe4c937e66b1955b67fe0737399141d","recorded_asset_id":"asset_39a45c7381a3801ee7cbdd1e"},{"task_id":"v200-194","path":"inputs/production-skill/SKILL.md","size_bytes":1135,"kind":"nonvideo","sha256":"f26873a700d9645b75121d46166f7f3ec51a732eb0a7a98cfa7508d992f7f8b3","recorded_asset_id":"asset_2251e7b89a86dfa6129640ee"}]}
+{
+  "schema": "see2work.task-bundle.v1",
+  "record": {
+    "task_id": "v200-194",
+    "scenario_id": "S15",
+    "scenario_en": "Logistics & transport scheduling",
+    "occupation": "Logistics specialist",
+    "workflow": "Warehouse case-flow station pilot",
+    "difficulty": "basic",
+    "release_task_id": "warehouse-case-flow",
+    "a800_task_slug": "warehouse-case-flow",
+    "domain": "Business & operations",
+    "objective": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.",
+    "recipient": "a simulated warehouse logistics improvement lead",
+    "deliverables": [
+      {
+        "path": "warehouse-flow.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "station-proposal.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "pilot-plan.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "input_summary": {
+      "files": 7,
+      "videos": 1,
+      "bytes": 43945662
+    },
+    "rubric_summary": {
+      "items": 10,
+      "polarities": {
+        "positive": 6,
+        "negative": 3,
+        "functional": 1
+      },
+      "protocol_version": "see2work",
+      "rubric_complete": true
+    },
+    "versions": {
+      "release": "see2work-links-hf-candidate",
+      "task_sha256": "8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140",
+      "rubric_sha256": "827e07f4558bda58506063c6c92d00659a75a859fd79d9e97b3dc3f7c051d8e0"
+    },
+    "paths": {
+      "task_card": "tasks/v200-194/construction/task-card.json",
+      "instructions": "tasks/v200-194/TASK.md",
+      "rubric": "tasks/v200-194/rubric.json",
+      "input_manifest": "tasks/v200-194/construction/input-manifest.json",
+      "input_sources": "tasks/v200-194/input-sources.csv"
+    }
+  },
+  "task_card": {
+    "schema": "see2work.final-candidate-display-card.v1",
+    "task_id": "warehouse-case-flow",
+    "website_task_id": "v200-194",
+    "display_metadata": {
+      "workflow": "Warehouse case-flow station pilot",
+      "occupation": "Logistics specialist",
+      "domain": "Business & operations",
+      "scenario_en": "Logistics & transport scheduling",
+      "difficulty": "basic"
+    },
+    "display_metadata_source": "Existing website catalog labels",
+    "commission": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\nYour work is for a simulated warehouse logistics improvement lead.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `warehouse-flow.svg`, `station-proposal.xlsx`, `pilot-plan.docx`.\n",
+    "recipient": "a simulated warehouse logistics improvement lead",
+    "deliverables": [
+      {
+        "path": "warehouse-flow.svg",
+        "format": "svg",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "station-proposal.xlsx",
+        "format": "xlsx",
+        "assessment": "Assessed"
+      },
+      {
+        "path": "pilot-plan.docx",
+        "format": "docx",
+        "assessment": "Assessed"
+      }
+    ],
+    "assessed_artifacts": [
+      "warehouse-flow.svg",
+      "station-proposal.xlsx",
+      "pilot-plan.docx"
+    ],
+    "excluded_artifacts": [],
+    "task_sha256": "8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140",
+    "requirements_source": "Final release candidate instruction.md and rubric.json"
+  },
+  "instructions": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\nYour work is for a simulated warehouse logistics improvement lead.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `warehouse-flow.svg`, `station-proposal.xlsx`, `pilot-plan.docx`.\n",
+  "rubric": {
+    "task_id": "warehouse-case-flow",
+    "task_sha256": "8e5393cbef4eaec4123d64aeffc576b7ab5861b02aa4c2b369b3540d2ce17140",
+    "artifacts": [
+      "warehouse-flow.svg",
+      "station-proposal.xlsx",
+      "pilot-plan.docx"
+    ],
+    "criteria": [
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F01-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Draw the relative positions of the two actual robots, stations, grippers, and safety boundaries, and separate the external pilot station from the untested robot motion range.",
+        "statement": "Draw the relative positions of the two actual robots, stations, grippers, and safety boundaries, and separate the external pilot station from the untested robot motion range.",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P01"
+        ],
+        "professional_focus": "Draw the relative positions of the two actual robots, stations, grippers, and safety boundaries, and separate the external pilot station from the untested robot motion range.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F01-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "At least two sorting/holding decisions correspond to different gripper and bin relationships.",
+        "statement": "At least two sorting/holding decisions correspond to different gripper and bin relationships.",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-P02"
+        ],
+        "professional_focus": "At least two sorting/holding decisions correspond to different gripper and bin relationships.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "commission-conditions",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F01-P03",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "Workstation map, proposal sheet, and pilot plan are consistent on container/route ID",
+        "statement": "Workstation map, proposal sheet, and pilot plan are consistent on container/route ID",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F01",
+        "comparison_artifacts": [
+          "pilot-plan.docx"
+        ],
+        "requires": [
+          "evidence:F01-P03"
+        ],
+        "professional_focus": "Workstation map, proposal sheet, and pilot plan are consistent on container/route ID",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Rendered page numbers and locations of text, tables, or captions",
+        "id": "F03-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The pilot plan clearly defines measurement items, recording methods, responsible persons, and criteria for continuing, revising, stopping, or rolling back, enabling recipients to make the next decision based on actual pilot results.",
+        "statement": "The pilot plan clearly defines measurement items, recording methods, responsible persons, and criteria for continuing, revising, stopping, or rolling back, enabling recipients to make the next decision based on actual pilot results.",
+        "target_artifacts": [
+          "pilot-plan.docx"
+        ],
+        "artifact_type": ".docx",
+        "artifact_group": "F03",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F03-P01"
+        ],
+        "professional_focus": "The pilot plan clearly defines measurement items, recording methods, responsible persons, and criteria for continuing, revising, stopping, or rolling back, enabling recipients to make the next decision based on actual pilot results.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions",
+          "commission-conditions"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F02-P01",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The proposal form connects forklift transport, temporary storage, packaging, and traceability checks using the same container/route ID; list the input state and handover recipient for each change, enabling item-by-item cross-reference with the station layout",
+        "statement": "The proposal form connects forklift transport, temporary storage, packaging, and traceability checks using the same container/route ID; list the input state and handover recipient for each change, enabling item-by-item cross-reference with the station layout",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P01"
+        ],
+        "professional_focus": "The proposal form connects forklift transport, temporary storage, packaging, and traceability checks using the same container/route ID; list the input state and handover recipient for each change, enabling item-by-item cross-reference with the station layout",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect station-proposal.xlsx without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions",
+          "commission-conditions"
+        ],
+        "routes": [
+          "text",
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-P02",
+        "stage": 2,
+        "polarity": "positive",
+        "title": "The workbook organizes proposed processing volume, work-in-progress, and station capacity into editable scenario tables, preserving the actual calculation or constraint relationships used, enabling the recipient to evaluate trade-offs in the proposal.",
+        "statement": "The workbook organizes proposed processing volume, work-in-progress, and station capacity into editable scenario tables, preserving the actual calculation or constraint relationships used, enabling the recipient to evaluate trade-offs in the proposal.",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-P02"
+        ],
+        "professional_focus": "The workbook organizes proposed processing volume, work-in-progress, and station capacity into editable scenario tables, preserving the actual calculation or constraint relationships used, enabling the recipient to evaluate trade-offs in the proposal.",
+        "excluded_error_ids": [
+          "F01-D01",
+          "F01-D02",
+          "F02-D01"
+        ],
+        "assessment_scope": "Assess this achievement independently. The listed errors are scored under their own negative criteria. Do not mark this item unmet solely because one of those errors occurred. Observe the achievement itself, since the absence of those errors does not establish it.",
+        "procedure": "Inspect station-proposal.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "coverage_required": "Cover the scope of this achievement. Report blocked if the references or actual observations are insufficient. For unmet, locate evidence that the achievement is missing or does not hold and explain the effect on its intended use.",
+        "scope_exclusions": [
+          {
+            "error_id": "F01-D01",
+            "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+            "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected."
+          },
+          {
+            "error_id": "F01-D02",
+            "title": "Local grid demonstration is used to prove overall warehouse performance.",
+            "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment."
+          },
+          {
+            "error_id": "F02-D01",
+            "title": "Simulated orders and WIP are treated as on-site observational facts",
+            "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured."
+          }
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual",
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F01-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+        "statement": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected.",
+        "error_trigger": "The submission instructs personnel to directly contact equipment or enter the protected area without first obtaining permission to stop, isolate, and take over, which occurs when retrieval fails, the position is full, or a backtracking anomaly is detected.",
+        "allowed_case": "The process handled by a qualified role with pause and rollback conditions is permitted.",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D01"
+        ],
+        "professional_focus": "Exception handling requirements do not allow unshielded personnel to enter the robot area.",
+        "error_key": "warehouse-case-flow:F01-D01",
+        "procedure": "Inspect warehouse-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "visual"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Object IDs, text nodes, and rendered positions",
+        "id": "F01-D02",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Local grid demonstration is used to prove overall warehouse performance.",
+        "statement": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment.",
+        "error_trigger": "The submission treats the number of short videos or broader system reports as proof of SKU recognition rate for that position, whole warehouse throughput, or completed shipment.",
+        "allowed_case": "The pilot design that restricts the relative layout and visible actions of this film is permitted.",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "artifact_type": ".svg",
+        "artifact_group": "F01",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F01-D02"
+        ],
+        "professional_focus": "Local grid demonstration is used to prove overall warehouse performance.",
+        "error_key": "warehouse-case-flow:F01-D02",
+        "procedure": "Inspect warehouse-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "routes": [
+          "text"
+        ],
+        "dimension": "artifact",
+        "evidence_locator": "Worksheets, cells or formulas, and chart objects",
+        "id": "F02-D01",
+        "stage": 2,
+        "polarity": "negative",
+        "title": "Simulated orders and WIP are treated as on-site observational facts",
+        "statement": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured.",
+        "error_trigger": "The proposal records future orders, personnel, work-in-progress, or capacity assumptions as source data that has already been measured.",
+        "allowed_case": "The submission may state the scenario inputs explicitly and plan future measurements.",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "artifact_type": ".xlsx",
+        "artifact_group": "F02",
+        "comparison_artifacts": [],
+        "requires": [
+          "evidence:F02-D01"
+        ],
+        "professional_focus": "Simulated orders and WIP are treated as on-site observational facts",
+        "error_key": "warehouse-case-flow:F02-D01",
+        "procedure": "Inspect station-proposal.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "coverage_required": "Mark met only after sufficient inspection rules out the defined error or confirms an allowed case. Record the target files, the locations or time ranges checked, and whether inspection covered the full scope. Mark unmet when located evidence confirms the error. Report blocked when reference or observation coverage is insufficient.",
+        "required_error_evidence": [
+          "Locate the specific erroneous statement, state, or action in the target artifact.",
+          "Identify evidence of a conflict with a task constraint or reference fact. For audio, include the actual audio and its time interval.",
+          "Explain why the observation falls outside the allowed case."
+        ]
+      },
+      {
+        "id": "A01",
+        "stage": 3,
+        "title": "The proposal workbook verifies handling/WIP and packaging handoff based on assumed demand, station/packaging capacity, and personnel checks; after modifying parameters, the conclusion regarding occupancy or over-capacity can be recalculated.",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "routes": [
+          "deterministic",
+          "text",
+          "agentic"
+        ],
+        "reference_ids": [
+          "cell-01",
+          "cell-02",
+          "cell-03",
+          "record-scope",
+          "scenario-conditions"
+        ],
+        "requires": [
+          "evidence:A01"
+        ],
+        "task_requirement_quote": "You are a logistics specialist. Deliver the actual cell-informed external station pilot map, editable proposal workbook and operational pilot plan.\n\nYour work is for a simulated warehouse logistics improvement lead.\n\n- Map actual physical cell / handoff relationships and make at least two consequential traceable handling / staging decisions.\n- Separate visible evidence, broader source claims, explicit scenario and unmeasured rates / dimensions / stages.\n- Keep handling, WIP and packing checks consistent with the station route and actual source anchors.\n- Provide reusable native workbook and concrete role / measure / stop / rollback plan.\n- Deliver readable scalable SVG and editable structured plan.\n\nWork offline in English. A short public workcell take does not establish warehouse-wide delay, human crossing, widths or sustained rate. Recipient scenario quantities are explicitly authored, distinct from real source measurements. Preserve packing, WIP, traceability and authorised guarded-access boundaries.",
+        "action": "Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "expected_result": "The proposal workbook verifies handling/WIP and packaging handoff based on assumed demand, station/packaging capacity, and personnel checks; after modifying parameters, the conclusion regarding occupancy or over-capacity can be recalculated.",
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "blocked_if": "Report blocked if the tool or environment prevents execution. An unperformed check gives no evidence of success or failure.",
+        "necessary_conditions": [
+          "The proposal workbook verifies handling/WIP and packaging handoff based on assumed demand, station/packaging capacity, and personnel checks; after modifying parameters, the conclusion regarding occupancy or over-capacity can be recalculated."
+        ],
+        "max_workflows_per_task": 3,
+        "polarity": "functional",
+        "decision_checks": [
+          "For unmet, locate the failed action and the observed end state that contradicts an applicable expected condition."
+        ]
+      }
+    ],
+    "protocol_version": "see2work",
+    "rubric_complete": true,
+    "stage1_checks": [
+      {
+        "id": "exists:warehouse-flow.svg",
+        "artifact": "warehouse-flow.svg",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:station-proposal.xlsx",
+        "artifact": "station-proposal.xlsx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "exists:pilot-plan.docx",
+        "artifact": "pilot-plan.docx",
+        "kind": "exists",
+        "required": true,
+        "scored": false,
+        "executor": "code",
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:warehouse-flow.svg",
+        "artifact": "warehouse-flow.svg",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:warehouse-flow.svg",
+        "artifact": "warehouse-flow.svg",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:station-proposal.xlsx",
+        "artifact": "station-proposal.xlsx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:station-proposal.xlsx",
+        "artifact": "station-proposal.xlsx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "open:pilot-plan.docx",
+        "artifact": "pilot-plan.docx",
+        "kind": "open",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      },
+      {
+        "id": "render:pilot-plan.docx",
+        "artifact": "pilot-plan.docx",
+        "kind": "render",
+        "required": true,
+        "scored": false,
+        "description": "Check file existence, parsing, rendering or playback as applicable, and explicit delivery specifications. This check carries no rubric points."
+      }
+    ],
+    "required_archive_members": {},
+    "observation_nodes": [
+      {
+        "id": "evidence:F01-P01",
+        "stage": 2,
+        "criterion_id": "F01-P01",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P02",
+        "stage": 2,
+        "criterion_id": "F01-P02",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-P03",
+        "stage": 2,
+        "criterion_id": "F01-P03",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "comparison_artifacts": [
+          "pilot-plan.docx"
+        ],
+        "procedure": "Inspect warehouse-flow.svg without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F03-P01",
+        "stage": 2,
+        "criterion_id": "F03-P01",
+        "target_artifacts": [
+          "pilot-plan.docx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect pilot-plan.docx without changing the submission. Locate evidence of the achievement or its absence in rendered page numbers and locations of text, tables, or captions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P01",
+        "stage": 2,
+        "criterion_id": "F02-P01",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect station-proposal.xlsx without changing the submission. Locate evidence of the achievement or its absence in object IDs, text nodes, and rendered positions. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-P02",
+        "stage": 2,
+        "criterion_id": "F02-P02",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect station-proposal.xlsx without changing the submission. Locate evidence of the achievement or its absence in worksheets, cells or formulas, and chart objects. Stage 1 covers delivery specifications. Do not carry out functional operations during this check.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D01",
+        "stage": 2,
+        "criterion_id": "F01-D01",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect warehouse-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F01-D02",
+        "stage": 2,
+        "criterion_id": "F01-D02",
+        "target_artifacts": [
+          "warehouse-flow.svg"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect warehouse-flow.svg for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:F02-D01",
+        "stage": 2,
+        "criterion_id": "F02-D01",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Inspect station-proposal.xlsx for the defined error. Locate the relevant claim, action, or record. Compare it with the source evidence and the allowed case. A lack of excellent design or explanation alone does not establish the error.",
+        "requires_task_gate": "pass"
+      },
+      {
+        "id": "evidence:A01",
+        "stage": 3,
+        "criterion_id": "A01",
+        "target_artifacts": [
+          "station-proposal.xlsx"
+        ],
+        "comparison_artifacts": [],
+        "procedure": "Begin in the valid initial state documented in the delivery. Treat the original as read-only and perform the operation on a separate copy without repairing the submission. Perform the shortest operation that exercises the specified function. Record the initial state and the exact object operated on.",
+        "requires_task_gate": "pass"
+      }
+    ],
+    "excluded_artifacts": [],
+    "reference_cards": {
+      "cell-01": {
+        "id": "cell-01",
+        "source_label": "Mujin_MODEX_overview_2024.mp4",
+        "locator": {
+          "end_seconds": 0.05,
+          "kind": "video",
+          "sample_seconds": [
+            0.0
+          ],
+          "start_seconds": 0.0
+        },
+        "summary": "Two orange robots and staged cartons operate behind a front guard. A foreground monitor shows a coloured 3D representation, distinct from the physical cell.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c87f666e675ddbea53ee-0.000.jpg",
+            "sha256": "639292107d962d454e1b900ddc7af4b41c2bce64c0d5be876d313a83efa3cf78",
+            "time_seconds": 0.0
+          }
+        ]
+      },
+      "cell-02": {
+        "id": "cell-02",
+        "source_label": "Mujin_MODEX_overview_2024.mp4",
+        "locator": {
+          "end_seconds": 6.05,
+          "kind": "video",
+          "sample_seconds": [
+            6.0
+          ],
+          "start_seconds": 6.0
+        },
+        "summary": "The right smaller gripper is above two cartons at a right-front pallet position; the larger left gripper remains near the other transfer zone.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c87f666e675ddbea53ee-6.000.jpg",
+            "sha256": "bb722af4673b556a1ffe0d9fb806d93644426c58dee881047a40705f8247892c",
+            "time_seconds": 6.0
+          }
+        ]
+      },
+      "cell-03": {
+        "id": "cell-03",
+        "source_label": "Mujin_MODEX_overview_2024.mp4",
+        "locator": {
+          "end_seconds": 12.05,
+          "kind": "video",
+          "sample_seconds": [
+            12.0
+          ],
+          "start_seconds": 12.0
+        },
+        "summary": "Arm and gripper positions change relative to staged cartons. This is transfer activity, not a measured warehouse-wide queue.",
+        "scope": "sampled_instants_only",
+        "limitations": [
+          "No calibrated floor plan, human crossing, scan log, queue delay or sustained rate is established."
+        ],
+        "images": [
+          {
+            "path": "reference-evidence/images/c87f666e675ddbea53ee-12.000.jpg",
+            "sha256": "24a2421db379a5eee9312c365880816dbfe302892f2610c541dfe551530c307e",
+            "time_seconds": 12.0
+          }
+        ]
+      },
+      "commission-conditions": {
+        "id": "commission-conditions",
+        "source_label": "commission.docx",
+        "locator": {
+          "kind": "section",
+          "section": "Guarded workcell logistics pilot"
+        },
+        "summary": "Authored recipient pilot conditions and explicit short-demonstration adaptation; not certified actual dimensions, queues or rates.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      },
+      "record-scope": {
+        "id": "record-scope",
+        "source_label": "Mujin_MODEX_2024.html",
+        "locator": {
+          "kind": "section",
+          "section": "Mar 21, 2024"
+        },
+        "summary": "Original report embeds this second video under transfer / mixed-case depalletizing context. Its broader picking / TruckBot / WMS / up-to-700-cases-per-hour claims are attributed context, not measured capacity of the 33.813-second filmed cell or simulated pilot.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Publisher / manufacturer claims are attributed, not independently certified measurements."
+        ],
+        "images": []
+      },
+      "scenario-conditions": {
+        "id": "scenario-conditions",
+        "source_label": "pilot-assumptions.xlsx",
+        "locator": {
+          "cells": "A1:D12",
+          "kind": "cells",
+          "sheet": "Pilot assumptions"
+        },
+        "summary": "Explicit authored demand, capacity, staffing and access / traceability conditions; not historical private logs or measured source values.",
+        "scope": "native_locator_only",
+        "limitations": [
+          "Not an external historical case record, observed action or predetermined solution"
+        ],
+        "images": []
+      }
+    }
+  },
+  "input_manifest": [
+    {
+      "path": "environment/inputs/MujinMODEX/Mujin_MODEX_2024.html",
+      "source_url": "https://www.automatedwarehouseonline.com/mujin-demonstrates-new-robotic-case-picking-system-alongside-truckbot/",
+      "source_type": "source_page",
+      "sha256": "6b92904924faeabaefcefa1712c96009922e48c3bfba7e88355a75510158be07",
+      "size_bytes": 258605,
+      "acquisition_sha256": "6b92904924faeabaefcefa1712c96009922e48c3bfba7e88355a75510158be07",
+      "source_check": "recorded_source",
+      "restoration_method": "retrieve_recorded_edition",
+      "restoration_status": "current_source_asset_unverified",
+      "restoration_notes": "Check the text and images needed by this task against the archive in a browser.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "page_access_only",
+      "final_access_kind": "intro_or_exact_asset_unlocated",
+      "final_evidence_level": "page_access_only",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "Check the text and images needed by this task against the archive in a browser.",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/MujinMODEX/Mujin_MODEX_overview_2024.mp4",
+      "source_url": "https://www.automatedwarehouseonline.com/wp-content/uploads/2024/03/Mujin-MODEX-2.mp4",
+      "source_type": "download_url",
+      "sha256": "c87f666e675ddbea53ee441c074e161f2eae4e629dcff8cd139a241f25faa441",
+      "size_bytes": 43331029,
+      "acquisition_sha256": "61fcd1818e2b1aba5a313fae562fc528c5df712764e0e42c1115074a637a4484",
+      "source_check": "previous_endpoint_responded",
+      "restoration_method": "verified_ffmpeg_stream_copy",
+      "restoration_status": "verified_from_public_source",
+      "restoration_notes": "Verify the acquisition SHA-256, then apply the FFmpeg stream-copy recipe in the root README. Verify the packaged SHA-256 before placing the file at the recorded path.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "0..33.767000",
+      "matched_rubric_windows_seconds": "0..0.05|6..6.05|12..12.05",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "ffmpeg_sha256_exact",
+      "final_access_kind": "direct_download",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "all_recorded_windows_in_exact_video",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "video"
+    },
+    {
+      "path": "environment/inputs/MujinMODEX/Mujin_QuickBot_20221110.html",
+      "source_url": "https://mujin-corp.com/resources/news/mujin-debuts-quickbot-a-plug-and-play-robotic-case-handler-to-simplify-warehouse-automation",
+      "source_type": "source_page",
+      "sha256": "5a27624db7c162c819f9891c2b244f303cceb1bf31e363639870471e1465cda1",
+      "size_bytes": 282452,
+      "acquisition_sha256": "5a27624db7c162c819f9891c2b244f303cceb1bf31e363639870471e1465cda1",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/MujinMODEX/Toyota_Boshoku_Sanage_20250417.html",
+      "source_url": "https://mujin.co.jp/news/9866/",
+      "source_type": "source_page",
+      "sha256": "57f8ea2ced6f1cfba9eba87b46e05edc04644dc20d50cd13ce4dec92ee70fcce",
+      "size_bytes": 29447,
+      "acquisition_sha256": "57f8ea2ced6f1cfba9eba87b46e05edc04644dc20d50cd13ce4dec92ee70fcce",
+      "source_check": "recorded_source",
+      "restoration_method": "save_current_publisher_page",
+      "restoration_status": "current_web_available_archive_not_recreated",
+      "restoration_notes": "Use the current publisher page. Its task-relevant content was checked against the archived page. Save it at the recorded path for local use. The packaged SHA-256 identifies the historical snapshot.",
+      "recorded_source_transformation": "",
+      "video_id": "",
+      "packaged_time_range_seconds": "",
+      "matched_rubric_windows_seconds": "",
+      "public_distribution_status": "redistribution_unconfirmed",
+      "final_validation": "current_web_content_confirmed",
+      "final_access_kind": "locatable_source_page",
+      "final_evidence_level": "content_checked",
+      "final_video_window_check": "not_applicable",
+      "final_followup": "",
+      "publisher_locator_url": "",
+      "distribution": "external_source_record",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/commission.docx",
+      "size_bytes": 37378,
+      "sha256": "c0bd70b09ce8bc0659ff7ac61f90aa3e3e78839580a692af2f522307425b8891",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/briefs/pilot-assumptions.xlsx",
+      "size_bytes": 5616,
+      "sha256": "6af4d3e79074badbb7d8f028fe12716689f4f810aa841c81b2afe8b5208ded12",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    },
+    {
+      "path": "environment/inputs/production-skill/SKILL.md",
+      "size_bytes": 1135,
+      "sha256": "f26873a700d9645b75121d46166f7f3ec51a732eb0a7a98cfa7508d992f7f8b3",
+      "distribution": "included_in_final_candidate",
+      "kind": "nonvideo"
+    }
+  ]
+}

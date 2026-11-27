@@ -1,75 +1,39 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "footage-feature-database",
+  "website_task_id": "v100-037",
+  "display_metadata": {
+    "workflow": "Queryable footage and native-feature database delivery",
+    "occupation": "Geospatial data engineer",
+    "domain": "Software & interaction",
+    "scenario_en": "Software & data engineering",
+    "difficulty": "hard"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a geospatial data engineer. Build a reusable local SQLite/ETL archive dataset for querying actual flood-impact views and their defensible native road/trail context.\n\nYour work is for the archive data engineering team.\n\n- Build the complete usable native feature/media database and practical condition/context queries specified by the recipient. Preserve original source data and derive actual recorded-view conditions/context decisions from the video.\n- Retain usable original input hashes, source/player/feature IDs, versions and support boundaries. Keep raw values, nulls, observed conditions, caption identity and geographic context distinguishable.\n- Keep the illustrated handoff aligned with actual database/view/source references and material uncertainty.\n- Provide a useful editable illustrated engineering handoff with at least four actual sourced examples, working query/rebuild guidance and alignment to the real native project.\n- Make the delivered native package and ETL practically usable offline with a real database, documented layout/rebuild and local dependencies.\n\nWork offline in English. Ingest all supplied feature pages; include at least six actual source views across four visible impact types and at least three useful feature-context associations. Provide a real native SQLite/ETL package with documented offline rebuild and useful SQL queries; the DOCX handoff needs at least four actual sourced illustrations. Different supported schemas, condition taxonomies, view selections, queries and native implementations are acceptable.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `archive-dataset.zip`, `engineering-handoff.docx`.\n",
+  "recipient": "the archive data engineering team",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Ingest every supplied feature page without silently dropping tail records;retain native layer/identity/geometry/attributes and explicit source nulls. Include at least six actual video-view records across four visible impact types and at least three useful source-feature context associations.",
-        "Keep the SQLite dataset and ETL genuinely reusable offline;provide a documented rebuild command and useful queries for conditions,context versus unresolved review and source/version trace.",
-        "Retain actual original source/player and feature-ID/version scope;explicitly separate broad context from precise damage locations or current operational access."
-      ],
-      "format": "other",
       "path": "archive-dataset.zip",
-      "purpose": "Portable native SQLite database,readable ETL source,source checksum/lineage metadata,layout documentation and useful executable query examples."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Show at least four actual sourced view examples and practical dataset/query decisions;make the technical handoff useful for the archive team.",
-        "Keep the handoff aligned with actual native tables,query examples,dependencies and documented rebuild steps.",
-        "Distinguish visible observations,publisher caption identities,native source versions,unresolved matches and newly authored engineering choices."
-      ],
-      "format": "docx",
       "path": "engineering-handoff.docx",
-      "purpose": "Concise illustrated archive-team handoff explaining dataset design,actual source/view choices,query use,rebuild operation and material scope/gaps."
+      "format": "docx",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Initial intent integrates video-condition classification,cross-file native identity/version joins,complete source ingestion and reproducible database/ETL production. Final estimate follows actual evidence dependencies and professional work rather than feature/file counts or unresolvable location gaps.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Complete all supplied original road/trail page ingestion with checkable source lineage and native values preserved.",
-    "Provide queryable source-specific video conditions and defensible geographic-context links;unresolved matches may stay unresolved with useful reasons."
+  "assessed_artifacts": [
+    "engineering-handoff.docx"
   ],
-  "flexible_preferences": [
-    "Different legitimate table/column layouts,view selections,condition taxonomies,context choices and ETL implementations are acceptable."
-  ],
-  "id": "v100-037",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 2,
-    "max_records": 14,
-    "min_files": 8,
-    "min_images": 0,
-    "min_records": 5
-  },
-  "input_requirements": [
-    "The current collection original flood-impact recording and authentic related institution/library records.",
-    "All original published road/trail GeoJSON pages and their native layer/schema definitions.",
-    "An authored archive-engineering commission and generic offline SQLite/JSON production skill."
-  ],
-  "max_search_rounds": 5,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "Build a portable reproducible SQLite-based archive dataset that lets colleagues query actual recorded flood-impact views and their defensible native geographic context. Complete source ingestion,correct video-condition records and useful joins must work together. This is an authored data-engineering commission for the current Yellowstone collection.",
-  "occupation": "Geospatial data engineer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-03",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 1,
-  "video_count_min": 1,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Feature names and dated recovery pages do not identify the actual recorded visible condition or the source position needed for useful condition searches.",
-      "description": "Concrete visible pavement,bank,water,bridge or trail conditions and actual source-player positions for queryable media records.",
-      "id": "condition-queries"
-    },
-    {
-      "decision_impact": "The engineer must link particular recorded views to useful native context without turning a current line into a uniquely surveyed damage site.",
-      "description": "Actual source-caption and visible-condition relationships that justify broad feature-context links or unresolved review disposition.",
-      "id": "view-feature-context"
+      "path": "archive-dataset.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Queryable footage and native-feature database delivery"
+  "task_sha256": "ae0643a4777602e8a7175be4e0a0c609bcea73b51b53cbd5be08b27f0b206348",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }

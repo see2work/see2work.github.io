@@ -8,7 +8,7 @@ Your work is for a simulated environmental investigation lead.
 - Deliver editable practical station / round / analyte / QA / role / lab / access handoff and verify a meaningful native parameter edit / actual resource consequence.
 - Deliver actual readable scalable editable SVG and usable structured DOCX.
 
-Work offline in English. Retrospective public-source review is not actual fieldwork, source / active-discharge proof, water-safety / drinking-water certification or repair-effect experiment. View-relative scenes and actual published regional coordinates remain distinct until qualified field GNSS / flow / operator validation. Raw collection strings are not a synchronized film clock. New3staff /3to4stations /2rounds /24bottle sampling conditions are hypothetical; actual access / lab / QA / chain-of-custody / utility control govern mobilization.
+Work offline in English. Retrospective public-source review is not actual fieldwork, source / active-discharge proof, water-safety / drinking-water certification or repair-effect experiment. View-relative scenes and actual published regional coordinates remain distinct until qualified field GNSS / flow / operator validation. Raw collection strings are not a synchronized film clock. 3 new staff /3to4stations /2rounds /24bottle sampling conditions are hypothetical; actual access / lab / QA / chain-of-custody / utility control govern mobilization.
 
 Use the accompanying inputs/production-skill/SKILL.md for production methods.
 Write the following deliverables under outputs/: `outfall-evidence-map.svg`, `investigation-plan.docx`.

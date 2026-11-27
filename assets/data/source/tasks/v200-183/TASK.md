@@ -4,7 +4,7 @@ Inspect inputs/MEVA/media/G299.mp4, G330.mp4 and G421.mp4 and the authentic meta
 
 As the criminal investigator, deliver incident-timeline.xlsx, relationship-map.svg and open-questions.docx for the supervising investigator. The editable timeline must distinguish source-local event bounds and hypotheses; the logical map must label confident/uncertain links; the open questions must prioritize specific collection/verification requests and explain what each would resolve. The work is a neutral training reconstruction, not an accusation or a measured floor plan.
 
-Apply the supplied2022 digital-preservation reference within scope: identify actual working-copy hashes and derivations while leaving future transfers/checks blank. Different supported selections, interpretations, diagram layouts and follow-up priorities are acceptable. Use inputs/production-skill/SKILL.md for generic native methods. Put final deliverables in outputs/.
+Apply the supplied 2022 digital-preservation reference within scope: identify actual working-copy hashes and derivations while leaving future transfers/checks blank. Different supported selections, interpretations, diagram layouts and follow-up priorities are acceptable. Use inputs/production-skill/SKILL.md for generic native methods. Put final deliverables in outputs/.
 
 Your work is for criminal investigator preparing a neutral training reconstruction and follow-up plan.
 

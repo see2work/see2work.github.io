@@ -1,90 +1,51 @@
 {
+  "schema": "see2work.final-candidate-display-card.v1",
+  "task_id": "footwear-design",
+  "website_task_id": "footwear-design",
+  "display_metadata": {
+    "workflow": "Motion-informed concept development, digital sample design and prototype handoff",
+    "occupation": "Footwear designer",
+    "domain": "Product & manufacturing",
+    "scenario_en": "Product & mechanism design",
+    "difficulty": "medium"
+  },
+  "display_metadata_source": "Existing website catalog labels",
+  "commission": "You are a footwear designer. Northline Studio is commissioning its next city-commuter sample. Develop one new concept from the supplied last and development brief, with a coordinated package that the development lead can use to brief a prototype maker and decide what to build and test. Use the reference shoes as evidence for design decisions, with their different demonstrators and versions kept clear.\n\nYour work is for the Northline Studio development lead.\n\n- Build an editable concept around the supplied nominal JPN24 last and the development brief. Retain the last, separate named major components, consistent physical units and inspectable assembly relationships; include neutral geometry, local assets and opening instructions in the model ZIP.\n- Develop a coherent silhouette, closure, upper/sole structure and material treatment. In the drawings, explain the entry, retention, flex and weather-protection tradeoffs and credible alternatives using local video intervals and applicable records from all three reference shoe families. Distinguish demonstrator conditions, observed behavior and proposed construction.\n- Provide useful orthographic and section or exploded views with critical dimensions, joints and part IDs that agree with the native model.\n- Coordinate an editable component/material list, critical dimensions, assembly notes and cost/resource assumptions with the model and drawings. Follow the development brief and keep supplier claims, proposed specifications and design targets distinguishable.\n- In the tech pack, propose feasible fit, operation and performance checks for the next prototype, linked to the observed use problems. Specify repeatable conditions, observations and revision decisions. Treat unsupported comfort, pressure, traction, weather resistance and durability numbers as targets, and retain the source last limitations.\n- Use the delivered model to demonstrate intended donning/removal, closure and consequential flex or clearance states from useful views. Keep part IDs and revision consistent, and label the motion as simulated.\n\nUse English for working notes, intermediate files and deliverables. Work offline within this task workspace using the supplied inputs and installed tools; keep final deliverables under outputs/. This is one-size new-concept development against a nominal supplied last. Follow the simulated use, style, resource and budget brief; keep facts and source applicability separate from proposed design decisions.\n\nUse the accompanying inputs/production-skill/SKILL.md for production methods.\nWrite the following deliverables under outputs/: `shoe-model.zip`, `shoe-technical-drawings.pdf`, `shoe-tech-pack.xlsx`, `shoe-operation-demo.mp4`.\n",
+  "recipient": "the Northline Studio development lead",
   "deliverables": [
     {
-      "acceptance_criteria": [
-        "Respect the supplied last, size and design envelope; retain editable major components, consistent units, named parts and inspectable assembly relationships.",
-        "Develop a coherent silhouette, closure, upper/sole structure and material treatment, distinguishing sourced constraints from proposed dimensions and construction assumptions."
-      ],
-      "format": "other",
       "path": "shoe-model.zip",
-      "purpose": "Editable digital shoe concept, neutral geometry export, assets and opening instructions."
+      "format": "zip",
+      "assessment": "Required handoff; excluded from assessment",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     },
     {
-      "acceptance_criteria": [
-        "Show useful orthographic/section or exploded views, critical dimensions, joints and part IDs consistent with the model; explain selected tradeoffs and credible alternatives using source intervals and material records."
-      ],
-      "format": "pdf",
       "path": "shoe-technical-drawings.pdf",
-      "purpose": "Technical views and construction explanation for prototype review."
+      "format": "pdf",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Coordinate component/material selections, critical dimensions, assembly notes and cost/resource assumptions with the model and drawings; keep facts, supplier claims and design targets distinguishable.",
-        "Provide a feasible prototype validation plan linked to the observed use problems, with repeatable conditions, observable checks and revision decisions."
-      ],
-      "format": "xlsx",
       "path": "shoe-tech-pack.xlsx",
-      "purpose": "Editable material, dimension and next-prototype handoff."
+      "format": "xlsx",
+      "assessment": "Assessed"
     },
     {
-      "acceptance_criteria": [
-        "Use the delivered model to show intended donning/removal, closure and consequential flex/clearance states from useful views; keep part IDs and revision consistent, labeling simulated behavior."
-      ],
-      "format": "mp4",
       "path": "shoe-operation-demo.mp4",
-      "purpose": "Digital demonstration of the proposed operation and structure."
+      "format": "mp4",
+      "assessment": "Assessed"
     }
   ],
-  "difficulty_rationale": "Relate dynamic behavior to incomplete construction evidence, balance appearance and function, and coordinate geometry, materials and prototype decisions across native deliverables. Video removal loses action order, deformation timing and handling burdens.",
-  "distractor_count_min": 2,
-  "duration": null,
-  "fixed_constraints": [
-    "Scope is one-size new-concept development against the supplied last and brief. Treat demonstrator differences explicitly when comparing the three references.",
-    "Quantified fit, comfort, traction or durability claims require applicable measurements; otherwise retain them as design targets and prototype checks. Digital motion illustrates intended behavior."
+  "assessed_artifacts": [
+    "shoe-technical-drawings.pdf",
+    "shoe-tech-pack.xlsx",
+    "shoe-operation-demo.mp4"
   ],
-  "flexible_preferences": [
-    "Prefer reference shoes with identifiable construction and substantive operation footage, and a coherent brief involving easy donning, urban movement and weather protection tradeoffs."
-  ],
-  "id": "video-grounded-footwear-design",
-  "input_limits": {
-    "max_files": 15,
-    "max_images": 20,
-    "max_records": 20,
-    "min_files": 1,
-    "min_images": 0,
-    "min_records": 0
-  },
-  "input_requirements": [
-    "Five complementary recordings covering three identifiable reference shoes, with wearing, donning/removal and bending detail plus relevant teardown or construction coverage. Match each record to its actual model/version and distinguish demonstrator conditions.",
-    "Genuine reference-product records and complete material specifications or test reports; a usable native last model and a simulated use, style, budget and prototype brief. Identify nominal authored geometry as design input rather than measured wearer evidence.",
-    "Applicable construction/design guidance in the supplied teardown or complete technical originals, plus one model-drawing-tech-pack production SKILL.md and necessary local production assets.",
-    "Two genuine development-archive records, such as another revision's technical sheet and another material's specification. Keep the complete formal set within fifteen files."
-  ],
-  "max_search_rounds": 3,
-  "min_height": 720,
-  "min_width": 1280,
-  "objective": "For a simulated footwear brand, design a city-commuter shoe within a supplied last, size and development brief. Reconcile visible wearing/handling behavior, construction and material information into an editable digital sample and a coordinated next-prototype package.",
-  "occupation": "Footwear designer",
-  "source_policy": {
-    "allow_platform_upload_dates": true,
-    "as_of": "2026-11-05",
-    "max_age_years": 10,
-    "require_permissions": false
-  },
-  "version": "1.0",
-  "video_count_max": 5,
-  "video_count_min": 5,
-  "video_requirements": [
+  "excluded_artifacts": [
     {
-      "decision_impact": "Determines design priorities and competing explanations that static product views and nominal specifications cannot establish.",
-      "description": "Continuous wearing and handling passages reveal grip changes, opening/closure sequence, visible bending and upper/sole relationships under stated conditions.",
-      "id": "wearing-and-flex-sequence"
-    },
-    {
-      "decision_impact": "Helps connect visible behavior with plausible construction choices, while keeping unshown internals and measured performance separate.",
-      "description": "Close or teardown views expose layer relationships, joints and component movement for identifiable reference models.",
-      "id": "construction-and-motion-links"
+      "path": "shoe-model.zip",
+      "reason": "The engineering ZIP is outside the rubric. It is not opened, rendered, used as a Stage 1 gate, or used as a dependency for other criteria."
     }
   ],
-  "workflow": "Motion-informed concept development, digital sample design and prototype handoff"
+  "task_sha256": "2e92399d325e600b9275924a29b0b54ac8883b6f4f33a2d4f0db576103c574ae",
+  "requirements_source": "Final release candidate instruction.md and rubric.json"
 }
