@@ -3,7 +3,7 @@ const sections = {
   home: ["overview", "why-see2work", "leaderboard", "home-tasks"],
   tasks: ["tasks"],
   leaderboard: ["leaderboard"],
-  research: ["findings", "evidence", "method"],
+  analysis: ["findings", "evidence", "method"],
   run: ["run"],
   resources: ["resources"],
 };
@@ -12,9 +12,9 @@ const legacy = {
   overview: "home",
   leaderboard: "leaderboard",
   tasks: "tasks",
-  findings: "research",
-  method: "research",
-  evidence: "research",
+  findings: "analysis",
+  method: "analysis",
+  evidence: "analysis",
   compare: "home",
   "work-demand": "home",
   "why-see2work": "home",
@@ -25,6 +25,7 @@ let current;
 export function navigate(page, anchor = "") {
   if (["compare", "work-demand"].includes(anchor)) { page = "home"; anchor = "why-see2work"; }
   if (page === "results") page = "leaderboard";
+  if (page === "research") page = "analysis";
   if (!sections[page]) return;
   const url = new URL(location.href);
   url.searchParams.set("page", page);
@@ -43,6 +44,7 @@ function apply(scroll = false) {
   const params = readState();
   let page = params.get("page");
   if (page === "results") page = "leaderboard";
+  if (page === "research") page = "analysis";
   if (!sections[page]) page = legacy[location.hash.slice(1)] || "home";
   const changed = current !== page;
   current = page;
@@ -66,7 +68,7 @@ function apply(scroll = false) {
   if (!sub) {
     sub = document.createElement("nav");
     sub.className = "research-subnav";
-    sub.setAttribute("aria-label", "Research sections");
+    sub.setAttribute("aria-label", "Analysis sections");
     sub.innerHTML = [
       ["findings", "What we found"],
       ["evidence", "Inside a task"],
@@ -74,16 +76,16 @@ function apply(scroll = false) {
     ]
       .map(
         ([id, label]) =>
-          `<a href="?page=research#${id}" data-page="research" data-anchor="${id}">${label}</a>`,
+          `<a href="?page=analysis#${id}" data-page="analysis" data-anchor="${id}">${label}</a>`,
       )
       .join("");
     document.querySelector("main").prepend(sub);
   }
-  sub.hidden = page !== "research";
+  sub.hidden = page !== "analysis";
   // Anchors must clear both sticky navigation rows, including their mobile heights.
   document.documentElement.style.scrollPaddingTop =
     document.querySelector(".site-header").offsetHeight +
-    (page === "research" ? sub.offsetHeight : 0) +
+    (page === "analysis" ? sub.offsetHeight : 0) +
     16 +
     "px";
   const label = document.getElementById("activity-label");
@@ -92,7 +94,7 @@ function apply(scroll = false) {
       home: "The working stage",
       tasks: "120 tasks to explore",
       results: "9 configurations",
-      research: "Follow the evidence",
+      analysis: "Follow the evidence",
       run: "Run See2Work",
       resources: "The research archive",
     }[page];

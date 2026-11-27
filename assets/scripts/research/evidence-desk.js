@@ -23,6 +23,15 @@ const cases={
   pairs:[["crew-mission-record","postflight-publication"],["postflight-publication","coverage-cabin"]]
  }
 };
+// Editorial summaries repair source extraction artifacts without changing the records.
+const readableRationales={
+ date:["The later postflight account reports the 16 November launch. It supersedes the earlier 29 August target when describing what actually happened; the earlier plan remains a valid historical record."],
+ compare:["Compatible mission-phase imagery permits a qualified visual comparison. It does not establish equal playback rates, a shared camera or a synchronized event clock."]
+};
+function rationaleFor(key,data){
+ if(readableRationales[key])return readableRationales[key];
+ return [...new Set(cases[key].pairs.map(([a,b])=>data.relations.find(e=>e.source===a&&e.target===b)?.rationale).filter(Boolean))];
+}
 function sheet(d,n){
  return `<article class="case-document"><div class="case-document__head"><span>Source ${n}</span><span>${d.kind}</span></div><div class="case-document__fact"><strong>${d.main}</strong><span>${d.sub}</span></div><p>${d.body}</p><div class="case-document__file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>${d.file}</span></div></article>`;
 }
@@ -41,7 +50,7 @@ export function mountEvidence(root,data,task){
   const c=cases[active],panel=root.querySelector('#case-panel');
   root.querySelectorAll('[data-case]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.case===active));b.tabIndex=b.dataset.case===active?0:-1});
   panel.setAttribute('aria-labelledby','case-tab-'+active);
-  panel.innerHTML=`<h3 class="case-question">${c.question}</h3><div class="case-sources">${sheet(c.left,'A')}<div class="case-crosscheck" aria-hidden="true">↔<span>Cross-check</span></div>${sheet(c.right,'B')}</div><div class="case-decision"><span class="decision-mark" aria-hidden="true">↳</span><div><span class="reading-eyebrow">The editorial decision</span><h4>${c.action}</h4><p>${c.decision}</p></div></div><details class="case-rationale"><summary>Read the recorded evidence behind this decision</summary><ul>${c.pairs.map(([a,b])=>data.relations.find(e=>e.source===a&&e.target===b)).filter(Boolean).map(e=>`<li>${esc(e.rationale)}</li>`).join('')}</ul></details>`;
+  panel.innerHTML=`<h3 class="case-question">${c.question}</h3><div class="case-sources">${sheet(c.left,'A')}<div class="case-crosscheck" aria-hidden="true">↔<span>Cross-check</span></div>${sheet(c.right,'B')}</div><div class="case-decision"><span class="decision-mark" aria-hidden="true">↳</span><div><span class="reading-eyebrow">The editorial decision</span><h4>${c.action}</h4><p>${c.decision}</p></div></div><details class="case-rationale"><summary>Read the evidence behind this decision</summary><ul>${rationaleFor(active,data).map(text=>`<li>${esc(text)}</li>`).join('')}</ul></details>`;
   if(animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)panel.querySelector('.case-decision').animate([{transform:'translateY(6px)',opacity:.65},{transform:'translateY(0)',opacity:1}],{duration:240,easing:'ease-out'});
  }
  function choose(k){active=k;writeState({evidence:k,record:null});render(true)}

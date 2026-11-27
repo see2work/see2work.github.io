@@ -142,7 +142,7 @@ export function mountLeaderboard(root, data) {
     root.innerHTML =
       header() +
       `<div class="results-context"><p><b>${models.length}</b> configurations <span> / </span> 120 tasks <span> / </span> Default reasoning</p><button data-reset type="button" ${!s.family.length && !s.harness ? "disabled" : ""}>Reset filters</button></div>` +
-      `<div class="results-view">${models.length ? { table, chart, grid: matrix }[s.view](models) : '<div class="results-empty"><h3>No matching configurations.</h3><p>Clear a family or harness filter to see the reported results.</p><button type="button" class="button button--quiet" data-reset>Reset filters</button></div>'}</div>${scatter(models.filter((m) => measured(m.rpr) && measured(m.allPassPercent)))}<p class="results-footnote">Single-run observations of model + harness systems. Global ranks retain ties under filtering. Per-task and per-scenario model scores are not published. <a href="assets/papers/see2work.pdf#page=6">Paper Table 2 ↗</a></p>`;
+      `<div class="results-view">${models.length ? { table, chart, grid: matrix }[s.view](models) : '<div class="results-empty"><h3>No matching configurations.</h3><p>Clear a family or harness filter to see the reported results.</p><button type="button" class="button button--quiet" data-reset>Reset filters</button></div>'}</div>${scatter(models.filter((m) => measured(m.rpr) && measured(m.allPassPercent)))}<p class="results-footnote">Single-run observations of model + harness systems. Global ranks retain ties under filtering. Per-task and per-scenario model scores are not published. <a href="assets/papers/完整版paper.pdf#page=6">Paper Table 2 ↗</a></p>`;
     if (focusKey)
       root
         .querySelector(`[data-${focusKey}="${CSS.escape(focusValue)}"]`)
@@ -243,5 +243,5 @@ if (root)
     .then((data) => mountLeaderboard(root, data))
     .catch(() => {
       root.innerHTML =
-        '<p>Leaderboard could not load. Reload the page or read <a href="assets/papers/see2work.pdf#page=6">Table 2 in the paper</a>.</p>';
+        '<p>Leaderboard could not load. Reload the page or read <a href="assets/papers/完整版paper.pdf#page=6">Table 2 in the paper</a>.</p>';
     });
