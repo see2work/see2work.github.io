@@ -17,26 +17,26 @@ const pauseIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v1
 const esc = (value) => String(value).replace(/[&<>"']/g, (s) => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[s]));
 const clock = (time) => `${Math.floor(time / 60)}:${String(Math.floor(time % 60)).padStart(2, '0')}`;
 
-function sourceCard([id, title, duration, original, page]) {
+function sourceCard([id, title, duration]) {
   return `<div class="coffee-source" data-source="${id}">
     <button class="coffee-source__play" type="button" aria-label="Play source: ${title}" aria-pressed="false">
       <span class="coffee-source__icon">${playIcon}</span>
-      <span class="coffee-source__body"><span class="coffee-source__title">${title}</span><img src="${asset(`${id}-wave.svg`)}" alt="" width="400" height="40" loading="lazy"><span class="coffee-source__meta">${id} <span>${duration}</span></span></span>
+      <span class="coffee-source__title">${title}</span>
+      <span class="coffee-source__wave"><img src="${asset(`${id}-wave.svg`)}" alt="" width="400" height="40" loading="lazy"></span>
+      <span class="coffee-source__duration">${duration}</span>
     </button>
-    <a class="coffee-source__credit" href="https://bigsoundbank.com/${page}.html" target="_blank" rel="noopener noreferrer" aria-label="Source and credit: ${esc(original)}">Source credit</a>
     <audio preload="none" data-file="${id}.m4a"></audio>
   </div>`;
 }
 
-function film(kind, label, title, caption) {
+function film(kind, label, title) {
   return `<figure class="coffee-film coffee-film--${kind}">
-    <figcaption><span class="coffee-eyebrow">${label}</span><h4>${title}</h4></figcaption>
+    <figcaption><span class="coffee-eyebrow">${label}</span><h4>${title}</h4><span class="coffee-film__sound">${kind === 'before' ? 'Silent' : 'Sound on'}</span></figcaption>
     <div class="coffee-film__screen">
       <img class="coffee-film__poster" src="${asset('coffee-run-poster.jpg')}" alt="A frame from Coffee Run: the protagonist at a café counter." width="1280" height="536" loading="lazy">
       <video preload="none" playsinline ${kind === 'before' ? 'muted' : ''} aria-label="${title}" data-film="${kind}" data-file="coffee-run-${kind === 'before' ? 'silent' : 'redesign'}.web.mp4"></video>
       <button class="coffee-film__start" type="button" data-listen="${kind}" aria-label="${kind === 'before' ? 'Play the silent original' : 'Play the sound redesign'}">${playIcon}<span>${kind === 'before' ? 'Watch the original' : 'Hear the redesign'}</span></button>
     </div>
-    <p class="coffee-film__caption">${caption}</p>
   </figure>`;
 }
 
@@ -49,43 +49,44 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
   root.setAttribute('aria-labelledby', 'coffee-case-title');
   root.innerHTML = `
     <header class="coffee-heading">
-      <div><p class="coffee-eyebrow">Agent delivery example · Sound design</p><h3 id="coffee-case-title">A silent film.<br><em>A world of sound.</em></h3></div>
-      <div class="coffee-heading__brief"><p>Rebuild the sound of <i>Coffee Run</i> from eight supplied recordings. Deliver a synchronized review film and an editable sound session.</p><p class="coffee-constraint">Foley, effects &amp; ambience. No music or dialogue.</p></div>
+      <div><p class="coffee-eyebrow">Sound design · Agent delivery</p><h3 id="coffee-case-title">Coffee <em>Run.</em></h3></div>
+      <p class="coffee-heading__brief">Turn eight field recordings into Foley, effects and ambience for a silent film.</p>
     </header>
-    <div class="coffee-facts" aria-label="Task scope"><span><b>15</b> input files</span><span><b>8</b> source recordings</span><span><b>7</b> rubric criteria</span><button type="button" data-coffee-task>Read the task &amp; rubric</button></div>
     <div class="coffee-comparison">
-      ${film('before', 'The input', 'Locked, silent picture', 'The full original picture. No soundtrack to guide the work.')}
-      <ol class="coffee-method" aria-label="Sound redesign workflow"><li><strong>Read the action</strong><span>Spot contact, movement and cuts.</span></li><li><strong>Shape the sounds</strong><span>Cut, layer, retime and filter.</span></li><li><strong>Build the space</strong><span>Mix perspective, ambience and reverb.</span></li></ol>
-      ${film('after', 'The deliverable', 'A sound redesign', 'The same picture, with Foley, effects and an environmental bed.')}
+      ${film('before', 'Input', 'Silent picture')}
+      <ol class="coffee-method" aria-label="Sound design process"><li>Cut</li><li>Layer</li><li>Place</li></ol>
+      ${film('after', 'Delivered film', 'Sound redesign')}
     </div>
     <div class="coffee-transport" role="group" aria-label="Synchronized film comparison">
       <button class="coffee-transport__play" type="button" aria-label="Play both films" aria-pressed="false">${playIcon}<span>Play</span></button>
       <span class="coffee-transport__time"><output data-coffee-time>0:00</output><span> / 3:04</span></span>
       <input class="coffee-transport__seek" type="range" min="0" max="${DURATION}" step="0.041666667" value="0" aria-label="Film position" aria-valuetext="0:00 of 3:04">
-      <div class="coffee-listening" role="group" aria-label="Choose which version to hear"><button type="button" data-listen="before" aria-pressed="false">Original <span>silent</span></button><button type="button" data-listen="after" aria-pressed="true">Redesign <span>sound on</span></button></div>
+      <div class="coffee-listening" role="group" aria-label="Choose which version to hear"><button type="button" data-listen="before" aria-pressed="false">Original</button><button type="button" data-listen="after" aria-pressed="true">Redesign</button></div>
     </div>
-    <p class="coffee-playback-note" data-coffee-status aria-live="polite">One shared timeline. Switch versions at the same moment.</p>
+    <p class="coffee-playback-note" data-coffee-status aria-live="polite">Same frame. Switch the sound.</p>
     <section class="coffee-palette" aria-labelledby="coffee-palette-title">
-      <div class="coffee-subheading"><div><p class="coffee-eyebrow">The sound palette</p><h4 id="coffee-palette-title">Ordinary recordings. New roles.</h4></div><p>Play an original source to hear the starting point.</p></div>
-      <div class="coffee-sources">${sources.slice(0, 3).map(sourceCard).join('')}</div>
-      <details class="coffee-more-sources"><summary><span class="coffee-closed-label">Hear all 8 recordings</span><span class="coffee-open-label">Show fewer recordings</span><span aria-hidden="true">+</span></summary><div class="coffee-sources">${sources.slice(3).map(sourceCard).join('')}</div></details>
+      <div class="coffee-subheading"><h4 id="coffee-palette-title">The raw material</h4><p>8 complete recordings · tap to listen</p></div>
+      <div class="coffee-sources">${sources.map(sourceCard).join('')}</div>
     </section>
     <div class="coffee-evidence">
-      <details class="coffee-project"><summary><span><strong>Project view</strong><small>Inspect the actual tracks, edits and processing</small></span><span class="coffee-summary-icon" aria-hidden="true">+</span></summary>
-        <div class="coffee-project__body"><p class="coffee-detail-note">Read from the delivered REAPER project: 19 tracks and buses, with 632 audio items. This is the saved project state, not an execution replay.</p>
-          <div class="coffee-project__transforms"><p><b>Footsteps follow the surface.</b> Concrete and wood recordings are trimmed and rate-varied across the run.</p><p><b>Air becomes movement.</b> Ventilation supplies whooshes, wind and room tone through rate changes and filtering.</p><p><b>One street, two perspectives.</b> Full-band outdoor ambience becomes a low-passed indoor leak; room and hall buses shape the space.</p></div>
+      <details class="coffee-project"><summary><span><strong>Inside the saved project</strong><small>REAPER · tracks, edits &amp; processing</small></span><span class="coffee-summary-icon" aria-hidden="true">+</span></summary>
+        <div class="coffee-project__body"><p class="coffee-detail-note">Saved REAPER session: 19 tracks and buses, 632 audio items.</p>
+          <div class="coffee-project__transforms"><span><b>Footsteps</b> cut + retime</span><span><b>Ventilation</b> filter + layer</span><span><b>Street</b> perspective + reverb</span></div>
           <div class="coffee-timeline" data-project-timeline><p>Open to load the project timeline.</p></div>
-          <p class="coffee-detail-note">Item positions and lengths come directly from the RPP. Hover an edit for its source, offset and playback rate. <a href="${asset('project-view.json')}" download>Download extracted project data</a>.</p>
+          <p class="coffee-detail-note">Positions and lengths are read from the RPP. Hover an edit for its source, offset and rate. <a href="${asset('project-view.json')}" download>Project data</a></p>
         </div>
       </details>
-      <details class="coffee-handoff"><summary><span><strong>Delivery &amp; evidence</strong><small>Review movie, editable project and documented checks</small></span><span class="coffee-summary-icon" aria-hidden="true">+</span></summary>
-        <div class="coffee-handoff__body"><div class="coffee-deliverables"><div><span class="coffee-eyebrow">Assessed deliverable</span><h4>sound_redesign.mp4</h4><p>The review movie is evaluated against the task’s seven rubric criteria.</p><a href="${asset('coffee-run-redesign.web.mp4')}" download>Download web review · MP4</a></div><div><span class="coffee-eyebrow">Required handoff · unscored</span><h4>sound_project.zip</h4><p>The collected package contains the native session, referenced media and WAV master. The ZIP is excluded from rubric assessment.</p>${packageUrl ? `<a href="${esc(packageUrl)}" download>Download collected project · ZIP</a>` : '<p class="coffee-file-note">Individual project files are available below.</p>'}</div></div>
-        <div class="coffee-file-links"><a href="${asset('CoffeeRun_SoundRedesign.rpp')}" download>REAPER project file · media separate</a><a href="${asset('HANDOVER_NOTES.md')}" download>Handover notes</a><a href="${asset('program-checks.json')}" download>Program checks</a></div>
-        <p class="coffee-detail-note">The standalone RPP requires the collected <code>Media/</code> folder. Web movies are full-length, reduced-resolution previews (1280 × 536); the original delivery is 1920 × 804 at 24 fps.</p>
-        <p class="coffee-check-note"><strong>What was checked:</strong> original delivery dimensions, frame count, matching video packets and timestamps, audio format, and ZIP integrity. No full rubric score or independent human listening review is claimed. The handover flags close-up footstep alignment as a revision priority.</p></div>
+      <details class="coffee-handoff"><summary><span><strong>Files &amp; credits</strong><small>Review film · editable session · original sources</small></span><span class="coffee-summary-icon" aria-hidden="true">+</span></summary>
+        <div class="coffee-handoff__body">
+          <div class="coffee-deliverables"><div><span class="coffee-eyebrow">Review film</span><h4>sound_redesign.mp4</h4><a href="${asset('coffee-run-redesign.web.mp4')}" download>Download full web film · MP4</a></div><div><span class="coffee-eyebrow">Editable session</span><h4>CoffeeRun_SoundRedesign.rpp</h4><a href="${asset('CoffeeRun_SoundRedesign.rpp')}" download>Download REAPER project · RPP</a>${packageUrl ? `<a href="${esc(packageUrl)}" download>Download collected project · ZIP</a>` : ''}</div></div>
+          <p class="coffee-detail-note">The RPP needs the collected <code>Media/</code> folder. Web films are full-length 1280 × 536 previews; the original delivery is 1920 × 804 at 24 fps.</p>
+          <div class="coffee-file-links"><a href="${asset('HANDOVER_NOTES.md')}" download>Handover notes</a><a href="${asset('program-checks.json')}" download>Program checks</a><a href="${asset('provenance.json')}" download>Source &amp; derivative record</a></div>
+          <p class="coffee-detail-note">Checks cover dimensions, frame count, video packets and timestamps, audio format, and ZIP integrity. The review film is assessed against the task rubric; the collected session is unscored. The handover flags close-up footstep alignment for revision. A full rubric score and independent listening review are not available.</p>
+          <div class="coffee-source-credits"><h4>Original recordings</h4><div>${sources.map(([id, title, , original, page]) => `<a href="https://bigsoundbank.com/${page}.html" target="_blank" rel="noopener noreferrer" aria-label="Source and credit: ${esc(original)}">${title}<span>${id}</span></a>`).join('')}</div></div>
+        </div>
       </details>
     </div>
-    <footer class="coffee-credit"><p>Picture: <a href="https://studio.blender.org/films/coffee-run/" target="_blank" rel="noopener noreferrer">Blender Foundation / Blender Studio</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Original audio removed; web picture resized and re-encoded. Sound sources: Joseph SARDIN / BigSoundBank, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>.</p><a href="${asset('provenance.json')}" download>Source &amp; derivative record</a></footer>`;
+    <footer class="coffee-credit"><p>Picture: <a href="https://studio.blender.org/films/coffee-run/" target="_blank" rel="noopener noreferrer">Blender Studio</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Audio removed; picture resized and re-encoded.<br>Recordings: Joseph SARDIN / BigSoundBank · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>.</p><button type="button" data-coffee-task>Task &amp; rubric</button></footer>`;
   target.append(root);
 
   const controller = new AbortController();
@@ -110,7 +111,12 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
     play.setAttribute('aria-label', `${next ? 'Pause' : 'Play'} both films`);
     play.setAttribute('aria-pressed', String(next));
   }
-  function pauseFilms() { ++playAttempt; films.forEach((film) => film.pause()); updatePlay(false); }
+  function pauseFilms() {
+    ++playAttempt;
+    films.forEach((film) => film.pause());
+    updatePlay(false);
+    status.textContent = `Paused at ${clock(position)} · same frame in both films`;
+  }
   function stopSources() { audios.forEach((audio) => audio.pause()); }
   function pauseAll() { pauseFilms(); stopSources(); }
   function claimMedia() { window.dispatchEvent(new CustomEvent('see2work:media-start', { detail: { scope: 'coffee' } })); }
@@ -127,6 +133,7 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
     redesign.muted = kind !== 'after';
     root.querySelectorAll('.coffee-listening [data-listen]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.listen === kind)));
     root.dataset.listening = kind;
+    root.querySelector('.coffee-film--after .coffee-film__sound').textContent = kind === 'after' ? 'Sound on' : 'Muted';
   }
   function startFilms() {
     stopSources();
@@ -139,7 +146,7 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
     }
     selectVersion(selected);
     updatePlay(true);
-    status.textContent = selected === 'after' ? 'Playing in sync. The redesign soundtrack is on.' : 'Playing in sync. The original is silent.';
+    status.textContent = selected === 'after' ? 'Sound redesign · playing in sync' : 'Silent original · playing in sync';
     // Both play calls stay inside the user's gesture, including on mobile Safari.
     Promise.all(films.map((film) => film.play())).catch((error) => {
       if (attempt !== playAttempt || error.name === 'AbortError') return;
@@ -152,7 +159,7 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
   root.querySelectorAll('[data-listen]').forEach((button) => on(button, 'click', () => {
     selectVersion(button.dataset.listen);
     if (button.classList.contains('coffee-film__start')) startFilms();
-    else status.textContent = selected === 'after' ? 'Redesign selected. Sound is on when playing.' : 'Original selected. The picture is silent.';
+    else status.textContent = selected === 'after' ? 'Sound redesign selected' : 'Silent original selected';
   }));
   for (const film of films) {
     on(film, 'loadedmetadata', () => { film.currentTime = position; });
@@ -183,14 +190,15 @@ export function mountCoffeeCase(target, { packageUrl = '' } = {}) {
       if (!audio.paused) { audio.pause(); return; }
       pauseAll(); claimMedia();
       if (!audio.src) audio.src = asset(audio.dataset.file);
-      audio.play().catch(() => { sourceState(false); status.textContent = 'The source could not play. Its original recording is linked under Source credit.'; });
+      audio.play().catch(() => { sourceState(false); status.textContent = 'The source could not play. Its original recording is linked under Files & credits.'; });
     });
     on(audio, 'play', () => { sourceState(true); status.textContent = `Source preview: ${title}. The film comparison is paused.`; });
+    on(audio, 'timeupdate', () => {
+      const progress = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.currentTime / audio.duration * 100 : 0;
+      card.style.setProperty('--source-progress', `${progress}%`);
+    });
     on(audio, 'pause', () => sourceState(false));
     on(audio, 'ended', () => sourceState(false));
-  });
-  on(root.querySelector('.coffee-more-sources'), 'toggle', (event) => {
-    if (!event.currentTarget.open) event.currentTarget.querySelectorAll('audio').forEach((audio) => audio.pause());
   });
   on(window, 'see2work:media-start', (event) => { if (event.detail?.scope !== 'coffee') pauseAll(); });
   on(document, 'play', (event) => { if (event.target instanceof HTMLMediaElement && !root.contains(event.target)) pauseAll(); }, { capture: true });
