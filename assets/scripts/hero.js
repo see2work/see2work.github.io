@@ -112,7 +112,7 @@ function select(
 function stopEntrance() {
   clearTimeout(entrance);
 }
-function openTray(i = index, { history = true, play = true } = {}) {
+function openTray(i = index, { history = true, play = true, focus = true } = {}) {
   stopEntrance();
   select(i, { commit: false, play, move: play });
   if (!play) placeLamp(i);
@@ -122,7 +122,7 @@ function openTray(i = index, { history = true, play = true } = {}) {
   root.querySelector(".studio-mobile-nav").hidden = true;
   renderer?.setDetail(true);
   renderTray();
-  tray.querySelector("h2")?.focus({ preventScroll: true });
+  if (focus) tray.querySelector("h2")?.focus({ preventScroll: true });
   if (history) {
     writeState({ station: stations[i].key, tray: "1" }, { push: true });
     window.history.replaceState(
@@ -149,7 +149,7 @@ function closeTray({ history = true, focus = true } = {}) {
   arrangement();
   if (history) {
     if (window.history.state?.studioTrayEntry) window.history.back();
-    else writeState({ tray: null });
+    else writeState({ tray: "0" });
   }
   if (focus) buttons[index].focus({ preventScroll: true });
 }
@@ -296,14 +296,18 @@ function restore() {
     select(i, { commit: false, play: false, move: false });
     placeLamp(i);
   }
-  if (p.get("tray") === "1") {
-    if (ready && !opened) openTray(index, { history: false, play: false });
+  // Show the featured example on first home entry; an explicit close stays closed.
+  const showTray = p.get("tray") === "1" ||
+    (!p.has("tray") && document.body.dataset.page === "home");
+  if (showTray) {
+    if (ready && !opened) openTray(index, { history: false, play: false, focus: false });
   } else if (opened) closeTray({ history: false, focus: false });
 }
 window.addEventListener("popstate", restore);
 window.addEventListener("see2work:route", (e) => {
   if (e.detail.page === "home") {
     arrangement();
+    if (!opened) restore();
     renderer?.setPaused(paused);
   } else renderer?.setPaused(true);
 });
