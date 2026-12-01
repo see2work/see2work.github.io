@@ -1,15 +1,8 @@
-import { loadCatalog, deliverableFormat } from "./lib/data.js?release=final-20261127";
+import { loadCatalog } from "./lib/data.js?release=final-20261127";
 import { readState, writeState, taskURL } from "./lib/state.js";
 import { stations, layout } from "./studio/manifest.js?release=final-20261127";
+import { mountFeaturedDossier, stopFeaturedMedia } from "./featured-dossier.js";
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-const esc = (s) =>
-  String(s).replace(
-    /[&<>"']/g,
-    (c) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
-        c
-      ],
-  );
 const root = document.getElementById("working-studio"),
   stage = root.querySelector(".studio-stage"),
   controls = document.getElementById("studio-controls"),
@@ -129,6 +122,7 @@ function openTray(i = index, { history = true, play = true } = {}) {
   root.querySelector(".studio-mobile-nav").hidden = true;
   renderer?.setDetail(true);
   renderTray();
+  tray.querySelector("h2")?.focus({ preventScroll: true });
   if (history) {
     writeState({ station: stations[i].key, tray: "1" }, { push: true });
     window.history.replaceState(
@@ -146,6 +140,7 @@ function openTray(i = index, { history = true, play = true } = {}) {
     );
 }
 function closeTray({ history = true, focus = true } = {}) {
+  stopFeaturedMedia(tray);
   opened = false;
   root.classList.remove("is-detail");
   tray.hidden = true;
@@ -166,14 +161,7 @@ function renderTray() {
       "<p>The task catalog could not load. Reload this page to inspect the tasks.</p>";
     return;
   }
-  const peers = tasks
-      .filter((t) => t.domain === s.source && t.task_id !== s.seed)
-      .slice(0, 2),
-    formats = [...new Set(task.deliverables.map(deliverableFormat))].join(
-      " / ",
-    );
-  tray.style.setProperty("--station-color", s.color);
-  tray.innerHTML = `<div class="tray-primary"><div class="tray-heading"><i aria-hidden="true"></i><div class="tray-heading-copy"><span class="tray-label">Featured task</span><span>${esc(task.occupation)}</span></div><button type="button" data-close aria-label="Close task tray">×</button></div><h2 class="tray-title">${esc(task.workflow)}</h2><p class="tray-formats">Deliverables: ${esc(formats)} <span aria-hidden="true">/</span> ${task.rubric_summary.items} criteria</p><div class="tray-actions"><a class="button button--primary" href="${esc(taskURL(task.task_id))}" data-studio-task="${task.task_id}">Open task <span aria-hidden="true">↗</span></a><button type="button" class="button button--quiet" data-all-tasks>All ${s.count} tasks</button></div></div><div class="tray-related"><p class="tray-label">More in this field</p><div class="tray-peers">${peers.map((t) => `<button type="button" class="tray-peer" data-studio-task="${t.task_id}"><small>${esc(t.occupation)}</small><strong>${esc(t.workflow)}</strong><span>Open task ↗</span></button>`).join("")}</div></div>`;
+  mountFeaturedDossier(tray, { station: s, task, index });
   updatePoster();
   root.querySelector("[data-studio-position]").textContent = `${index + 1} / 9`;
   root.querySelector("[data-studio-prev]").disabled = index === 0;
@@ -184,6 +172,7 @@ root.addEventListener("click", (e) => {
   if (task) {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
+    stopFeaturedMedia(tray);
     window.dispatchEvent(
       new CustomEvent("see2work:task-open", {
         detail: { taskId: task.dataset.studioTask },
@@ -267,6 +256,7 @@ function motion() {
   b.setAttribute("aria-pressed", String(paused));
   renderer?.setPaused(paused || !!document.querySelector("dialog[open]"));
   if (paused) {
+    stopFeaturedMedia(tray);
     cancelAnimationFrame(raf);
     clearTimeout(entrance);
     placeLamp(index);

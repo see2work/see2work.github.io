@@ -1,6 +1,7 @@
 import {domainLeadersChart} from './research/domain-leaders.js';
 import {mountEvidence} from './research/evidence-desk.js';
 import {mountDemand} from './research/demand-compass.js';
+import {mountCoffeeCase} from './coffee-case.js';
 import {loadBenchmark,loadLeaderboard,loadTask} from './lib/data.js?release=final-20261127';
 import {tweenNumber} from './lib/motion.js';
 const $=(s,r=document)=>r.querySelector(s);
@@ -51,6 +52,9 @@ async function boot(){
  try{
   const [data,lb]=await Promise.all([loadBenchmark(),loadLeaderboard()]);
   mountDemand($('#why-see2work .shell'),data);
+  const coffee=document.createElement('div');
+  $('#why-see2work .why-heading').after(coffee);
+  mountCoffeeCase(coffee);
   renderFindings(data,lb);renderMethod(data);
   const node=section('evidence','#method','');node.classList.add('case-section');
   try{const task=await loadTask(data.evidence.taskId);mountEvidence(node.querySelector('.shell'),data.evidence,task)}
